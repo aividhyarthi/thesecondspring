@@ -148,7 +148,12 @@ jobs:
         run: |
           cp "$SRC/ss-blog-categories.ts" "src/lib/blog-categories.ts"
           mkdir -p src/content/blog
-          cp "$SRC"/blog/*.md src/content/blog/
+          # Do not overwrite posts that already exist here: staging is only
+          # the source for brand-new posts. Once a post lands in this repo,
+          # this repo is authoritative for it, since editorial updates are
+          # made directly here. Overwriting on every sync previously erased
+          # hand-edited research updates to existing articles.
+          cp -n "$SRC"/blog/*.md src/content/blog/
 
       - name: Commit and push
         if: env.SKIP != 'true'
