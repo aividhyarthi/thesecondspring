@@ -1,5 +1,5 @@
 // Tells Bing/IndexNow about NEW pages. Usage:
-//   node scripts/indexnow.mjs https://blog.rudrakasturi.com --state sent.txt [--batch 500] [--dry-run]
+//   node scripts/indexnow.mjs https://blog.rudrakasturi.com --state sent.txt [--batch 500 | --reping 200] [--dry-run]
 // Reads the live sitemap, compares with the list of URLs already sent, sends only the new ones.
 import fs from "node:fs";
 
@@ -41,10 +41,24 @@ for (const entry of ["sitemap-index.xml", "sitemap.xml"]) {
 urls = [...new Set(urls)].filter((u) => new URL(u).host.replace(/^www\./, "") === hostBare);
 if (!urls.length) { console.error("No URLs found in sitemap - stopping."); process.exit(1); }
 
-const sent = new Set(fs.existsSync(stateFile) ? fs.readFileSync(stateFile, "utf8").split("\n").filter(Boolean) : []);
-const pending = urls.filter((u) => !sent.has(u));
-const fresh = pending.slice(0, batchMax);
-console.log(`${urls.length} URLs in sitemap, ${pending.length} not yet sent, sending ${fresh.length} this run.`);
+// State file: one line per URL, "url<TAB>last-sent date". Older lines with only a URL count as "oldest".
+const lastSent = new Map();
+if (fs.existsSync(stateFile)) for (const line of fs.readFileSync(stateFile, "utf8").split("\n").filter(Boolean)) {
+  const [u, d] = line.split("\t"); lastSent.set(u, d || "1970-01-01");
+}
+const save = () => fs.writeFileSync(stateFile, [...lastSent].map(([u, d]) => `${u}\t${d}`).join("\n") + "\n");
+const today = new Date().toISOString().slice(0, 10);
+const repingN = args.includes("--reping") ? parseInt(args[args.indexOf("--reping") + 1], 10) : 0;
+let fresh;
+if (repingN) {
+  // RE-PING MODE: the N URLs that were sent longest ago (and still exist in the sitemap)
+  fresh = urls.filter((u) => lastSent.has(u)).sort((a, b) => lastSent.get(a).localeCompare(lastSent.get(b))).slice(0, repingN);
+  console.log(`${urls.length} URLs in sitemap, re-sending the ${fresh.length} least recently sent.`);
+} else {
+  const pending = urls.filter((u) => !lastSent.has(u));
+  fresh = pending.slice(0, batchMax);
+  console.log(`${urls.length} URLs in sitemap, ${pending.length} not yet sent, sending ${fresh.length} this run.`);
+}
 if (dry || !fresh.length) { if (dry) console.log(fresh.slice(0, 5).join("\n")); process.exit(0); }
 
 for (let i = 0; i < fresh.length; i += 10000) {
@@ -56,6 +70,6 @@ for (let i = 0; i < fresh.length; i += 10000) {
   });
   console.log(`Sent ${batch.length} URLs: HTTP ${res.status}`);
   if (res.status !== 200 && res.status !== 202) { console.error(await res.text()); process.exit(1); }
-  batch.forEach((u) => sent.add(u));
-  fs.writeFileSync(stateFile, [...sent].join("\n") + "\n");
+  batch.forEach((u) => lastSent.set(u, today));
+  save();
 }

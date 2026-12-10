@@ -1,0 +1,41 @@
+name: IndexNow re-send old pages
+# Once a day (7:11 AM IST): re-sends the 200 pages that were sent to IndexNow longest ago, so old content gets re-announced in a slow rotation.
+  schedule:
+    - cron: '41 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: indexnow
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Load list of already-sent pages
+        run: |
+          git fetch origin indexnow-state || true
+          git show origin/indexnow-state:sent.txt > "$RUNNER_TEMP/sent.txt" 2>/dev/null || touch "$RUNNER_TEMP/sent.txt"
+      - name: Send new pages
+        run: node scripts/indexnow.mjs https://www.thesecondspring.org --state "$RUNNER_TEMP/sent.txt" --reping 200
+      - name: Save list of sent pages
+        run: |
+          git config user.name "indexnow-bot"
+          git config user.email "indexnow-bot@users.noreply.github.com"
+          if git rev-parse --verify origin/indexnow-state >/dev/null 2>&1; then
+            git checkout -q -B indexnow-state origin/indexnow-state
+          else
+            git checkout -q --orphan indexnow-state
+            git rm -rqf . || true
+          fi
+          cp "$RUNNER_TEMP/sent.txt" sent.txt
+          git add sent.txt
+          git diff --cached --quiet || { git commit -qm "indexnow: update sent list"; git push origin indexnow-state; }
