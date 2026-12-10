@@ -1,5 +1,6 @@
 name: IndexNow re-send old pages
 # Once a day (7:11 AM IST): re-sends the 200 pages that were sent to IndexNow longest ago, so old content gets re-announced in a slow rotation.
+on:
   schedule:
     - cron: '41 1 * * *'
   workflow_dispatch:
