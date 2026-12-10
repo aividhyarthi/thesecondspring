@@ -1,5 +1,5 @@
 // Tells Bing/IndexNow about NEW pages. Usage:
-//   node scripts/indexnow.mjs https://blog.rudrakasturi.com --state sent.txt [--dry-run]
+//   node scripts/indexnow.mjs https://blog.rudrakasturi.com --state sent.txt [--batch 500] [--dry-run]
 // Reads the live sitemap, compares with the list of URLs already sent, sends only the new ones.
 import fs from "node:fs";
 
@@ -8,6 +8,7 @@ const args = process.argv.slice(2);
 const site = (args.find((a) => a.startsWith("http")) || "").replace(/\/$/, "");
 const stateFile = args.includes("--state") ? args[args.indexOf("--state") + 1] : "indexnow-sent.txt";
 const dry = args.includes("--dry-run");
+const batchMax = args.includes("--batch") ? parseInt(args[args.indexOf("--batch") + 1], 10) : Infinity; // max URLs per run
 if (!site) { console.error("Usage: node indexnow.mjs https://your-site.com --state sent.txt"); process.exit(1); }
 const host = new URL(site).host;
 const hostBare = host.replace(/^www\./, "");
@@ -41,8 +42,9 @@ urls = [...new Set(urls)].filter((u) => new URL(u).host.replace(/^www\./, "") ==
 if (!urls.length) { console.error("No URLs found in sitemap - stopping."); process.exit(1); }
 
 const sent = new Set(fs.existsSync(stateFile) ? fs.readFileSync(stateFile, "utf8").split("\n").filter(Boolean) : []);
-const fresh = urls.filter((u) => !sent.has(u));
-console.log(`${urls.length} URLs in sitemap, ${fresh.length} new.`);
+const pending = urls.filter((u) => !sent.has(u));
+const fresh = pending.slice(0, batchMax);
+console.log(`${urls.length} URLs in sitemap, ${pending.length} not yet sent, sending ${fresh.length} this run.`);
 if (dry || !fresh.length) { if (dry) console.log(fresh.slice(0, 5).join("\n")); process.exit(0); }
 
 for (let i = 0; i < fresh.length; i += 10000) {
