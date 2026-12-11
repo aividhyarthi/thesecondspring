@@ -419,14 +419,14 @@ const structuredData = [
   .sym-hero-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgba(10,30,20,.92) 0%, rgba(10,30,20,.55) 60%, rgba(10,30,20,.2) 100%);
+    background: linear-gradient(to top, rgba(17,17,17,.92) 0%, rgba(17,17,17,.55) 60%, rgba(17,17,17,.2) 100%);
   }
   .sym-hero-inner {
     position: relative;
     z-index: 1;
     padding-bottom: 3rem;
     padding-top: 5rem;
-    color: #fff;
+    color: #FFFFFF;
   }
   .sym-back {
     display: inline-block;
@@ -437,9 +437,9 @@ const structuredData = [
     margin-bottom: 1rem;
     transition: color .15s;
   }
-  .sym-back:hover { color: #fff; }
+  .sym-back:hover { color: #FFFFFF; }
   .sym-emoji-big { font-size: 2.5rem; margin-bottom: .5rem; }
-  .sym-hero-inner h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 900; letter-spacing: -.03em; color: #fff; margin-bottom: .6rem; }
+  .sym-hero-inner h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 900; letter-spacing: -.03em; color: #FFFFFF; margin-bottom: .6rem; }
   .sym-tagline { font-size: 1rem; color: rgba(255,255,255,.8); max-width: 560px; line-height: 1.65; margin-bottom: 1rem; }
   .sym-tags { display: flex; gap: .5rem; flex-wrap: wrap; }
   .sym-tag { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; background: rgba(255,255,255,.15); color: rgba(255,255,255,.9); padding: .25rem .7rem; border-radius: 99px; }
@@ -456,7 +456,7 @@ const structuredData = [
   /* Quick answer box */
   .sym-quick-answer {
     background: #F0F7F4;
-    border-left: 4px solid var(--green, #2F3F2B);
+    border-left: 4px solid var(--green, #111111);
     border-radius: 0 12px 12px 0;
     padding: 1.1rem 1.4rem;
     margin-bottom: 2.5rem;
@@ -466,12 +466,12 @@ const structuredData = [
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: .1em;
-    color: var(--green, #2F3F2B);
+    color: var(--green, #111111);
     margin-bottom: .45rem;
   }
   .sym-quick-answer p {
     font-size: .95rem;
-    color: #2A221D;
+    color: #111111;
     line-height: 1.7;
     margin: 0;
   }
@@ -480,14 +480,14 @@ const structuredData = [
   .sym-block h2 { font-size: 1.3rem; font-weight: 800; color: var(--text); letter-spacing: -.02em; margin-bottom: 1rem; padding-bottom: .6rem; border-bottom: 2px solid var(--green-light); }
   .sym-block p { font-size: .97rem; color: var(--text-secondary); line-height: 1.8; }
   .sym-block--why { background: var(--green-light); border-radius: 16px; padding: 1.5rem; border-left: 4px solid var(--green); }
-  .sym-block--why h2 { border-bottom-color: rgba(26,61,43,.15); }
+  .sym-block--why h2 { border-bottom-color: rgba(17,17,17,.15); }
 
   .sym-help-list { list-style: none; display: flex; flex-direction: column; gap: .75rem; }
   .sym-help-item { display: flex; gap: .85rem; align-items: flex-start; font-size: .93rem; color: var(--text); line-height: 1.65; }
   .shi-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); flex-shrink: 0; margin-top: .45rem; }
 
-  .sym-quiz-cta { background: linear-gradient(135deg, #2F3F2B, #4E6B47); border-radius: 16px; padding: 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 2.5rem; }
-  .sqc-text strong { display: block; color: #fff; font-size: 1rem; margin-bottom: .3rem; }
+  .sym-quiz-cta { background: linear-gradient(135deg, #111111, #555555); border-radius: 16px; padding: 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 2.5rem; }
+  .sqc-text strong { display: block; color: #FFFFFF; font-size: 1rem; margin-bottom: .3rem; }
   .sqc-text p { color: rgba(255,255,255,.75); font-size: .88rem; margin: 0; }
 
   .sym-faqs { display: flex; flex-direction: column; gap: .6rem; }
@@ -502,14 +502,14 @@ const structuredData = [
 
   /* Sidebar */
   .sym-sidebar { display: flex; flex-direction: column; gap: 1.25rem; position: sticky; top: 80px; }
-  .sib-card { background: #fff; border: 1.5px solid var(--border-light); border-radius: 16px; padding: 1.5rem; }
+  .sib-card { background: #FFFFFF; border: 1.5px solid var(--border-light); border-radius: 16px; padding: 1.5rem; }
   .sib-card--plain { background: var(--cream); }
   .sib-icon { font-size: 1.75rem; margin-bottom: .75rem; }
   .sib-card h3 { font-size: 1rem; font-weight: 800; color: var(--text); margin-bottom: .4rem; }
   .sib-card p { font-size: .85rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem; }
   .sib-btn { display: block; text-align: center; }
   .btn-outline { display: inline-flex; align-items: center; justify-content: center; padding: .65rem 1.25rem; border: 2px solid var(--green); color: var(--green); border-radius: 99px; font-weight: 700; font-size: .88rem; text-decoration: none; transition: all .18s; }
-  .btn-outline:hover { background: var(--green); color: #fff; }
+  .btn-outline:hover { background: var(--green); color: #FFFFFF; }
   .sib-sym-list { list-style: none; display: flex; flex-direction: column; gap: .4rem; margin-bottom: .85rem; }
   .sib-sym-list li a { font-size: .85rem; color: var(--text-secondary); text-decoration: none; transition: color .15s; }
   .sib-sym-list li a:hover { color: var(--green); }

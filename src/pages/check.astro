@@ -4,31 +4,31 @@ import Layout from '../layouts/Layout.astro';
 // Each hotspot maps to a body zone. x/y are percentages over the figure box.
 // `q` is the symptom question; `blog` links to the matching journal article.
 const spots = [
-  { id: 'mind',    label: 'Mind',     x: 50, y: 9,  color: '#2D5F7A',
+  { id: 'mind',    label: 'Mind',     x: 50, y: 9,  color: '#111111',
     q: 'Brain fog, forgetting words mid-sentence, or trouble concentrating?',
     sign: 'Brain fog & memory changes', blog: '/blog/natural-remedies-perimenopause-brain-fog' },
-  { id: 'mood',    label: 'Mood',     x: 27, y: 15, color: '#4E6B47',
+  { id: 'mood',    label: 'Mood',     x: 27, y: 15, color: '#555555',
     q: 'New anxiety, mood swings, irritability, or low mood?',
     sign: 'Mood & anxiety changes', blog: '/blog/perimenopause-anxiety-triggers-easily' },
-  { id: 'sleep',   label: 'Sleep',    x: 73, y: 15, color: '#1A2D4A',
+  { id: 'sleep',   label: 'Sleep',    x: 73, y: 15, color: '#111111',
     q: 'Waking at 3am, broken sleep, or night sweats?',
     sign: 'Sleep disruption & night sweats', blog: '/blog/natural-remedies-perimenopause-hot-flashes' },
-  { id: 'face',    label: 'Skin',     x: 50, y: 20, color: '#B84A2E',
+  { id: 'face',    label: 'Skin',     x: 50, y: 20, color: '#111111',
     q: 'Hot flashes, flushed cheeks, or suddenly drier skin?',
     sign: 'Hot flashes & skin changes', blog: '/blog/perimenopause-flushed-cheeks' },
-  { id: 'chest',   label: 'Chest',    x: 50, y: 33, color: '#8A5230',
+  { id: 'chest',   label: 'Chest',    x: 50, y: 33, color: '#111111',
     q: 'Breast tenderness, or a fluttering / pounding heart?',
     sign: 'Breast tenderness & palpitations', blog: '/blog/perimenopause-breast-tenderness' },
-  { id: 'belly',   label: 'Cycle',    x: 50, y: 50, color: '#A23E5C',
+  { id: 'belly',   label: 'Cycle',    x: 50, y: 50, color: '#111111',
     q: 'Irregular periods, heavier bleeding, or large clots?',
     sign: 'Cycle & bleeding changes', blog: '/blog/are-blood-clots-during-period-normal' },
-  { id: 'pelvis',  label: 'Intimate', x: 50, y: 60, color: '#7A4A8A',
+  { id: 'pelvis',  label: 'Intimate', x: 50, y: 60, color: '#111111',
     q: 'Vaginal dryness, discomfort during sex, or needing the toilet more?',
     sign: 'Vaginal dryness & urinary changes', blog: '/blog/why-am-i-suddenly-dry-down-there' },
-  { id: 'joints',  label: 'Joints',   x: 24, y: 64, color: '#5A6B4E',
+  { id: 'joints',  label: 'Joints',   x: 24, y: 64, color: '#555555',
     q: 'New joint aches, stiffness, or hip and muscle pain?',
     sign: 'Joint & muscle aches', blog: '/blog/perimenopause-joint-pain' },
-  { id: 'energy',  label: 'Energy',   x: 76, y: 50, color: '#C8862E',
+  { id: 'energy',  label: 'Energy',   x: 76, y: 50, color: '#111111',
     q: 'Deep fatigue that sleep does not fix, or sudden weight changes?',
     sign: 'Fatigue & weight changes', blog: '/blog/perimenopause-weight-gain-belly-fat' },
 ];
@@ -61,7 +61,7 @@ const spots = [
                    c-2 -8 -4 -16 -3 -24 l4 -70 c2 -14 0 -28 -2 -42 l-3 -46 l7 34
                    c2 7 12 5 11 -2 l-9 -52 c-2 -12 -8 -20 -18 -24
                    c6 -4 10 -11 10 -20 c0 -13 -10 -23 -23 -23 z"
-                fill="#E8D9C8" stroke="#D8C4AE" stroke-width="1.5"/>
+                fill="#DDDDDD" stroke="#DDDDDD" stroke-width="1.5"/>
         </svg>
 
         {spots.map((s) => (
@@ -283,13 +283,13 @@ const spots = [
   .ck-page { background: #F5F2EE; min-height: 100vh; }
 
   .ck-hero { text-align: center; padding: 3.5rem 1.25rem 1rem; max-width: 640px; margin: 0 auto; }
-  .ck-eyebrow { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .16em; color: #B84A2E; margin-bottom: .6rem; }
-  .ck-title { font-size: clamp(1.7rem, 5vw, 2.6rem); font-weight: 900; color: #2D2010; font-style: italic; line-height: 1.15; margin-bottom: .9rem; }
-  .ck-sub { font-size: 1rem; color: #6A5A48; line-height: 1.7; }
+  .ck-eyebrow { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .16em; color: #111111; margin-bottom: .6rem; }
+  .ck-title { font-size: clamp(1.7rem, 5vw, 2.6rem); font-weight: 900; color: #111111; font-style: italic; line-height: 1.15; margin-bottom: .9rem; }
+  .ck-sub { font-size: 1rem; color: #555555; line-height: 1.7; }
 
   .ck-stage { max-width: 560px; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
 
-  .ck-figure-wrap { background: #fff; border-radius: 22px; padding: 1.5rem 1rem 1.25rem; box-shadow: 0 4px 24px rgba(0,0,0,.07); }
+  .ck-figure-wrap { background: #FFFFFF; border-radius: 22px; padding: 1.5rem 1rem 1.25rem; box-shadow: 0 4px 24px rgba(0,0,0,.07); }
   .ck-figure { position: relative; width: 100%; max-width: 260px; margin: 0 auto; aspect-ratio: 200 / 440; }
   .ck-silhouette { width: 100%; height: 100%; display: block; }
 
@@ -305,13 +305,13 @@ const spots = [
     animation: ck-pulse 2.4s infinite; transition: opacity .2s, transform .2s;
   }
   .ck-spot-label {
-    font-size: .6rem; font-weight: 700; color: #fff; background: var(--c);
+    font-size: .6rem; font-weight: 700; color: #FFFFFF; background: var(--c);
     padding: 1px 7px; border-radius: 99px; white-space: nowrap; opacity: .9;
   }
   .ck-spot:hover .ck-spot-dot { opacity: .85; transform: scale(1.1); }
   .ck-spot-done .ck-spot-dot { animation: none; }
   .ck-spot-yes .ck-spot-dot { opacity: 1; box-shadow: 0 0 0 5px color-mix(in srgb, var(--c) 28%, transparent); }
-  .ck-spot-yes .ck-spot-dot::after { content: '✓'; color: #fff; font-size: .8rem; font-weight: 900; display: grid; place-items: center; height: 100%; }
+  .ck-spot-yes .ck-spot-dot::after { content: '✓'; color: #FFFFFF; font-size: .8rem; font-weight: 900; display: grid; place-items: center; height: 100%; }
   .ck-spot-no .ck-spot-dot { opacity: .18; }
   .ck-spot-no .ck-spot-label { opacity: .35; }
 
@@ -322,12 +322,12 @@ const spots = [
   }
 
   .ck-meter { margin-top: 1.25rem; }
-  .ck-meter-track { height: 8px; background: #EDE4D8; border-radius: 99px; overflow: hidden; }
-  .ck-meter-fill { height: 100%; width: 0; background: linear-gradient(90deg, #B84A2E, #C8862E); border-radius: 99px; transition: width .4s ease; }
-  .ck-meter-text { text-align: center; font-size: .8rem; color: #8A7A60; margin-top: .6rem; font-weight: 600; }
+  .ck-meter-track { height: 8px; background: #F5F5F5; border-radius: 99px; overflow: hidden; }
+  .ck-meter-fill { height: 100%; width: 0; background: linear-gradient(90deg, #111111, #111111); border-radius: 99px; transition: width .4s ease; }
+  .ck-meter-text { text-align: center; font-size: .8rem; color: #777777; margin-top: .6rem; font-weight: 600; }
 
   .ck-card {
-    background: #2D2010; color: #FFF8F0; border-radius: 18px;
+    background: #111111; color: #FFFFFF; border-radius: 18px;
     padding: 1.5rem 1.4rem; margin-top: 1.25rem; text-align: center;
   }
   .ck-card-in { animation: ck-slidein .35s ease; }
@@ -337,21 +337,21 @@ const spots = [
   .ck-card-actions { display: flex; gap: .7rem; justify-content: center; flex-wrap: wrap; }
   .ck-btn { border: none; cursor: pointer; font-weight: 700; font-size: .9rem; padding: .7rem 1.4rem; border-radius: 99px; transition: transform .15s; }
   .ck-btn:hover { transform: translateY(-2px); }
-  .ck-btn-yes { background: #C8A87A; color: #2D2010; }
-  .ck-btn-no { background: rgba(255,255,255,.12); color: #FFF8F0; }
+  .ck-btn-yes { background: #DDDDDD; color: #111111; }
+  .ck-btn-no { background: rgba(255,255,255,.12); color: #FFFFFF; }
 
   .ck-result-trigger {
-    display: block; margin: 1.5rem auto 0; background: #B84A2E; color: #fff;
+    display: block; margin: 1.5rem auto 0; background: #111111; color: #FFFFFF;
     border: none; cursor: pointer; font-weight: 700; font-size: .98rem;
     padding: .85rem 2rem; border-radius: 99px; transition: transform .15s, box-shadow .15s;
   }
-  .ck-result-trigger:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(184,74,46,.3); }
+  .ck-result-trigger:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(17,17,17,.3); }
 
-  .ck-result { background: linear-gradient(160deg, #2D2010, #1A1208); padding: 3.5rem 1.25rem 4rem; }
+  .ck-result { background: linear-gradient(160deg, #111111, #111111); padding: 3.5rem 1.25rem 4rem; }
   .ck-result-inner { max-width: 560px; margin: 0 auto; }
-  .ck-result-eyebrow { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .16em; color: #C8A87A; margin-bottom: .7rem; text-align: center; }
-  .ck-result-title { font-size: clamp(1.5rem, 4.5vw, 2.1rem); font-weight: 900; color: #FFF8F0; font-style: italic; line-height: 1.2; margin-bottom: 1rem; text-align: center; }
-  .ck-result-body { font-size: 1rem; color: rgba(255,248,240,.78); line-height: 1.75; margin-bottom: 1.75rem; text-align: center; }
+  .ck-result-eyebrow { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .16em; color: #DDDDDD; margin-bottom: .7rem; text-align: center; }
+  .ck-result-title { font-size: clamp(1.5rem, 4.5vw, 2.1rem); font-weight: 900; color: #FFFFFF; font-style: italic; line-height: 1.2; margin-bottom: 1rem; text-align: center; }
+  .ck-result-body { font-size: 1rem; color: rgba(255,255,255,.78); line-height: 1.75; margin-bottom: 1.75rem; text-align: center; }
 
   .ck-result-list { display: flex; flex-direction: column; gap: .65rem; margin-bottom: 1.75rem; }
   .ck-result-item {
@@ -362,30 +362,30 @@ const spots = [
   .ck-result-item:hover { background: rgba(255,255,255,.11); transform: translateX(3px); }
   .ck-ri-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--c); flex-shrink: 0; }
   .ck-ri-text { display: flex; flex-direction: column; }
-  .ck-ri-sign { color: #FFF8F0; font-weight: 700; font-size: .92rem; }
-  .ck-ri-read { color: #C8A87A; font-size: .76rem; font-weight: 600; margin-top: 1px; }
+  .ck-ri-sign { color: #FFFFFF; font-weight: 700; font-size: .92rem; }
+  .ck-ri-read { color: #DDDDDD; font-size: .76rem; font-weight: 600; margin-top: 1px; }
 
-  .ck-disclaimer { background: rgba(200,168,122,.1); border: 1px solid rgba(200,168,122,.25); border-radius: 12px; padding: 1rem 1.1rem; font-size: .82rem; color: rgba(255,248,240,.7); line-height: 1.6; margin-bottom: 1.75rem; }
-  .ck-disclaimer strong { color: #FFF8F0; }
+  .ck-disclaimer { background: rgba(221,221,221,.1); border: 1px solid rgba(221,221,221,.25); border-radius: 12px; padding: 1rem 1.1rem; font-size: .82rem; color: rgba(255,255,255,.7); line-height: 1.6; margin-bottom: 1.75rem; }
+  .ck-disclaimer strong { color: #FFFFFF; }
 
-  .ck-subscribe { background: rgba(255,255,255,.05); border: 1px solid rgba(200,168,122,.22); border-radius: 16px; padding: 1.5rem 1.4rem; margin-bottom: 1.75rem; text-align: center; }
-  .ck-sub-title { font-size: 1.15rem; font-weight: 800; color: #FFF8F0; margin-bottom: .5rem; }
-  .ck-sub-text { font-size: .9rem; color: rgba(255,248,240,.72); line-height: 1.65; margin-bottom: 1.2rem; }
+  .ck-subscribe { background: rgba(255,255,255,.05); border: 1px solid rgba(221,221,221,.22); border-radius: 16px; padding: 1.5rem 1.4rem; margin-bottom: 1.75rem; text-align: center; }
+  .ck-sub-title { font-size: 1.15rem; font-weight: 800; color: #FFFFFF; margin-bottom: .5rem; }
+  .ck-sub-text { font-size: .9rem; color: rgba(255,255,255,.72); line-height: 1.65; margin-bottom: 1.2rem; }
   .ck-sub-form { display: flex; gap: .55rem; max-width: 420px; margin: 0 auto; flex-wrap: wrap; }
-  .ck-sub-input { flex: 1; min-width: 180px; padding: .8rem 1rem; border-radius: 99px; border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.95); color: #2D2010; font-size: .92rem; }
-  .ck-sub-input:focus { outline: none; border-color: #C8A87A; box-shadow: 0 0 0 3px rgba(200,168,122,.3); }
+  .ck-sub-input { flex: 1; min-width: 180px; padding: .8rem 1rem; border-radius: 99px; border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.95); color: #111111; font-size: .92rem; }
+  .ck-sub-input:focus { outline: none; border-color: #DDDDDD; box-shadow: 0 0 0 3px rgba(221,221,221,.3); }
   .ck-sub-input:disabled { opacity: .6; }
-  .ck-sub-btn { background: #C8A87A; color: #2D2010; border: none; cursor: pointer; font-weight: 700; font-size: .92rem; padding: .8rem 1.5rem; border-radius: 99px; transition: transform .15s; white-space: nowrap; }
+  .ck-sub-btn { background: #DDDDDD; color: #111111; border: none; cursor: pointer; font-weight: 700; font-size: .92rem; padding: .8rem 1.5rem; border-radius: 99px; transition: transform .15s; white-space: nowrap; }
   .ck-sub-btn:hover:not(:disabled) { transform: translateY(-2px); }
-  .ck-sub-btn:disabled { background: #4E6B47; color: #FFF8F0; cursor: default; }
+  .ck-sub-btn:disabled { background: #111111; color: #FFFFFF; cursor: default; }
   .ck-sub-msg { font-size: .82rem; margin-top: .8rem; min-height: 1rem; }
-  .ck-sub-msg-ok { color: #9FD4B8; font-weight: 600; }
-  .ck-sub-msg-err { color: #E8A593; font-weight: 600; }
+  .ck-sub-msg-ok { color: #DDDDDD; font-weight: 600; }
+  .ck-sub-msg-err { color: #DDDDDD; font-weight: 600; }
 
   .ck-result-cta { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; }
-  .ck-cta-primary { background: #C8A87A; color: #2D2010; font-weight: 700; font-size: .92rem; padding: .8rem 1.6rem; border-radius: 99px; text-decoration: none; transition: transform .15s; }
+  .ck-cta-primary { background: #DDDDDD; color: #111111; font-weight: 700; font-size: .92rem; padding: .8rem 1.6rem; border-radius: 99px; text-decoration: none; transition: transform .15s; }
   .ck-cta-primary:hover { transform: translateY(-2px); }
-  .ck-cta-secondary { background: rgba(255,255,255,.1); color: #FFF8F0; border: none; cursor: pointer; font-weight: 700; font-size: .92rem; padding: .8rem 1.6rem; border-radius: 99px; transition: background .2s; }
+  .ck-cta-secondary { background: rgba(255,255,255,.1); color: #FFFFFF; border: none; cursor: pointer; font-weight: 700; font-size: .92rem; padding: .8rem 1.6rem; border-radius: 99px; transition: background .2s; }
   .ck-cta-secondary:hover { background: rgba(255,255,255,.18); }
 </style>
 

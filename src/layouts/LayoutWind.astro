@@ -101,8 +101,8 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
       <div class="container navbar-inner">
         <a href="/wind" class="brand">
           <svg class="brand-icon" width="26" height="26" viewBox="0 0 32 32" fill="none">
-            <path d="M6 20c4-8 8-12 10-12s6 4 10 12" stroke="#2A221D" stroke-width="2" stroke-linecap="round"/>
-            <path d="M6 24c4-6 8-9 10-9s6 3 10 9" stroke="#2A221D" stroke-width="2" stroke-linecap="round" opacity=".45"/>
+            <path d="M6 20c4-8 8-12 10-12s6 4 10 12" stroke="#111111" stroke-width="2" stroke-linecap="round"/>
+            <path d="M6 24c4-6 8-9 10-9s6 3 10 9" stroke="#111111" stroke-width="2" stroke-linecap="round" opacity=".45"/>
           </svg>
           <span class="brand-name">His Midlife</span>
         </a>
@@ -233,15 +233,15 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
 
 <style is:global>
   :root {
-    --bg:           #FBF7F1;
-    --bg-mid:       #F3ECE1;
-    --ink:          #2A221D;
-    --ink-soft:     #5E544B;
+    --bg:           #FFFFFF;
+    --bg-mid:       #F5F5F5;
+    --ink:          #111111;
+    --ink-soft:     #555555;
     --ink-muted:    #8A8A8A;
-    --line:         #E5DACB;
+    --line:         #DDDDDD;
     --line-dark:    #2A2A2A;
-    --dark:         #2F4561;
-    --dark-mid:     #26384F;
+    --dark:         #111111;
+    --dark-mid:     #111111;
     --radius-sm:    8px;
     --radius:       14px;
     --radius-lg:    22px;
@@ -267,14 +267,14 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
     padding: .8rem 1.75rem; border-radius: var(--radius-sm); border: 1.5px solid transparent;
     transition: transform .15s, background .15s;
   }
-  .btn-primary { background: var(--dark); color: #fff; border-color: var(--dark); }
+  .btn-primary { background: var(--dark); color: #FFFFFF; border-color: var(--dark); }
   .btn-primary:hover { transform: translateY(-1px); background: #000; }
   .btn-outline { background: transparent; color: var(--ink); border-color: var(--ink); }
   .btn-outline:hover { background: var(--bg-mid); }
   .btn-lg { padding: 1rem 2.2rem; font-size: 1rem; }
 
   /* Nav */
-  .navbar { border-bottom: 1.5px solid var(--line); position: sticky; top: 0; background: #fff; z-index: 200; }
+  .navbar { border-bottom: 1.5px solid var(--line); position: sticky; top: 0; background: #FFFFFF; z-index: 200; }
   .navbar-inner { display: flex; align-items: center; height: var(--nav-h); gap: 1.5rem; }
   .brand { display: flex; align-items: center; gap: .55rem; margin-right: auto; }
   .brand-name { font-family: 'Archivo', sans-serif; font-size: 1.1rem; font-weight: 800; letter-spacing: -.01em; color: var(--ink); }
@@ -286,7 +286,7 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
   .has-dropdown { position: relative; }
   .dropdown {
     position: absolute; top: 100%; left: 0; margin-top: .5rem;
-    background: #fff; border: 1.5px solid var(--line); border-radius: var(--radius);
+    background: #FFFFFF; border: 1.5px solid var(--line); border-radius: var(--radius);
     box-shadow: 0 12px 32px rgba(0,0,0,.1);
     min-width: 260px; padding: .5rem;
     opacity: 0; visibility: hidden; transform: translateY(-6px);
@@ -312,18 +312,18 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
   /* Footer */
   .footer { background: var(--dark); color: #C9C9C9; padding: 4rem 0 2rem; margin-top: 5rem; }
   .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; padding-bottom: 3rem; border-bottom: 1px solid var(--line-dark); }
-  .footer-brand { font-family: 'Archivo', sans-serif; font-size: 1.3rem; font-weight: 800; color: #fff; margin-bottom: .75rem; }
-  .footer-tagline { font-size: 1rem; font-weight: 600; color: #fff; margin-bottom: .5rem; font-style: italic; }
+  .footer-brand { font-family: 'Archivo', sans-serif; font-size: 1.3rem; font-weight: 800; color: #FFFFFF; margin-bottom: .75rem; }
+  .footer-tagline { font-size: 1rem; font-weight: 600; color: #FFFFFF; margin-bottom: .5rem; font-style: italic; }
   .footer-sub-tagline { font-size: .88rem; line-height: 1.65; margin-bottom: 1.25rem; }
-  .footer-disclaimer { font-size: .78rem; line-height: 1.65; color: #9C9C9C; padding: 1rem; background: var(--dark-mid); border-radius: 8px; border-left: 3px solid #fff; }
+  .footer-disclaimer { font-size: .78rem; line-height: 1.65; color: #9C9C9C; padding: 1rem; background: var(--dark-mid); border-radius: 8px; border-left: 3px solid #FFFFFF; }
   .footer-programs-link { margin-top: 1rem; font-size: .78rem; }
   .footer-programs-link a { color: #9C9C9C; text-decoration: underline; }
-  .footer-programs-link a:hover { color: #fff; }
-  .footer h4 { color: #fff; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; margin-bottom: .85rem; }
+  .footer-programs-link a:hover { color: #FFFFFF; }
+  .footer h4 { color: #FFFFFF; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; margin-bottom: .85rem; }
   .footer ul { list-style: none; }
   .footer ul li { margin-bottom: .4rem; }
   .footer ul li a { color: #C9C9C9; font-size: .87rem; }
-  .footer ul li a:hover { color: #fff; }
+  .footer ul li a:hover { color: #FFFFFF; }
   .footer-bottom { padding-top: 1.5rem; font-size: .82rem; color: #7A7A7A; text-align: center; }
 
   @media (max-width: 900px) {
@@ -333,7 +333,7 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
     .nav-links {
       display: none; flex-direction: column; align-items: stretch;
       position: absolute; top: var(--nav-h); left: 0; right: 0;
-      background: #fff; border-bottom: 2px solid var(--line);
+      background: #FFFFFF; border-bottom: 2px solid var(--line);
       box-shadow: 0 12px 32px rgba(0,0,0,.14); z-index: 199;
       max-height: calc(100vh - var(--nav-h)); overflow-y: auto;
     }

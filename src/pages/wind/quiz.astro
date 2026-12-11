@@ -222,9 +222,9 @@ function updateMeter() {
 }
 
 const RESULTS = [
-  { max:15, emoji:'🟢', level:'Low likelihood right now', meterPct:15, heroGrad:'linear-gradient(135deg,#E8F0E8,#C3D9C3)', badgeColor:'#4E6B47', title:'Your symptoms are mild right now', desc:'Your answers suggest a low likelihood of significant testosterone decline at this stage, but symptoms can evolve, and some changes may still relate to sleep, stress, or other factors. It\'s worth staying aware.', steps:[{i:'💪',t:'Keep up strength training, it directly supports healthy testosterone'},{i:'🌙',t:'Protect your sleep, it\'s the foundation everything else builds on'},{i:'🩺',t:'Mention any new changes to your doctor at your next visit'}] },
-  { max:33, emoji:'🟡', level:'Possible testosterone decline', meterPct:50, heroGrad:'linear-gradient(135deg,#F5EEDF,#EAD4A8)', badgeColor:'#C06030', title:'Your symptoms may be linked to testosterone', desc:'Your symptoms align with early andropause, a gradual, common, and treatable shift. This is not weakness or "just getting older", it\'s hormonal, and it deserves proper understanding.', steps:[{i:'🩺',t:'Ask your doctor for a morning total testosterone blood test'},{i:'💪',t:'Strength train and prioritise sleep, both directly support testosterone'},{i:'💬',t:'Talk to us privately about what you\'re experiencing'}] },
-  { max:Infinity, emoji:'🔴', level:'Likely significant decline', meterPct:90, heroGrad:'linear-gradient(135deg,#F5E2E2,#E5A8A8)', badgeColor:'#9B2C2C', title:'Your symptoms strongly suggest low testosterone', desc:'Based on your answers, your symptoms strongly suggest low testosterone or late-onset hypogonadism. The good news: this is well understood and very manageable with the right support. Men who seek help early do significantly better.', steps:[{i:'🩺',t:'Get a testosterone blood test as soon as possible'},{i:'💬',t:'Talk to us privately, no judgement, before or after that appointment'},{i:'📋',t:'Ask your doctor about treatment options, including TRT if appropriate'}] },
+  { max:15, emoji:'🟢', level:'Low likelihood right now', meterPct:15, heroGrad:'linear-gradient(135deg,#F5F5F5,#DDDDDD)', badgeColor:'#555555', title:'Your symptoms are mild right now', desc:'Your answers suggest a low likelihood of significant testosterone decline at this stage, but symptoms can evolve, and some changes may still relate to sleep, stress, or other factors. It\'s worth staying aware.', steps:[{i:'💪',t:'Keep up strength training, it directly supports healthy testosterone'},{i:'🌙',t:'Protect your sleep, it\'s the foundation everything else builds on'},{i:'🩺',t:'Mention any new changes to your doctor at your next visit'}] },
+  { max:33, emoji:'🟡', level:'Possible testosterone decline', meterPct:50, heroGrad:'linear-gradient(135deg,#F5F5F5,#DDDDDD)', badgeColor:'#111111', title:'Your symptoms may be linked to testosterone', desc:'Your symptoms align with early andropause, a gradual, common, and treatable shift. This is not weakness or "just getting older", it\'s hormonal, and it deserves proper understanding.', steps:[{i:'🩺',t:'Ask your doctor for a morning total testosterone blood test'},{i:'💪',t:'Strength train and prioritise sleep, both directly support testosterone'},{i:'💬',t:'Talk to us privately about what you\'re experiencing'}] },
+  { max:Infinity, emoji:'🔴', level:'Likely significant decline', meterPct:90, heroGrad:'linear-gradient(135deg,#F5F5F5,#DDDDDD)', badgeColor:'#111111', title:'Your symptoms strongly suggest low testosterone', desc:'Based on your answers, your symptoms strongly suggest low testosterone or late-onset hypogonadism. The good news: this is well understood and very manageable with the right support. Men who seek help early do significantly better.', steps:[{i:'🩺',t:'Get a testosterone blood test as soon as possible'},{i:'💬',t:'Talk to us privately, no judgement, before or after that appointment'},{i:'📋',t:'Ask your doctor about treatment options, including TRT if appropriate'}] },
 ];
 
 let answers: number[] = [];
@@ -374,7 +374,7 @@ function showResult() {
   .intro-badge {
     display: inline-flex; align-items: center; gap: .4rem;
     font-size: .74rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
-    color: #fff; background: var(--dark);
+    color: #FFFFFF; background: var(--dark);
     padding: .35rem .9rem; border-radius: 100px; margin-bottom: 1.5rem;
   }
   .intro-h1 {
@@ -387,7 +387,7 @@ function showResult() {
   .intro-pills { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 2rem; }
   .intro-pills span {
     font-size: .8rem; font-weight: 600;
-    background: #fff; border: 1.5px solid var(--line);
+    background: #FFFFFF; border: 1.5px solid var(--line);
     border-radius: 99px; padding: .3rem .85rem; color: var(--ink-soft);
   }
   .intro-lock { font-size: .78rem; color: var(--ink-muted); margin-top: .75rem; margin-bottom: 1.25rem; }
@@ -407,7 +407,7 @@ function showResult() {
   .prv-cards { display: flex; flex-direction: column; gap: .75rem; margin-bottom: 1.75rem; }
   .prv-card {
     display: flex; align-items: flex-start; gap: 1rem;
-    background: #fff; border: 1.5px solid var(--line);
+    background: #FFFFFF; border: 1.5px solid var(--line);
     border-radius: 14px; padding: 1rem 1.1rem;
   }
   .prv-card-icon { font-size: 1.3rem; flex-shrink: 0; margin-top: .05rem; }
@@ -422,12 +422,12 @@ function showResult() {
   .field-input {
     padding: .9rem 1rem; font-size: 1rem;
     border: 1.5px solid var(--line); border-radius: 12px;
-    background: #fff; color: var(--ink); outline: none;
+    background: #FFFFFF; color: var(--ink); outline: none;
     transition: border-color .15s; width: 100%;
   }
   .field-input:focus { border-color: var(--dark); }
   .field-note { font-size: .76rem; color: var(--ink-muted); margin-bottom: 1.25rem; }
-  .lead-err { font-size: .82rem; color: #c0392b; background: #fdf0f0; border: 1px solid #f5c6cb; border-radius: 8px; padding: .6rem .9rem; margin-bottom: .75rem; }
+  .lead-err { font-size: .82rem; color: #111111; background: #FFFFFF; border: 1px solid #F5F5F5; border-radius: 8px; padding: .6rem .9rem; margin-bottom: .75rem; }
 
   /* ── QUESTION ── */
   .qhdr { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
@@ -435,7 +435,7 @@ function showResult() {
   .prog-bar { height: 6px; background: var(--line); border-radius: 99px; overflow: hidden; margin-bottom: 1.75rem; }
   .prog-fill { height: 100%; background: var(--dark); border-radius: 99px; transition: width .4s ease; width: 0; }
   .q-card {
-    background: #fff; border-radius: 20px;
+    background: #FFFFFF; border-radius: 20px;
     border: 1.5px solid var(--line);
     padding: 2rem 1.75rem;
     box-shadow: 0 4px 20px rgba(0,0,0,.06);
@@ -455,13 +455,13 @@ function showResult() {
     transition: border-color .15s, background .15s, transform .1s;
   }
   .q-opt:active:not(:disabled) { transform: scale(.98); }
-  .q-opt:hover:not(:disabled) { border-color: var(--dark); background: #fff; }
-  .q-opt.sel { border-color: var(--dark); background: var(--dark); color: #fff; }
+  .q-opt:hover:not(:disabled) { border-color: var(--dark); background: #FFFFFF; }
+  .q-opt.sel { border-color: var(--dark); background: var(--dark); color: #FFFFFF; }
   .q-opt:disabled { cursor: default; }
   .q-opt:not(.sel):disabled { opacity: .4; }
   .q-opt-radio {
     width: 30px; height: 30px; border-radius: 8px;
-    border: 2.5px solid var(--line); flex-shrink: 0; background: #fff;
+    border: 2.5px solid var(--line); flex-shrink: 0; background: #FFFFFF;
     display: flex; align-items: center; justify-content: center;
     transition: all .15s;
   }
@@ -471,7 +471,7 @@ function showResult() {
     clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
   }
   .q-opt:hover:not(:disabled) .q-opt-radio { border-color: var(--dark); }
-  .q-opt.sel .q-opt-radio { border-color: #fff; background: #fff; }
+  .q-opt.sel .q-opt-radio { border-color: #FFFFFF; background: #FFFFFF; }
   .q-opt.sel .q-opt-radio::after { background: var(--dark); }
   .q-foot { font-size: .74rem; color: var(--ink-muted); text-align: center; margin-top: 1.25rem; }
 
@@ -486,7 +486,7 @@ function showResult() {
   .meter-track { position: relative; height: 14px; background: var(--line); border-radius: 99px; overflow: visible; }
   .meter-fill {
     height: 100%; width: 4%; border-radius: 99px;
-    background: linear-gradient(90deg, #4E6B47, #C06030 65%, #9B2C2C);
+    background: linear-gradient(90deg, #555555, #111111 65%, #111111);
     background-size: 300% 100%; background-position: 0% 0%;
     transition: width .6s cubic-bezier(.34,1.3,.64,1);
   }
@@ -506,7 +506,7 @@ function showResult() {
   .res-badge {
     display: inline-flex; font-size: .72rem; font-weight: 800;
     letter-spacing: .07em; text-transform: uppercase;
-    color: #fff; padding: .4rem 1rem; border-radius: 99px;
+    color: #FFFFFF; padding: .4rem 1rem; border-radius: 99px;
   }
   .res-title { font-family: 'Archivo', sans-serif; font-size: 1.55rem; font-weight: 900; letter-spacing: -.02em; color: var(--ink); line-height: 1.2; }
 
@@ -516,7 +516,7 @@ function showResult() {
   .rm-labels { display: flex; justify-content: space-between; font-size: .7rem; font-weight: 600; color: var(--ink-muted); }
 
   .res-body {
-    background: #fff; border: 1.5px solid var(--line); border-top: none;
+    background: #FFFFFF; border: 1.5px solid var(--line); border-top: none;
     border-radius: 0 0 20px 20px; padding: 2rem;
     display: flex; flex-direction: column; gap: 1.5rem;
     box-shadow: 0 8px 32px rgba(0,0,0,.08);
@@ -534,7 +534,7 @@ function showResult() {
   /* ── SHARED BUTTONS ── */
   .btn-main {
     display: flex; align-items: center; justify-content: center; width: 100%;
-    background: var(--dark); color: #fff;
+    background: var(--dark); color: #FFFFFF;
     border: none; border-radius: 99px;
     padding: 1rem 2rem; font-size: 1rem; font-weight: 800;
     cursor: pointer; text-decoration: none;
@@ -554,7 +554,7 @@ function showResult() {
   .seo-intro h2 { font-family: 'Archivo', sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--ink); margin-bottom: .75rem; }
   .seo-intro p { font-size: .95rem; color: var(--ink-soft); line-height: 1.75; }
   .seo-cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.25rem; margin-bottom: 3rem; }
-  .seo-card { background: #fff; border: 1.5px solid var(--line); border-radius: 16px; padding: 1.5rem; }
+  .seo-card { background: #FFFFFF; border: 1.5px solid var(--line); border-radius: 16px; padding: 1.5rem; }
   .seo-icon { font-size: 1.75rem; margin-bottom: .75rem; }
   .seo-card h3 { font-size: .95rem; font-weight: 800; color: var(--ink); margin-bottom: .4rem; }
   .seo-card p { font-size: .85rem; color: var(--ink-soft); line-height: 1.65; }
