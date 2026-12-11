@@ -102,6 +102,11 @@ const latest = [
   ...his.slice(0, 2).map((p) => ({ p, href: `/wind/blog/${p.slug}`, prog: 'His Midlife', cls: 'his' })),
   ...lon.slice(0, 2).map((p) => ({ p, href: `/longevity/blog/${p.slug}`, prog: 'Life Begins After 40', cls: 'long' })),
 ];
+const stories = [0, 1, 2, 3, 4, 5].flatMap((i) => [
+  her[i] && { p: her[i], href: `/blog/${her[i].slug}`, prog: 'Her Midlife', cls: 'her' },
+  his[i] && { p: his[i], href: `/wind/blog/${his[i].slug}`, prog: 'His Midlife', cls: 'his' },
+  lon[i] && { p: lon[i], href: `/longevity/blog/${lon[i].slug}`, prog: 'Life Begins After 40', cls: 'long' },
+]).filter(Boolean) as typeof latest;
 const fmt = (d: Date) => d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
 
 const structuredData = [
@@ -136,6 +141,35 @@ const structuredData = [
           </a>
         ))}
       </nav>
+    </div>
+  </section>
+
+
+  <section class="band hp-top">
+    <div class="wrap">
+      <div class="sec-intro sec-intro--row">
+        <div>
+          <p class="eyebrow">Start here</p>
+          <h2 class="serif">Real reads, in plain language</h2>
+        </div>
+        <div class="hp-nav">
+          <button type="button" class="hp-arrow" data-dir="-1" aria-label="Scroll left">‹</button>
+          <button type="button" class="hp-arrow" data-dir="1" aria-label="Scroll right">›</button>
+        </div>
+      </div>
+      <div class="hp-rail" data-hp-rail>
+        {stories.map(({ p, href, prog, cls }) => (
+          <a class="hp-card" href={href}>
+            <span class="hp-img">{p.data.image && <img src={p.data.image} alt={p.data.imageAlt || p.data.title} loading="lazy" />}</span>
+            <span class="hp-body">
+              <span class={`latest-prog latest-prog--${cls}`}>{prog}</span>
+              <span class="hp-title">{p.data.title}</span>
+              <span class="latest-meta">{p.data.readTime}</span>
+            </span>
+          </a>
+        ))}
+        <a class="hp-card hp-more" href="/articles"><span>All {totalStr} articles →</span></a>
+      </div>
     </div>
   </section>
 
@@ -249,26 +283,31 @@ const structuredData = [
   </section>
 
   <!-- 8. JOURNAL (last) -->
-  <section class="band band--cream">
+  <section class="band ">
     <div class="wrap">
       <div class="sec-intro sec-intro--row">
         <div>
           <p class="eyebrow">From the journal</p>
           <h2 class="serif">Recently published</h2>
         </div>
-        <a href="/articles" class="all-link">All {totalStr} articles, A–Z →</a>
+        <div class="hp-nav">
+          <button type="button" class="hp-arrow" data-dir="-1" aria-label="Scroll left">‹</button>
+          <button type="button" class="hp-arrow" data-dir="1" aria-label="Scroll right">›</button>
+        </div>
       </div>
-      <ul class="latest">
-        {latest.map(({ p, href, prog, cls }) => (
-          <li>
-            <a href={href}>
+      <div class="hp-rail" data-hp-rail>
+        {stories.map(({ p, href, prog, cls }) => (
+          <a class="hp-card" href={href}>
+            <span class="hp-img">{p.data.image && <img src={p.data.image} alt={p.data.imageAlt || p.data.title} loading="lazy" />}</span>
+            <span class="hp-body">
               <span class={`latest-prog latest-prog--${cls}`}>{prog}</span>
-              <span class="latest-title">{p.data.title}</span>
-              <span class="latest-meta">{fmt(p.data.pubDate)} · {p.data.readTime}</span>
-            </a>
-          </li>
+              <span class="hp-title">{p.data.title}</span>
+              <span class="latest-meta">{p.data.readTime}</span>
+            </span>
+          </a>
         ))}
-      </ul>
+        <a class="hp-card hp-more" href="/articles"><span>All {totalStr} articles →</span></a>
+      </div>
     </div>
   </section>
 
@@ -365,4 +404,26 @@ const structuredData = [
     .stats, .steps, .latest { grid-template-columns: 1fr; }
     .band { padding: 3.2rem 0; }
   }
+
+  .hp-nav { display: flex; gap: .5rem; }
+  .hp-arrow { width: 38px; height: 38px; border-radius: 50%; border: 1.5px solid #111; background: #fff; color: #111; font-size: 1.4rem; line-height: 1; cursor: pointer; padding: 0 0 3px; }
+  .hp-arrow:hover { background: #111; color: #fff; }
+  .hp-rail { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: .25rem; }
+  .hp-rail::-webkit-scrollbar { display: none; }
+  .hp-card { flex: 0 0 min(270px, 76%); scroll-snap-align: start; background: #fff; border: 1px solid #DDDDDD; border-radius: 12px; overflow: hidden; text-decoration: none; color: #111; display: flex; flex-direction: column; transition: box-shadow .2s, transform .2s; }
+  .hp-card:hover { box-shadow: 0 10px 28px rgba(0,0,0,.12); transform: translateY(-3px); }
+  .hp-img { aspect-ratio: 16 / 10; background: #ddd; display: block; overflow: hidden; }
+  .hp-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .hp-body { padding: .9rem 1rem 1.1rem; display: flex; flex-direction: column; gap: .4rem; }
+  .hp-title { font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 1.02rem; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .hp-more { justify-content: center; align-items: center; text-align: center; background: #111; color: #fff; padding: 1.5rem; font-weight: 700; }
+  .hp-top { padding-top: 2.5rem; }
+  @media (max-width: 640px) { .hp-arrow { display: none; } }
 </style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-hp-rail]').forEach((rail) => {
+    rail.closest('section')?.querySelectorAll<HTMLButtonElement>('.hp-arrow').forEach((b) =>
+      b.addEventListener('click', () => rail.scrollBy({ left: Number(b.dataset.dir) * rail.clientWidth * 0.85, behavior: 'smooth' })));
+  });
+</script>
