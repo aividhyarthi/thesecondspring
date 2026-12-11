@@ -78,3 +78,26 @@ main .g-eyebrow, main .eyebrow-badge { color: #555 !important; }
 .reassurance-inner { grid-template-columns: 1fr !important; }
 .stag { background: #F5F5F5 !important; color: #555 !important; border: 0 !important; }
 .ptag { background: #F5F5F5 !important; color: #555 !important; }
+
+/* ── Mobile menu: always-visible tab strip instead of a hidden hamburger ── */
+@media (max-width: 768px) {
+  .navbar { position: sticky; top: 0; z-index: 100; background: #FFFFFF; border-bottom: 1px solid #DDDDDD; }
+  .navbar-inner { height: auto !important; flex-wrap: wrap; row-gap: 0; padding-top: .55rem; padding-bottom: 0; }
+  .navbar-right { margin-left: auto; }
+  .mobile-toggle { display: none !important; }
+  .navbar-cta { display: inline-flex !important; padding: .45rem .85rem !important; font-size: .8rem !important; }
+  .nav-links, .nav-links.open {
+    display: flex !important; flex-direction: row !important; position: static !important; order: 3; width: 100% !important; flex: 1 1 100% !important; margin-left: 0 !important; margin-right: 0 !important; min-width: 0;
+    box-shadow: none !important; border: 0 !important; background: transparent !important; max-height: none !important;
+    overflow-x: auto; overflow-y: hidden; gap: .25rem; margin-top: .45rem; scrollbar-width: none; justify-content: flex-start !important;
+  }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links > li { width: auto !important; border: 0 !important; flex: 0 0 auto; }
+  .nav-links > li > a {
+    width: auto !important; padding: .7rem .85rem !important; font-size: .92rem !important; font-weight: 700 !important;
+    color: #555555 !important; background: transparent !important; border-bottom: 3px solid transparent; border-radius: 0 !important;
+    white-space: nowrap;
+  }
+  .nav-links > li > a.active { color: #111111 !important; border-bottom-color: #111111; }
+  .nav-links .chevron, .nav-links .dropdown, .mob-menu-cta { display: none !important; }
+}
