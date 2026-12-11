@@ -9,7 +9,10 @@ const now = new Date();
 const posts = (await getCollection('blog'))
   .filter((p) => p.data.pubDate <= now)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
-const sections = CATEGORIES.map((c) => { const all = postsForCategory(posts, c); return { slug: c.slug, label: c.label, desc: c.desc, href: `/blog/category/${c.slug}`, posts: all.slice(0, 8), count: all.length }; });
+const hubSections = CATEGORIES.map((c) => { const all = postsForCategory(posts, c); return { slug: c.slug, label: c.label, desc: c.desc, href: `/blog/category/${c.slug}`, posts: all.slice(0, 8), count: all.length, all }; });
+const covered = new Set(hubSections.flatMap((s) => (s as any).all.map((x: any) => x.slug)));
+const rest = posts.filter((x) => !covered.has(x.slug));
+const sections = [...hubSections.map(({ all, ...s }: any) => s), ...(rest.length ? [{ slug: 'more', label: 'More articles', desc: 'Everything else in the journal.', href: '/articles', posts: rest.slice(0, 8), count: rest.length }] : [])];
 const structuredData = [
   collectionPageSchema({ name: 'The Her Midlife Journal', description: 'Honest, science-backed writing on perimenopause, hormones, and thriving through midlife. Journals written for Indian women.', url: '/blog' }),
   breadcrumbSchema([{ name: 'Home', url: '/spring' }, { name: 'Journal', url: '/blog' }]),

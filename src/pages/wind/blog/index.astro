@@ -9,7 +9,10 @@ const now = new Date();
 const posts = (await getCollection('wind-blog'))
   .filter((p) => p.data.pubDate <= now)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
-const sections = MEN_HUBS.map((h) => { const all = postsInHub(posts, h); return { slug: h.slug, label: h.label, desc: h.intro.split('. ')[0] + '.', href: `/wind/blog/category/${h.slug}`, posts: all.slice(0, 8), count: all.length }; });
+const hubSections = MEN_HUBS.map((h) => { const all = postsInHub(posts, h); return { slug: h.slug, label: h.label, desc: h.intro.split('. ')[0] + '.', href: `/wind/blog/category/${h.slug}`, posts: all.slice(0, 8), count: all.length, all }; });
+const covered = new Set(hubSections.flatMap((s) => (s as any).all.map((x: any) => x.slug)));
+const rest = posts.filter((x) => !covered.has(x.slug));
+const sections = [...hubSections.map(({ all, ...s }: any) => s), ...(rest.length ? [{ slug: 'more', label: 'More articles', desc: 'Everything else in the journal.', href: '/articles', posts: rest.slice(0, 8), count: rest.length }] : [])];
 const structuredData = [
   collectionPageSchema({ name: 'The His Midlife Journal', description: 'Straight answers on testosterone, energy, muscle, sleep and mood for Indian men over 40. Evidence-based andropause articles, updated every week.', url: '/wind/blog' }),
   breadcrumbSchema([{ name: 'Home', url: '/wind' }, { name: 'Journal', url: '/wind/blog' }]),
