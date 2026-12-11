@@ -80,7 +80,7 @@ const jsonLd = JSON.stringify({
     </header>
 
     <div class="drawer-scrim" id="scrim" hidden></div>
-    <aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true">
+    <aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true" inert>
       <div class="dr-top">
         <span class="dr-title">The Second Spring</span>
         <button class="dr-close" id="menuClose" aria-label="Close menu">✕</button>
@@ -138,7 +138,7 @@ const jsonLd = JSON.stringify({
       (function () {
         var b = document.getElementById('menuBtn'), d = document.getElementById('drawer'), sc = document.getElementById('scrim'), c = document.getElementById('menuClose');
         function set(open) {
-          d.classList.toggle('open', open); b.setAttribute('aria-expanded', open); d.setAttribute('aria-hidden', !open);
+          d.classList.toggle('open', open); b.setAttribute('aria-expanded', open); d.setAttribute('aria-hidden', !open); d.inert = !open;
           sc.hidden = !open; document.body.style.overflow = open ? 'hidden' : '';
         }
         b.addEventListener('click', function () { set(true); });
