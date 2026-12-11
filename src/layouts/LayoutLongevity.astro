@@ -1,6 +1,7 @@
 ---
 import '../styles/brand.css';
 import FamilyBar from '../components/FamilyBar.astro';
+import MobileBottomNav from '../components/MobileBottomNav.astro';
 import { organizationSchema, websiteSchema, programOrganizationSchema, SITE_URL } from '../lib/schema';
 
 interface Props {
@@ -191,6 +192,7 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
       </div>
     </footer>
 
+    <MobileBottomNav home="/longevity" guide="/longevity/guide" centerHref="/longevity/guide" centerLabel="Start" thirdHref="/longevity/blog" thirdLabel="Journal" />
   </body>
 </html>
 
