@@ -319,10 +319,10 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
 
     {!bareLayout && (
     <script>
-      const toggle    = document.getElementById('mobile-toggle')!;
-      const links     = document.getElementById('nav-links')!;
-      const iconMenu  = document.getElementById('icon-menu')!;
-      const iconClose = document.getElementById('icon-close')!;
+      const toggle    = document.getElementById('mobile-toggle');
+      const links     = document.getElementById('nav-links');
+      const iconMenu  = document.getElementById('icon-menu');
+      const iconClose = document.getElementById('icon-close');
 
       function closeMenu() {
         links.classList.remove('open');
@@ -337,7 +337,7 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
       });
 
       document.addEventListener('click', (e) => {
-        if (!toggle.contains(e.target as Node) && !links.contains(e.target as Node)) {
+        if (!toggle.contains(e.target) && !links.contains(e.target)) {
           closeMenu();
         }
       });
@@ -347,7 +347,7 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
         link.addEventListener('click', (e) => {
           if (window.innerWidth <= 768 && document.getElementById("nav-links")?.classList.contains("open")) {
             e.preventDefault();
-            const li = link.parentElement as HTMLElement;
+            const li = link.parentElement;
             li.classList.toggle('mob-open');
           }
         });
@@ -368,7 +368,7 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
       const path = window.location.pathname;
       document.querySelectorAll('.mbn-tab[data-path]').forEach(tab => {
         const tp = tab.getAttribute('data-path');
-        if (tp === '/' ? path === '/' : path.startsWith(tp!)) {
+        if (tp === '/' ? path === '/' : path.startsWith(tp)) {
           tab.classList.add('mbn-active');
         }
       });
@@ -377,9 +377,9 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
     <script>
       (() => {
         const STORAGE_KEY = 'tss_popup_dismissed';
-        const overlay = document.getElementById('popup-overlay')!;
-        const closeBtn = document.getElementById('popup-close')!;
-        const form = document.getElementById('popup-form')!;
+        const overlay = document.getElementById('popup-overlay');
+        const closeBtn = document.getElementById('popup-close');
+        const form = document.getElementById('popup-form');
 
         // Don't show on the quiz page, or if already dismissed
         const pg = window.location.pathname;
@@ -431,10 +431,10 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
         // Validate + submit
         form.addEventListener('submit', (e) => {
           e.preventDefault();
-          const emailEl = document.getElementById('popup-email') as HTMLInputElement;
-          const phoneEl = document.getElementById('popup-phone') as HTMLInputElement;
-          const errEmail = document.getElementById('err-email')!;
-          const errPhone = document.getElementById('err-phone')!;
+          const emailEl = document.getElementById('popup-email');
+          const phoneEl = document.getElementById('popup-phone');
+          const errEmail = document.getElementById('err-email');
+          const errPhone = document.getElementById('err-phone');
 
           const email = emailEl.value.trim();
           const phone = phoneEl.value.trim();
