@@ -6,7 +6,7 @@ author: "Arjun Mehta"
 tags: ["zinc", "supplements", "testosterone", "supplement regulation", "andropause", "midlife health"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-gd5LLgE-4Ps?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
 imageAlt: "Zinc supplement capsules on a plain surface next to a glass of water"
 ---
 

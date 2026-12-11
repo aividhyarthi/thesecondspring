@@ -6,7 +6,7 @@ author: "Vikram Iyer"
 tags: ["self-image", "body image", "social media", "mood", "testosterone", "andropause", "midlife health"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-m_bpiGpD6MU?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A midlife Indian man stepping to the side, away from a group photo being taken at a family gathering"
 ---
 

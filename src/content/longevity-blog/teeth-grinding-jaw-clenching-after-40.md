@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["dental health", "stress", "sleep", "healthy ageing", "jaw pain"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-adzbTddUg68?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1742281257707-0c7f7e5ca9c6?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A person gently touching their jaw, appearing to experience jaw discomfort"
 ---
 

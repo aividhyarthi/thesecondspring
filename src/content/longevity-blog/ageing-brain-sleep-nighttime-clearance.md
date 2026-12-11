@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["longevity", "sleep", "brain health", "healthy ageing", "India"]
 readTime: "4 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1758272422634-e8ed8e252a14?w=1200&h=675&fit=crop&q=80"
 ---
 
 Sleep is not simply a period when the body switches off. During sleep, the brain changes its activity, and several processes involved in maintaining brain tissue and clearing waste products continue to work.

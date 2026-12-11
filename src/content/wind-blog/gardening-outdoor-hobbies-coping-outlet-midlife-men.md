@@ -6,7 +6,7 @@ author: "Arjun Mehta"
 tags: ["gardening", "outdoor hobbies", "stress", "sunlight", "vitamin D", "testosterone", "andropause", "midlife health"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-gGZ8ZynljWk?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A middle-aged man tending to potted plants on a balcony or terrace garden in the early morning"
 ---
 

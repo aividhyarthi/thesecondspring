@@ -4,7 +4,7 @@ description: "The trillions of bacteria in your gut influence inflammation, immu
 pubDate: 2026-09-05T09:00:00Z
 author: "Rajesh Kumar"
 tags: ["gut health", "microbiome", "longevity", "fermented food", "fibre"]
-image: "https://images.unsplash.com/photo-NFHeBysjCTI?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=675&fit=crop&q=80"
 imageAlt: "Bowl of fresh curd with a spoon"
 readTime: "7 min read"
 featured: false

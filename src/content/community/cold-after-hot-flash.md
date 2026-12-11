@@ -17,6 +17,7 @@ relatedJournals:
     href: /blog/seven-signs-of-perimenopause
 tags: ["hot flashes", "chills", "shivering", "perimenopause", "temperature regulation", "hypothalamus"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=1200&h=675&fit=crop&q=80"
 ---
 
 *From Meera S., community member:*

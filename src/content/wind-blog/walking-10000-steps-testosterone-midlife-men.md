@@ -6,7 +6,7 @@ author: "Rajesh Kumar"
 tags: ["walking", "exercise", "fitness", "testosterone", "midlife health"]
 readTime: "9 min read"
 featured: false
-image: "https://images.unsplash.com/photo-B1PSsBQPC2A?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A middle-aged man walking briskly outdoors as part of his daily fitness routine"
 ---
 

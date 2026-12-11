@@ -4,7 +4,7 @@ description: "Some of the longest-running health studies in the world point to t
 pubDate: 2026-09-05T13:00:00Z
 author: "Sunita Reddy"
 tags: ["social connection", "mental health", "longevity", "relationships", "wellbeing"]
-image: "https://images.unsplash.com/photo-ymFui5IQUPQ?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=675&fit=crop&q=80"
 imageAlt: "Three friends laughing together outdoors"
 readTime: "7 min read"
 featured: false

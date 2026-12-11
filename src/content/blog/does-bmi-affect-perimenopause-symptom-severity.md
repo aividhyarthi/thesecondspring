@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["perimenopause", "menopause", "BMI", "symptoms", "India"]
 readTime: "5 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=1200&h=675&fit=crop&q=80"
 ---
 
 A new study involving nearly 2,000 women suggests that body weight may be one part of the perimenopause symptom picture. But the findings are more nuanced than the familiar advice to simply lose weight.

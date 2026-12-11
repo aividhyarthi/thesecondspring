@@ -17,6 +17,7 @@ relatedJournals:
     href: /blog/lifestyle-changes-perimenopause-symptoms
 tags: ["weight", "belly fat", "perimenopause", "oestrogen", "muscle loss", "strength training"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=1200&h=675&fit=crop&q=80"
 ---
 
 Yes — this is one of the most common and most frustrating changes during perimenopause, and it has a clear biological explanation.

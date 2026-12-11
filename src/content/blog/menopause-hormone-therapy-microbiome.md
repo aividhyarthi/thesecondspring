@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["perimenopause", "menopause hormone therapy", "vaginal microbiome", "urinary health", "women's health"]
 readTime: "7 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1526045612212-70caf35c14df?w=1200&h=675&fit=crop&q=80"
 ---
 
 Menopause hormone therapy is usually discussed in terms of symptoms such as hot flashes, night sweats and vaginal or urinary discomfort. Researchers are now examining another part of the picture: how hormone treatment may be associated with the communities of microbes living in different parts of the body.

@@ -19,6 +19,7 @@ relatedJournals:
     href: /quiz
 tags: ["perimenopause", "diagnosis", "age", "symptoms", "NICE guidelines", "early perimenopause"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1200&h=675&fit=crop&q=80"
 ---
 
 Perimenopause can begin in the early 40s and, in some women, in the late 30s. Being 41 does not make you too young. "Too young for perimenopause" is a common and frustrating response that does not reflect current clinical guidelines.

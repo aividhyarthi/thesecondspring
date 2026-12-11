@@ -6,7 +6,7 @@ author: "Meera Pillai"
 tags: ["multivitamins", "supplements", "nutrition", "healthy ageing", "preventive health"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-adzbTddUg68?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1742281257707-0c7f7e5ca9c6?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A hand holding a small bottle of vitamin capsules next to a glass of water"
 ---
 

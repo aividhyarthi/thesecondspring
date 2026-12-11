@@ -6,7 +6,7 @@ author: "Rajesh Kumar"
 tags: ["financial stress", "testosterone", "andropause", "fatherhood", "family"]
 readTime: "9 min read"
 featured: false
-image: "https://images.unsplash.com/photo-m_bpiGpD6MU?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A midlife Indian man reviewing financial paperwork and loan documents at his dining table"
 ---
 

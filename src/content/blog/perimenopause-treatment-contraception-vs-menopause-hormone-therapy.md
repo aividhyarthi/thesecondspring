@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["perimenopause", "menopause", "hormone therapy", "contraception", "India"]
 readTime: "5 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1607962837359-5e7e89f86776?w=1200&h=675&fit=crop&q=80"
 ---
 
 A woman in her 40s may still be having periods, but the pattern may have changed. One month the cycle arrives early. Another month it is late. Hot flashes, sleep disruption, mood changes or heavy bleeding may begin to affect daily life. At the same time, pregnancy may still be possible.

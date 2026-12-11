@@ -17,6 +17,7 @@ relatedJournals:
     href: /blog/lifestyle-changes-perimenopause-symptoms
 tags: ["weight", "intermittent fasting", "perimenopause", "cortisol", "nutrition"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=1200&h=675&fit=crop&q=80"
 ---
 
 The honest answer is that the evidence for intermittent fasting specifically in perimenopausal women is limited. Most of the research has been done in younger adults or in men, and results don't necessarily translate directly to women in hormonal transition.

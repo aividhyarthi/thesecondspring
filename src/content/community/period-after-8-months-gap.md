@@ -19,6 +19,7 @@ relatedJournals:
     href: /guide/symptoms/irregular-periods
 tags: ["periods", "bleeding", "post-gap bleeding", "perimenopause", "endometrium", "investigation"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=1200&h=675&fit=crop&q=80"
 ---
 
 Yes — please see a gynaecologist. This is not overreacting; it is exactly the right response.

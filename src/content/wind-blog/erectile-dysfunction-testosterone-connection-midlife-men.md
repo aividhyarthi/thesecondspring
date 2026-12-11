@@ -6,7 +6,7 @@ author: "Vikram Iyer"
 tags: ["erectile dysfunction", "testosterone", "andropause", "libido", "sexual health", "midlife health"]
 readTime: "9 min read"
 featured: false
-image: "https://images.unsplash.com/photo-m_bpiGpD6MU?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
 imageAlt: "An older couple holding hands while walking together outdoors"
 ---
 

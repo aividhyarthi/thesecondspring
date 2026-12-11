@@ -6,7 +6,7 @@ author: "Kavita Menon"
 tags: ["alcohol", "social connection", "healthy ageing", "longevity", "sleep"]
 readTime: "6 min read"
 featured: false
-image: "https://images.unsplash.com/photo-ymFui5IQUPQ?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1748159998082-075b29862fb2?w=1200&h=675&fit=crop&q=80"
 imageAlt: "Friends gathered together for an evening get-together"
 ---
 

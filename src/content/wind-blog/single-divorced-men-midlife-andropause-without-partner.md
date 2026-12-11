@@ -6,7 +6,7 @@ author: "Rajesh Kumar"
 tags: ["single men", "divorce", "andropause", "testosterone", "loneliness", "midlife health"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-m_bpiGpD6MU?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A single midlife Indian man sitting alone at his kitchen table"
 ---
 

@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["perimenopause", "menopause", "digital health", "symptoms", "India"]
 readTime: "5 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=1200&h=675&fit=crop&q=80"
 ---
 
 A woman may notice that her sleep is worse in the week before her period, that headaches arrive at unexpected times or that her cycle has become less predictable. When these changes happen over several months, it can be difficult to explain the pattern during a short medical appointment.

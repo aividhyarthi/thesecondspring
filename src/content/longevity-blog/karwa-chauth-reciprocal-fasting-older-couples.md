@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["religious fasting", "relationships", "blood sugar", "healthy ageing", "longevity"]
 readTime: "9 min read"
 featured: false
-image: "https://images.unsplash.com/photo-NFHeBysjCTI?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=675&fit=crop&q=80"
 imageAlt: "An older couple preparing for a festival together at home"
 ---
 

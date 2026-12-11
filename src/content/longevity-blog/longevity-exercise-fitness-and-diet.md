@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["longevity", "exercise", "fitness", "nutrition", "healthy ageing", "India"]
 readTime: "4 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=675&fit=crop&q=80"
 ---
 
 Longevity advice often focuses on what to eat. But a review discussed in research coverage on 19 November 2026 asks us to pay closer attention to physical activity and cardiorespiratory fitness when thinking about how long people live.

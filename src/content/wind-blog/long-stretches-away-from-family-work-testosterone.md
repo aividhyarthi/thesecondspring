@@ -6,7 +6,7 @@ author: "Sanjay Verma"
 tags: ["relationships", "loneliness", "occupational health", "testosterone", "andropause", "midlife health"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-8bn3C9xTGBo?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A middle-aged Indian man video-calling his family from a hotel room, looking at his phone"
 ---
 

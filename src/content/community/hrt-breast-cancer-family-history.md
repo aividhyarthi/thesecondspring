@@ -19,6 +19,7 @@ relatedJournals:
     href: /myths
 tags: ["HRT", "breast cancer", "family history", "risk", "perimenopause", "oestrogen"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1200&h=675&fit=crop&q=80"
 ---
 
 A family history of breast cancer does not automatically mean you can never take HRT — but it does mean the conversation needs to be more careful, more individual, and ideally involving more than one doctor.

@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["grief", "mental health", "family", "mood", "ageing"]
 readTime: "6 min read"
 featured: false
-image: "https://images.unsplash.com/photo-NFHeBysjCTI?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=675&fit=crop&q=80"
 imageAlt: "An adult child sitting quietly, reflecting on loss and family"
 ---
 

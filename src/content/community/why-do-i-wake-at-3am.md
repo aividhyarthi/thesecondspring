@@ -17,6 +17,7 @@ relatedJournals:
     href: /guide/symptoms/sleep-problems
 tags: ["sleep", "3am waking", "cortisol", "progesterone", "insomnia"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1520206183501-b80df61043c2?w=1200&h=675&fit=crop&q=80"
 ---
 
 That 3am wake-up is one of the most common — and most exhausting — sleep disruptions in perimenopause, and there is a clear hormonal reason for it.

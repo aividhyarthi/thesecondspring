@@ -6,7 +6,7 @@ author: "Sanjay Verma"
 tags: ["relationships", "menopause", "andropause", "testosterone", "mood", "midlife health"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-m_bpiGpD6MU?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A midlife Indian couple sitting together at home, having a quiet conversation"
 ---
 

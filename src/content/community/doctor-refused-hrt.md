@@ -19,6 +19,7 @@ relatedJournals:
     href: /myths
 tags: ["HRT", "treatment", "perimenopause", "advocacy", "second opinion", "NICE guidelines"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1550831107-1553da8c8464?w=1200&h=675&fit=crop&q=80"
 ---
 
 "Too young for HRT" is unfortunately a common response — and one that reflects outdated training rather than current evidence or clinical guidelines.

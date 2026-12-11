@@ -6,6 +6,7 @@ author: "Priya Nair"
 tags: ["perimenopause", "women's health", "symptom awareness", "healthcare access", "survey"]
 readTime: "5 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?w=1200&h=675&fit=crop&q=80"
 ---
 
 A woman in her late thirties or forties notices that her sleep has changed, her periods are less predictable and her mood feels unfamiliar. She wonders whether perimenopause could explain what is happening. But when she raises the possibility, she may hear that she is too young, too stressed or simply getting older.

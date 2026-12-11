@@ -17,6 +17,7 @@ relatedJournals:
     href: /blog/hormonal-symptom-treatments-perimenopause
 tags: ["sleep", "sleeping tablets", "CBT-I", "HRT", "perimenopause"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1550831107-1553da8c8464?w=1200&h=675&fit=crop&q=80"
 ---
 
 Sleeping tablets are not designed for long-term use. They lose effectiveness as the body builds tolerance, and the dose that once worked well no longer produces the same effect. This is expected pharmacology, not a failure on your part.

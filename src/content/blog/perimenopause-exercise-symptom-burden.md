@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["perimenopause", "exercise", "women's health", "sleep", "India"]
 readTime: "4 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1595956553066-fe24a8c33395?w=1200&h=675&fit=crop&q=80"
 ---
 
 Exercise is often recommended during midlife for heart health, bone strength, mood and sleep. Researchers are also asking whether physical activity may be associated with the overall burden of perimenopause symptoms.

@@ -19,6 +19,7 @@ relatedJournals:
     href: /blog/how-to-test-for-perimenopause
 tags: ["hair loss", "hair thinning", "perimenopause", "oestrogen", "ferritin"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1200&h=675&fit=crop&q=80"
 ---
 
 Hair thinning during perimenopause is driven by two overlapping processes, and understanding both helps explain why treatment needs to address more than one thing.

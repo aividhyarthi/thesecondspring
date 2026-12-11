@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["menopause", "menopause treatment", "clinical guidelines", "India"]
 readTime: "5 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1554734867-bf3c00a49371?w=1200&h=675&fit=crop&q=80"
 ---
 
 A woman asking about menopause treatment may receive one recommendation from one doctor and a different explanation from another. That does not automatically mean one doctor is wrong. Treatment decisions can depend on the woman's symptoms, age, medical history, preferences and the evidence available for each option.

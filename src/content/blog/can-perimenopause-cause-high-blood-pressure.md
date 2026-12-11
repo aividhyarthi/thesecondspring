@@ -4,7 +4,7 @@ description: "Yes, blood pressure tends to rise during perimenopause and menopau
 pubDate: 2025-05-26
 updatedDate: 2026-11-01
 author: "Ananya Rao"
-image: "https://images.unsplash.com/photo-1576669801945-aa2e01d83e86?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=1200&h=675&fit=crop&q=80"
 imageAlt: "Close-up of hands taking blood pressure measurement with a medical cuff"
 tags: ["perimenopause", "high blood pressure", "hypertension", "cardiovascular health", "heart health", "India"]
 readTime: "8 min read"

@@ -6,7 +6,7 @@ author: "Rajesh Kumar"
 tags: ["restless legs syndrome", "sleep", "iron deficiency", "sleep quality", "healthy ageing"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-poFg8UOTNDY?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A person lying in bed at night, legs visible under a light blanket"
 ---
 

@@ -6,7 +6,7 @@ author: "Sanjay Verma"
 tags: ["loneliness", "social connection", "mental health", "longevity", "healthy ageing"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-ymFui5IQUPQ?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1758272422634-e8ed8e252a14?w=1200&h=675&fit=crop&q=80"
 imageAlt: "An older adult sitting peacefully alone by a window with a cup of tea"
 ---
 

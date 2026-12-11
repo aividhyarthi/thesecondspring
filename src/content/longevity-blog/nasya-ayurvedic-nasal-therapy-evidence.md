@@ -6,7 +6,7 @@ author: "Rajesh Kumar"
 tags: ["ayurveda", "nasya", "sinus health", "healthy ageing", "traditional medicine"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-8iU3wtMJEcI?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1775433205046-86e060feff06?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A small bottle of warm herbal oil set up for a traditional nasal therapy"
 ---
 

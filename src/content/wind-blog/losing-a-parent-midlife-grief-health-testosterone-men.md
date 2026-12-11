@@ -6,7 +6,7 @@ author: "Vikram Iyer"
 tags: ["grief", "mental health", "parents", "testosterone", "andropause", "midlife"]
 readTime: "9 min read"
 featured: false
-image: "https://images.unsplash.com/photo-fru_EXsqsp4?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A midlife man sitting alone by a window, lost in thought"
 ---
 

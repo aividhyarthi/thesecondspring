@@ -6,7 +6,7 @@ author: "Ananya Rao"
 tags: ["body odor", "hormonal changes", "skin health", "ageing markers", "healthy ageing"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-Zi6fXpitzcU?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1748159998082-075b29862fb2?w=1200&h=675&fit=crop&q=80"
 imageAlt: "Close-up of a person's hands and forearm, representing natural changes in the body with age"
 ---
 

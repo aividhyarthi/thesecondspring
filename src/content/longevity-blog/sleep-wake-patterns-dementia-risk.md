@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["sleep", "brain health", "dementia", "healthy ageing", "longevity", "cognitive health"]
 readTime: "7 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1758272422634-e8ed8e252a14?w=1200&h=675&fit=crop&q=80"
 ---
 
 When people talk about sleep and brain health, the discussion often begins and ends with one number: how many hours a person sleeps. A new study suggests that the wider pattern may matter too. Researchers examined sleep, daytime activity, rest-activity rhythms and chronotype together, then followed older adults for more than a decade to assess dementia and cognitive outcomes.

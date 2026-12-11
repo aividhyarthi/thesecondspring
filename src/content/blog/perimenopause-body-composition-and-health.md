@@ -7,6 +7,7 @@ author: "Editorial Desk"
 tags: ["perimenopause", "menopause", "muscle health", "heart health", "India"]
 readTime: "4 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=1200&h=675&fit=crop&q=80"
 ---
 
 A weighing scale gives one number. It does not tell you how much of that weight is muscle, how much is fat, or where the fat is stored. That distinction may become especially important around menopause, when many women notice changes in their waistline, strength and body shape even if their eating habits have not changed much.

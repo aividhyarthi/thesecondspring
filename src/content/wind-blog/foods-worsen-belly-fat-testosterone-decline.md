@@ -6,7 +6,7 @@ author: "Rohan Kapoor"
 tags: ["belly fat", "nutrition", "insulin resistance", "diet", "testosterone", "andropause", "midlife health"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-384KbdhBBjo?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A table with fried snacks, sugary tea, and processed food next to a plate of fresh vegetables, contrast in an Indian home kitchen"
 ---
 

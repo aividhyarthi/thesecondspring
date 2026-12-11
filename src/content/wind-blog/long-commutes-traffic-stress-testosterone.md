@@ -6,7 +6,7 @@ author: "Rohan Kapoor"
 tags: ["commuting", "traffic stress", "cortisol", "testosterone", "andropause", "midlife health"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-8bn3C9xTGBo?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A midlife Indian man stuck in heavy traffic during his daily commute"
 ---
 

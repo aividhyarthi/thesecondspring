@@ -19,6 +19,7 @@ relatedJournals:
     href: /guide/symptoms/skin-hair
 tags: ["acne", "jawline acne", "perimenopause", "androgens", "skin"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=1200&h=675&fit=crop&q=80"
 ---
 
 *From Kavitha R., community member:*

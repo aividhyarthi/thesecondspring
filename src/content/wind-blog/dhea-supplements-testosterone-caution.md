@@ -6,7 +6,7 @@ author: "Arjun Mehta"
 tags: ["DHEA", "supplements", "testosterone", "andropause", "hormone health", "late-onset hypogonadism"]
 readTime: "9 min read"
 featured: false
-image: "https://images.unsplash.com/photo-gd5LLgE-4Ps?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A bottle of supplement capsules against a plain background"
 ---
 

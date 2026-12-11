@@ -6,7 +6,7 @@ author: "Vikram Iyer"
 tags: ["zoom fatigue", "video calls", "self-consciousness", "workplace stress", "testosterone", "andropause", "midlife health"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-8bn3C9xTGBo?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A man on a video call at a desk, looking at his laptop screen"
 ---
 

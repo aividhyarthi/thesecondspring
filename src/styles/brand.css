@@ -68,12 +68,6 @@ main .g-eyebrow, main .eyebrow-badge { color: #555 !important; }
 .page-hero .hero-sub { color: #555 !important; }
 .page-hero .btn-outline-white { color: #111 !important; border-color: #111 !important; }
 
-/* Journal and article lists are text-first: thumbnails were broken or inconsistent. */
-.sc-image { height: auto !important; background: none !important; padding: 1.1rem 1.25rem 0; }
-.sc-image img, .sc-image-fallback, .sc-image-overlay { display: none !important; }
-.sc-image-tags { position: static !important; }
-.post-image, .jg-card-img, .slide-img-wrap { display: none !important; }
-
 /* Latest-articles slider becomes a plain grid: no clipped half-cards, no JS needed. */
 .slider-controls { display: none !important; }
 .slider-viewport { margin-right: 0 !important; padding-right: 0 !important; overflow: visible !important; }

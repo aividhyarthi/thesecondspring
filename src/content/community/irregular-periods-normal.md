@@ -19,6 +19,7 @@ relatedJournals:
     href: /blog/how-long-does-perimenopause-last
 tags: ["periods", "irregular periods", "perimenopause", "anovulation", "cycle changes"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=1200&h=675&fit=crop&q=80"
 ---
 
 Your doctor is right — this pattern is entirely expected in perimenopause. Irregular periods are, in fact, the hallmark of the perimenopausal transition.

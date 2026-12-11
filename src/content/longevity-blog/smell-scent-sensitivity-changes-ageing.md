@@ -6,7 +6,7 @@ author: "Priya Nair"
 tags: ["sensory health", "healthy ageing", "longevity", "brain health", "preventive health"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-poFg8UOTNDY?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1748159998082-075b29862fb2?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A person relaxing at home in soft natural light"
 ---
 

@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["men's health", "testosterone", "midlife men", "obesity", "muscle health", "healthy ageing"]
 readTime: "7 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
 ---
 
 Weight-loss medicines that act on incretin pathways have changed the treatment landscape for obesity. But weight reduction can involve changes in both fat mass and lean mass. This has led to a question in men's health: could testosterone treatment help preserve muscle when men use these medicines?

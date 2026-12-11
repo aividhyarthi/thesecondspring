@@ -6,7 +6,7 @@ author: "Ananya Rao"
 tags: ["healthy ageing", "longevity", "air pollution", "preventive health", "social connection"]
 readTime: "9 min read"
 featured: false
-image: "https://images.unsplash.com/photo-kM97y3aWWQw?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A view contrasting a busy Indian city street with a quiet village lane"
 ---
 

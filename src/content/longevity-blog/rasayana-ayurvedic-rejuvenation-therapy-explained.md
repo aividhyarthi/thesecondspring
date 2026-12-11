@@ -6,7 +6,7 @@ author: "Lakshmi Subramaniam"
 tags: ["ayurveda", "healthy ageing", "longevity after 40", "traditional medicine"]
 readTime: "9 min read"
 featured: false
-image: "https://images.unsplash.com/photo-8iU3wtMJEcI?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1775433205046-86e060feff06?w=1200&h=675&fit=crop&q=80"
 imageAlt: "Dried herbs, seeds, and a mortar and pestle arranged on a wooden surface"
 ---
 

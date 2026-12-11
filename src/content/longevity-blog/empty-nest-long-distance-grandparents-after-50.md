@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["empty nest", "family health", "mental health", "social connection", "healthy ageing"]
 readTime: "9 min read"
 featured: false
-image: "https://images.unsplash.com/photo-ymFui5IQUPQ?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1758272422634-e8ed8e252a14?w=1200&h=675&fit=crop&q=80"
 imageAlt: "An older couple sitting quietly together at home in the quieter period after their children have moved out"
 ---
 

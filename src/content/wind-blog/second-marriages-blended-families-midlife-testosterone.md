@@ -6,7 +6,7 @@ author: "Sanjay Verma"
 tags: ["second marriage", "blended family", "intimacy", "testosterone", "andropause"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-m_bpiGpD6MU?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A man and woman sitting together at a table, talking"
 ---
 

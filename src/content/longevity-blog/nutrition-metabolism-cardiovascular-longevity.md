@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["longevity", "healthy ageing", "nutrition", "cardiovascular health", "intermittent fasting", "supplements"]
 readTime: "7 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=675&fit=crop&q=80"
 ---
 
 The longevity market is full of confident promises. A supplement may claim to slow ageing. A fasting routine may be promoted as a way to reset the body. A biological-age test may suggest that a person is getting younger. But what does the human evidence actually show?

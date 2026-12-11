@@ -6,7 +6,7 @@ author: "Rajesh Kumar"
 tags: ["cooking", "meal planning", "decision fatigue", "andropause", "testosterone", "midlife health"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-Sc3-m7imKoY?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A midlife Indian man standing at the kitchen counter with a notepad, planning the week's meals while cooking"
 ---
 

@@ -19,6 +19,7 @@ relatedJournals:
     href: /blog/hormonal-symptom-treatments-perimenopause
 tags: ["sexual wellness", "libido", "low desire", "perimenopause", "oestrogen", "testosterone"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1604881991720-f91add269bed?w=1200&h=675&fit=crop&q=80"
 ---
 
 No — this is not permanent. And it is not a reflection of your relationship, your love for your husband, or anything you have done or not done.

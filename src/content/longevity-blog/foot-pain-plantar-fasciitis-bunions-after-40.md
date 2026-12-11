@@ -6,7 +6,7 @@ author: "Divya Krishnan"
 tags: ["foot health", "joint health", "longevity", "healthy ageing"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-qfjuh4OLdxw?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1532029837206-abbe2b7620e3?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A person's bare feet and ankles while seated, resting after a long day"
 ---
 

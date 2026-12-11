@@ -17,6 +17,7 @@ relatedJournals:
     href: /guide/mood-memory
 tags: ["sleep", "insomnia", "hyperarousal", "CBT-I", "anxiety", "perimenopause"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1531983412531-1f49a365ffed?w=1200&h=675&fit=crop&q=80"
 ---
 
 What you are describing has a name: hyperarousal. Your nervous system is stuck in a state of alertness even when your body is genuinely tired, and the two are not communicating properly.

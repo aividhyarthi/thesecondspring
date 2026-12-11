@@ -6,7 +6,7 @@ author: "Rajesh Kumar"
 tags: ["hearing loss", "presbycusis", "ageing", "testosterone", "andropause", "midlife health"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-GBcLdqOBbXE?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A middle-aged Indian man in conversation, leaning slightly forward to listen"
 ---
 

@@ -17,6 +17,7 @@ relatedJournals:
     href: /guide/hair-skin
 tags: ["weight", "protein", "nutrition", "perimenopause", "muscle", "Indian diet"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=1200&h=675&fit=crop&q=80"
 ---
 
 Current evidence suggests that perimenopausal women need significantly more protein than the basic population recommendation — and most Indian women are not getting anywhere close to enough.
