@@ -7,6 +7,7 @@ author: "Meera Pillai"
 tags: ["menopause", "perimenopause", "ACOG", "menopause treatment", "clinical guidelines"]
 readTime: "5 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
 ---
 
 A new clinical practice guideline from the American College of Obstetricians and Gynecologists (ACOG) puts the management of menopause-related symptoms back in the spotlight. Published in the November 2026 issue of *Obstetrics & Gynecology*, the guideline sets out evidence-based recommendations for vasomotor symptoms such as hot flashes and night sweats, as well as sleep and mood symptoms associated with spontaneous or medically induced menopause from age 40 onwards.

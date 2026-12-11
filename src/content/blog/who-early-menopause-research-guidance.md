@@ -6,6 +6,7 @@ author: "Kavita Menon"
 tags: ["early menopause", "premature ovarian insufficiency", "WHO", "women's health", "healthcare access"]
 readTime: "5 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?w=1200&h=675&fit=crop&q=80"
 ---
 
 When menopause symptoms begin in a woman's twenties or thirties, the experience can be confusing and isolating. Many people do not expect hot flashes, disrupted sleep or menstrual changes at that age. Even healthcare professionals may initially look for other explanations.

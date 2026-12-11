@@ -6,7 +6,7 @@ author: "Arjun Mehta"
 tags: ["purpose", "retirement", "mental health", "longevity", "healthy ageing"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-ymFui5IQUPQ?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=675&fit=crop&q=80"
 imageAlt: "Friends gathered together for an evening get-together"
 ---
 

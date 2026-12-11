@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["purpose", "family health", "mental health", "healthy ageing", "longevity"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-ymFui5IQUPQ?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=675&fit=crop&q=80"
 imageAlt: "An older family member being consulted by younger relatives around a table"
 ---
 

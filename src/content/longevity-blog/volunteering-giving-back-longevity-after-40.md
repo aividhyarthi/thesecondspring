@@ -6,7 +6,7 @@ author: "Rohan Kapoor"
 tags: ["volunteering", "purpose", "social connection", "stress", "longevity"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-ymFui5IQUPQ?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1775433205046-86e060feff06?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A group of older adults volunteering together outdoors"
 ---
 

@@ -17,6 +17,7 @@ relatedJournals:
     href: /guide/symptoms/low-libido
 tags: ["sexual wellness", "painful sex", "dyspareunia", "GSM", "vaginal dryness", "perimenopause"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1584017911766-d451b3d0e843?w=1200&h=675&fit=crop&q=80"
 ---
 
 Painful sex during perimenopause and menopause has a medical name — genitourinary syndrome of menopause (GSM) — and it is extremely common. It is also very treatable. You do not have to live with it, and you do not have to keep avoiding intimacy.

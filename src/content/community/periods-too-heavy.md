@@ -19,6 +19,7 @@ relatedJournals:
     href: /blog/perimenopausal-bleeding-evaluation-tests
 tags: ["periods", "heavy bleeding", "perimenopause", "anovulation"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1558017487-06bf9f82613a?w=1200&h=675&fit=crop&q=80"
 ---
 
 Heavy periods are common in perimenopause, but common does not mean something you have to accept and endure — especially if bleeding is affecting your ability to leave the house.

@@ -17,6 +17,7 @@ relatedJournals:
     href: /blog/can-perimenopause-cause-depression
 tags: ["mood", "irritability", "anger", "perimenopause", "progesterone", "family"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1541199249251-f713e6145474?w=1200&h=675&fit=crop&q=80"
 ---
 
 No — this is not who you are becoming. This is one of the most common and most distressing symptoms of perimenopause, and one of the least talked about, because it carries so much shame.

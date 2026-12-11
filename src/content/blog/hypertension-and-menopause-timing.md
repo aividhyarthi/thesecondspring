@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["perimenopause", "menopause", "blood pressure", "hypertension", "South Asian women", "heart health"]
 readTime: "6 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&h=675&fit=crop&q=80"
 ---
 
 Menopause is usually discussed as a reproductive milestone. But the timing of menopause may also carry information about a woman's wider health. A new prospective study of South Asian women has examined whether cardiometabolic conditions during the reproductive years are associated with when natural menopause occurs. One finding stood out: women with hypertension reached natural menopause earlier, on average, than women without hypertension.

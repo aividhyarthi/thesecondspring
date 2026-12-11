@@ -6,7 +6,7 @@ author: "Ananya Rao"
 tags: ["urinary health", "hydration", "infection prevention", "ageing"]
 readTime: "6 min read"
 featured: false
-image: "https://images.unsplash.com/photo-qfjuh4OLdxw?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1532029837206-abbe2b7620e3?w=1200&h=675&fit=crop&q=80"
 imageAlt: "Glass of water on a table, symbolising hydration for urinary health"
 ---
 

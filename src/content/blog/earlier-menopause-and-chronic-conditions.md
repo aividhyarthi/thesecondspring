@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["menopause", "women's health", "healthy ageing", "chronic conditions", "India"]
 readTime: "4 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1554734867-bf3c00a49371?w=1200&h=675&fit=crop&q=80"
 ---
 
 For some women, menopause arrives earlier than expected. It may happen naturally, or it may follow surgery or medical treatment. A new study suggests that the age at which natural menopause occurs may offer doctors one clue about a woman's health later in life.

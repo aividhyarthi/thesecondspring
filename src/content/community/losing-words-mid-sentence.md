@@ -19,6 +19,7 @@ relatedJournals:
     href: /blog/how-to-test-for-perimenopause
 tags: ["brain fog", "word finding", "memory", "perimenopause", "B12", "oestrogen"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1573497491208-6b1acb260507?w=1200&h=675&fit=crop&q=80"
 ---
 
 Word-finding difficulty — the tip-of-the-tongue phenomenon happening constantly and in the middle of normal sentences — is one of the most commonly reported cognitive symptoms of perimenopause. It is alarming when it happens because language is so central to how we function and how we present ourselves, but it does not indicate dementia or serious neurological disease.

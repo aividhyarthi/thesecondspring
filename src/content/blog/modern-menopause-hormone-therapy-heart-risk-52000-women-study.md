@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["menopause", "hormone therapy", "heart health", "India"]
 readTime: "6 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1519742866993-66d3cfef4bbd?w=1200&h=675&fit=crop&q=80"
 ---
 
 For many women considering menopause hormone therapy, one question can feel more important than all the others: what does it mean for my heart?

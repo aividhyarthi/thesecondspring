@@ -6,7 +6,7 @@ author: "Vikram Iyer"
 tags: ["ayurveda", "kalonji", "testosterone", "andropause", "supplements", "nutrition"]
 readTime: "9 min read"
 featured: false
-image: "https://images.unsplash.com/photo-gd5LLgE-4Ps?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A small bowl of black seeds (kalonji) next to a bottle of oil on a kitchen counter"
 ---
 

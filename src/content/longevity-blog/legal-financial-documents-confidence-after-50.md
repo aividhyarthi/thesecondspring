@@ -6,7 +6,7 @@ author: "Rohan Kapoor"
 tags: ["financial health", "legal planning", "healthy ageing", "longevity", "preventive health"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-qfjuh4OLdxw?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1532029837206-abbe2b7620e3?w=1200&h=675&fit=crop&q=80"
 imageAlt: "Reading glasses resting on a stack of paperwork on a table"
 ---
 

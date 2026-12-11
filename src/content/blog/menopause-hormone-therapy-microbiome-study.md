@@ -6,6 +6,7 @@ author: "Meera Pillai"
 tags: ["perimenopause", "menopause hormone therapy", "vaginal microbiome", "Nature Medicine", "women's health"]
 readTime: "5 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1512310604669-443f26c35f52?w=1200&h=675&fit=crop&q=80"
 ---
 
 Why do some women experience meaningful relief from menopause symptoms with treatment while others have a different response? A study published in *Nature Medicine* on 3 November 2026 explores one possible part of that question: the communities of bacteria living in different parts of the body.

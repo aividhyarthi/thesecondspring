@@ -19,6 +19,7 @@ relatedJournals:
     href: /guide/symptoms/heart-palpitations
 tags: ["anxiety", "panic attacks", "perimenopause", "oestrogen", "GABA", "mental health"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=1200&h=675&fit=crop&q=80"
 ---
 
 Yes — new-onset anxiety and panic attacks are a well-recognised symptom of perimenopause, even in women who have never experienced anxiety before. You are not imagining it, and it is not a sign that something has "gone wrong" with your mind.

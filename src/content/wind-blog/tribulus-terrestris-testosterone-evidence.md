@@ -6,7 +6,7 @@ author: "Arjun Mehta"
 tags: ["tribulus terrestris", "supplements", "testosterone", "andropause", "evidence", "midlife health"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-gd5LLgE-4Ps?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A bottle of supplement capsules against a plain background"
 ---
 

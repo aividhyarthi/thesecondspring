@@ -19,6 +19,7 @@ relatedJournals:
     href: /blog/hormonal-symptom-treatments-perimenopause
 tags: ["HRT", "patches", "tablets", "oestrogen", "transdermal", "perimenopause", "treatment"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1200&h=675&fit=crop&q=80"
 ---
 
 The key difference is how oestrogen enters your bloodstream, and this matters more than it might initially seem.

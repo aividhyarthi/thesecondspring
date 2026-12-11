@@ -17,6 +17,7 @@ relatedJournals:
     href: /blog/seven-signs-of-perimenopause
 tags: ["sleep", "snoring", "sleep apnoea", "perimenopause", "oestrogen"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=1200&h=675&fit=crop&q=80"
 ---
 
 Yes — new-onset snoring during perimenopause is well-recognised and worth taking seriously. It is not simply a nuisance.

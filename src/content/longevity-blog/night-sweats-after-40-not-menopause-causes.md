@@ -6,7 +6,7 @@ author: "Lakshmi Subramaniam"
 tags: ["sleep", "healthy ageing", "chronic conditions", "men's health", "preventive health"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-W41K5XbAmPU?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1758272422634-e8ed8e252a14?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A person lying awake in bed at night, looking slightly uncomfortable"
 ---
 

@@ -6,6 +6,7 @@ author: "Ananya Rao"
 tags: ["perimenopause", "menopause research", "Nature Medicine", "bone health", "metabolic health"]
 readTime: "5 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1604881991720-f91add269bed?w=1200&h=675&fit=crop&q=80"
 ---
 
 Menopause is often described as the point when periods stop. But a major study published in *Nature Medicine* suggests that the biological changes surrounding the final menstrual period may extend far beyond the reproductive system.

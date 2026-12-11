@@ -6,7 +6,7 @@ author: "Rohan Kapoor"
 tags: ["family communication", "mood", "andropause", "testosterone", "midlife health"]
 readTime: "6 min read"
 featured: false
-image: "https://images.unsplash.com/photo-fru_EXsqsp4?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A middle-aged Indian father having a quiet conversation with his adult son"
 ---
 

@@ -6,7 +6,7 @@ author: "Vikram Iyer"
 tags: ["fall prevention", "home safety", "healthy ageing", "longevity", "caregiving"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-ymFui5IQUPQ?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=675&fit=crop&q=80"
 imageAlt: "An adult child sitting with and supporting an elderly parent at home"
 ---
 

@@ -6,7 +6,7 @@ author: "Meera Pillai"
 tags: ["festival health", "mobility", "fatigue", "healthy ageing", "longevity"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-NFHeBysjCTI?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A festively lit pandal decorated for Durga Puja, with crowds gathered for the celebrations"
 ---
 

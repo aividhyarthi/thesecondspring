@@ -1,3 +1,4 @@
+import { MEN_HUBS, LONGEVITY_HUBS, HUB_BASE } from '../lib/topic-hubs';
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { CATEGORIES } from '../lib/blog-categories';
@@ -132,6 +133,13 @@ export const GET: APIRoute = async () => {
       changefreq: 'weekly',
       priority: '0.7',
     });
+  }
+
+  // Topic hubs for the men's and longevity journals
+  for (const [programme, list] of [['men', MEN_HUBS], ['longevity', LONGEVITY_HUBS]] as const) {
+    for (const h of list) {
+      xml += urlEntry(`${SITE}${HUB_BASE[programme].base}/${h.slug}`, { lastmod: today, changefreq: 'weekly', priority: '0.7' });
+    }
   }
 
   // Journal / blog posts

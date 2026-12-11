@@ -4,7 +4,7 @@ description: "It is not glamorous and it will not get you a six-pack, but the ev
 pubDate: 2026-09-05T11:00:00Z
 author: "Arjun Mehta"
 tags: ["walking", "exercise", "longevity", "movement", "cardiovascular health"]
-image: "https://images.unsplash.com/photo-kM97y3aWWQw?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=675&fit=crop&q=80"
 imageAlt: "People walking along a path in a green park"
 readTime: "6 min read"
 featured: false

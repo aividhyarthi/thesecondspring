@@ -19,6 +19,7 @@ relatedJournals:
     href: /quiz
 tags: ["perimenopause", "diagnosis", "thyroid", "symptoms", "blood tests", "general health"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=1200&h=675&fit=crop&q=80"
 ---
 
 This is one of the most common and completely valid frustrations — several conditions in your 40s produce overlapping symptoms, and it is genuinely difficult to know where one ends and another begins.

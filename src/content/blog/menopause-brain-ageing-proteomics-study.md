@@ -6,6 +6,7 @@ author: "Sunita Reddy"
 tags: ["menopause", "brain health", "cognitive health", "Nature Medicine", "ageing"]
 readTime: "4 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=1200&h=675&fit=crop&q=80"
 ---
 
 Brain fog, forgetfulness and difficulty concentrating are concerns many women raise during perimenopause and menopause. A study published in *Nature Medicine* on 22 September 2026 adds to the scientific discussion by examining blood proteins associated with menopause and biological ageing in the brain.

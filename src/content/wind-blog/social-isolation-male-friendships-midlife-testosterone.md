@@ -6,7 +6,7 @@ author: "Arjun Mehta"
 tags: ["male friendships", "loneliness", "mood", "testosterone", "andropause"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-Sc3-m7imKoY?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A man sitting alone looking out of a window"
 ---
 

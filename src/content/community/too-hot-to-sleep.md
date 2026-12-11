@@ -17,6 +17,7 @@ relatedJournals:
     href: /guide/symptoms/hot-flashes
 tags: ["night sweats", "sleep", "hot flashes", "oestrogen", "HRT"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=1200&h=675&fit=crop&q=80"
 ---
 
 What you are experiencing are night sweats — essentially hot flashes that happen during sleep. The AC helps with the ambient room temperature, but it does not address what is happening inside your body.

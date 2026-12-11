@@ -4,7 +4,7 @@ description: "India sits in one of the sunniest parts of the world, yet vitamin 
 pubDate: 2026-09-05T15:00:00Z
 author: "Meera Pillai"
 tags: ["vitamin D", "sunlight", "longevity", "bone health", "healthy ageing"]
-image: "https://images.unsplash.com/photo-Zi6fXpitzcU?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1748159998082-075b29862fb2?w=1200&h=675&fit=crop&q=80"
 imageAlt: "Sunlight falling on a woman's face outdoors"
 readTime: "6 min read"
 featured: false

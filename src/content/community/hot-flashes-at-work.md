@@ -17,6 +17,7 @@ relatedJournals:
     href: /blog/hormonal-symptom-treatments-perimenopause
 tags: ["hot flashes", "work", "perimenopause", "oestrogen", "HRT", "embarrassment"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=1200&h=675&fit=crop&q=80"
 ---
 
 Hot flashes at work are one of the most socially distressing aspects of perimenopause — and they are entirely medical, not a sign of weakness, loss of control, or anything to be ashamed of. The embarrassment is understandable but the experience itself is a recognised medical symptom that happens to occur at inconvenient moments.

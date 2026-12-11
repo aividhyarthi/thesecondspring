@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["travel health", "fatigue", "family health", "healthy ageing", "longevity"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-poFg8UOTNDY?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A person resting quietly during a break in a long day of wedding festivities"
 ---
 

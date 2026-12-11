@@ -1,4 +1,5 @@
 ---
+import { CATEGORIES, postInCategory } from '../../lib/blog-categories';
 import Layout from '../../layouts/Layout.astro';
 import { getCollection } from 'astro:content';
 import { seoTitle, abs, articleSchema, breadcrumbSchema, countWords, faqSchema, parseFaqFromBody } from '../../lib/schema';
@@ -58,7 +59,7 @@ const structuredData = [
 ];
 ---
 
-<Layout
+<Layout keywords={(post.data.tags || []).join(", ")}
   title={seoTitle(post.data.title, "Her Midlife")}
   description={post.data.description}
   image={post.data.image}
@@ -180,6 +181,11 @@ const structuredData = [
   </section>
 
   <!-- Related journals -->
+  {CATEGORIES.filter((c) => postInCategory(post.data.tags, c)).length > 0 && (
+    <nav class="topic-links" aria-label="Topics">
+      <div class="container"><strong>More on:</strong> {CATEGORIES.filter((c) => postInCategory(post.data.tags, c)).slice(0, 4).map((c) => <a href={`/blog/category/${c.slug}`}>{c.label}</a>)}</div>
+    </nav>
+  )}
   {related.length > 0 && (
     <section class="related-section">
       <div class="container">
@@ -211,6 +217,10 @@ const structuredData = [
 </Layout>
 
 <style>
+  .topic-links { padding: 1.2rem 0; border-top: 1px solid #DDDDDD; font-size: .92rem; }
+  .topic-links .container { display: flex; flex-wrap: wrap; gap: .5rem .7rem; align-items: center; }
+  .topic-links a { border: 1px solid #DDDDDD; border-radius: 99px; padding: .3rem .8rem; text-decoration: none; color: #111; }
+  .topic-links a:hover { background: #111; color: #fff; }
   /* ── HERO ── */
   .post-hero { background: linear-gradient(150deg, #111111 0%, #111111 100%); padding: 3.5rem 0 4rem; position: relative; overflow: hidden; }
   .post-hero-img { padding: 5rem 0 4.5rem; min-height: 480px; display: flex; align-items: flex-end; }

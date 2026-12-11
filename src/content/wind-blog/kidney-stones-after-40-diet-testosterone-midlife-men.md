@@ -6,7 +6,7 @@ author: "Vikram Iyer"
 tags: ["kidney stones", "andropause", "diet", "testosterone", "hydration"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-GBcLdqOBbXE?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
 imageAlt: "Middle-aged Indian man drinking a glass of water at his desk"
 ---
 

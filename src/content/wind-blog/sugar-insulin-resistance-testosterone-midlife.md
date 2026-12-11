@@ -6,7 +6,7 @@ author: "Arjun Mehta"
 tags: ["sugar", "insulin resistance", "blood sugar", "nutrition", "testosterone", "andropause", "midlife health"]
 readTime: "9 min read"
 featured: false
-image: "https://images.unsplash.com/photo-384KbdhBBjo?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A bowl of refined sugar and sweets next to a blood glucose monitor on a kitchen table"
 ---
 

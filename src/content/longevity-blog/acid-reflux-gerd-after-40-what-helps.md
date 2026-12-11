@@ -6,7 +6,7 @@ author: "Priya Nair"
 tags: ["digestive health", "acid reflux", "gut health", "healthy ageing", "sleep"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-qfjuh4OLdxw?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1532029837206-abbe2b7620e3?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A person resting a hand on their chest after a meal, looking uncomfortable"
 ---
 

@@ -6,7 +6,7 @@ author: "Kavita Menon"
 tags: ["sleep", "back pain", "home environment"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-poFg8UOTNDY?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1775433205046-86e060feff06?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A neatly made bed with pillows in a sunlit bedroom"
 ---
 

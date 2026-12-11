@@ -6,7 +6,7 @@ author: "Vikram Iyer"
 tags: ["exercise motivation", "movement", "healthy ageing", "longevity", "mental health"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-Zi6fXpitzcU?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1748159998082-075b29862fb2?w=1200&h=675&fit=crop&q=80"
 imageAlt: "An older adult doing light strength exercises with resistance bands at home"
 ---
 

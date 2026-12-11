@@ -6,7 +6,7 @@ author: "Rajesh Kumar"
 tags: ["body image", "self-perception", "andropause", "testosterone", "midlife health"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-fru_EXsqsp4?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A middle-aged man sitting at a desk, lost in thought, head resting in his hand"
 ---
 

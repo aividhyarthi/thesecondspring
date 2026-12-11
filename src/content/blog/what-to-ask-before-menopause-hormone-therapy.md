@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["menopause", "hormone therapy", "HRT", "menopause treatment", "India"]
 readTime: "5 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=1200&h=675&fit=crop&q=80"
 ---
 
 A woman experiencing frequent hot flashes or night sweats may hear very different things about hormone therapy. One person may be told it is an effective option. Another may be advised to avoid it because of a previous illness or a particular risk factor. Both conversations may be appropriate because treatment decisions depend on the individual.

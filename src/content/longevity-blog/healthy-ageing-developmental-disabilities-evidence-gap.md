@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["healthy ageing", "longevity", "developmental disabilities", "inclusive healthcare", "public health", "ageing"]
 readTime: "7 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1748159998082-075b29862fb2?w=1200&h=675&fit=crop&q=80"
 ---
 
 Longevity is often discussed through the experiences of people who have access to preventive healthcare, fitness programmes, nutrition advice and regular medical monitoring. But healthy ageing is not equally studied across all groups. Adults with developmental disabilities can face a higher burden of health problems and shorter life expectancy, yet the research on interventions that support their ageing needs is limited.

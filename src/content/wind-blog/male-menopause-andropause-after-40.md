@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["andropause", "men's health", "testosterone", "midlife", "India"]
 readTime: "4 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
 ---
 
 Men in their 40s and 50s sometimes notice changes in energy, mood, strength, sleep or sexual interest. It is common to hear these changes described as "male menopause". The phrase is familiar, but it can give the wrong impression.

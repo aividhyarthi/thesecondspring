@@ -6,7 +6,7 @@ author: "Lakshmi Subramaniam"
 tags: ["oral health", "dry mouth", "medication safety", "healthy ageing", "dental health"]
 readTime: "6 min read"
 featured: false
-image: "https://images.unsplash.com/photo-kM97y3aWWQw?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A glass of water kept on a bedside table at night"
 ---
 

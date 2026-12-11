@@ -4,7 +4,7 @@ description: "Declining testosterone accelerates muscle and strength loss after 
 pubDate: 2026-09-04T11:00:00Z
 author: "Rajesh Kumar"
 tags: ["strength training", "muscle loss", "testosterone", "andropause", "fitness"]
-image: "https://images.unsplash.com/photo-B1PSsBQPC2A?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A middle-aged man training with weights in a gym"
 readTime: "6 min read"
 featured: false

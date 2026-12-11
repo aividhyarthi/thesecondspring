@@ -19,6 +19,7 @@ relatedJournals:
     href: /blog/should-i-take-estrogen-perimenopause
 tags: ["hot flashes", "night sweats", "sleep", "HRT", "perimenopause", "oestrogen"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=1200&h=675&fit=crop&q=80"
 ---
 
 Four to five wake-ups per night from night sweats — with only three hours of consolidated sleep — is not just uncomfortable. At this level of sleep deprivation, your physical and mental health are under serious strain. Chronic sleep loss of this severity affects cardiovascular health, immune function, cognitive performance, emotional regulation, and metabolic health. Please see a gynaecologist as soon as possible rather than managing this as an inconvenience.

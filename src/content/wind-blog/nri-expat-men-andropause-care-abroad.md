@@ -6,7 +6,7 @@ author: "Arjun Mehta"
 tags: ["NRI health", "expat health", "testosterone test", "andropause", "healthcare access"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-8bn3C9xTGBo?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A man checking his phone at an airport departure gate"
 ---
 

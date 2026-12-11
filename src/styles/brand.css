@@ -67,3 +67,14 @@ main .g-eyebrow, main .eyebrow-badge { color: #555 !important; }
 .page-hero::after, .page-hero::before { display: none !important; }  /* decorative droplet */
 .page-hero .hero-sub { color: #555 !important; }
 .page-hero .btn-outline-white { color: #111 !important; border-color: #111 !important; }
+
+/* Latest-articles slider becomes a plain grid: no clipped half-cards, no JS needed. */
+.slider-controls { display: none !important; }
+.slider-viewport { margin-right: 0 !important; padding-right: 0 !important; overflow: visible !important; }
+.slider-track { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); transform: none !important; gap: 1.25rem !important; }
+.slider-card { min-width: 0 !important; flex: none !important; }
+
+/* Reassurance block: its decorative column is hidden, so let the text use the full width. */
+.reassurance-inner { grid-template-columns: 1fr !important; }
+.stag { background: #F5F5F5 !important; color: #555 !important; border: 0 !important; }
+.ptag { background: #F5F5F5 !important; color: #555 !important; }

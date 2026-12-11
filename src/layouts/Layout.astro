@@ -4,6 +4,8 @@ import FamilyBar from '../components/FamilyBar.astro';
 import { organizationSchema, websiteSchema, programOrganizationSchema, SITE_URL } from '../lib/schema';
 
 interface Props {
+  /** Comma-separated topic keywords (meta keywords; Bing and some AI crawlers read it). */
+  keywords?: string;
   title?: string;
   description?: string;
   image?: string;
@@ -70,6 +72,7 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
     <meta name="google-adsense-account" content="ca-pub-2121262893172079" />
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2121262893172079" crossorigin="anonymous"></script>
     <meta name="description" content={description} />
+    {Astro.props.keywords && <meta name="keywords" content={Astro.props.keywords} />}
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content={ogType} />

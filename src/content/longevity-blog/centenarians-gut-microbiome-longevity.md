@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["longevity", "gut health", "microbiome", "healthy ageing", "India"]
 readTime: "4 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=675&fit=crop&q=80"
 ---
 
 People who live beyond 100 often attract attention for their diets, daily routines and family histories. Scientists are also studying another part of the picture: the trillions of microbes living in the gut and the chemical work they perform.

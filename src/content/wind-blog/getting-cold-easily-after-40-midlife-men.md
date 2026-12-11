@@ -6,7 +6,7 @@ author: "Vikram Iyer"
 tags: ["temperature regulation", "cold sensitivity", "circulation", "testosterone", "andropause", "midlife health"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-8bn3C9xTGBo?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A midlife Indian man wrapped in a shawl, looking cold indoors despite others in the room seeming comfortable"
 ---
 

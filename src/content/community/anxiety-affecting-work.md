@@ -19,6 +19,7 @@ relatedJournals:
     href: /blog/can-perimenopause-cause-depression
 tags: ["anxiety", "work", "perimenopause", "mood", "mental health", "oestrogen"]
 date: 2026-05-01
+image: "https://images.unsplash.com/photo-1541199249251-f713e6145474?w=1200&h=675&fit=crop&q=80"
 ---
 
 Work-impacting anxiety in perimenopause is more common than most women realise — and the vast majority suffer in silence, because there is no language for it in Indian workplaces and no established way to explain to a manager or HR department that your hormones are affecting your ability to function professionally.

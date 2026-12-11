@@ -6,7 +6,7 @@ author: "Rohan Kapoor"
 tags: ["thermoregulation", "healthy ageing", "longevity", "heat health", "preventive health"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-kM97y3aWWQw?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=675&fit=crop&q=80"
 imageAlt: "An older adult sitting near an open window with a fan, adjusting to indoor temperature"
 ---
 

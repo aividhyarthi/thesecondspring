@@ -6,7 +6,7 @@ author: "Ananya Rao"
 tags: ["snoring", "sleep", "sleep apnoea", "heart health", "longevity"]
 readTime: "6 min read"
 featured: false
-image: "https://images.unsplash.com/photo-poFg8UOTNDY?w=1200&h=675&fit=crop&q=80"
+image: "https://images.unsplash.com/photo-1775433205046-86e060feff06?w=1200&h=675&fit=crop&q=80"
 imageAlt: "A person sleeping restlessly in a dimly lit bedroom"
 ---
 

@@ -1,16 +1,16 @@
-// Article hero images come from Unsplash. Many articles were written with the
-// short photo ID (e.g. images.unsplash.com/photo-gGZ8ZynljWk?...), which
-// images.unsplash.com does not serve, so those images were broken on the page,
-// in social shares and in Article schema. Unsplash does serve short IDs through
-// its photo route, so rewrite them here. Full numeric IDs pass through unchanged.
-const SHORT_ID = /^https:\/\/images\.unsplash\.com\/photo-([A-Za-z0-9_-]{8,14})(?:\?.*)?$/;
+// Article hero images come from Unsplash. About half of the articles were written
+// with a short photo ID (images.unsplash.com/photo-gGZ8ZynljWk?...). The image CDN
+// does not serve short IDs, and Unsplash's download route rate-limits after a few
+// requests, so those images can never load reliably. Treat them as "no image" so
+// pages render clean text-first layouts instead of broken pictures.
+// Full numeric IDs (photo-1519824145371-296894a0daa9) do work and pass through.
+const SHORT_ID = /^https:\/\/images\.unsplash\.com\/photo-([A-Za-z0-9_-]+)(?:\?.*)?$/;
 
 export function fixImage(url?: string): string | undefined {
   if (!url) return url;
   const m = url.match(SHORT_ID);
   if (!m) return url;
-  const id = m[1];
-  // A real long ID looks like 1519824145371-296894a0daa9; leave those alone.
-  if (/^\d{10,}-[0-9a-f]+$/.test(id)) return url;
-  return `https://unsplash.com/photos/${id}/download?w=1200`;
+  // Real long IDs look like 1519824145371-296894a0daa9
+  if (/^\d{10,}-[0-9a-f]+$/.test(m[1])) return url;
+  return undefined;
 }

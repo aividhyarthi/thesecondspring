@@ -1,0 +1,11 @@
+---
+import LayoutWind from '../../../../layouts/LayoutWind.astro';
+import TopicHubPage from '../../../../components/TopicHubPage.astro';
+import { buildHub } from '../../../../lib/hub-data';
+
+const data = await buildHub('men', Astro.params.category, Astro.url.searchParams.get('page'));
+if (!data) return Astro.redirect('/wind/blog');
+---
+<LayoutWind title={data.title} description={data.hub.description} keywords={data.hub.keywords.join(', ')} canonical={data.canonical} structuredData={data.structuredData}>
+  <TopicHubPage data={data} programme="men" />
+</LayoutWind>

@@ -6,6 +6,7 @@ author: "Editorial Desk"
 tags: ["perimenopause", "menopause", "research", "India"]
 readTime: "5 min read"
 featured: false
+image: "https://images.unsplash.com/photo-1531983412531-1f49a365ffed?w=1200&h=675&fit=crop&q=80"
 ---
 
 A woman in her early forties notices that her periods are changing. Some months they arrive earlier than expected. Other months the gap is longer. She is sleeping poorly, feels unusually tired and finds it harder to concentrate. She wonders whether this is perimenopause, stress, a thyroid problem or something else.
