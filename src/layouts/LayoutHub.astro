@@ -2,7 +2,6 @@
 import '../styles/brand.css';
 // Neutral umbrella layout for The Second Spring's own pages (home, A–Z library).
 // The three programmes keep their own layouts; this one carries the parent brand.
-import FamilyBar from '../components/FamilyBar.astro';
 import { organizationSchema, websiteSchema, SITE_URL } from '../lib/schema';
 
 interface Props {
@@ -59,18 +58,51 @@ const jsonLd = JSON.stringify({
     </script>
   </head>
   <body>
-    <FamilyBar />
     <header class="hub-head">
-      <a href="/" class="hub-brand" aria-label="The Second Spring home">
-        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="15" stroke="#111111" stroke-width="1.3"/><path d="M16 7c3 3 5 5.5 5 9a5 5 0 0 1-10 0c0-3.5 2-6 5-9Z" fill="#111111"/></svg>
-        <span>The Second Spring</span>
-      </a>
-      <nav class="hub-nav" aria-label="Main">
+      <div class="hh-row">
+        <button class="hh-burger" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+          <span></span><span></span><span></span>
+        </button>
+        <a href="/" class="hub-brand" aria-label="The Second Spring home"><span>The Second Spring</span></a>
+        <a href="/quiz" class="hh-cta">Free check</a>
+      </div>
+      <nav class="hh-tabs" aria-label="Sections">
+        <a href="/" class:list={[{ on: path === '/' }]}>Top</a>
+        <a href="/spring">Women</a>
+        <a href="/wind">Men</a>
+        <a href="/longevity">Longevity</a>
+        <a href="/myths">Myths &amp; Facts</a>
+        <a href="/blog">Journal</a>
+        <a href="/quiz">Symptom check</a>
+        <a href="/community">Community</a>
         <a href="/articles">All articles</a>
-        <a href="/about">About</a>
-        <a href="/contact">Contact</a>
       </nav>
     </header>
+
+    <div class="drawer-scrim" id="scrim" hidden></div>
+    <aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true" inert>
+      <div class="dr-top">
+        <span class="dr-title">The Second Spring</span>
+        <button class="dr-close" id="menuClose" aria-label="Close menu">✕</button>
+      </div>
+      <a class="dr-link dr-link--lead" href="/">Home</a>
+      <details class="dr-group" open>
+        <summary>Her Midlife <small>Perimenopause &amp; menopause</small></summary>
+        <a href="/spring">Women’s home</a><a href="/perimenopause">What is perimenopause?</a><a href="/menopause">Menopause explained</a><a href="/guide/symptoms">Symptom library</a><a href="/guide/talk-to-doctor">Talking to your doctor</a><a href="/quiz">Free symptom check</a><a href="/myths">Myths &amp; facts</a><a href="/blog">Journal</a><a href="/community">Community Q&amp;A</a>
+      </details>
+      <details class="dr-group">
+        <summary>His Midlife <small>Andropause &amp; low testosterone</small></summary>
+        <a href="/wind">Men’s home</a><a href="/wind/guide">Andropause guide</a><a href="/wind/guide/symptoms">Symptoms</a><a href="/wind/guide/energy">Energy &amp; fatigue</a><a href="/wind/guide/muscle">Muscle &amp; strength</a><a href="/wind/quiz">Free symptom check</a><a href="/wind/myths">Myths &amp; facts</a><a href="/wind/blog">Journal</a>
+      </details>
+      <details class="dr-group">
+        <summary>Life Begins After 40 <small>Longevity &amp; healthy ageing</small></summary>
+        <a href="/longevity">Longevity home</a><a href="/longevity/guide">Healthy ageing guide</a><a href="/longevity/guide/food">Food &amp; nutrition</a><a href="/longevity/guide/movement">Movement &amp; strength</a><a href="/longevity/guide/sleep-rhythm">Sleep</a><a href="/longevity/guide/ayurveda">Ayurveda</a><a href="/longevity/myths">Myths &amp; facts</a><a href="/longevity/blog">Journal</a>
+      </details>
+      <a class="dr-link" href="/articles">All articles A–Z</a>
+      <a class="dr-link" href="/stories">Web stories</a>
+      <a class="dr-link" href="/about">About us</a>
+      <a class="dr-link" href="/contact">Contact</a>
+    </aside>
 
     <main>
       <slot />
@@ -102,6 +134,19 @@ const jsonLd = JSON.stringify({
       </div>
       <p class="hf-copy">© {new Date().getFullYear()} The Second Spring · thesecondspringofficial@gmail.com</p>
     </footer>
+    <script is:inline>
+      (function () {
+        var b = document.getElementById('menuBtn'), d = document.getElementById('drawer'), sc = document.getElementById('scrim'), c = document.getElementById('menuClose');
+        function set(open) {
+          d.classList.toggle('open', open); b.setAttribute('aria-expanded', open); d.setAttribute('aria-hidden', !open); d.inert = !open;
+          sc.hidden = !open; document.body.style.overflow = open ? 'hidden' : '';
+        }
+        b.addEventListener('click', function () { set(true); });
+        c.addEventListener('click', function () { set(false); });
+        sc.addEventListener('click', function () { set(false); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+      })();
+    </script>
   </body>
 </html>
 
@@ -118,13 +163,32 @@ const jsonLd = JSON.stringify({
   .serif { font-family: 'Fraunces', Georgia, serif; }
 </style>
 <style>
-  .hub-head { max-width: 1120px; margin: 0 auto; padding: 1.1rem 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-  .hub-brand { display: flex; align-items: center; gap: .55rem; text-decoration: none; }
-  .hub-brand svg { width: 26px; height: 26px; }
-  .hub-brand span { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.15rem; }
-  .hub-nav { display: flex; gap: 1.2rem; font-size: .9rem; font-weight: 500; }
-  .hub-nav a { text-decoration: none; color: var(--ink-soft); }
-  .hub-nav a:hover { color: var(--ink); }
+  .hub-head { position: sticky; top: 0; z-index: 40; background: #fff; border-bottom: 1px solid var(--line); }
+  .hh-row { max-width: 1120px; margin: 0 auto; padding: .65rem 1.25rem; display: flex; align-items: center; gap: .9rem; }
+  .hub-brand { text-decoration: none; margin-right: auto; }
+  .hub-brand span { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.3rem; letter-spacing: -.01em; }
+  .hh-burger { width: 38px; height: 38px; border: 0; background: none; padding: 8px; display: flex; flex-direction: column; justify-content: center; gap: 5px; cursor: pointer; }
+  .hh-burger span { display: block; height: 2px; background: var(--ink); border-radius: 2px; }
+  .hh-cta { background: var(--ink); color: #fff; text-decoration: none; font-weight: 600; font-size: .84rem; padding: .5rem .95rem; border-radius: 8px; white-space: nowrap; }
+  .hh-tabs { display: flex; gap: .15rem; overflow-x: auto; max-width: 1120px; margin: 0 auto; padding: 0 1rem; scrollbar-width: none; }
+  .hh-tabs::-webkit-scrollbar { display: none; }
+  .hh-tabs a { flex: none; text-decoration: none; color: var(--ink-soft); font-size: .92rem; font-weight: 500; padding: .6rem .8rem .55rem; border-bottom: 2px solid transparent; }
+  .hh-tabs a:hover { color: var(--ink); }
+  .hh-tabs a.on { color: var(--ink); font-weight: 700; border-bottom-color: var(--ink); }
+  .drawer-scrim { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 90; }
+  .drawer { position: fixed; top: 0; left: 0; bottom: 0; width: min(88vw, 360px); background: #fff; z-index: 100; transform: translateX(-102%); transition: transform .22s ease; overflow-y: auto; padding: 0 0 2rem; }
+  .drawer.open { transform: none; box-shadow: 0 0 40px rgba(0,0,0,.25); }
+  .dr-top { display: flex; align-items: center; justify-content: space-between; padding: 1rem 1.25rem; border-bottom: 1px solid var(--line); }
+  .dr-title { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.2rem; }
+  .dr-close { border: 0; background: none; font-size: 1.1rem; cursor: pointer; padding: .3rem .5rem; }
+  .dr-link { display: block; padding: .85rem 1.25rem; text-decoration: none; font-weight: 500; border-bottom: 1px solid var(--cream); }
+  .dr-link--lead { font-weight: 700; }
+  .dr-group { border-bottom: 1px solid var(--cream); }
+  .dr-group summary { list-style: none; cursor: pointer; padding: .85rem 1.25rem; font-weight: 700; display: flex; flex-direction: column; }
+  .dr-group summary::-webkit-details-marker { display: none; }
+  .dr-group summary small { font-weight: 400; color: var(--ink-soft); font-size: .78rem; }
+  .dr-group a { display: block; padding: .55rem 1.25rem .55rem 2rem; text-decoration: none; color: var(--ink-soft); font-size: .95rem; }
+  .dr-group a:hover { color: var(--ink); background: var(--cream); }
   .hub-foot { background: var(--cream); border-top: 1px solid var(--line); margin-top: 4rem; }
   .hf-grid { max-width: 1120px; margin: 0 auto; padding: 3rem 1.25rem 1.5rem; display: grid; grid-template-columns: 1.6fr repeat(4, 1fr); gap: 2rem; font-size: .88rem; }
   .hf-grid a { display: block; text-decoration: none; color: var(--ink-soft); padding: .18rem 0; }
@@ -135,5 +199,4 @@ const jsonLd = JSON.stringify({
   .hf-note { font-size: .8rem; color: var(--ink-soft); margin: 0; }
   .hf-copy { max-width: 1120px; margin: 0 auto; padding: 1rem 1.25rem 2rem; font-size: .78rem; color: var(--ink-soft); }
   @media (max-width: 900px) { .hf-grid { grid-template-columns: 1fr 1fr; } .hf-grid > div:first-child { grid-column: 1 / -1; } }
-  @media (max-width: 520px) { .hub-nav a:not(:first-child) { display: none; } }
 </style>

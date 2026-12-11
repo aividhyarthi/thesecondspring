@@ -1,0 +1,192 @@
+---
+// Shared, image-led Journal home for all three programmes:
+// hero carousel -> topic photo tiles -> one swipeable photo row per topic.
+interface Post { slug: string; data: { title: string; description?: string; image?: string; imageAlt?: string; tags?: string[]; readTime?: string; pubDate: Date } }
+interface Section { slug: string; label: string; desc: string; href: string; posts: Post[]; count: number }
+interface Props {
+  label: string; h1: string; sub: string;
+  postBase: string; posts: Post[]; sections: Section[];
+  quizHref: string; ctaTitle: string; ctaText: string; ctaLabel: string;
+}
+const { label, h1, sub, postBase, posts, sections, quizHref, ctaTitle, ctaText, ctaLabel } = Astro.props as Props;
+const hero = posts.filter((p) => p.data.image).slice(0, 5);
+const fmt = (d: Date) => d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+const live = sections.filter((s) => s.posts.length > 0);
+---
+<section class="jv-head">
+  <div class="jv-wrap">
+    <p class="jv-kicker">{label} · Journal</p>
+    <h1>{h1}</h1>
+    <p class="jv-sub">{sub}</p>
+  </div>
+</section>
+
+{hero.length > 0 && (
+  <section class="jv-hero" aria-label="Latest articles">
+    <div class="jv-wrap">
+      <div class="jv-hero-rail" data-hero>
+        {hero.map((p, i) => (
+          <a class="jv-slide" href={`${postBase}/${p.slug}`}>
+            <img src={p.data.image} alt={p.data.imageAlt || p.data.title} loading={i === 0 ? 'eager' : 'lazy'} />
+            <span class="jv-slide-shade"></span>
+            <span class="jv-slide-text">
+              <span class="jv-pill">Latest · {fmt(p.data.pubDate)}</span>
+              <span class="jv-slide-title">{p.data.title}</span>
+              <span class="jv-slide-desc">{p.data.description}</span>
+              <span class="jv-slide-cta">Read article →</span>
+            </span>
+          </a>
+        ))}
+      </div>
+      <div class="jv-dots" data-dots>
+        {hero.map((_, i) => <button type="button" aria-label={`Slide ${i + 1}`} class={i === 0 ? 'on' : ''}></button>)}
+      </div>
+    </div>
+  </section>
+)}
+
+<section class="jv-sec">
+  <div class="jv-wrap">
+    <div class="jv-sec-head"><h2>Browse by topic</h2></div>
+    <div class="jv-tiles">
+      {live.map((s) => (
+        <a class="jv-tile" href={s.href}>
+          {s.posts[0]?.data.image && <img src={s.posts[0].data.image} alt="" loading="lazy" />}
+          <span class="jv-tile-shade"></span>
+          <span class="jv-tile-text"><strong>{s.label}</strong><small>{s.count} articles</small></span>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+
+{live.map((s, idx) => (
+  <section class={`jv-sec ${idx % 2 === 0 ? 'jv-alt' : ''}`}>
+    <div class="jv-wrap">
+      <div class="jv-sec-head">
+        <div>
+          <h2>{s.label}</h2>
+          <p>{s.desc}</p>
+        </div>
+        <div class="jv-nav">
+          <button type="button" class="jv-arrow" data-dir="-1" aria-label="Scroll left">‹</button>
+          <button type="button" class="jv-arrow" data-dir="1" aria-label="Scroll right">›</button>
+          <a class="jv-all" href={s.href}>See all {s.count} →</a>
+        </div>
+      </div>
+      <div class="jv-rail" data-rail>
+        {s.posts.map((p) => (
+          <a class="jv-card" href={`${postBase}/${p.slug}`}>
+            <span class="jv-card-img">{p.data.image && <img src={p.data.image} alt={p.data.imageAlt || p.data.title} loading="lazy" />}</span>
+            <span class="jv-card-body">
+              <span class="jv-card-tag">{(p.data.tags || [])[0]}</span>
+              <span class="jv-card-title">{p.data.title}</span>
+              <span class="jv-card-meta">{p.data.readTime}</span>
+            </span>
+          </a>
+        ))}
+        <a class="jv-card jv-more" href={s.href}><span>See all {s.count} articles on {s.label} →</span></a>
+      </div>
+    </div>
+  </div>
+  </section>
+))}
+
+<section class="jv-cta">
+  <div class="jv-wrap">
+    <h2>{ctaTitle}</h2>
+    <p>{ctaText}</p>
+    <a class="jv-btn" href={quizHref}>{ctaLabel} →</a>
+  </div>
+</section>
+
+<style is:global>
+  .jv-wrap { max-width: 1180px; margin: 0 auto; padding: 0 1.25rem; }
+  .jv-head { padding: 2.75rem 0 1.75rem; text-align: left; background: #fff; }
+  .jv-kicker { font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: #555; margin: 0 0 .6rem; font-weight: 700; }
+  .jv-head h1 { font-family: 'Fraunces', serif; font-size: clamp(1.9rem, 4.5vw, 3rem); line-height: 1.12; margin: 0 0 .7rem; color: #111; font-weight: 700; letter-spacing: -.02em; max-width: 780px; }
+  .jv-sub { font-size: 1.05rem; color: #555; max-width: 640px; line-height: 1.6; margin: 0; }
+
+  .jv-hero { background: #fff; padding-bottom: 2.5rem; }
+  .jv-hero-rail { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: 14px; }
+  .jv-hero-rail::-webkit-scrollbar, .jv-rail::-webkit-scrollbar, .jv-tiles::-webkit-scrollbar { display: none; }
+  .jv-slide { position: relative; flex: 0 0 100%; scroll-snap-align: start; aspect-ratio: 16 / 7; min-height: 340px; overflow: hidden; border-radius: 14px; background: #ddd; display: block; color: #fff; text-decoration: none; }
+  .jv-slide img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .jv-slide-shade { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.82) 0%, rgba(0,0,0,.35) 45%, rgba(0,0,0,0) 75%); }
+  .jv-slide-text { position: absolute; left: 0; right: 0; bottom: 0; padding: clamp(1rem, 3vw, 2.25rem); display: flex; flex-direction: column; gap: .55rem; max-width: 820px; }
+  .jv-pill { align-self: flex-start; font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; background: #fff; color: #111; padding: .25rem .65rem; border-radius: 99px; font-weight: 700; }
+  .jv-slide-title { font-family: 'Fraunces', serif; font-size: clamp(1.3rem, 3.2vw, 2.2rem); line-height: 1.18; font-weight: 700; }
+  .jv-slide-desc { font-size: .95rem; line-height: 1.5; color: #eee; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .jv-slide-cta { font-weight: 700; font-size: .9rem; }
+  .jv-dots { display: flex; gap: .45rem; justify-content: center; margin-top: .9rem; }
+  .jv-dots button { width: 8px; height: 8px; border-radius: 99px; border: 0; background: #ccc; padding: 0; cursor: pointer; transition: all .2s; }
+  .jv-dots button.on { width: 24px; background: #111; }
+
+  .jv-sec { padding: 2.5rem 0; background: #fff; }
+  .jv-alt { background: #F5F5F5; }
+  .jv-sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; margin-bottom: 1.25rem; flex-wrap: wrap; }
+  .jv-sec-head h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); margin: 0 0 .25rem; color: #111; font-weight: 700; letter-spacing: -.01em; }
+  .jv-sec-head p { margin: 0; color: #555; font-size: .95rem; max-width: 560px; line-height: 1.5; }
+  .jv-nav { display: flex; align-items: center; gap: .5rem; }
+  .jv-arrow { width: 38px; height: 38px; border-radius: 50%; border: 1.5px solid #111; background: #fff; color: #111; font-size: 1.4rem; line-height: 1; cursor: pointer; padding: 0 0 3px; }
+  .jv-arrow:hover { background: #111; color: #fff; }
+  .jv-all { font-weight: 700; font-size: .9rem; color: #111; text-decoration: underline; margin-left: .5rem; white-space: nowrap; }
+
+  .jv-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: .9rem; }
+  .jv-tile { position: relative; aspect-ratio: 4 / 3; border-radius: 12px; overflow: hidden; background: #ddd; display: block; color: #fff; text-decoration: none; }
+  .jv-tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+  .jv-tile:hover img { transform: scale(1.05); }
+  .jv-tile-shade { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.78), rgba(0,0,0,.05) 70%); }
+  .jv-tile-text { position: absolute; left: .9rem; right: .9rem; bottom: .8rem; display: flex; flex-direction: column; }
+  .jv-tile-text strong { font-family: 'Fraunces', serif; font-size: 1.05rem; line-height: 1.2; }
+  .jv-tile-text small { font-size: .78rem; color: #ddd; }
+
+  .jv-rail { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: .25rem; }
+  .jv-card { flex: 0 0 min(280px, 78%); scroll-snap-align: start; background: #fff; border: 1px solid #DDD; border-radius: 12px; overflow: hidden; text-decoration: none; color: #111; display: flex; flex-direction: column; transition: box-shadow .2s, transform .2s; }
+  .jv-card:hover { box-shadow: 0 10px 28px rgba(0,0,0,.12); transform: translateY(-3px); }
+  .jv-card-img { aspect-ratio: 16 / 10; background: #ddd; display: block; overflow: hidden; }
+  .jv-card-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .jv-card-body { padding: .9rem 1rem 1.1rem; display: flex; flex-direction: column; gap: .4rem; }
+  .jv-card-tag { font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: #555; font-weight: 700; }
+  .jv-card-title { font-family: 'Fraunces', serif; font-weight: 700; font-size: 1.02rem; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .jv-card-meta { font-size: .78rem; color: #777; }
+  .jv-more { justify-content: center; align-items: center; text-align: center; background: #111; color: #fff; padding: 1.5rem; font-weight: 700; }
+
+  .jv-cta { background: #111; color: #fff; text-align: center; padding: 3.25rem 0; }
+  .jv-cta h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); margin: 0 0 .6rem; color: #fff; }
+  .jv-cta p { color: #ccc; margin: 0 0 1.4rem; }
+  .jv-btn { display: inline-block; background: #fff; color: #111; padding: .85rem 1.6rem; border-radius: 99px; font-weight: 700; text-decoration: none; }
+
+  @media (max-width: 900px) { .jv-tiles { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 640px) {
+    .jv-slide { aspect-ratio: auto; height: 420px; }
+    .jv-slide-desc { display: none; }
+    .jv-nav .jv-arrow { display: none; }
+    .jv-tiles { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: .75rem; }
+    .jv-tile { flex: 0 0 62%; scroll-snap-align: start; }
+    .jv-head { padding-top: 1.75rem; }
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-rail]').forEach((rail) => {
+    const sec = rail.closest('section');
+    sec?.querySelectorAll<HTMLButtonElement>('.jv-arrow').forEach((b) =>
+      b.addEventListener('click', () => rail.scrollBy({ left: Number(b.dataset.dir) * rail.clientWidth * 0.85, behavior: 'smooth' })));
+  });
+  const hero = document.querySelector<HTMLElement>('[data-hero]');
+  const dots = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-dots] button'));
+  if (hero && dots.length) {
+    const go = (i: number) => hero.scrollTo({ left: i * (hero.clientWidth + 16), behavior: 'smooth' });
+    dots.forEach((d, i) => d.addEventListener('click', () => go(i)));
+    let cur = 0;
+    hero.addEventListener('scroll', () => {
+      cur = Math.round(hero.scrollLeft / (hero.clientWidth + 16));
+      dots.forEach((d, i) => d.classList.toggle('on', i === cur));
+    }, { passive: true });
+    let paused = false;
+    ['mouseenter', 'touchstart', 'focusin'].forEach((e) => hero.addEventListener(e, () => (paused = true), { passive: true }));
+    ['mouseleave', 'focusout'].forEach((e) => hero.addEventListener(e, () => (paused = false)));
+    setInterval(() => { if (!paused && !document.hidden) go((cur + 1) % dots.length); }, 5500);
+  }
+</script>
