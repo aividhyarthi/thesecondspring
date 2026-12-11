@@ -2,6 +2,7 @@
 import Layout from '../../../layouts/Layout.astro';
 import { getCollection } from 'astro:content';
 import { getCategory, postsForCategory, POSTS_PER_PAGE, CATEGORIES } from '../../../lib/blog-categories';
+import { WOMEN_SEO } from '../../../lib/topic-hubs';
 import { breadcrumbSchema, collectionPageSchema, itemListSchema, abs } from '../../../lib/schema';
 
 const { category } = Astro.params;
@@ -37,19 +38,22 @@ const TAG_COLORS: Record<string, string> = {
 };
 function tagColor(tag: string) { return TAG_COLORS[tag.toLowerCase()] || '#555555'; }
 
+const seo = WOMEN_SEO[cat.slug];
 const pageTitle = page > 1
-  ? `${cat.label} (Page ${page}) — The Second Spring Journal`
-  : `${cat.label} — The Second Spring Journal`;
+  ? `${seo?.title ?? cat.label} (Page ${page})`
+  : (seo?.title ?? `${cat.label} — The Second Spring Journal`);
+const metaDesc = seo?.description ?? cat.desc;
 
 // ─── Structured data ───
 const structuredData = [
   collectionPageSchema({
     name: `${cat.label} — The Second Spring Journal`,
-    description: cat.desc,
+    description: metaDesc,
     url: pageHref(page),
   }),
   breadcrumbSchema([
     { name: 'Home', url: '/' },
+    { name: 'Her Midlife', url: '/spring' },
     { name: 'Journal', url: '/blog' },
     { name: cat.label, url: base },
   ]),
@@ -57,13 +61,15 @@ const structuredData = [
 ];
 ---
 
-<Layout title={pageTitle} description={cat.desc} structuredData={structuredData} canonical={abs(pageHref(page))}>
+<Layout title={pageTitle} description={metaDesc} keywords={seo?.keywords.join(', ')} structuredData={structuredData} canonical={abs(pageHref(page))}>
 
   <!-- Hero -->
   <section class="cat-hero">
     <div class="container">
       <nav class="crumbs" aria-label="Breadcrumb">
         <a href="/">Home</a>
+        <span class="crumb-sep">/</span>
+        <a href="/spring">Her Midlife</a>
         <span class="crumb-sep">/</span>
         <a href="/blog">Journal</a>
         <span class="crumb-sep">/</span>
@@ -72,8 +78,9 @@ const structuredData = [
       <div class="cat-hero-head">
         <span class="cat-hero-icon">{cat.icon}</span>
         <div>
-          <h1>{cat.label}</h1>
-          <p class="cat-hero-desc">{cat.desc}</p>
+          <h1>{seo?.h1 ?? cat.label}</h1>
+          <p class="cat-hero-desc">{seo?.intro ?? cat.desc}</p>
+          {seo && <p class="cat-hero-desc">{seo.links.map((l) => <a href={l.href} style="margin-right:1rem;font-weight:600">{l.label} →</a>)}</p>}
         </div>
       </div>
       <p class="cat-count">

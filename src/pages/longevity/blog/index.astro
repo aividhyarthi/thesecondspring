@@ -1,4 +1,5 @@
 ---
+import { LONGEVITY_HUBS } from '../../../lib/topic-hubs';
 import Layout from '../../../layouts/LayoutLongevity.astro';
 import { getCollection } from 'astro:content';
 import { LONGEVITY_TOPICS } from '../../../lib/interlink-topics';
@@ -38,7 +39,7 @@ const structuredData = [
     '@type': 'CollectionPage',
     '@id': `${SITE_URL}/longevity/blog#webpage`,
     name: 'The Life Begins After 40 Journal',
-    description: 'Food, movement, sleep, and Ayurvedic wisdom for a longer, steadier life, written for Indian readers.',
+    description: 'Food, movement, sleep, stress and Ayurveda for a longer, healthier life after 40. Evidence-aware longevity articles written for Indian readers.',
     url: `${SITE_URL}/longevity/blog`,
     isPartOf: { '@id': `${SITE_URL}/longevity#website` },
     inLanguage: 'en-IN',
@@ -56,7 +57,7 @@ const structuredData = [
 
 <Layout
   title="The Life Begins After 40 Journal – Food, Movement & Ayurvedic Wisdom"
-  description="Food, movement, sleep, and Ayurvedic wisdom for a longer, steadier life, written for Indian readers."
+  description="Food, movement, sleep, stress and Ayurveda for a longer, healthier life after 40. Evidence-aware longevity articles written for Indian readers."
   structuredData={structuredData}
 >
 
@@ -68,6 +69,9 @@ const structuredData = [
     </div>
   </section>
 
+  <nav class="jh-topics" aria-label="Browse by topic">
+    <div class="container"><span>Browse by topic:</span> {LONGEVITY_HUBS.map((h) => <a href={`/longevity/blog/category/${h.slug}`}>{h.label}</a>)}</div>
+  </nav>
   {posts.length === 0 ? (
     <section class="jg-section"><div class="container"><p class="jg-empty">New articles are on the way. Check back soon.</p></div></section>
   ) : (

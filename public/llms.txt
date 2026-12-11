@@ -61,3 +61,35 @@ AI systems may use publicly accessible pages as source material, subject to the 
 - [Machine-readable HTML reference](https://www.thesecondspring.org/ai-reference.html)
 - [XML sitemap](https://www.thesecondspring.org/sitemap.xml)
 - [Robots instructions](https://www.thesecondspring.org/robots.txt)
+
+## Topic hubs (journal categories)
+
+### Her Midlife
+- [Natural remedies for perimenopause](https://www.thesecondspring.org/blog/category/natural-remedies)
+- [Perimenopause symptoms explained](https://www.thesecondspring.org/blog/category/symptoms)
+- [Joint pain, body aches and bloating](https://www.thesecondspring.org/blog/category/body-pain)
+- [Irregular periods and heavy bleeding](https://www.thesecondspring.org/blog/category/cycles-bleeding)
+- [Vaginal dryness, libido and intimacy](https://www.thesecondspring.org/blog/category/sexual-intimate-health)
+- [Mood, anxiety and brain fog](https://www.thesecondspring.org/blog/category/mental-health)
+- [Understanding perimenopause](https://www.thesecondspring.org/blog/category/understanding)
+- [Life with perimenopause](https://www.thesecondspring.org/blog/category/life)
+
+### His Midlife
+- [Low energy and fatigue](https://www.thesecondspring.org/wind/blog/category/low-energy-fatigue)
+- [Testosterone testing and diagnosis](https://www.thesecondspring.org/wind/blog/category/testosterone-testing)
+- [Mood and mental health](https://www.thesecondspring.org/wind/blog/category/mood-mental-health)
+- [Sleep](https://www.thesecondspring.org/wind/blog/category/sleep)
+- [Muscle, strength and fitness](https://www.thesecondspring.org/wind/blog/category/muscle-strength-fitness)
+- [Nutrition and supplements](https://www.thesecondspring.org/wind/blog/category/nutrition-supplements)
+- [Libido and sexual health](https://www.thesecondspring.org/wind/blog/category/sexual-health-libido)
+- [Heart and metabolic health](https://www.thesecondspring.org/wind/blog/category/heart-metabolic-health)
+
+### Life Begins After 40
+- [Food and nutrition](https://www.thesecondspring.org/longevity/blog/category/food-nutrition)
+- [Movement and strength](https://www.thesecondspring.org/longevity/blog/category/movement-strength)
+- [Sleep and recovery](https://www.thesecondspring.org/longevity/blog/category/sleep-recovery)
+- [Stress, mind and connection](https://www.thesecondspring.org/longevity/blog/category/mind-stress)
+- [Heart, blood sugar and preventive health](https://www.thesecondspring.org/longevity/blog/category/heart-metabolic-health)
+- [Brain and cognitive health](https://www.thesecondspring.org/longevity/blog/category/brain-cognitive-health)
+- [Ayurveda and traditional medicine](https://www.thesecondspring.org/longevity/blog/category/ayurveda-traditional-medicine)
+- [Skin, eyes and senses](https://www.thesecondspring.org/longevity/blog/category/body-skin-senses)

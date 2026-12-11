@@ -380,5 +380,13 @@ export function parseFaqFromBody(body: string | undefined | null): QA[] {
  */
 export function seoTitle(title: string, suffix: string, max = 62): string {
   const full = `${title} – ${suffix}`;
-  return full.length <= max ? full : title;
+  if (full.length <= max) return full;
+  if (title.length <= max) return title;
+  // Long headline: the part before the first colon or question mark is usually the search-relevant phrase.
+  const head = title.split(/[:?]/)[0].trim();
+  if (head.length >= 28 && head.length <= max) {
+    const h = title.includes('?') && title.indexOf('?') === head.length ? head + '?' : head;
+    return `${h} | ${suffix}`.length <= max ? `${h} | ${suffix}` : h;
+  }
+  return title;
 }

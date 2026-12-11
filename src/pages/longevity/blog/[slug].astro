@@ -1,4 +1,5 @@
 ---
+import { hubsForTags, HUB_BASE } from '../../../lib/topic-hubs';
 import Layout from '../../../layouts/LayoutLongevity.astro';
 import { getCollection } from 'astro:content';
 import { findRelated, VERTICAL_META } from '../../../lib/blog-related';
@@ -159,6 +160,11 @@ const structuredData = [
     </div>
   </section>
 
+  {hubsForTags('longevity', post.data.tags).length > 0 && (
+    <nav class="topic-links" aria-label="Topics">
+      <div class="container"><strong>More on:</strong> {hubsForTags('longevity', post.data.tags).map((h) => <a href={`${HUB_BASE['longevity'].base}/${h.slug}`}>{h.label}</a>)}</div>
+    </nav>
+  )}
   {related.length > 0 && (
     <section class="related-section">
       <div class="container">

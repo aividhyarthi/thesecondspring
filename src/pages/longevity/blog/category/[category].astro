@@ -1,0 +1,11 @@
+---
+import LayoutLongevity from '../../../../layouts/LayoutLongevity.astro';
+import TopicHubPage from '../../../../components/TopicHubPage.astro';
+import { buildHub } from '../../../../lib/hub-data';
+
+const data = await buildHub('longevity', Astro.params.category, Astro.url.searchParams.get('page'));
+if (!data) return Astro.redirect('/longevity/blog');
+---
+<LayoutLongevity title={data.title} description={data.hub.description} keywords={data.hub.keywords.join(', ')} canonical={data.canonical} structuredData={data.structuredData}>
+  <TopicHubPage data={data} programme="longevity" />
+</LayoutLongevity>
