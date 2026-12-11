@@ -1,0 +1,59 @@
+/* The Second Spring: one brand across all three programmes.
+   Warm paper, earthy accents (clay, indigo, tulsi, turmeric), serif headlines.
+   Loaded by every layout; deliberately overrides the old per-template styles
+   so the site reads as one considered publication, not three templates. */
+:root {
+  --ts-paper: #FBF7F1;
+  --ts-paper-2: #F3ECE1;
+  --ts-ink: #2A221D;
+  --ts-ink-soft: #5E544B;
+  --ts-line: #E5DACB;
+  --ts-her: #9B3D3A;      /* clay / kumkum */
+  --ts-his: #2F4561;      /* indigo */
+  --ts-long: #4E6B47;     /* tulsi */
+  --ts-turmeric: #B07F2A;
+  --ts-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+}
+
+html body { background: var(--ts-paper); color: var(--ts-ink); }
+
+/* Editorial serif headlines everywhere (no heavy 800/900 sans headings). */
+main h1, main h2, main .section-title, main .dark-title, main .cta-title,
+main .aware-title, main .why-title, .footer-brand {
+  font-family: var(--ts-serif) !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.01em !important;
+}
+main h3 { letter-spacing: -0.005em; }
+main h1 { line-height: 1.12 !important; }
+
+/* Kicker labels: plain small caps, not candy-coloured pills. */
+main .eyebrow, main .page-eyebrow, main .section-label, main .label-light,
+main .comm-eyebrow, main .hero-eyebrow, main .jh-label, main .intro-badge,
+main .g-eyebrow, main [class$="-eyebrow"], main .eyebrow-badge {
+  background: none !important; border: 0 !important; box-shadow: none !important;
+  padding: 0 !important; border-radius: 0 !important;
+  letter-spacing: .12em; font-size: .74rem !important;
+}
+
+/* Calmer surfaces: smaller radii, no decorative blobs, softer shadows. */
+.hero-shapes, .hs, .reassurance-deco { display: none !important; }
+main .btn, .navbar .btn { border-radius: 10px !important; box-shadow: none !important; }
+main [class*="card"], main .step-box, main .faq-item, main .symptom-card {
+  border-radius: 12px !important;
+  box-shadow: none !important;
+}
+
+/* Navbars sit on the same warm paper. */
+.navbar { background: var(--ts-paper) !important; }
+
+/* Wordmarks: same serif voice as the umbrella brand. */
+.brand-second, .brand-spring {
+  font-family: var(--ts-serif) !important; font-weight: 500 !important;
+  color: var(--ts-ink) !important; letter-spacing: -0.01em !important;
+}
+.brand-spring { color: var(--ts-her) !important; font-style: italic; }
+.navbar .brand-name {
+  font-family: var(--ts-serif) !important; font-weight: 500 !important;
+  letter-spacing: -0.01em !important; text-transform: none !important;
+}

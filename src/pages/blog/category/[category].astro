@@ -29,13 +29,13 @@ function formatDate(d: Date) {
 }
 
 const TAG_COLORS: Record<string, string> = {
-  perimenopause: '#3D7A5F', anxiety: '#7B4F3A', 'mood swings': '#7B4F3A',
-  hormones: '#2A5C45', 'weight gain': '#C06030', basics: '#3D7A5F',
-  'mental health': '#7B4F3A', metabolism: '#C06030', symptoms: '#2A5C45',
-  lifestyle: '#3D7A5F', supplements: '#5A8A6A', 'hair loss': '#C06030',
+  perimenopause: '#4E6B47', anxiety: '#7B4F3A', 'mood swings': '#7B4F3A',
+  hormones: '#4E6B47', 'weight gain': '#C06030', basics: '#4E6B47',
+  'mental health': '#7B4F3A', metabolism: '#C06030', symptoms: '#4E6B47',
+  lifestyle: '#4E6B47', supplements: '#5A8A6A', 'hair loss': '#C06030',
   'hot flashes': '#C06030', fatigue: '#7B4F3A', 'brain fog': '#7B4F3A',
 };
-function tagColor(tag: string) { return TAG_COLORS[tag.toLowerCase()] || '#3D7A5F'; }
+function tagColor(tag: string) { return TAG_COLORS[tag.toLowerCase()] || '#4E6B47'; }
 
 const pageTitle = page > 1
   ? `${cat.label} (Page ${page}) — The Second Spring Journal`
@@ -93,7 +93,7 @@ const structuredData = [
               <div class="post-image">
                 {post.data.image
                   ? <img src={post.data.image} alt={post.data.imageAlt || post.data.title} loading="lazy" />
-                  : <div class="post-image-fallback" style="background: linear-gradient(135deg, #1A3D2B, #4E9070)"></div>
+                  : <div class="post-image-fallback" style="background: linear-gradient(135deg, #2F3F2B, #4E9070)"></div>
                 }
               </div>
               <div class="post-body">
@@ -161,7 +161,7 @@ const structuredData = [
 <style>
   /* ─── Hero ─── */
   .cat-hero {
-    background: linear-gradient(150deg, #0F2A1A 0%, #1A3D2B 100%);
+    background: linear-gradient(150deg, #0F2A1A 0%, #2F3F2B 100%);
     padding: 3rem 0 3.25rem;
   }
   .crumbs {
@@ -233,7 +233,7 @@ const structuredData = [
     overflow: hidden;
     border: 1.5px solid var(--border, #E0DDD8);
     text-decoration: none;
-    color: var(--text, #1A1A1A);
+    color: var(--text, #2A221D);
     display: flex;
     flex-direction: column;
     background: #fff;
@@ -242,7 +242,7 @@ const structuredData = [
   .post-card:hover {
     box-shadow: 0 12px 36px rgba(61,122,95,.13);
     transform: translateY(-3px);
-    border-color: var(--green, #3D7A5F);
+    border-color: var(--green, #4E6B47);
   }
   .post-image {
     height: 180px;
@@ -279,7 +279,7 @@ const structuredData = [
   .post-title {
     font-size: .97rem;
     font-weight: 700;
-    color: var(--text, #1A1A1A);
+    color: var(--text, #2A221D);
     line-height: 1.37;
     display: -webkit-box;
     -webkit-line-clamp: 2;
@@ -315,7 +315,7 @@ const structuredData = [
   .post-read-link {
     font-size: .8rem;
     font-weight: 700;
-    color: var(--green, #3D7A5F);
+    color: var(--green, #4E6B47);
     white-space: nowrap;
   }
 
@@ -333,13 +333,13 @@ const structuredData = [
     font-weight: 700;
     padding: .55rem 1.1rem;
     border-radius: 100px;
-    border: 1.5px solid var(--green, #3D7A5F);
-    color: var(--green, #3D7A5F);
+    border: 1.5px solid var(--green, #4E6B47);
+    color: var(--green, #4E6B47);
     text-decoration: none;
     transition: all .18s;
     white-space: nowrap;
   }
-  .page-btn:hover:not(.disabled) { background: var(--green, #3D7A5F); color: #fff; }
+  .page-btn:hover:not(.disabled) { background: var(--green, #4E6B47); color: #fff; }
   .page-btn.disabled { opacity: .35; cursor: not-allowed; border-color: var(--border, #E0DDD8); color: var(--text-muted, #999); }
   .page-numbers { display: flex; gap: .4rem; align-items: center; }
   .page-num {
@@ -358,11 +358,11 @@ const structuredData = [
     border: 1.5px solid var(--border, #E0DDD8);
     transition: all .15s;
   }
-  .page-num:hover { border-color: var(--green, #3D7A5F); color: var(--green, #3D7A5F); }
+  .page-num:hover { border-color: var(--green, #4E6B47); color: var(--green, #4E6B47); }
   .page-num.active {
-    background: var(--green, #3D7A5F);
+    background: var(--green, #4E6B47);
     color: #fff;
-    border-color: var(--green, #3D7A5F);
+    border-color: var(--green, #4E6B47);
   }
 
   /* ─── Other categories ─── */
@@ -391,9 +391,9 @@ const structuredData = [
     text-decoration: none;
     transition: all .18s;
   }
-  .oc-chip:hover { border-color: var(--green, #3D7A5F); color: var(--green, #3D7A5F); }
-  .oc-chip-all { color: var(--green, #3D7A5F); border-color: var(--green, #3D7A5F); }
-  .oc-chip-all:hover { background: var(--green, #3D7A5F); color: #fff; }
+  .oc-chip:hover { border-color: var(--green, #4E6B47); color: var(--green, #4E6B47); }
+  .oc-chip-all { color: var(--green, #4E6B47); border-color: var(--green, #4E6B47); }
+  .oc-chip-all:hover { background: var(--green, #4E6B47); color: #fff; }
 
   /* ─── Responsive ─── */
   @media (max-width: 900px) {

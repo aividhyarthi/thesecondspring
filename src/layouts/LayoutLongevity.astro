@@ -1,4 +1,5 @@
 ---
+import '../styles/brand.css';
 import FamilyBar from '../components/FamilyBar.astro';
 import { organizationSchema, websiteSchema, programOrganizationSchema, SITE_URL } from '../lib/schema';
 
@@ -81,7 +82,7 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
     <script type="application/ld+json" set:html={jsonLd} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Work+Sans:wght@400;500;600;700&display=optional" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="icon" type="image/svg+xml" href="/favicon-longevity.svg" />
     <title>{title}</title>
     <!-- Google Analytics -->
@@ -100,8 +101,8 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
       <div class="container navbar-inner">
         <a href="/longevity" class="brand">
           <svg class="brand-icon" width="26" height="26" viewBox="0 0 32 32" fill="none">
-            <path d="M16 4C21 4 25 9 25 15C25 22 21 27 16 27C11 27 7 22 7 15C7 9 11 4 16 4Z" fill="#2F5D44"/>
-            <path d="M16 12V27" stroke="#F4F8F3" stroke-width="1.3"/>
+            <path d="M16 4C21 4 25 9 25 15C25 22 21 27 16 27C11 27 7 22 7 15C7 9 11 4 16 4Z" fill="#4E6B47"/>
+            <path d="M16 12V27" stroke="#F3F2EA" stroke-width="1.3"/>
           </svg>
           <span class="brand-name">Life Begins After 40</span>
         </a>
@@ -227,15 +228,15 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
 
 <style is:global>
   :root {
-    --bg:           #FFFFFF;
-    --bg-mid:       #F4F8F3;
-    --ink:          #1B2A20;
-    --ink-soft:     #52604F;
+    --bg:           #FBF7F1;
+    --bg-mid:       #F3ECE1;
+    --ink:          #2A221D;
+    --ink-soft:     #5E544B;
     --ink-muted:    #869485;
-    --line:         #D7E5D3;
-    --accent:       #2F5D44;
-    --accent-deep:  #1F4530;
-    --accent-pale:  #E4EDE2;
+    --line:         #E5DACB;
+    --accent:       #4E6B47;
+    --accent-deep:  #3A5236;
+    --accent-pale:  #E8EDE1;
     --radius-sm:    8px;
     --radius:       14px;
     --radius-lg:    22px;

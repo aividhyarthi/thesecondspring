@@ -1,4 +1,5 @@
 ---
+import '../styles/brand.css';
 // Neutral umbrella layout for The Second Spring's own pages (home, A–Z library).
 // The three programmes keep their own layouts; this one carries the parent brand.
 import FamilyBar from '../components/FamilyBar.astro';
@@ -61,7 +62,7 @@ const jsonLd = JSON.stringify({
     <FamilyBar />
     <header class="hub-head">
       <a href="/" class="hub-brand" aria-label="The Second Spring home">
-        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="15" stroke="#1A1A1A" stroke-width="1.3"/><path d="M16 7c3 3 5 5.5 5 9a5 5 0 0 1-10 0c0-3.5 2-6 5-9Z" fill="#1A1A1A"/></svg>
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="15" stroke="#2A221D" stroke-width="1.3"/><path d="M16 7c3 3 5 5.5 5 9a5 5 0 0 1-10 0c0-3.5 2-6 5-9Z" fill="#2A221D"/></svg>
         <span>The Second Spring</span>
       </a>
       <nav class="hub-nav" aria-label="Main">
@@ -106,8 +107,8 @@ const jsonLd = JSON.stringify({
 
 <style is:global>
   :root {
-    --paper: #FFFFFF; --cream: #FBF8F3; --ink: #1A1A1A; --ink-soft: #565656; --line: #E7E5E2;
-    --her: #7A2541; --his: #1F3A4D; --long: #2F5D44;
+    --paper: #FBF7F1; --cream: #F3ECE1; --ink: #2A221D; --ink-soft: #5E544B; --line: #E5DACB;
+    --her: #9B3D3A; --his: #2F4561; --long: #4E6B47;
   }
   * { box-sizing: border-box; }
   html { -webkit-font-smoothing: antialiased; }

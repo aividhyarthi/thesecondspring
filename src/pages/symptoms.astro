@@ -4,7 +4,7 @@ import Layout from '../layouts/Layout.astro';
 const symptoms = [
   { id: 'hot-flashes',  num: '01', name: 'Hot Flashes',    color: '#B84A2E', img: 'photo-1571019613454-1cb2f99b2d8b' },
   { id: 'brain-fog',    num: '02', name: 'Brain Fog',       color: '#2D5F7A', img: 'photo-1580130732478-4e339fb33746' },
-  { id: 'mood-swings',  num: '03', name: 'Mood Swings',     color: '#3D7A5F', img: 'photo-1499209974431-9dddcece7f88' },
+  { id: 'mood-swings',  num: '03', name: 'Mood Swings',     color: '#4E6B47', img: 'photo-1499209974431-9dddcece7f88' },
   { id: 'sleep',        num: '04', name: 'Sleep Problems',  color: '#1A2D4A', img: 'photo-1455642305367-68834a1da7ab' },
   { id: 'weight',       num: '05', name: 'Weight Changes',  color: '#8A5230', img: 'photo-1434682966571-95c657f41aa6' },
   { id: 'hair-loss',    num: '06', name: 'Hair Loss',       color: '#5A6B4E', img: 'photo-1522337660859-02fbefca4702' },
@@ -199,7 +199,7 @@ const symptoms = [
           <p>It is not. The vast majority of women describe returning to emotional baseline once hormones stabilise, with HRT or after post-menopause settles. The irritability, the low threshold, the disproportionate reactions, these are symptoms of a hormonal state, not a character change. You are not becoming a different person. Your brain chemistry is temporarily disrupted.</p>
         </div>
       </div>
-      <div class="sc-doctor-bar" style="border-left:3px solid #3D7A5F;">
+      <div class="sc-doctor-bar" style="border-left:3px solid #4E6B47;">
         <span class="sc-doctor-label">See a doctor if</span>
         <span>Depression lasting more than two weeks, thoughts of self-harm (call iCall: 9152987821, emergency: 112), or anxiety that is preventing you from functioning at work or at home.</span>
       </div>
@@ -392,18 +392,18 @@ const symptoms = [
 
 <style>
   /* ── Page ── */
-  .sc-page { background: var(--cream-mid, #FDF0F3); }
+  .sc-page { background: var(--cream-mid, #F8EDE6); }
   .container { max-width: 1000px; margin: 0 auto; padding: 0 1.25rem; }
 
   /* ── Hero ── */
   .sc-hero {
-    background: linear-gradient(150deg, #7A2F45 0%, #B85268 100%);
+    background: linear-gradient(150deg, #7A2F45 0%, #9B3D3A 100%);
     padding: 5rem 1.25rem 4rem;
     text-align: center;
   }
   .sc-eyebrow {
     font-size: .72rem; font-weight: 700; text-transform: uppercase;
-    letter-spacing: .14em; color: #FFB6C9; margin-bottom: .75rem;
+    letter-spacing: .14em; color: #E9B9A8; margin-bottom: .75rem;
   }
   .sc-title {
     font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 900;
@@ -416,7 +416,7 @@ const symptoms = [
 
   /* ── Nav ── */
   .sc-nav {
-    background: #fff; border-bottom: 1.5px solid var(--border, #F5DEE4);
+    background: #fff; border-bottom: 1.5px solid var(--border, #F0DCD2);
     position: sticky; top: 0; z-index: 100;
     box-shadow: 0 2px 16px rgba(0,0,0,.07);
   }
@@ -427,12 +427,12 @@ const symptoms = [
   .sc-nav-inner::-webkit-scrollbar { display: none; }
   .sc-nav-pill {
     padding: .42rem 1.05rem; border-radius: 99px; font-size: .82rem;
-    font-weight: 600; color: var(--pill-color, #3D7A5F);
-    background: var(--cream-mid, #FDF0F3); border: 1.5px solid transparent;
+    font-weight: 600; color: var(--pill-color, #4E6B47);
+    background: var(--cream-mid, #F8EDE6); border: 1.5px solid transparent;
     white-space: nowrap; text-decoration: none; transition: all .18s; flex-shrink: 0;
   }
   .sc-nav-pill:hover {
-    background: var(--pill-color, #3D7A5F); color: #fff;
+    background: var(--pill-color, #4E6B47); color: #fff;
   }
 
   /* ── Cards ── */
@@ -476,12 +476,12 @@ const symptoms = [
     display: grid; grid-template-columns: 1fr 1fr;
     gap: 1.25rem; margin-bottom: 1.5rem;
   }
-  .sc-block { background: var(--cream-mid, #FDF0F3); border-radius: 14px; padding: 1.25rem 1.4rem; }
-  .sc-block-myth { background: var(--peach-light, #FCE8ED); border: 1.5px solid var(--peach, #F0AEBE); }
+  .sc-block { background: var(--cream-mid, #F8EDE6); border-radius: 14px; padding: 1.25rem 1.4rem; }
+  .sc-block-myth { background: var(--peach-light, #F5E3DA); border: 1.5px solid var(--peach, #E3B3A3); }
 
   .sc-block-head {
     font-size: .68rem; font-weight: 800; text-transform: uppercase;
-    letter-spacing: .12em; color: var(--green, #D46E86); margin-bottom: .7rem;
+    letter-spacing: .12em; color: var(--green, #B5584A); margin-bottom: .7rem;
   }
   .sc-head-warn { color: #B84A2E; }
   .sc-head-help { color: #2D6B4A; }
@@ -495,7 +495,7 @@ const symptoms = [
   .sc-list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: .45rem; }
   .sc-list li { font-size: .88rem; color: var(--text-secondary, #5C4850); padding-left: 1.15rem; position: relative; line-height: 1.5; }
   .sc-list li::before { content: '×'; position: absolute; left: 0; color: #B84A2E; font-weight: 700; }
-  .sc-list-green li::before { content: '✓'; color: #3D7A5F; }
+  .sc-list-green li::before { content: '✓'; color: #4E6B47; }
 
   /* Doctor bar */
   .sc-doctor-bar {
@@ -511,13 +511,13 @@ const symptoms = [
 
   /* Footer CTA */
   .sc-footer-cta {
-    background: var(--green, #D46E86);
+    background: var(--green, #B5584A);
     padding: 4.5rem 1.25rem; text-align: center; margin-top: 3rem;
   }
   .sc-footer-cta h2 { font-size: 1.8rem; font-weight: 800; color: #fff; margin-bottom: .75rem; }
   .sc-footer-cta p { color: rgba(255,255,255,.85); font-size: 1rem; max-width: 480px; margin: 0 auto 2rem; line-height: 1.75; }
   .sc-cta-btn {
-    display: inline-block; background: #fff; color: var(--green-dark, #B85268); font-weight: 700;
+    display: inline-block; background: #fff; color: var(--green-dark, #9B3D3A); font-weight: 700;
     font-size: .95rem; padding: .9rem 2.2rem; border-radius: 99px;
     text-decoration: none; transition: transform .18s, box-shadow .18s;
   }
