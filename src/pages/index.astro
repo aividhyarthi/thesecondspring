@@ -1,9 +1,11 @@
 ---
 import LayoutHub from '../layouts/LayoutHub.astro';
+import MythsFacts from '../components/MythsFacts.astro';
 import { getCollection } from 'astro:content';
+import { HER_MYTHS, HIS_MYTHS, LONGEVITY_MYTHS } from '../lib/myths';
 import { webPageSchema, faqSchema, programOrganizationSchema, SITE_URL, PROGRAMS } from '../lib/schema';
 
-const title = 'The Second Spring: Perimenopause, Andropause & Longevity Help for India';
+const title = 'The Second Spring: Perimenopause, Andropause & Healthy Ageing in India';
 
 const now = new Date();
 const live = <T extends { data: { pubDate: Date } }>(posts: T[]) =>
@@ -12,131 +14,231 @@ const her = live(await getCollection('blog'));
 const his = live(await getCollection('wind-blog'));
 const lon = live(await getCollection('longevity-blog'));
 const total = her.length + his.length + lon.length;
-const description = `Plain-language health education for India: perimenopause and menopause for women, andropause and testosterone for men, and healthy ageing after 40. Free symptom checks and ${total.toLocaleString('en-IN')} guides.`;
+const totalStr = total.toLocaleString('en-IN');
+const description = `What perimenopause, menopause and andropause really are, what the data says for India, and what actually helps. Free private symptom checks and ${totalStr} plain-language guides.`;
+
+const paths = [
+  { cls: 'her', who: 'For women', name: 'Her Midlife', topic: 'Perimenopause & menopause', href: '/spring' },
+  { cls: 'his', who: 'For men', name: 'His Midlife', topic: 'Andropause & low testosterone', href: '/wind' },
+  { cls: 'long', who: 'For everyone over 40', name: 'Life Begins After 40', topic: 'Longevity & healthy ageing', href: '/longevity' },
+];
+
+const stats = [
+  { n: '46.6', unit: 'years', text: 'Average age of menopause in India, several years earlier than the roughly 51 often quoted for Western countries.',
+    src: 'Meta-analysis of 202 Indian studies', url: 'https://pubmed.ncbi.nlm.nih.gov/33524647/' },
+  { n: '~4', unit: 'years', text: 'How long before the last period perimenopause typically begins, with irregular cycles, poor sleep and mood changes.',
+    src: 'Indian Menopause Society consensus', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7688016/' },
+  { n: '46', unit: 'million', text: 'Indian women aged 45–49 in 2024, up from 30 million in 2011. Most will go through this transition with little guidance.',
+    src: 'Indian Menopause Society 2026 guidelines', url: 'https://www.freepressjournal.in/mumbai/from-just-stress-to-medical-care-women-seek-help-for-perimenopause' },
+  { n: '1 in 5', unit: '', text: 'Indian men with type 2 diabetes who had low testosterone, in a study of 900 men.',
+    src: 'Indian Journal of Endocrinology & Metabolism, 2017', url: 'https://pubmed.ncbi.nlm.nih.gov/28217500/' },
+];
+
+const homeMyths = [HER_MYTHS[0], HER_MYTHS[1], HIS_MYTHS[0], HIS_MYTHS[3], LONGEVITY_MYTHS[1], LONGEVITY_MYTHS[2]];
+
+const helps = [
+  {
+    cls: 'her', name: 'If you’re a woman in your late 30s, 40s or 50s',
+    items: [
+      'Track your cycle, sleep and mood for 2–3 months. Patterns make the conversation with your doctor far easier.',
+      'Strength training, daily walking and enough protein ease weight gain, mood and bone loss.',
+      'Hormone therapy (HRT) is the most effective treatment for hot flashes and night sweats, and for most healthy women under 60 the benefits outweigh the risks. Non-hormonal options exist too.',
+      'See a doctor for very heavy or irregular bleeding, any bleeding after menopause, or symptoms before 40.',
+    ],
+    links: [{ label: 'Symptom library', href: '/guide/symptoms' }, { label: 'Treatment options', href: '/menopause' }],
+  },
+  {
+    cls: 'his', name: 'If you’re a man feeling tired, flat or weaker',
+    items: [
+      'Ask for two early-morning testosterone tests, plus blood sugar, thyroid and a lipid profile.',
+      'Losing belly fat, lifting weights and sleeping 7–8 hours can raise testosterone on their own.',
+      'Get loud snoring checked. Sleep apnoea is common and lowers testosterone.',
+      'If levels are confirmed low with clear symptoms, prescribed and monitored testosterone therapy is an option. Gym injections are not.',
+    ],
+    links: [{ label: 'Low testosterone symptoms', href: '/wind/guide/symptoms' }, { label: 'Which tests to ask for', href: '/wind/guide/talk-to-doctor' }],
+  },
+  {
+    cls: 'long', name: 'For anyone who wants to age well',
+    items: [
+      'Around 150 minutes of brisk activity a week, plus strength training twice a week.',
+      'A mostly whole-food Indian plate with enough protein: dal, curd, eggs, fish, paneer, sprouts.',
+      '7–8 hours of sleep at regular times, and less alcohol.',
+      'Check blood pressure, blood sugar (HbA1c) and cholesterol every year after 40.',
+    ],
+    links: [{ label: 'Longevity guide', href: '/longevity/guide' }, { label: 'Food after 40', href: '/longevity/guide/food' }],
+  },
+];
+
+const howWeHelp = [
+  { n: '1', title: 'Understand what’s happening', text: 'Plain-language guides to every symptom, written for Indian bodies, food and family life.', href: '/guide/symptoms', cta: 'Women', href2: '/wind/guide/symptoms', cta2: 'Men' },
+  { n: '2', title: 'Check your symptoms privately', text: 'A free 2-minute check. No login, no name. You get a clearer picture of what may be hormonal.', href: '/quiz', cta: 'Women’s check', href2: '/wind/quiz', cta2: 'Men’s check' },
+  { n: '3', title: 'Know what actually helps', text: 'Lifestyle changes, treatments and traditional remedies, each with an honest look at the evidence.', href: '/myths', cta: 'Myths & facts' },
+  { n: '4', title: 'Walk into your doctor prepared', text: 'What to say, which tests to ask for and what to do if you feel dismissed.', href: '/guide/talk-to-doctor', cta: 'Women', href2: '/wind/guide/talk-to-doctor', cta2: 'Men' },
+];
+
+const guides = [
+  { cls: 'her', name: 'Her Midlife', links: [['What is perimenopause?', '/perimenopause'], ['Symptom library', '/guide/symptoms'], ['Menopause explained', '/menopause'], ['Sleep & 3am waking', '/guide/sleep'], ['Weight & belly fat', '/guide/weight'], ['Mood, anxiety & memory', '/guide/mood-memory']] },
+  { cls: 'his', name: 'His Midlife', links: [['What is andropause?', '/wind/guide'], ['Low testosterone symptoms', '/wind/guide/symptoms'], ['Energy & fatigue', '/wind/guide/energy'], ['Muscle & strength', '/wind/guide/muscle'], ['Sexual health', '/wind/guide/sexual-health'], ['Tests & your doctor', '/wind/guide/talk-to-doctor']] },
+  { cls: 'long', name: 'Life Begins After 40', links: [['Healthy ageing explained', '/longevity/guide'], ['Food & nutrition', '/longevity/guide/food'], ['Movement & strength', '/longevity/guide/movement'], ['Sleep & daily rhythm', '/longevity/guide/sleep-rhythm'], ['Mind & stress', '/longevity/guide/mind-stress'], ['Ayurveda, with the evidence', '/longevity/guide/ayurveda']] },
+];
+
+const faqs = [
+  { q: 'What is The Second Spring?',
+    a: `The Second Spring is an Indian health education website about midlife and healthy ageing. It has three programmes: Her Midlife (perimenopause and menopause for women), His Midlife (andropause and testosterone decline for men) and Life Begins After 40 (longevity and healthy ageing for everyone). It offers free guides, private symptom checks and ${totalStr} articles. It does not diagnose or treat; it helps people understand what is happening and prepare to speak with a doctor.` },
+  { q: 'What is perimenopause, and when does it start?',
+    a: 'Perimenopause is the transition before menopause, when oestrogen and progesterone rise and fall unpredictably. It usually begins in a woman’s 40s, sometimes her late 30s, on average about four years before the last period. Menopause is confirmed after 12 months without a period. Early signs include changing periods, poor sleep, mood changes, anxiety and brain fog, often before any hot flashes.' },
+  { q: 'At what age do Indian women reach menopause?',
+    a: 'A meta-analysis of over 200 Indian studies put the average age of natural menopause at 46.6 years, earlier than the roughly 51 often quoted for Western countries. Many Indian women therefore notice perimenopause symptoms in their early 40s. Menopause before 40 is called premature ovarian insufficiency and should always be checked by a doctor.' },
+  { q: 'Can perimenopause or menopause be cured?',
+    a: 'Perimenopause and menopause are natural life stages, not diseases, so they are not “cured”. The symptoms, however, are very treatable. Hormone therapy is the most effective option for hot flashes and night sweats, and non-hormonal medicines, strength training, sleep and diet changes, and treatment for mood symptoms all help. Most women feel much better with the right support.' },
+  { q: 'Is andropause (male menopause) real?',
+    a: 'Men do not have a sudden hormonal stop like menopause. Testosterone falls slowly, by roughly 1–2% a year after 40, and some men develop symptoms of low testosterone such as fatigue, low mood, reduced muscle and low libido. Doctors call this late-onset hypogonadism. It is diagnosed with symptoms plus repeated morning blood tests, and weight, sleep, alcohol and diabetes often play a large part.' },
+  { q: 'Is the symptom check a diagnosis?',
+    a: 'No. The free symptom checks show which of your symptoms are commonly linked to hormonal change, so you can track them and have a better conversation with your doctor. They are private, take about two minutes and need no login. Only a qualified doctor can diagnose you.' },
+];
 
 const latest = [
   ...her.slice(0, 2).map((p) => ({ p, href: `/blog/${p.slug}`, prog: 'Her Midlife', cls: 'her' })),
   ...his.slice(0, 2).map((p) => ({ p, href: `/wind/blog/${p.slug}`, prog: 'His Midlife', cls: 'his' })),
   ...lon.slice(0, 2).map((p) => ({ p, href: `/longevity/blog/${p.slug}`, prog: 'Life Begins After 40', cls: 'long' })),
 ];
-
-const programmes = [
-  {
-    cls: 'her', for: 'For women', name: 'Her Midlife', href: '/spring', count: her.length,
-    lead: 'Perimenopause and menopause, explained for Indian women: irregular periods, hot flashes, 3am waking, anxiety, weight gain and what actually helps.',
-    start: [
-      { label: 'What is perimenopause?', href: '/perimenopause' },
-      { label: 'Perimenopause symptom library', href: '/guide/symptoms' },
-      { label: 'Menopause explained', href: '/menopause' },
-      { label: 'How to talk to your doctor', href: '/guide/talk-to-doctor' },
-    ],
-    cta: { label: 'Free 2-minute symptom check', href: '/quiz' },
-  },
-  {
-    cls: 'his', for: 'For men', name: 'His Midlife', href: '/wind', count: his.length,
-    lead: 'Andropause and age-related testosterone decline in Indian men: low energy, low mood, lost strength, poor sleep and low libido, in plain language.',
-    start: [
-      { label: 'Andropause guide', href: '/wind/guide' },
-      { label: 'Low testosterone symptoms', href: '/wind/guide/symptoms' },
-      { label: 'Energy and fatigue', href: '/wind/guide/energy' },
-      { label: 'Muscle and strength after 40', href: '/wind/guide/muscle' },
-    ],
-    cta: { label: 'Free men’s symptom check', href: '/wind/quiz' },
-  },
-  {
-    cls: 'long', for: 'For everyone', name: 'Life Begins After 40', href: '/longevity', count: lon.length,
-    lead: 'Healthy ageing that fits an Indian life: food, movement, sleep, stress and Ayurveda, held to modern evidence. No supplement stacks, no fads.',
-    start: [
-      { label: 'Longevity guide', href: '/longevity/guide' },
-      { label: 'Food and nutrition after 40', href: '/longevity/guide/food' },
-      { label: 'Movement and strength', href: '/longevity/guide/movement' },
-      { label: 'Ayurveda, with the evidence', href: '/longevity/guide/ayurveda' },
-    ],
-    cta: { label: 'Explore the guide', href: '/longevity/guide' },
-  },
-];
-
-const faqs = [
-  { q: 'What is The Second Spring?',
-    a: `The Second Spring is an Indian health education website about midlife and healthy ageing. It has three programmes: Her Midlife (perimenopause and menopause for women), His Midlife (andropause and testosterone decline for men) and Life Begins After 40 (longevity and healthy ageing for everyone). It offers free guides, symptom checks and a journal of ${total.toLocaleString('en-IN')} articles. It does not diagnose or treat; it helps people understand what is happening and prepare to speak with a doctor.` },
-  { q: 'What is perimenopause, and when does it start?',
-    a: 'Perimenopause is the transition before menopause, when oestrogen and progesterone start to rise and fall unpredictably. It usually begins in a woman’s 40s, sometimes in her late 30s, and can last several years. Menopause itself is confirmed after 12 months without a period. Common early signs are changing periods, poor sleep, mood changes, anxiety and brain fog, often before any hot flashes.' },
-  { q: 'Do Indian women reach menopause earlier?',
-    a: 'Studies in India generally report an average age of natural menopause in the mid-to-late 40s, a little earlier than the commonly quoted average of around 51 in Western countries. That means many Indian women notice perimenopause symptoms in their early 40s. Anyone with symptoms before 40 should see a doctor, as that can be premature ovarian insufficiency.' },
-  { q: 'Is andropause (male menopause) real?',
-    a: 'Men do not go through a sudden hormonal stop like menopause. Testosterone falls slowly, roughly 1% a year from the mid-30s or 40s, and some men develop symptoms of low testosterone such as fatigue, low mood, reduced muscle and low libido. Doctors call this late-onset hypogonadism. It is diagnosed with symptoms plus repeated morning blood tests, and weight, sleep, alcohol and diabetes often play a large part.' },
-  { q: 'What actually helps with healthy ageing after 40?',
-    a: 'The strongest evidence is for unglamorous habits done consistently: strength training two or more times a week, daily walking, enough protein, sleep of 7 to 8 hours, not smoking, limiting alcohol, and keeping blood pressure, blood sugar and cholesterol checked. Traditional Indian food and practices like yoga fit well with this evidence.' },
-  { q: 'Is the symptom check a diagnosis?',
-    a: 'No. The free symptom checks help you see which of your symptoms are commonly linked to hormonal change, so you can track them and have a better conversation with your doctor. They are private, take about two minutes and need no login. Only a qualified doctor can diagnose you.' },
-];
+const fmt = (d: Date) => d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
 
 const structuredData = [
   ...PROGRAMS.map((program) => programOrganizationSchema(program.slug)),
   webPageSchema({ name: title, description, url: '/' }),
   {
-    '@type': 'ItemList',
-    '@id': `${SITE_URL}/#programmes`,
-    name: 'The Second Spring programmes',
-    itemListElement: PROGRAMS.map((program, index) => ({
-      '@type': 'ListItem', position: index + 1, item: { '@id': `${program.url}#organization` },
-    })),
+    '@type': 'ItemList', '@id': `${SITE_URL}/#programmes`, name: 'The Second Spring programmes',
+    itemListElement: PROGRAMS.map((program, index) => ({ '@type': 'ListItem', position: index + 1, item: { '@id': `${program.url}#organization` } })),
   },
   faqSchema(faqs.map((f) => ({ question: f.q, answer: f.a }))),
 ];
-const fmt = (d: Date) => d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
 ---
 
 <LayoutHub title={title} description={description} structuredData={structuredData}>
 
-  <section class="hero wrap">
-    <p class="kicker">Midlife &amp; longevity health, written for India</p>
-    <h1 class="serif">Perimenopause, andropause or healthy ageing: which season are you in?</h1>
-    <p class="hero-lead">
-      <strong>The Second Spring</strong> explains the hormonal and health changes of midlife in plain language,
-      for Indian women, Indian men and anyone over 40. Pick your path below, take a free 2-minute symptom check,
-      or browse {total.toLocaleString('en-IN')} guides and articles.
-    </p>
-  </section>
-
-  <section class="wrap doors" aria-label="Choose a programme">
-    {programmes.map((pr) => (
-      <article class={`door door--${pr.cls}`}>
-        <span class="door-for">{pr.for}</span>
-        <h2 class="serif door-name"><a href={pr.href}>{pr.name}</a></h2>
-        <p class="door-lead">{pr.lead}</p>
-        <p class="door-label">Start here</p>
-        <ul class="door-links">
-          {pr.start.map((s) => <li><a href={s.href}>{s.label}</a></li>)}
-        </ul>
-        <div class="door-actions">
-          <a class="btn" href={pr.cta.href}>{pr.cta.label} →</a>
-          <a class="door-more" href={pr.href}>Enter {pr.name} · {pr.count} articles</a>
-        </div>
-      </article>
-    ))}
-  </section>
-
-  <section class="wrap latest">
-    <div class="sec-head">
-      <h2 class="serif">Latest from the journals</h2>
-      <a href="/articles" class="sec-link">All {total.toLocaleString('en-IN')} articles A–Z →</a>
-    </div>
-    <div class="latest-grid">
-      {latest.map(({ p, href, prog, cls }) => (
-        <a class="card" href={href}>
-          <span class={`card-prog card-prog--${cls}`}>{prog}</span>
-          <h3>{p.data.title}</h3>
-          <p>{p.data.description}</p>
-          <span class="card-meta">{fmt(p.data.pubDate)} · {p.data.readTime}</span>
-        </a>
-      ))}
+  <!-- 1. HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <h1 class="serif">Your body is changing.<br /><em>You deserve to know why, and what helps.</em></h1>
+      <p class="hero-lead">
+        Sleepless nights, sudden anxiety, low energy, a body that no longer responds the way it did. For millions of Indians
+        in their 40s and 50s, these are hormonal changes that are rarely explained and very often treatable.
+        <strong>The Second Spring</strong> explains them in plain language, with the evidence, for India.
+      </p>
+      <nav class="paths" aria-label="Choose where to start">
+        {paths.map((p) => (
+          <a class={`path path--${p.cls}`} href={p.href}>
+            <span class="path-who">{p.who}</span>
+            <span class="path-name serif">{p.name}</span>
+            <span class="path-topic">{p.topic}</span>
+            <span class="path-arrow" aria-hidden="true">→</span>
+          </a>
+        ))}
+      </nav>
     </div>
   </section>
 
-  <section class="wrap faq">
-    <h2 class="serif">Common questions</h2>
-    <div class="faq-list">
+  <!-- 2. THE NUMBERS -->
+  <section class="band band--cream">
+    <div class="wrap">
+      <div class="sec-intro">
+        <p class="eyebrow">What the data says</p>
+        <h2 class="serif">Midlife health in India, in four numbers</h2>
+      </div>
+      <div class="stats">
+        {stats.map((s) => (
+          <figure class="stat">
+            <p class="stat-n serif">{s.n}<span>{s.unit}</span></p>
+            <figcaption>
+              <p>{s.text}</p>
+              <a href={s.url} target="_blank" rel="noopener">Source: {s.src}</a>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. MYTHS VS FACTS -->
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-intro">
+        <p class="eyebrow">Myths &amp; facts</p>
+        <h2 class="serif">What you’ve probably been told, and what’s actually true</h2>
+      </div>
+      <MythsFacts items={homeMyths} accent="#7A2541" compact />
+      <p class="more-row">
+        More myths, answered: <a href="/myths">perimenopause</a> · <a href="/wind/myths">men’s health</a> · <a href="/longevity/myths">healthy ageing</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- 4. WHAT ACTUALLY HELPS -->
+  <section class="band band--cream">
+    <div class="wrap">
+      <div class="sec-intro">
+        <p class="eyebrow">What actually helps</p>
+        <h2 class="serif">These are life stages, not illnesses. The symptoms are treatable.</h2>
+        <p class="sec-lead">Perimenopause, menopause and age-related testosterone decline aren’t “cured”, but how you feel through them can change a great deal. Here is where the evidence is strongest.</p>
+      </div>
+      <div class="helps">
+        {helps.map((h) => (
+          <div class={`help help--${h.cls}`}>
+            <h3 class="serif">{h.name}</h3>
+            <ul>{h.items.map((i) => <li>{i}</li>)}</ul>
+            <p class="help-links">{h.links.map((l, i) => <>{i > 0 && ' · '}<a href={l.href}>{l.label}</a></>)}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. HOW WE HELP -->
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-intro">
+        <p class="eyebrow">How we help</p>
+        <h2 class="serif">From “what is happening to me?” to a good conversation with your doctor</h2>
+      </div>
+      <ol class="steps">
+        {howWeHelp.map((s) => (
+          <li class="step">
+            <span class="step-n serif">{s.n}</span>
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+            <p class="step-links"><a href={s.href}>{s.cta} →</a>{s.href2 && <a href={s.href2}>{s.cta2} →</a>}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <!-- 6. GUIDES -->
+  <section class="band band--cream">
+    <div class="wrap">
+      <div class="sec-intro">
+        <p class="eyebrow">Guides</p>
+        <h2 class="serif">Start with the basics</h2>
+      </div>
+      <div class="guides">
+        {guides.map((g) => (
+          <div class={`guide guide--${g.cls}`}>
+            <h3 class="serif">{g.name}</h3>
+            <ul>{g.links.map(([label, href]) => <li><a href={href}>{label}</a></li>)}</ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FAQ -->
+  <section class="band">
+    <div class="wrap faq">
+      <div class="sec-intro">
+        <p class="eyebrow">Questions</p>
+        <h2 class="serif">What people ask us most</h2>
+      </div>
       {faqs.map((f, i) => (
         <details open={i === 0}>
           <summary><h3>{f.q}</h3></summary>
@@ -146,79 +248,121 @@ const fmt = (d: Date) => d.toLocaleDateString('en-IN', { day: 'numeric', month: 
     </div>
   </section>
 
-  <section class="wrap trust">
-    <div class="trust-box">
-      <h2 class="serif">How we write</h2>
-      <ul>
-        <li><strong>Plain language first.</strong> Every guide opens with a short direct answer, then the detail.</li>
-        <li><strong>Written for India.</strong> Indian foods, family life, costs and how to raise these topics with doctors here.</li>
-        <li><strong>Evidence over hype.</strong> We say what the research shows, what it doesn’t, and when to see a doctor.</li>
-        <li><strong>Not a clinic.</strong> We educate; we don’t diagnose, prescribe or sell treatment.</li>
+  <!-- 8. JOURNAL (last) -->
+  <section class="band band--cream">
+    <div class="wrap">
+      <div class="sec-intro sec-intro--row">
+        <div>
+          <p class="eyebrow">From the journal</p>
+          <h2 class="serif">Recently published</h2>
+        </div>
+        <a href="/articles" class="all-link">All {totalStr} articles, A–Z →</a>
+      </div>
+      <ul class="latest">
+        {latest.map(({ p, href, prog, cls }) => (
+          <li>
+            <a href={href}>
+              <span class={`latest-prog latest-prog--${cls}`}>{prog}</span>
+              <span class="latest-title">{p.data.title}</span>
+              <span class="latest-meta">{fmt(p.data.pubDate)} · {p.data.readTime}</span>
+            </a>
+          </li>
+        ))}
       </ul>
-      <a href="/team" class="sec-link">About The Second Spring →</a>
     </div>
   </section>
 
 </LayoutHub>
 
 <style>
-  .hero { text-align: center; padding-top: 3rem; padding-bottom: 2.6rem; max-width: 820px; }
-  .kicker { font-size: .74rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); margin: 0 0 1.1rem; }
-  .hero h1 { font-weight: 500; font-style: italic; font-size: clamp(1.9rem, 4.4vw, 2.8rem); line-height: 1.18; margin: 0 0 1.1rem; text-wrap: balance; }
-  .hero-lead { font-size: 1.06rem; color: var(--ink-soft); max-width: 640px; margin: 0 auto; }
+  .wrap { max-width: 1080px; }
+  .eyebrow { font-size: .74rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; color: #8A6F5A; margin: 0 0 .7rem; }
+  .sec-intro { max-width: 720px; margin-bottom: 2.2rem; }
+  .sec-intro h2 { font-size: clamp(1.6rem, 3.2vw, 2.2rem); font-weight: 500; line-height: 1.2; margin: 0; }
+  .sec-intro--row { max-width: none; display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; flex-wrap: wrap; }
+  .sec-lead { color: var(--ink-soft); font-size: 1.04rem; margin: .9rem 0 0; }
+  .band { padding: 4.5rem 0; }
+  .band--cream { background: #FBF8F3; }
+
+  .hero { padding: 3.5rem 0 4.5rem; }
+  .hero h1 { font-size: clamp(2.1rem, 5vw, 3.4rem); font-weight: 500; line-height: 1.12; margin: 0 0 1.4rem; max-width: 860px; }
+  .hero h1 em { color: #7A2541; }
+  .hero-lead { font-size: 1.12rem; color: #4A4540; max-width: 680px; margin: 0 0 2.4rem; line-height: 1.7; }
   .hero-lead strong { color: var(--ink); }
+  .paths { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid #DDD8D0; border-bottom: 1px solid #DDD8D0; }
+  .path { position: relative; display: flex; flex-direction: column; gap: .15rem; padding: 1.4rem 2.6rem 1.4rem 1.2rem; text-decoration: none; border-left: 4px solid var(--c); transition: background .2s; }
+  .path:hover { background: #FBF8F3; }
+  .path--her { --c: var(--her); } .path--his { --c: var(--his); } .path--long { --c: var(--long); }
+  .path-who { font-size: .74rem; font-weight: 600; color: var(--c); text-transform: uppercase; letter-spacing: .08em; }
+  .path-name { font-size: 1.45rem; font-weight: 600; }
+  .path-topic { font-size: .9rem; color: var(--ink-soft); }
+  .path-arrow { position: absolute; right: 1.1rem; top: 50%; transform: translateY(-50%); font-size: 1.3rem; color: var(--c); transition: transform .2s; }
+  .path:hover .path-arrow { transform: translate(4px, -50%); }
 
-  .doors { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
-  .door { border: 1px solid var(--line); border-radius: 20px; padding: 1.8rem 1.6rem 1.5rem; display: flex; flex-direction: column; background: #fff; border-top: 5px solid var(--c); }
-  .door--her { --c: var(--her); } .door--his { --c: var(--his); } .door--long { --c: var(--long); }
-  .door-for { align-self: flex-start; font-size: .68rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: #fff; background: var(--c); padding: .3rem .7rem; border-radius: 100px; }
-  .door-name { font-size: 1.75rem; font-weight: 600; margin: .9rem 0 .6rem; line-height: 1.15; }
-  .door-name a { text-decoration: none; }
-  .door-name a:hover { color: var(--c); }
-  .door-lead { font-size: .93rem; color: var(--ink-soft); margin: 0 0 1.1rem; }
-  .door-label { font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--c); margin: 0 0 .4rem; }
-  .door-links { list-style: none; padding: 0; margin: 0 0 1.4rem; }
-  .door-links li { border-top: 1px solid var(--line); }
-  .door-links a { display: block; padding: .55rem 0; font-size: .93rem; font-weight: 500; text-decoration: none; }
-  .door-links a::after { content: ' →'; color: var(--c); opacity: .7; }
-  .door-links a:hover { color: var(--c); }
-  .door-actions { margin-top: auto; display: flex; flex-direction: column; gap: .7rem; }
-  .btn { display: block; text-align: center; background: var(--c); color: #fff; text-decoration: none; font-weight: 600; font-size: .92rem; padding: .8rem 1rem; border-radius: 12px; }
-  .btn:hover { filter: brightness(1.12); }
-  .door-more { font-size: .84rem; text-align: center; color: var(--ink-soft); }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+  .stat { margin: 0; border-top: 2px solid #1A1A1A; padding-top: 1rem; }
+  .stat-n { font-size: 3rem; font-weight: 500; line-height: 1; margin: 0 0 .8rem; }
+  .stat-n span { font-family: 'Work Sans', sans-serif; font-size: 1rem; font-weight: 600; margin-left: .35rem; color: var(--ink-soft); }
+  .stat figcaption p { margin: 0 0 .6rem; font-size: .95rem; color: #3A3632; line-height: 1.55; }
+  .stat figcaption a { font-size: .78rem; color: #8A8178; }
 
-  .sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin: 4rem 0 1.2rem; }
-  .sec-head h2, .faq h2, .trust h2 { font-size: 1.75rem; font-weight: 600; margin: 0; }
-  .sec-link { font-weight: 600; font-size: .92rem; color: var(--ink); }
-  .latest-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-  .card { border: 1px solid var(--line); border-radius: 16px; padding: 1.2rem 1.2rem 1rem; text-decoration: none; display: flex; flex-direction: column; background: #fff; transition: box-shadow .2s; }
-  .card:hover { box-shadow: 0 14px 30px -16px rgba(0,0,0,.2); }
-  .card h3 { font-size: 1.02rem; line-height: 1.35; margin: .6rem 0 .45rem; }
-  .card p { font-size: .87rem; color: var(--ink-soft); margin: 0 0 .9rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-  .card-meta { margin-top: auto; font-size: .76rem; color: var(--ink-soft); }
-  .card-prog { font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
-  .card-prog--her { color: var(--her); } .card-prog--his { color: var(--his); } .card-prog--long { color: var(--long); }
+  .more-row { margin: 1.6rem 0 0; color: var(--ink-soft); }
+  .more-row a { color: var(--ink); font-weight: 600; }
 
-  .faq { max-width: 820px; margin-top: 4rem; }
-  .faq h2 { margin-bottom: 1rem; }
-  .faq details { border-top: 1px solid var(--line); padding: .3rem 0; }
-  .faq details:last-child { border-bottom: 1px solid var(--line); }
-  .faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .75rem 0; }
+  .helps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.2rem; }
+  .help { border-top: 3px solid var(--c); padding-top: 1.1rem; }
+  .help--her { --c: var(--her); } .help--his { --c: var(--his); } .help--long { --c: var(--long); }
+  .help h3 { font-size: 1.22rem; font-weight: 600; line-height: 1.3; margin: 0 0 .9rem; }
+  .help ul { margin: 0 0 1rem; padding-left: 1.1rem; }
+  .help li { margin-bottom: .6rem; color: #3A3632; font-size: .95rem; line-height: 1.55; }
+  .help li::marker { color: var(--c); }
+  .help-links { margin: 0; font-size: .9rem; }
+  .help-links a { color: var(--c); font-weight: 600; }
+
+  .steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+  .step-n { display: block; font-size: 2.4rem; color: #C9B8A6; line-height: 1; margin-bottom: .6rem; }
+  .step h3 { font-size: 1.08rem; margin: 0 0 .5rem; }
+  .step p { margin: 0 0 .7rem; color: #4A4540; font-size: .94rem; line-height: 1.6; }
+  .step-links { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .step-links a { font-weight: 600; font-size: .9rem; color: var(--ink); }
+
+  .guides { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.2rem; }
+  .guide h3 { font-size: 1.3rem; font-weight: 600; margin: 0 0 .6rem; color: var(--c); }
+  .guide--her { --c: var(--her); } .guide--his { --c: var(--his); } .guide--long { --c: var(--long); }
+  .guide ul { list-style: none; padding: 0; margin: 0; }
+  .guide li { border-top: 1px solid #E4DED5; }
+  .guide a { display: block; padding: .6rem 0; text-decoration: none; font-weight: 500; }
+  .guide a:hover { color: var(--c); }
+
+  .faq { max-width: 820px; }
+  .faq details { border-top: 1px solid #DDD8D0; }
+  .faq details:last-child { border-bottom: 1px solid #DDD8D0; }
+  .faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 0; }
   .faq summary::-webkit-details-marker { display: none; }
-  .faq summary::after { content: '+'; font-size: 1.4rem; color: var(--ink-soft); }
+  .faq summary::after { content: '+'; font-size: 1.4rem; color: #8A6F5A; }
   .faq details[open] summary::after { content: '–'; }
-  .faq summary h3 { font-size: 1.05rem; font-weight: 600; margin: 0; }
-  .faq details p { margin: 0 0 1rem; color: var(--ink-soft); }
+  .faq summary h3 { font-size: 1.06rem; font-weight: 600; margin: 0; }
+  .faq details p { margin: 0 0 1.2rem; color: #4A4540; line-height: 1.7; }
 
-  .trust { margin-top: 4rem; }
-  .trust-box { background: var(--cream); border-radius: 20px; padding: 2rem 2rem 1.6rem; }
-  .trust ul { padding-left: 1.1rem; margin: 1rem 0 1.2rem; display: grid; grid-template-columns: 1fr 1fr; gap: .6rem 2rem; }
-  .trust li { color: var(--ink-soft); font-size: .95rem; }
-  .trust li strong { color: var(--ink); }
+  .all-link { font-weight: 600; color: var(--ink); }
+  .latest { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.5rem; }
+  .latest li { border-top: 1px solid #E4DED5; }
+  .latest a { display: flex; flex-direction: column; gap: .2rem; padding: 1rem 0; text-decoration: none; }
+  .latest-prog { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+  .latest-prog--her { color: var(--her); } .latest-prog--his { color: var(--his); } .latest-prog--long { color: var(--long); }
+  .latest-title { font-family: 'Fraunces', Georgia, serif; font-size: 1.1rem; line-height: 1.35; }
+  .latest a:hover .latest-title { text-decoration: underline; }
+  .latest-meta { font-size: .8rem; color: var(--ink-soft); }
 
-  @media (max-width: 920px) {
-    .doors, .latest-grid { grid-template-columns: 1fr; max-width: 560px; margin-left: auto; margin-right: auto; }
-    .latest-grid { margin: 0 auto; }
-    .trust ul { grid-template-columns: 1fr; }
+  @media (max-width: 960px) {
+    .stats, .steps { grid-template-columns: 1fr 1fr; }
+    .helps, .guides { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 720px) {
+    .paths { grid-template-columns: 1fr; }
+    .path { border-bottom: 1px solid #DDD8D0; }
+    .path:last-child { border-bottom: 0; }
+    .stats, .steps, .latest { grid-template-columns: 1fr; }
+    .band { padding: 3.2rem 0; }
   }
 </style>

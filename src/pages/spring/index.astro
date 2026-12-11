@@ -1,5 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import MythsFacts from '../../components/MythsFacts.astro';
+import { HER_MYTHS } from '../../lib/myths';
 import { getCollection } from 'astro:content';
 import { webPageSchema, faqSchema, breadcrumbSchema } from '../../lib/schema';
 
@@ -51,7 +53,7 @@ const posts = allPosts
     <div class="container">
       <div class="hero-inner">
         <div class="hero-content">
-          <div class="eyebrow">🌸 India's perimenopause companion</div>
+          <div class="eyebrow">India's perimenopause companion</div>
           <h1>
             <span class="h1-line">It may not be stress.</span>
             <span class="h1-line h1-accent">It could be your</span>
@@ -96,7 +98,7 @@ const posts = allPosts
             "Why am I gaining belly fat despite dieting?",
           ].map(q => (
             <a href="/quiz" class="cp-prompt">
-              <span class="cp-icon">✅</span>
+              <span class="cp-icon"></span>
               <span>{q}</span>
               <svg class="cp-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </a>
@@ -109,7 +111,7 @@ const posts = allPosts
               <span class="cp-bubble cp-bubble-bot">That's exactly the kind of symptom our free check maps, along with sleep, energy, and 10 other everyday signs...</span>
             </div>
             <a href="/quiz" class="btn btn-peach cp-start-btn">Take the Free Quiz →</a>
-            <p class="cp-note">🔒 Anonymous · No login needed</p>
+            <p class="cp-note">Anonymous · No login needed</p>
           </div>
         </div>
       </div>
@@ -125,10 +127,10 @@ const posts = allPosts
       </div>
       <div class="steps-4">
         {[
-          { n: '1', icon: '✅', title: 'Symptom Check',        desc: 'Take our free 2-minute quiz' },
-          { n: '2', icon: '🌿', title: 'Personalised Result',  desc: 'Understand what your body is telling you' },
-          { n: '3', icon: '🩺', title: 'Expert Guidance',      desc: 'Learn how to prepare for a doctor visit' },
-          { n: '4', icon: '👥', title: 'Ongoing Support',      desc: 'Connect with our community of women' },
+          { n: '1', icon: '', title: 'Symptom Check',        desc: 'Take our free 2-minute quiz' },
+          { n: '2', icon: '', title: 'Personalised Result',  desc: 'Understand what your body is telling you' },
+          { n: '3', icon: '', title: 'Expert Guidance',      desc: 'Learn how to prepare for a doctor visit' },
+          { n: '4', icon: '', title: 'Ongoing Support',      desc: 'Connect with our community of women' },
         ].map((s, i) => (
           <div class="step-box">
             <div class="step-connector" aria-hidden="true"></div>
@@ -151,14 +153,14 @@ const posts = allPosts
       </div>
       <div class="symptoms-grid">
         {[
-          { emoji: '😤', label: 'Mood Swings' },
-          { emoji: '😰', label: 'Anxiety' },
-          { emoji: '🌙', label: 'Poor Sleep' },
-          { emoji: '🧠', label: 'Brain Fog' },
-          { emoji: '⚖️', label: 'Weight Gain' },
-          { emoji: '😴', label: 'Fatigue' },
-          { emoji: '🔥', label: 'Hot Flashes' },
-          { emoji: '🔄', label: 'Irregular Periods' },
+          { emoji: '', label: 'Mood Swings' },
+          { emoji: '', label: 'Anxiety' },
+          { emoji: '', label: 'Poor Sleep' },
+          { emoji: '', label: 'Brain Fog' },
+          { emoji: '', label: 'Weight Gain' },
+          { emoji: '', label: 'Fatigue' },
+          { emoji: '', label: 'Hot Flashes' },
+          { emoji: '', label: 'Irregular Periods' },
         ].map(s => (
           <div class="sym-card">
             <span class="sym-emoji">{s.emoji}</span>
@@ -175,17 +177,17 @@ const posts = allPosts
   <!-- ── 5. TRUST ── -->
   <section class="trust-section">
     <div class="container">
-      <h2 class="trust-heading">Why Women Trust Her Midlife</h2>
+      <h2 class="trust-heading">What you can expect from us</h2>
       <div class="trust-items">
         {[
-          'Menopause-focused care',
-          'Confidential consultations',
-          'Science-backed guidance',
-          'Compassionate support',
-          'Expert-led care',
+          'Written for Indian women',
+          'Private, no-login symptom check',
+          'Evidence over hype',
+          'Clear on when to see a doctor',
+          'Free to read, always',
         ].map(t => (
           <div class="trust-item">
-            <span class="trust-check">✓</span>
+            <span class="trust-check"></span>
             <span>{t}</span>
           </div>
         ))}
@@ -222,54 +224,15 @@ const posts = allPosts
     </div>
   </section>
 
-  <!-- ── 6b. JOURNAL SLIDER ── -->
-  <section class="section journal-section">
+  <!-- ── 6b. MYTHS & FACTS ── -->
+  <section class="section myths-home">
     <div class="container">
-      <div class="journal-header">
-        <div>
-          <span class="section-label">From the journal</span>
-          <h2 class="section-title">Answers to questions<br/>you didn't know how to ask</h2>
-        </div>
-        <a href="/blog" class="btn btn-outline journal-all-btn">Read all journals →</a>
+      <div class="section-header center">
+        <span class="section-label">Myths &amp; facts</span>
+        <h2 class="section-title">What you’ve been told vs what’s true</h2>
       </div>
-
-      <div class="slider-wrap">
-        <div class="slider-track" id="sliderTrack">
-          {posts.map(post => (
-            <a href={`/blog/${post.slug}`} class="slide-card">
-              {post.data.image && (
-                <div class="slide-img-wrap">
-                  <img src={post.data.image} alt={post.data.imageAlt || post.data.title} class="slide-img" loading="lazy" />
-                  <div class="slide-img-overlay"></div>
-                </div>
-              )}
-              <div class="slide-body">
-                <div class="slide-tags">
-                  {post.data.tags.slice(0,2).map(tag => (
-                    <span class="slide-tag">{tag}</span>
-                  ))}
-                </div>
-                <h3 class="slide-title">{post.data.title}</h3>
-                <p class="slide-desc">{post.data.description}</p>
-                <div class="slide-meta">
-                  <span class="slide-read">{post.data.readTime}</span>
-                  <span class="slide-arrow">Read →</span>
-                </div>
-              </div>
-            </a>
-          ))}
-        </div>
-      </div>
-
-      <div class="slider-controls">
-        <button class="slider-btn" id="sliderPrev" aria-label="Previous">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
-        </button>
-        <div class="slider-dots" id="sliderDots"></div>
-        <button class="slider-btn" id="sliderNext" aria-label="Next">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg>
-        </button>
-      </div>
+      <MythsFacts items={HER_MYTHS} accent="#7A2541" compact />
+      <p class="myths-more"><a href="/myths">See all perimenopause myths, answered →</a></p>
     </div>
   </section>
 
@@ -279,7 +242,7 @@ const posts = allPosts
       <div class="community-inner">
 
         <div class="community-left">
-          <span class="comm-eyebrow">👥 Community</span>
+          <span class="comm-eyebrow">Community</span>
           <h2 class="comm-title">You're not alone<br/>in this.</h2>
           <p class="comm-sub">Thousands of Indian women sharing questions, experiences, and answers, together through every stage of perimenopause.</p>
           <a href="/community" class="btn btn-peach btn-lg comm-cta">Join the community →</a>
@@ -338,11 +301,62 @@ const posts = allPosts
     </div>
   </section>
 
+  <!-- ── 6b. JOURNAL SLIDER ── -->
+  <section class="section journal-section">
+    <div class="container">
+      <div class="journal-header">
+        <div>
+          <span class="section-label">From the journal</span>
+          <h2 class="section-title">Answers to questions<br/>you didn't know how to ask</h2>
+        </div>
+        <a href="/blog" class="btn btn-outline journal-all-btn">Read all journals →</a>
+      </div>
+
+      <div class="slider-wrap">
+        <div class="slider-track" id="sliderTrack">
+          {posts.map(post => (
+            <a href={`/blog/${post.slug}`} class="slide-card">
+              {post.data.image && (
+                <div class="slide-img-wrap">
+                  <img src={post.data.image} alt={post.data.imageAlt || post.data.title} class="slide-img" loading="lazy" />
+                  <div class="slide-img-overlay"></div>
+                </div>
+              )}
+              <div class="slide-body">
+                <div class="slide-tags">
+                  {post.data.tags.slice(0,2).map(tag => (
+                    <span class="slide-tag">{tag}</span>
+                  ))}
+                </div>
+                <h3 class="slide-title">{post.data.title}</h3>
+                <p class="slide-desc">{post.data.description}</p>
+                <div class="slide-meta">
+                  <span class="slide-read">{post.data.readTime}</span>
+                  <span class="slide-arrow">Read →</span>
+                </div>
+              </div>
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <div class="slider-controls">
+        <button class="slider-btn" id="sliderPrev" aria-label="Previous">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="slider-dots" id="sliderDots"></div>
+        <button class="slider-btn" id="sliderNext" aria-label="Next">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
   <!-- ── 8. FINAL CTA ── -->
   <section class="cta-section">
     <div class="container">
       <div class="cta-inner">
-        <div class="cta-leaf">🌿</div>
+        <div class="cta-leaf"></div>
         <h2 class="cta-title">You Don't Have To Figure This Out Alone</h2>
         <p class="cta-desc">Understand your symptoms and get the support you deserve.</p>
         <a href="/quiz" class="btn btn-primary btn-lg">Start My Symptom Check →</a>
@@ -443,6 +457,11 @@ const posts = allPosts
 </script>
 
 <style>
+  .myths-home .mf { max-width: 960px; margin: 0 auto; }
+  .myths-more { text-align: center; margin-top: 1.6rem; font-weight: 600; }
+  /* Emoji icons removed for a calmer, more human look; hide their empty containers */
+  [class*="icon"]:empty { display: none; }
+
   /* ── HERO ── */
   .hero {
     background: #FFFFFF;

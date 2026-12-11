@@ -122,143 +122,36 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
         </a>
 
         <ul class="nav-links" id="nav-links">
-          <li><a href="/community" class:list={[{ active: isActive('/community') }]}>Community</a></li>
-
-          <!-- Guide dropdown -->
+          <!-- Same menu, same order, in all three programmes: Guides · Myths & Facts · Journal · About -->
           <li class="has-dropdown">
-            <a href="/guide" class:list={[{ active: isActive('/guide') }]}>
-              Guide
+            <a href="/guide" class:list={[{ active: isActive('/guide') || isActive('/perimenopause') || isActive('/menopause') || isActive('/community') }]}>
+              Guides
               <svg class="chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
             </a>
-            <div class="dropdown dropdown--wide">
-              <div class="dropdown-inner dropdown-inner--cols">
-                <div class="dd-col">
-                  <div class="dd-col-label">Learn</div>
-                  <a href="/guide" class="dropdown-item">
-                    <span class="di-icon">📖</span>
-                    <span><span class="di-title">Guide Overview</span><span class="di-desc">Start your learning journey</span></span>
-                  </a>
-                  <a href="/guide/symptoms" class="dropdown-item">
-                    <span class="di-icon">🔍</span>
-                    <span><span class="di-title">Symptom Library</span><span class="di-desc">Every symptom explained</span></span>
-                  </a>
-                  <a href="/guide/faqs" class="dropdown-item">
-                    <span class="di-icon">💬</span>
-                    <span><span class="di-title">FAQs</span><span class="di-desc">Common questions answered</span></span>
-                  </a>
-                  <a href="/guide/talk-to-doctor" class="dropdown-item">
-                    <span class="di-icon">🩺</span>
-                    <span><span class="di-title">Talk to Your Doctor</span><span class="di-desc">How to prepare</span></span>
-                  </a>
-                  <a href="/myths" class="dropdown-item">
-                    <span class="di-icon">🚫</span>
-                    <span><span class="di-title">Myths Debunked</span><span class="di-desc">12 common myths, busted</span></span>
-                  </a>
-                </div>
-                <div class="dd-col">
-                  <div class="dd-col-label">Topic Hubs</div>
-                  <a href="/guide/weight" class="dropdown-item">
-                    <span class="di-icon">⚖️</span>
-                    <span><span class="di-title">Weight & Belly Fat</span><span class="di-desc">Why it happens & what works</span></span>
-                  </a>
-                  <a href="/guide/sleep" class="dropdown-item">
-                    <span class="di-icon">🌙</span>
-                    <span><span class="di-title">Sleep</span><span class="di-desc">Why 3am waking happens</span></span>
-                  </a>
-                  <a href="/guide/mood-memory" class="dropdown-item">
-                    <span class="di-icon">🧠</span>
-                    <span><span class="di-title">Mood & Memory</span><span class="di-desc">Anxiety, brain fog & more</span></span>
-                  </a>
-                  <a href="/guide/sexual-wellness" class="dropdown-item">
-                    <span class="di-icon">🌸</span>
-                    <span><span class="di-title">Sexual Wellness</span><span class="di-desc">Libido & vaginal health</span></span>
-                  </a>
-                  <a href="/guide/hair-skin" class="dropdown-item">
-                    <span class="di-icon">✨</span>
-                    <span><span class="di-title">Hair & Skin</span><span class="di-desc">Hormonal changes explained</span></span>
-                  </a>
-                </div>
-              </div>
-            </div>
+            <div class="dropdown dropdown--wide"><div class="dropdown-inner dropdown-inner--cols">
+                <a href="/perimenopause" class="dropdown-item"><span><span class="di-title">Perimenopause explained</span><span class="di-desc">What it is, when it starts</span></span></a>
+                <a href="/menopause" class="dropdown-item"><span><span class="di-title">Menopause</span><span class="di-desc">What comes next</span></span></a>
+                <a href="/guide/symptoms" class="dropdown-item"><span><span class="di-title">Symptom library</span><span class="di-desc">Every symptom, what helps</span></span></a>
+                <a href="/guide/weight" class="dropdown-item"><span><span class="di-title">Weight & belly fat</span></span></a>
+                <a href="/guide/sleep" class="dropdown-item"><span><span class="di-title">Sleep & 3am waking</span></span></a>
+                <a href="/guide/mood-memory" class="dropdown-item"><span><span class="di-title">Mood, anxiety & memory</span></span></a>
+                <a href="/guide/sexual-wellness" class="dropdown-item"><span><span class="di-title">Sexual wellness</span></span></a>
+                <a href="/guide/hair-skin" class="dropdown-item"><span><span class="di-title">Hair & skin</span></span></a>
+                <a href="/guide/talk-to-doctor" class="dropdown-item"><span><span class="di-title">Talking to your doctor</span><span class="di-desc">How to prepare</span></span></a>
+                <a href="/guide/faqs" class="dropdown-item"><span><span class="di-title">FAQs</span></span></a>
+                <a href="/community" class="dropdown-item"><span><span class="di-title">Community questions</span><span class="di-desc">Real questions, answered</span></span></a>
+              </div></div>
           </li>
-
-          <!-- Perimenopause dropdown -->
-          <li class="has-dropdown">
-            <a href="/perimenopause" class:list={[{ active: isActive('/perimenopause') }]}>
-              Perimenopause
-              <svg class="chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
-            </a>
-            <div class="dropdown">
-              <div class="dropdown-inner">
-                <a href="/perimenopause" class="dropdown-item">
-                  <span class="di-icon">🌸</span>
-                  <span>
-                    <span class="di-title">What Is Perimenopause?</span>
-                    <span class="di-desc">The complete overview</span>
-                  </span>
-                </a>
-                <a href="/perimenopause-explained" class="dropdown-item">
-                  <span class="di-icon">📊</span>
-                  <span>
-                    <span class="di-title">Visual Explainer</span>
-                    <span class="di-desc">Hormones, stages & symptoms in visuals</span>
-                  </span>
-                </a>
-                <a href="/guide/symptoms" class="dropdown-item">
-                  <span class="di-icon">🔍</span>
-                  <span>
-                    <span class="di-title">Symptom Library</span>
-                    <span class="di-desc">Every symptom explained clearly</span>
-                  </span>
-                </a>
-                <a href="/quiz" class="dropdown-item">
-                  <span class="di-icon">✅</span>
-                  <span>
-                    <span class="di-title">Symptom Check</span>
-                    <span class="di-desc">Free 3-minute assessment</span>
-                  </span>
-                </a>
-                <a href="/menopause" class="dropdown-item">
-                  <span class="di-icon">🌿</span>
-                  <span>
-                    <span class="di-title">What Is Menopause?</span>
-                    <span class="di-desc">What comes after perimenopause</span>
-                  </span>
-                </a>
-              </div>
-            </div>
-          </li>
-          <!-- Journal dropdown -->
-          <li class="has-dropdown">
-            <a href="/blog" class:list={[{ active: isActive('/blog') || isActive('/voices') }]}>
-              Journal
-              <svg class="chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
-            </a>
-            <div class="dropdown">
-              <div class="dropdown-inner">
-                <a href="/blog" class="dropdown-item">
-                  <span class="di-icon">📝</span>
-                  <span><span class="di-title">Journal</span><span class="di-desc">Articles, guides and expert insights</span></span>
-                </a>
-                <a href="/voices" class="dropdown-item">
-                  <span class="di-icon">🗣️</span>
-                  <span><span class="di-title">Voices</span><span class="di-desc">Real stories from women like you</span></span>
-                </a>
-                <a href="/stories" class="dropdown-item">
-                  <span class="di-icon">📱</span>
-                  <span><span class="di-title">Visual Stories</span><span class="di-desc">Swipeable, 1-minute versions</span></span>
-                </a>
-              </div>
-            </div>
-          </li>
-          <li><a href="/team" class:list={[{ active: isActive('/team') }]}>About</a></li>
+          <li><a href="/myths" class:list={[{ active: isActive('/myths') }]}>Myths &amp; Facts</a></li>
+          <li><a href="/blog" class:list={[{ active: isActive('/blog') || isActive('/voices') || isActive('/stories') }]}>Journal</a></li>
+          <li><a href="/about" class:list={[{ active: isActive('/about') }]}>About</a></li>
           <li class="mob-menu-cta">
-            <a href="/quiz" class="btn btn-primary mob-menu-cta-btn">Take the Quiz</a>
+            <a href="/quiz" class="btn btn-primary mob-menu-cta-btn">Free symptom check</a>
           </li>
         </ul>
 
         <div class="navbar-right">
-          <a href="/quiz" class="btn btn-primary navbar-cta">Take the Quiz</a>
+          <a href="/quiz" class="btn btn-primary navbar-cta">Free symptom check</a>
           <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
             <svg id="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
             <svg id="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
@@ -315,6 +208,8 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
               <li><a href="/for-employers">For Employers</a></li>
               <li><a href="/team">Team</a></li>
               <li><a href="/stories">Stories</a></li>
+              <li><a href="/voices">Voices</a></li>
+              <li><a href="/community">Community</a></li>
               <li><a href="/articles">All articles A–Z</a></li>
               <li><a href="/contact">Contact</a></li>
               <li><a href="/">All Programs (His Midlife & Life Begins After 40)</a></li>
@@ -664,8 +559,8 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
   .brand-spring { font-size: 1.22rem; font-weight: 800; color: var(--peach); }
 
   .nav-links {
-    display: flex; align-items: center; gap: .05rem;
-    list-style: none; flex: 1;
+    display: flex; align-items: center; gap: 1rem;
+    list-style: none; flex: 1; justify-content: center;
   }
   .nav-links > li { position: relative; }
   .nav-links > li > a {

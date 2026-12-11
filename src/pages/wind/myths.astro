@@ -1,0 +1,42 @@
+---
+import Layout from '../../layouts/LayoutWind.astro';
+import MythsFacts from '../../components/MythsFacts.astro';
+import { HIS_MYTHS } from '../../lib/myths';
+import { webPageSchema, breadcrumbSchema, faqSchema } from '../../lib/schema';
+
+const title = 'Andropause Myths vs Facts for Indian Men | His Midlife';
+const description = 'Six common beliefs about testosterone, “male menopause” and midlife men’s health, and what the evidence actually says.';
+const structuredData = [
+  webPageSchema({ name: title, description, url: '/wind/myths' }),
+  breadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'His Midlife', url: '/wind' }, { name: 'Myths & Facts', url: '/wind/myths' }]),
+  faqSchema(HIS_MYTHS.map((m) => ({ question: `Is it true that ${m.myth.charAt(0).toLowerCase()}${m.myth.slice(1).replace(/\.$/, '')}?`, answer: m.fact }))),
+];
+---
+<Layout title={title} description={description} structuredData={structuredData}>
+  <section class="mp-hero">
+    <div class="mp-wrap">
+      <p class="mp-kicker">Myths &amp; Facts</p>
+      <h1>Andropause Myths vs Facts for Indian Men</h1>
+      <p class="mp-lead">{description}</p>
+    </div>
+  </section>
+  <section class="mp-body">
+    <div class="mp-wrap">
+      <MythsFacts items={HIS_MYTHS} accent="#1F3A4D" />
+      <div class="mp-next">
+        <p>Want to know where you stand?</p>
+        <a class="btn btn-primary" href="/wind/quiz">Take the free symptom check →</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+<style>
+  .mp-wrap { max-width: 980px; margin: 0 auto; padding: 0 1.25rem; }
+  .mp-hero { padding: 4rem 0 2rem; }
+  .mp-kicker { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #1F3A4D; margin: 0 0 .7rem; }
+  .mp-hero h1 { font-size: clamp(2rem, 4.5vw, 2.9rem); line-height: 1.12; margin: 0 0 1rem; }
+  .mp-lead { font-size: 1.08rem; color: #555; max-width: 640px; margin: 0; line-height: 1.6; }
+  .mp-body { padding: 1rem 0 5rem; }
+  .mp-next { margin-top: 2.5rem; display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; }
+  .mp-next p { margin: 0; font-weight: 600; }
+</style>

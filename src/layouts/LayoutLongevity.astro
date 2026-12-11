@@ -106,28 +106,30 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
           <span class="brand-name">Life Begins After 40</span>
         </a>
         <ul class="nav-links" id="nav-links">
-          <li><a href="/longevity" class:list={[{ active: isActive('/longevity') && path === '/longevity' }]}>Home</a></li>
+          <!-- Same menu, same order, in all three programmes: Guides · Myths & Facts · Journal · About -->
           <li class="has-dropdown">
             <a href="/longevity/guide" class:list={[{ active: isActive('/longevity/guide') }]}>
-              Guide
+              Guides
               <svg class="chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
             </a>
             <div class="dropdown">
-              <a href="/longevity/guide" class="dropdown-item"><span class="di-icon">📖</span><span><span class="di-title">Guide Overview</span><span class="di-desc">Start your learning journey</span></span></a>
-              <a href="/longevity/guide/food" class="dropdown-item"><span class="di-icon">🥗</span><span><span class="di-title">Food & Nutrition</span><span class="di-desc">Eating for the long run</span></span></a>
-              <a href="/longevity/guide/movement" class="dropdown-item"><span class="di-icon">🏃</span><span><span class="di-title">Movement & Fitness</span><span class="di-desc">What actually extends healthspan</span></span></a>
-              <a href="/longevity/guide/sleep-rhythm" class="dropdown-item"><span class="di-icon">🌙</span><span><span class="di-title">Sleep & Rhythm</span><span class="di-desc">Dinacharya and circadian health</span></span></a>
-              <a href="/longevity/guide/mind-stress" class="dropdown-item"><span class="di-icon">🧘</span><span><span class="di-title">Mind & Stress</span><span class="di-desc">Why stress ages you faster</span></span></a>
-              <a href="/longevity/guide/ayurveda" class="dropdown-item"><span class="di-icon">🌿</span><span><span class="di-title">Ayurvedic Wisdom</span><span class="di-desc">Traditional practices, evaluated</span></span></a>
-            </div>
+                <a href="/longevity/guide" class="dropdown-item"><span><span class="di-title">Healthy ageing explained</span><span class="di-desc">Start here</span></span></a>
+                <a href="/longevity/guide/food" class="dropdown-item"><span><span class="di-title">Food & nutrition</span></span></a>
+                <a href="/longevity/guide/movement" class="dropdown-item"><span><span class="di-title">Movement & strength</span></span></a>
+                <a href="/longevity/guide/sleep-rhythm" class="dropdown-item"><span><span class="di-title">Sleep & daily rhythm</span></span></a>
+                <a href="/longevity/guide/mind-stress" class="dropdown-item"><span><span class="di-title">Mind & stress</span></span></a>
+                <a href="/longevity/guide/ayurveda" class="dropdown-item"><span><span class="di-title">Ayurveda, with the evidence</span></span></a>
+              </div>
           </li>
+          <li><a href="/longevity/myths" class:list={[{ active: isActive('/longevity/myths') }]}>Myths &amp; Facts</a></li>
           <li><a href="/longevity/blog" class:list={[{ active: isActive('/longevity/blog') }]}>Journal</a></li>
+          <li><a href="/about" class:list={[{ active: isActive('/about') }]}>About</a></li>
           <li class="mob-menu-cta">
-            <a href="/longevity/guide" class="btn btn-primary mob-menu-cta-btn">Explore the Guide</a>
+            <a href="/longevity/guide" class="btn btn-primary mob-menu-cta-btn">Start the guide</a>
           </li>
         </ul>
         <div class="navbar-right">
-          <a href="/longevity/guide" class="btn btn-primary navbar-cta">Explore the Guide</a>
+          <a href="/longevity/guide" class="btn btn-primary navbar-cta">Start the guide</a>
           <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
             <svg id="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
             <svg id="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>

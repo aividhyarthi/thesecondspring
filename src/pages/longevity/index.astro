@@ -1,4 +1,6 @@
 ---
+import MythsFacts from '../../components/MythsFacts.astro';
+import { LONGEVITY_MYTHS } from '../../lib/myths';
 import ProgramLatestFaq from '../../components/ProgramLatestFaq.astro';
 import { faqSchema, breadcrumbSchema } from '../../lib/schema';
 import Layout from '../../layouts/LayoutLongevity.astro';
@@ -108,22 +110,22 @@ const structuredData = [
       <h2 class="dark-title">Four Things That Actually Move the Needle</h2>
       <div class="pillars-grid">
         <div class="pillar-box">
-          <div class="pillar-icon">🍛</div>
+          <div class="pillar-icon"></div>
           <h3 class="pillar-title">Food as medicine</h3>
           <p class="pillar-desc">Whole, seasonal, minimally processed food, the Ayurvedic principle of eating according to your constitution and the season, backed by modern nutrition science.</p>
         </div>
         <div class="pillar-box">
-          <div class="pillar-icon">🚶</div>
+          <div class="pillar-icon"></div>
           <h3 class="pillar-title">Daily movement</h3>
           <p class="pillar-desc">Not necessarily the gym. Walking, yoga, strength work, consistent movement matters more than intensity for long-term healthspan.</p>
         </div>
         <div class="pillar-box">
-          <div class="pillar-icon">🌙</div>
+          <div class="pillar-icon"></div>
           <h3 class="pillar-title">Rhythm & sleep</h3>
           <p class="pillar-desc">Ayurveda's dinacharya (daily routine) and consistent sleep timing both point to the same thing, your body thrives on rhythm, not randomness.</p>
         </div>
         <div class="pillar-box">
-          <div class="pillar-icon">🧘</div>
+          <div class="pillar-icon"></div>
           <h3 class="pillar-title">Mind & stress</h3>
           <p class="pillar-desc">Chronic stress accelerates ageing at a cellular level. Breathwork, meditation, and community connection are not optional extras, they're foundational.</p>
         </div>
@@ -155,6 +157,16 @@ const structuredData = [
     </div>
   </section>
 
+  <!-- MYTHS & FACTS -->
+  <section class="myths-home">
+    <div class="myths-wrap">
+      <p class="myths-kicker">Myths &amp; facts</p>
+      <h2>What you’ve been told vs what’s true</h2>
+      <MythsFacts items={LONGEVITY_MYTHS.slice(0, 4)} accent="#2F5D44" compact />
+      <p class="myths-more"><a href="/longevity/myths">All myths, answered →</a></p>
+    </div>
+  </section>
+
   <ProgramLatestFaq collection="longevity-blog" base="/longevity/blog" journalName="Life Begins After 40 Journal" accent="#2F5D44" faqs={faqs} />
 
   <!-- FINAL CTA -->
@@ -172,6 +184,14 @@ const structuredData = [
 </Layout>
 
 <style>
+  .myths-home { padding: 5rem 0 1rem; }
+  .myths-wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+  .myths-kicker { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #2F5D44; margin: 0 0 .6rem; }
+  .myths-home h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); margin: 0 0 1.6rem; }
+  .myths-more { margin-top: 1.4rem; font-weight: 600; }
+  /* Emoji icons removed for a calmer, more human look; hide their empty containers */
+  [class*="icon"]:empty { display: none; }
+
   /* HERO */
   .hero { padding: 5rem 0 4rem; border-bottom: 1.5px solid var(--line); }
   .hero-content { max-width: 640px; }

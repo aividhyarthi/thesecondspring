@@ -1,4 +1,6 @@
 ---
+import MythsFacts from '../../components/MythsFacts.astro';
+import { HIS_MYTHS } from '../../lib/myths';
 import ProgramLatestFaq from '../../components/ProgramLatestFaq.astro';
 import { faqSchema, breadcrumbSchema } from '../../lib/schema';
 import Layout from '../../layouts/LayoutWind.astro';
@@ -125,14 +127,14 @@ const structuredData = [
       </div>
       <div class="symptoms-grid">
         {[
-          { emoji: '🔋', label: 'Low Energy & Fatigue' },
-          { emoji: '💪', label: 'Reduced Muscle & Strength' },
-          { emoji: '😔', label: 'Low Mood or Irritability' },
-          { emoji: '🌙', label: 'Disrupted Sleep' },
-          { emoji: '❤️', label: 'Lower Sex Drive' },
-          { emoji: '⚡', label: 'Erectile Changes' },
-          { emoji: '🧠', label: 'Reduced Focus' },
-          { emoji: '⚖️', label: 'Weight Gain' },
+          { emoji: '', label: 'Low Energy & Fatigue' },
+          { emoji: '', label: 'Reduced Muscle & Strength' },
+          { emoji: '', label: 'Low Mood or Irritability' },
+          { emoji: '', label: 'Disrupted Sleep' },
+          { emoji: '', label: 'Lower Sex Drive' },
+          { emoji: '', label: 'Erectile Changes' },
+          { emoji: '', label: 'Reduced Focus' },
+          { emoji: '', label: 'Weight Gain' },
         ].map(s => (
           <div class="sym-card">
             <span class="sym-emoji">{s.emoji}</span>
@@ -171,6 +173,16 @@ const structuredData = [
     </div>
   </section>
 
+  <!-- MYTHS & FACTS -->
+  <section class="myths-home">
+    <div class="myths-wrap">
+      <p class="myths-kicker">Myths &amp; facts</p>
+      <h2>What you’ve been told vs what’s true</h2>
+      <MythsFacts items={HIS_MYTHS.slice(0, 4)} accent="#1F3A4D" compact />
+      <p class="myths-more"><a href="/wind/myths">All myths, answered →</a></p>
+    </div>
+  </section>
+
   <ProgramLatestFaq collection="wind-blog" base="/wind/blog" journalName="His Midlife Journal" accent="#1F3A4D" faqs={faqs} />
 
   <!-- FINAL CTA -->
@@ -188,6 +200,14 @@ const structuredData = [
 </Layout>
 
 <style>
+  .myths-home { padding: 5rem 0 1rem; }
+  .myths-wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+  .myths-kicker { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #1F3A4D; margin: 0 0 .6rem; }
+  .myths-home h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); margin: 0 0 1.6rem; }
+  .myths-more { margin-top: 1.4rem; font-weight: 600; }
+  /* Emoji icons removed for a calmer, more human look; hide their empty containers */
+  [class*="icon"]:empty { display: none; }
+
   /* HERO */
   .hero { padding: 5rem 0 4rem; border-bottom: 1.5px solid var(--line); }
   .hero-content { max-width: 640px; }
