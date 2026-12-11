@@ -356,7 +356,8 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
       // "More" tab opens hamburger menu
       const moreBtn = document.getElementById('mbn-more-btn');
       if (moreBtn) {
-        moreBtn.addEventListener('click', () => {
+        moreBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
           const open = links.classList.toggle('open');
           iconMenu.style.display  = open ? 'none'  : 'block';
           iconClose.style.display = open ? 'block' : 'none';
