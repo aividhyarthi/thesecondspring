@@ -220,7 +220,7 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
 
   document.querySelectorAll('.has-dropdown > a').forEach(link => {
     link.addEventListener('click', (e) => {
-      if (window.innerWidth <= 768) {
+      if (window.innerWidth <= 768 && document.getElementById("nav-links")?.classList.contains("open")) {
         e.preventDefault();
         const li = link.parentElement as HTMLElement;
         li.classList.toggle('mob-open');
