@@ -1,4 +1,6 @@
 ---
+import '../styles/brand.css';
+import FamilyBar from '../components/FamilyBar.astro';
 import { organizationSchema, websiteSchema, programOrganizationSchema, SITE_URL } from '../lib/schema';
 
 interface Props {
@@ -26,7 +28,7 @@ interface Props {
 const {
   title = 'Her Midlife – Perimenopause Support for Indian Women',
   description = 'India\'s first private companion for women navigating perimenopause. Ask anything, understand what\'s happening, and find real support.',
-  image = 'https://thesecondspring.org/og-default.jpg',
+  image = 'https://www.thesecondspring.org/og-default.jpg',
   structuredData,
   canonical,
   ogType = 'website',
@@ -92,7 +94,7 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
     <script type="application/ld+json" set:html={jsonLd} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=optional" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{title}</title>
     <!-- Google Analytics -->
@@ -106,13 +108,14 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
   </head>
   <body>
 
+    {!bareLayout && <FamilyBar current="her" />}
     {!bareLayout && (
     <nav class="navbar" id="navbar">
       <div class="container navbar-inner">
 
         <a href="/spring" class="brand">
           <svg class="brand-icon" width="28" height="28" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
-            <path d="M16 4 C21 9 25 12 25 18 C25 23.5 21 27 16 27 C11 27 7 23.5 7 18 C7 12 11 9 16 4Z" fill="#7A2541"/>
+            <path d="M16 4 C21 9 25 12 25 18 C25 23.5 21 27 16 27 C11 27 7 23.5 7 18 C7 12 11 9 16 4Z" fill="#9B3D3A"/>
             <circle cx="16" cy="18" r="4" fill="#FFFFFF"/>
           </svg>
           <span class="brand-second">Her</span>
@@ -120,149 +123,36 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
         </a>
 
         <ul class="nav-links" id="nav-links">
-          <li><a href="/spring" class:list={[{ active: isActive('/spring') && path === '/spring' }]}>Home</a></li>
-          <li><a href="/how-it-works" class:list={[{ active: isActive('/how-it-works') }]}>How It Works</a></li>
-          <li><a href="/community" class:list={[{ active: isActive('/community') }]}>Community</a></li>
-          <li><a href="/stories" class:list={[{ active: isActive('/stories') }]}>Stories</a></li>
-
-          <!-- Guide dropdown -->
+          <!-- Same menu, same order, in all three programmes: Guides · Myths & Facts · Journal · About -->
           <li class="has-dropdown">
-            <a href="/guide" class:list={[{ active: isActive('/guide') }]}>
-              Guide
+            <a href="/guide" class:list={[{ active: isActive('/guide') || isActive('/perimenopause') || isActive('/menopause') || isActive('/community') }]}>
+              Guides
               <svg class="chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
             </a>
-            <div class="dropdown dropdown--wide">
-              <div class="dropdown-inner dropdown-inner--cols">
-                <div class="dd-col">
-                  <div class="dd-col-label">Learn</div>
-                  <a href="/guide" class="dropdown-item">
-                    <span class="di-icon">📖</span>
-                    <span><span class="di-title">Guide Overview</span><span class="di-desc">Start your learning journey</span></span>
-                  </a>
-                  <a href="/guide/symptoms" class="dropdown-item">
-                    <span class="di-icon">🔍</span>
-                    <span><span class="di-title">Symptom Library</span><span class="di-desc">Every symptom explained</span></span>
-                  </a>
-                  <a href="/guide/faqs" class="dropdown-item">
-                    <span class="di-icon">💬</span>
-                    <span><span class="di-title">FAQs</span><span class="di-desc">Common questions answered</span></span>
-                  </a>
-                  <a href="/guide/talk-to-doctor" class="dropdown-item">
-                    <span class="di-icon">🩺</span>
-                    <span><span class="di-title">Talk to Your Doctor</span><span class="di-desc">How to prepare</span></span>
-                  </a>
-                  <a href="/myths" class="dropdown-item">
-                    <span class="di-icon">🚫</span>
-                    <span><span class="di-title">Myths Debunked</span><span class="di-desc">12 common myths, busted</span></span>
-                  </a>
-                </div>
-                <div class="dd-col">
-                  <div class="dd-col-label">Topic Hubs</div>
-                  <a href="/guide/weight" class="dropdown-item">
-                    <span class="di-icon">⚖️</span>
-                    <span><span class="di-title">Weight & Belly Fat</span><span class="di-desc">Why it happens & what works</span></span>
-                  </a>
-                  <a href="/guide/sleep" class="dropdown-item">
-                    <span class="di-icon">🌙</span>
-                    <span><span class="di-title">Sleep</span><span class="di-desc">Why 3am waking happens</span></span>
-                  </a>
-                  <a href="/guide/mood-memory" class="dropdown-item">
-                    <span class="di-icon">🧠</span>
-                    <span><span class="di-title">Mood & Memory</span><span class="di-desc">Anxiety, brain fog & more</span></span>
-                  </a>
-                  <a href="/guide/sexual-wellness" class="dropdown-item">
-                    <span class="di-icon">🌸</span>
-                    <span><span class="di-title">Sexual Wellness</span><span class="di-desc">Libido & vaginal health</span></span>
-                  </a>
-                  <a href="/guide/hair-skin" class="dropdown-item">
-                    <span class="di-icon">✨</span>
-                    <span><span class="di-title">Hair & Skin</span><span class="di-desc">Hormonal changes explained</span></span>
-                  </a>
-                </div>
-              </div>
-            </div>
+            <div class="dropdown dropdown--wide"><div class="dropdown-inner dropdown-inner--cols">
+                <a href="/perimenopause" class="dropdown-item"><span><span class="di-title">Perimenopause explained</span><span class="di-desc">What it is, when it starts</span></span></a>
+                <a href="/menopause" class="dropdown-item"><span><span class="di-title">Menopause</span><span class="di-desc">What comes next</span></span></a>
+                <a href="/guide/symptoms" class="dropdown-item"><span><span class="di-title">Symptom library</span><span class="di-desc">Every symptom, what helps</span></span></a>
+                <a href="/guide/weight" class="dropdown-item"><span><span class="di-title">Weight & belly fat</span></span></a>
+                <a href="/guide/sleep" class="dropdown-item"><span><span class="di-title">Sleep & 3am waking</span></span></a>
+                <a href="/guide/mood-memory" class="dropdown-item"><span><span class="di-title">Mood, anxiety & memory</span></span></a>
+                <a href="/guide/sexual-wellness" class="dropdown-item"><span><span class="di-title">Sexual wellness</span></span></a>
+                <a href="/guide/hair-skin" class="dropdown-item"><span><span class="di-title">Hair & skin</span></span></a>
+                <a href="/guide/talk-to-doctor" class="dropdown-item"><span><span class="di-title">Talking to your doctor</span><span class="di-desc">How to prepare</span></span></a>
+                <a href="/guide/faqs" class="dropdown-item"><span><span class="di-title">FAQs</span></span></a>
+                <a href="/community" class="dropdown-item"><span><span class="di-title">Community questions</span><span class="di-desc">Real questions, answered</span></span></a>
+              </div></div>
           </li>
-
-          <!-- Perimenopause dropdown -->
-          <li class="has-dropdown">
-            <a href="/perimenopause" class:list={[{ active: isActive('/perimenopause') }]}>
-              Perimenopause
-              <svg class="chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
-            </a>
-            <div class="dropdown">
-              <div class="dropdown-inner">
-                <a href="/perimenopause" class="dropdown-item">
-                  <span class="di-icon">🌸</span>
-                  <span>
-                    <span class="di-title">What Is Perimenopause?</span>
-                    <span class="di-desc">The complete overview</span>
-                  </span>
-                </a>
-                <a href="/perimenopause-explained" class="dropdown-item">
-                  <span class="di-icon">📊</span>
-                  <span>
-                    <span class="di-title">Visual Explainer</span>
-                    <span class="di-desc">Hormones, stages & symptoms in visuals</span>
-                  </span>
-                </a>
-                <a href="/guide/symptoms" class="dropdown-item">
-                  <span class="di-icon">🔍</span>
-                  <span>
-                    <span class="di-title">Symptom Library</span>
-                    <span class="di-desc">Every symptom explained clearly</span>
-                  </span>
-                </a>
-                <a href="/quiz" class="dropdown-item">
-                  <span class="di-icon">✅</span>
-                  <span>
-                    <span class="di-title">Symptom Check</span>
-                    <span class="di-desc">Free 3-minute assessment</span>
-                  </span>
-                </a>
-                <a href="/menopause" class="dropdown-item">
-                  <span class="di-icon">🌿</span>
-                  <span>
-                    <span class="di-title">What Is Menopause?</span>
-                    <span class="di-desc">What comes after perimenopause</span>
-                  </span>
-                </a>
-              </div>
-            </div>
-          </li>
-          <!-- Journal dropdown -->
-          <li class="has-dropdown">
-            <a href="/blog" class:list={[{ active: isActive('/blog') || isActive('/voices') }]}>
-              Journal
-              <svg class="chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
-            </a>
-            <div class="dropdown">
-              <div class="dropdown-inner">
-                <a href="/blog" class="dropdown-item">
-                  <span class="di-icon">📝</span>
-                  <span><span class="di-title">Journal</span><span class="di-desc">Articles, guides and expert insights</span></span>
-                </a>
-                <a href="/voices" class="dropdown-item">
-                  <span class="di-icon">🗣️</span>
-                  <span><span class="di-title">Voices</span><span class="di-desc">Real stories from women like you</span></span>
-                </a>
-                <a href="/stories" class="dropdown-item">
-                  <span class="di-icon">📱</span>
-                  <span><span class="di-title">Visual Stories</span><span class="di-desc">Swipeable, 1-minute versions</span></span>
-                </a>
-              </div>
-            </div>
-          </li>
-          <li><a href="/team" class:list={[{ active: isActive('/team') }]}>Our Team</a></li>
-          <li><a href="/for-employers" class:list={[{ active: isActive('/for-employers') }]}>For Employers</a></li>
-          <li><a href="/contact" class:list={[{ active: isActive('/contact') }]}>Contact</a></li>
+          <li><a href="/myths" class:list={[{ active: isActive('/myths') }]}>Myths &amp; Facts</a></li>
+          <li><a href="/blog" class:list={[{ active: isActive('/blog') || isActive('/voices') || isActive('/stories') }]}>Journal</a></li>
+          <li><a href="/about" class:list={[{ active: isActive('/about') }]}>About</a></li>
           <li class="mob-menu-cta">
-            <a href="/quiz" class="btn btn-primary mob-menu-cta-btn">Take the Quiz</a>
+            <a href="/quiz" class="btn btn-primary mob-menu-cta-btn">Free symptom check</a>
           </li>
         </ul>
 
         <div class="navbar-right">
-          <a href="/" class="all-programs-link">All programs ↗</a>
-          <a href="/quiz" class="btn btn-primary navbar-cta">Take the Quiz</a>
+          <a href="/quiz" class="btn btn-primary navbar-cta">Free symptom check</a>
           <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
             <svg id="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
             <svg id="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
@@ -318,6 +208,10 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
               <li><a href="/perimenopause">Perimenopause</a></li>
               <li><a href="/for-employers">For Employers</a></li>
               <li><a href="/team">Team</a></li>
+              <li><a href="/stories">Stories</a></li>
+              <li><a href="/voices">Voices</a></li>
+              <li><a href="/community">Community</a></li>
+              <li><a href="/articles">All articles A–Z</a></li>
               <li><a href="/contact">Contact</a></li>
               <li><a href="/">All Programs (His Midlife & Life Begins After 40)</a></li>
             </ul>
@@ -364,10 +258,10 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
         <div class="popup-blossom" aria-hidden="true">
           <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
             <g transform="translate(32,32)">
-              <ellipse rx="7" ry="13" fill="#7A2541" opacity=".18"/>
-              <ellipse rx="7" ry="13" fill="#7A2541" opacity=".18" transform="rotate(60)"/>
-              <ellipse rx="7" ry="13" fill="#7A2541" opacity=".18" transform="rotate(120)"/>
-              <circle r="7.5" fill="#7A2541" opacity=".22"/>
+              <ellipse rx="7" ry="13" fill="#9B3D3A" opacity=".18"/>
+              <ellipse rx="7" ry="13" fill="#9B3D3A" opacity=".18" transform="rotate(60)"/>
+              <ellipse rx="7" ry="13" fill="#9B3D3A" opacity=".18" transform="rotate(120)"/>
+              <circle r="7.5" fill="#9B3D3A" opacity=".22"/>
             </g>
           </svg>
         </div>
@@ -388,7 +282,7 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
             </div>
           </div>
           <button type="submit" class="btn btn-peach popup-submit">Check my symptoms →</button>
-          <p class="popup-note">🔒 Private. No spam. We will only contact you about your health.</p>
+          <p class="popup-note"> Private. No spam. We will only contact you about your health.</p>
         </form>
       </div>
     </div>
@@ -588,20 +482,20 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
 <style is:global>
   /* ── Design tokens (white & deep maroon) ── */
   :root {
-    --green:          #7A2541;
-    --green-dark:     #5C1C30;
-    --green-mid:      #93354F;
-    --green-light:    #FBEEF1;
-    --peach:          #9C7A3C;
-    --peach-dark:     #7C5F2E;
-    --peach-light:    #F3ECDD;
-    --cream:          #FFFFFF;
-    --cream-mid:      #FAFAF9;
-    --border:         #E7E5E2;
-    --border-light:   #EEECE8;
-    --text:           #1A1A1A;
-    --text-secondary: #5B5B5B;
-    --text-muted:     #8A8A8A;
+    --green:          #9B3D3A;
+    --green-dark:     #7A2D2B;
+    --green-mid:      #B0524A;
+    --green-light:    #F7E9E4;
+    --peach:          #B07F2A;
+    --peach-dark:     #8E6520;
+    --peach-light:    #F5EBD8;
+    --cream:          #FBF7F1;
+    --cream-mid:      #F3ECE1;
+    --border:         #E5DACB;
+    --border-light:   #EDE5D9;
+    --text:           #2A221D;
+    --text-secondary: #5E544B;
+    --text-muted:     #8C8077;
     --radius-sm:      8px;
     --radius:         14px;
     --radius-lg:      22px;
@@ -666,8 +560,8 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
   .brand-spring { font-size: 1.22rem; font-weight: 800; color: var(--peach); }
 
   .nav-links {
-    display: flex; align-items: center; gap: .05rem;
-    list-style: none; flex: 1;
+    display: flex; align-items: center; gap: 1rem;
+    list-style: none; flex: 1; justify-content: center;
   }
   .nav-links > li { position: relative; }
   .nav-links > li > a {

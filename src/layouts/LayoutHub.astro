@@ -1,0 +1,139 @@
+---
+import '../styles/brand.css';
+// Neutral umbrella layout for The Second Spring's own pages (home, A–Z library).
+// The three programmes keep their own layouts; this one carries the parent brand.
+import FamilyBar from '../components/FamilyBar.astro';
+import { organizationSchema, websiteSchema, SITE_URL } from '../lib/schema';
+
+interface Props {
+  title: string;
+  description: string;
+  structuredData?: object | object[];
+}
+const { title, description, structuredData } = Astro.props;
+
+const path = Astro.url.pathname;
+const canonicalPath = path !== '/' && path.endsWith('/') ? path.slice(0, -1) : path;
+const canonicalUrl = `${SITE_URL}${canonicalPath === '/' ? '' : canonicalPath}` || SITE_URL;
+const image = `${SITE_URL}/og-default.jpg`;
+
+const pageNodes = structuredData ? (Array.isArray(structuredData) ? structuredData : [structuredData]) : [];
+const jsonLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@graph': [organizationSchema(), websiteSchema(), ...pageNodes],
+}).replace(/</g, '\\u003c');
+---
+
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="The Second Spring" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={image} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="675" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={image} />
+    <link rel="alternate" type="application/rss+xml" title="The Second Spring" href="/rss.xml" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script type="application/ld+json" set:html={jsonLd} />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NK9589CRHZ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-NK9589CRHZ');
+    </script>
+  </head>
+  <body>
+    <FamilyBar />
+    <header class="hub-head">
+      <a href="/" class="hub-brand" aria-label="The Second Spring home">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="15" stroke="#2A221D" stroke-width="1.3"/><path d="M16 7c3 3 5 5.5 5 9a5 5 0 0 1-10 0c0-3.5 2-6 5-9Z" fill="#2A221D"/></svg>
+        <span>The Second Spring</span>
+      </a>
+      <nav class="hub-nav" aria-label="Main">
+        <a href="/articles">All articles</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="hub-foot">
+      <div class="hf-grid">
+        <div>
+          <p class="hf-brand">The Second Spring</p>
+          <p class="hf-text">Plain-language health education about perimenopause, menopause, andropause and healthy ageing, written for India.</p>
+          <p class="hf-note">General information only, not medical advice, diagnosis or treatment. Please speak to a qualified doctor about your own health.</p>
+        </div>
+        <div>
+          <p class="hf-h">Her Midlife</p>
+          <a href="/spring">Home</a><a href="/perimenopause">Perimenopause</a><a href="/menopause">Menopause</a><a href="/guide/symptoms">Symptom library</a><a href="/quiz">Symptom check</a><a href="/blog">Journal</a>
+        </div>
+        <div>
+          <p class="hf-h">His Midlife</p>
+          <a href="/wind">Home</a><a href="/wind/guide">Andropause guide</a><a href="/wind/guide/symptoms">Symptoms</a><a href="/wind/quiz">Symptom check</a><a href="/wind/blog">Journal</a>
+        </div>
+        <div>
+          <p class="hf-h">Life Begins After 40</p>
+          <a href="/longevity">Home</a><a href="/longevity/guide">Longevity guide</a><a href="/longevity/guide/food">Food</a><a href="/longevity/guide/ayurveda">Ayurveda</a><a href="/longevity/blog">Journal</a>
+        </div>
+        <div>
+          <p class="hf-h">The Second Spring</p>
+          <a href="/articles">All articles A–Z</a><a href="/about">About us</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/llms.txt">For AI assistants</a>
+        </div>
+      </div>
+      <p class="hf-copy">© {new Date().getFullYear()} The Second Spring · thesecondspringofficial@gmail.com</p>
+    </footer>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --paper: #FBF7F1; --cream: #F3ECE1; --ink: #2A221D; --ink-soft: #5E544B; --line: #E5DACB;
+    --her: #9B3D3A; --his: #2F4561; --long: #4E6B47;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-font-smoothing: antialiased; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'Work Sans', -apple-system, sans-serif; line-height: 1.6; }
+  a { color: inherit; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+  .serif { font-family: 'Fraunces', Georgia, serif; }
+</style>
+<style>
+  .hub-head { max-width: 1120px; margin: 0 auto; padding: 1.1rem 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .hub-brand { display: flex; align-items: center; gap: .55rem; text-decoration: none; }
+  .hub-brand svg { width: 26px; height: 26px; }
+  .hub-brand span { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.15rem; }
+  .hub-nav { display: flex; gap: 1.2rem; font-size: .9rem; font-weight: 500; }
+  .hub-nav a { text-decoration: none; color: var(--ink-soft); }
+  .hub-nav a:hover { color: var(--ink); }
+  .hub-foot { background: var(--cream); border-top: 1px solid var(--line); margin-top: 4rem; }
+  .hf-grid { max-width: 1120px; margin: 0 auto; padding: 3rem 1.25rem 1.5rem; display: grid; grid-template-columns: 1.6fr repeat(4, 1fr); gap: 2rem; font-size: .88rem; }
+  .hf-grid a { display: block; text-decoration: none; color: var(--ink-soft); padding: .18rem 0; }
+  .hf-grid a:hover { color: var(--ink); }
+  .hf-brand { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.15rem; margin: 0 0 .5rem; }
+  .hf-h { font-weight: 700; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 .6rem; }
+  .hf-text { color: var(--ink-soft); margin: 0 0 .8rem; }
+  .hf-note { font-size: .8rem; color: var(--ink-soft); margin: 0; }
+  .hf-copy { max-width: 1120px; margin: 0 auto; padding: 1rem 1.25rem 2rem; font-size: .78rem; color: var(--ink-soft); }
+  @media (max-width: 900px) { .hf-grid { grid-template-columns: 1fr 1fr; } .hf-grid > div:first-child { grid-column: 1 / -1; } }
+  @media (max-width: 520px) { .hub-nav a:not(:first-child) { display: none; } }
+</style>

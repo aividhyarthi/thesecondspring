@@ -23,6 +23,29 @@ The Second Spring brings together three distinct editorial programmes. Its purpo
 - Community discussions where available
 - Practical guidance for preparing to speak with a healthcare professional
 
+## Key guides
+
+### Her Midlife (women)
+- [What is perimenopause?](https://www.thesecondspring.org/perimenopause): Definition, age of onset, stages and first signs.
+- [Perimenopause symptom library](https://www.thesecondspring.org/guide/symptoms): Each symptom explained, with causes and what helps.
+- [Menopause explained](https://www.thesecondspring.org/menopause): Menopause, postmenopause and treatment options.
+- [Perimenopause FAQs](https://www.thesecondspring.org/guide/faqs): Short answers to common questions.
+- [Talking to your doctor](https://www.thesecondspring.org/guide/talk-to-doctor): How to prepare for an appointment in India.
+- [Her Midlife Journal](https://www.thesecondspring.org/blog): Articles on perimenopause and menopause.
+
+### His Midlife (men)
+- [Andropause guide](https://www.thesecondspring.org/wind/guide): Age-related testosterone decline explained.
+- [Low testosterone symptoms](https://www.thesecondspring.org/wind/guide/symptoms): Symptoms, tests and causes.
+- [His Midlife Journal](https://www.thesecondspring.org/wind/blog): Articles on men's midlife health.
+
+### Life Begins After 40 (everyone)
+- [Longevity guide](https://www.thesecondspring.org/longevity/guide): Food, movement, sleep, stress and Ayurveda.
+- [Life Begins After 40 Journal](https://www.thesecondspring.org/longevity/blog): Articles on healthy ageing.
+
+### Everything
+- [All articles A–Z](https://www.thesecondspring.org/articles): Every published article across the three programmes.
+- Every article is also available as Markdown by adding `.md` to its URL.
+
 ## Important health information
 
 The website provides general educational information. It is not a medical service and does not replace professional medical advice, diagnosis, or treatment. Do not use its content as a basis for self-diagnosis, medication changes, or emergency decisions.

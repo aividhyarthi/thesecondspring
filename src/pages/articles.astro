@@ -1,0 +1,90 @@
+---
+// A–Z library of every published article across the three programmes.
+// One crawlable page that links to every article, so none is orphaned, and a
+// quick way for readers to find a topic by name.
+import LayoutHub from '../layouts/LayoutHub.astro';
+import { getCollection } from 'astro:content';
+import { collectionPageSchema, breadcrumbSchema } from '../lib/schema';
+
+const now = new Date();
+type Item = { title: string; href: string };
+const prep = async (name: 'blog' | 'wind-blog' | 'longevity-blog', base: string): Promise<Item[]> =>
+  (await getCollection(name))
+    .filter((p) => p.data.pubDate <= now)
+    .map((p) => ({ title: p.data.title, href: `${base}/${p.slug}` }))
+    .sort((a, b) => a.title.localeCompare(b.title, 'en'));
+
+const sections = [
+  { id: 'her', name: 'Her Midlife', sub: 'Perimenopause & menopause', hub: '/spring', items: await prep('blog', '/blog') },
+  { id: 'his', name: 'His Midlife', sub: 'Andropause & men’s health', hub: '/wind', items: await prep('wind-blog', '/wind/blog') },
+  { id: 'long', name: 'Life Begins After 40', sub: 'Longevity & healthy ageing', hub: '/longevity', items: await prep('longevity-blog', '/longevity/blog') },
+];
+const total = sections.reduce((n, s) => n + s.items.length, 0);
+
+const groupByLetter = (items: Item[]) => {
+  const groups = new Map<string, Item[]>();
+  for (const it of items) {
+    const ch = it.title.trim().charAt(0).toUpperCase();
+    const key = /[A-Z]/.test(ch) ? ch : '#';
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key)!.push(it);
+  }
+  return [...groups.entries()];
+};
+
+const title = `All ${total} Articles A–Z – The Second Spring`;
+const description = 'Every article from Her Midlife, His Midlife and Life Begins After 40 in one A–Z list: perimenopause, menopause, andropause, testosterone and healthy ageing for India.';
+const structuredData = [
+  collectionPageSchema({ name: title, description, url: '/articles' }),
+  breadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'All articles', url: '/articles' }]),
+];
+---
+
+<LayoutHub title={title} description={description} structuredData={structuredData}>
+  <section class="wrap head">
+    <h1 class="serif">All articles, A–Z</h1>
+    <p>{total.toLocaleString('en-IN')} articles across three programmes. Use your browser’s find (Ctrl+F or ⌘F) to jump to a topic.</p>
+    <nav class="jump" aria-label="Jump to programme">
+      {sections.map((s) => <a href={`#${s.id}`} class={`jump--${s.id}`}>{s.name} <span>({s.items.length})</span></a>)}
+    </nav>
+  </section>
+
+  {sections.map((s) => (
+    <section class={`wrap prog prog--${s.id}`} id={s.id}>
+      <div class="prog-head">
+        <h2 class="serif">{s.name}</h2>
+        <span>{s.sub} · <a href={s.hub}>Programme home →</a></span>
+      </div>
+      {groupByLetter(s.items).map(([letter, items]) => (
+        <div class="letter">
+          <h3>{letter}</h3>
+          <ul>
+            {items.map((it) => <li><a href={it.href}>{it.title}</a></li>)}
+          </ul>
+        </div>
+      ))}
+    </section>
+  ))}
+</LayoutHub>
+
+<style>
+  .head { padding-top: 2.4rem; }
+  .head h1 { font-size: clamp(2rem, 4vw, 2.6rem); font-weight: 600; margin: 0 0 .5rem; }
+  .head p { color: var(--ink-soft); margin: 0 0 1.2rem; }
+  .jump { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .jump a { text-decoration: none; font-weight: 600; font-size: .9rem; padding: .45rem .9rem; border-radius: 100px; color: #fff; }
+  .jump a span { opacity: .75; font-weight: 500; }
+  .jump--her { background: var(--her); } .jump--his { background: var(--his); } .jump--long { background: var(--long); }
+  .prog { margin-top: 3rem; scroll-margin-top: 1rem; }
+  .prog--her { --c: var(--her); } .prog--his { --c: var(--his); } .prog--long { --c: var(--long); }
+  .prog-head { display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap; border-bottom: 3px solid var(--c); padding-bottom: .5rem; margin-bottom: 1rem; }
+  .prog-head h2 { font-size: 1.6rem; margin: 0; color: var(--c); }
+  .prog-head span { color: var(--ink-soft); font-size: .9rem; }
+  .letter { display: grid; grid-template-columns: 2.4rem 1fr; gap: .5rem; padding: .6rem 0; border-bottom: 1px solid var(--line); }
+  .letter h3 { margin: .1rem 0 0; font-family: 'Fraunces', Georgia, serif; font-size: 1.2rem; color: var(--c); }
+  .letter ul { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 2rem; }
+  .letter li { break-inside: avoid; padding: .22rem 0; font-size: .9rem; line-height: 1.4; }
+  .letter a { text-decoration: none; }
+  .letter a:hover { color: var(--c); text-decoration: underline; }
+  @media (max-width: 760px) { .letter ul { columns: 1; } }
+</style>

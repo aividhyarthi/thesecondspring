@@ -3,7 +3,7 @@ import Layout from '../../../layouts/LayoutWind.astro';
 import { getCollection } from 'astro:content';
 import { findRelated, VERTICAL_META } from '../../../lib/blog-related';
 import { MEN_TOPICS, pickPostGroups } from '../../../lib/interlink-topics';
-import { abs, articleExtras, countWords, faqSchema, parseFaqFromBody } from '../../../lib/schema';
+import { seoTitle, abs, articleExtras, countWords, faqSchema, parseFaqFromBody } from '../../../lib/schema';
 
 const SITE_URL = 'https://www.thesecondspring.org';
 const now = new Date();
@@ -72,7 +72,7 @@ const structuredData = [
 ---
 
 <Layout
-  title={`${post.data.title} – His Midlife Journal`}
+  title={seoTitle(post.data.title, "His Midlife")}
   description={post.data.description}
   image={post.data.image}
   structuredData={structuredData}
@@ -119,14 +119,14 @@ const structuredData = [
 
         <aside class="post-sidebar">
           <div class="sidebar-card">
-            <div class="sc-icon">✅</div>
+            <div class="sc-icon"></div>
             <p class="sc-eyebrow">Not sure where you stand?</p>
             <h3 class="sc-title">Free symptom check</h3>
             <p class="sc-body">2 minutes. Instant, private result.</p>
             <a href="/wind/quiz" class="btn btn-primary sc-btn">Check my symptoms →</a>
           </div>
           <div class="sidebar-card sidebar-alt">
-            <div class="sc-icon">📖</div>
+            <div class="sc-icon"></div>
             <p class="sc-eyebrow">New here?</p>
             <h3 class="sc-title">Read the full guide</h3>
             <p class="sc-body">Energy, muscle, mood, sleep, and more, explained.</p>
@@ -160,7 +160,7 @@ const structuredData = [
       <div class="post-footer">
         <p class="pf-byline">Written by <strong>{post.data.author}</strong></p>
         <div class="pf-disclaimer">
-          <p>⚕️ <strong>Medical disclaimer:</strong> This article is for informational purposes only and does not constitute medical advice. Always consult a qualified doctor for personal medical guidance.</p>
+          <p> <strong>Medical disclaimer:</strong> This article is for informational purposes only and does not constitute medical advice. Always consult a qualified doctor for personal medical guidance.</p>
         </div>
       </div>
     </div>
@@ -237,7 +237,7 @@ const structuredData = [
   .prose :global(.ig-row) { display: flex; align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
   .prose :global(.ig-row > span:first-child) { flex-shrink: 0; min-width: 220px; font-weight: 700; font-size: .85rem; padding: .4rem .8rem; border-radius: 8px; color: #fff; }
   .prose :global(.ig-row > span:last-child) { flex: 1; font-size: .88rem; color: var(--ink-soft); line-height: 1.6; }
-  .prose :global(.ig-fill-green) { background: #3D7A5F; }
+  .prose :global(.ig-fill-green) { background: #4E6B47; }
   .prose :global(.ig-fill-peach) { background: #C06030; }
   .prose :global(.ig-fill-muted) { background: var(--line-dark); }
 

@@ -1,0 +1,66 @@
+---
+import LayoutHub from '../layouts/LayoutHub.astro';
+import { webPageSchema, breadcrumbSchema, SITE_URL, ORG_ID } from '../lib/schema';
+
+const title = 'About The Second Spring – Midlife Health Education for India';
+const description = 'Who we are, what we cover and how we write: plain-language education on perimenopause, menopause, andropause and healthy ageing for Indian readers.';
+const structuredData = [
+  { ...webPageSchema({ name: title, description, url: '/about' }), '@type': 'AboutPage', about: { '@id': ORG_ID } },
+  breadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'About', url: '/about' }]),
+];
+---
+<LayoutHub title={title} description={description} structuredData={structuredData}>
+  <article class="wrap about">
+    <p class="kicker">About us</p>
+    <h1 class="serif">Midlife changes are normal. Being left to figure them out alone shouldn’t be.</h1>
+
+    <p class="lead">
+      The Second Spring exists because of a gap we kept seeing. Women in their 40s were being told their anxiety, sleepless nights
+      and irregular periods were “just stress”. Men were quietly losing energy, strength and drive and assuming it was
+      “just age”. Most of them had never heard the words perimenopause or andropause, and the information that existed was
+      written for someone else’s country, food and family life.
+    </p>
+
+    <h2 class="serif">What we do</h2>
+    <p>We explain the hormonal and health changes of midlife in plain language, for Indian readers, across three programmes:</p>
+    <ul class="progs">
+      <li><a href="/spring"><strong>Her Midlife</strong></a> — perimenopause and menopause, from the first signs to treatment options.</li>
+      <li><a href="/wind"><strong>His Midlife</strong></a> — andropause and age-related testosterone decline in men.</li>
+      <li><a href="/longevity"><strong>Life Begins After 40</strong></a> — food, movement, sleep, stress and Ayurveda for ageing well.</li>
+    </ul>
+    <p>Alongside the guides you’ll find free, private symptom checks, myth-busting pages, a community Q&amp;A and a journal that is updated every week.</p>
+
+    <h2 class="serif">How we write</h2>
+    <ul class="rules">
+      <li><strong>Answer first.</strong> Every guide opens with a short, direct answer, then the detail.</li>
+      <li><strong>Evidence, stated honestly.</strong> We draw on clinical guidelines (such as those from the Indian Menopause Society, the Menopause Society and the Endocrine Society), large studies and systematic reviews, and we say when evidence is weak or mixed.</li>
+      <li><strong>Written for India.</strong> Indian foods, family dynamics, costs and how to bring these topics up with doctors here.</li>
+      <li><strong>Updated, not abandoned.</strong> When new research changes the picture, we update the article and its date.</li>
+    </ul>
+
+    <h2 class="serif">What we are not</h2>
+    <p>
+      The Second Spring is an education platform, not a clinic. We don’t diagnose, prescribe or sell treatments, and nothing
+      here replaces a consultation with a qualified doctor. Our aim is that you walk into that consultation understanding
+      what is happening and knowing what to ask.
+    </p>
+
+    <h2 class="serif">Get in touch</h2>
+    <p>
+      Spotted an error, have a question you’d like answered, or want to share your experience?
+      Write to <a href="mailto:thesecondspringofficial@gmail.com">thesecondspringofficial@gmail.com</a> or use our
+      <a href="/contact">contact page</a>. We read everything.
+    </p>
+  </article>
+</LayoutHub>
+<style>
+  .about { max-width: 760px; padding-top: 3rem; }
+  .kicker { font-size: .74rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); margin: 0 0 1rem; }
+  .about h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); line-height: 1.18; font-weight: 500; margin: 0 0 1.4rem; }
+  .about h2 { font-size: 1.45rem; font-weight: 600; margin: 2.6rem 0 .7rem; }
+  .about p, .about li { font-size: 1.04rem; line-height: 1.75; color: #3A3632; }
+  .lead { font-size: 1.15rem !important; }
+  .progs, .rules { padding-left: 1.2rem; }
+  .progs li, .rules li { margin-bottom: .5rem; }
+  .about a { color: var(--ink); }
+</style>

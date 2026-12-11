@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { getCollection } from 'astro:content';
-import { abs, articleSchema, breadcrumbSchema, countWords, faqSchema, parseFaqFromBody } from '../../lib/schema';
+import { seoTitle, abs, articleSchema, breadcrumbSchema, countWords, faqSchema, parseFaqFromBody } from '../../lib/schema';
 import { findRelated, VERTICAL_META } from '../../lib/blog-related';
 import { WOMEN_TOPICS, pickPostGroups } from '../../lib/interlink-topics';
 
@@ -59,7 +59,7 @@ const structuredData = [
 ---
 
 <Layout
-  title={`${post.data.title}: Her Midlife Journal`}
+  title={seoTitle(post.data.title, "Her Midlife")}
   description={post.data.description}
   image={post.data.image}
   structuredData={structuredData}
@@ -112,14 +112,14 @@ const structuredData = [
         <!-- Sidebar -->
         <aside class="post-sidebar">
           <div class="sidebar-card sidebar-community">
-            <div class="sc-icon">👥</div>
+            <div class="sc-icon"></div>
             <p class="sc-eyebrow">Community</p>
             <h3 class="sc-title">Ask. Share. Get answers.</h3>
             <p class="sc-body">Thousands of women going through the same thing, plus expert answers to your questions.</p>
             <a href="/community" class="btn btn-peach sc-btn">Join the community →</a>
           </div>
           <div class="sidebar-card sidebar-quiz">
-            <div class="sc-icon">✅</div>
+            <div class="sc-icon"></div>
             <p class="sc-eyebrow">Not sure if it's perimenopause?</p>
             <h3 class="sc-title">Free symptom check</h3>
             <p class="sc-body">2 minutes. Instant personalised results.</p>
@@ -173,7 +173,7 @@ const structuredData = [
           </div>
         </div>
         <div class="pf-disclaimer">
-          <p>⚕️ <strong>Medical disclaimer:</strong> This article is for informational purposes only and does not constitute medical advice. Always consult a qualified healthcare professional for personal medical guidance.</p>
+          <p> <strong>Medical disclaimer:</strong> This article is for informational purposes only and does not constitute medical advice. Always consult a qualified healthcare professional for personal medical guidance.</p>
         </div>
       </div>
     </div>
@@ -212,7 +212,7 @@ const structuredData = [
 
 <style>
   /* ── HERO ── */
-  .post-hero { background: linear-gradient(150deg, #7A2F45 0%, #B85268 100%); padding: 3.5rem 0 4rem; position: relative; overflow: hidden; }
+  .post-hero { background: linear-gradient(150deg, #7A2F45 0%, #9B3D3A 100%); padding: 3.5rem 0 4rem; position: relative; overflow: hidden; }
   .post-hero-img { padding: 5rem 0 4.5rem; min-height: 480px; display: flex; align-items: flex-end; }
   .post-hero-bg { position: absolute; inset: 0; }
   .post-hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; display: block; }

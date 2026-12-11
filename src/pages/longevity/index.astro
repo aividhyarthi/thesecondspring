@@ -1,5 +1,17 @@
 ---
+import MythsFacts from '../../components/MythsFacts.astro';
+import { LONGEVITY_MYTHS } from '../../lib/myths';
+import ProgramLatestFaq from '../../components/ProgramLatestFaq.astro';
+import { faqSchema, breadcrumbSchema } from '../../lib/schema';
 import Layout from '../../layouts/LayoutLongevity.astro';
+
+const faqs = [
+  { q: "What does longevity actually mean?", a: "Longevity is not just living longer but staying healthy, independent and clear-headed for longer, sometimes called healthspan. Most of it is shaped by daily habits and by managing risks like blood pressure, blood sugar and weight, rather than by supplements or expensive tests." },
+  { q: "What are the most important habits for healthy ageing after 40?", a: "The strongest evidence supports regular movement (around 150 minutes of brisk activity a week plus strength training at least twice a week), enough protein, mostly whole foods, 7 to 8 hours of sleep, not smoking, little or no alcohol, strong social ties and regular health check-ups." },
+  { q: "Which health checks should Indians do after 40?", a: "Common checks include blood pressure, fasting blood sugar or HbA1c, a lipid profile, weight and waist size, and age-appropriate cancer screening. Many doctors also check thyroid, vitamin D, vitamin B12 and haemoglobin. South Asians develop diabetes and heart disease at younger ages and lower body weights, so regular screening matters. Your doctor can tailor the list." },
+  { q: "Does Ayurveda help with healthy ageing?", a: "Many Ayurvedic practices, such as regular daily routines, early dinners, seasonal eating, oil massage and yoga, line up well with modern evidence on sleep, stress and metabolism. Herbal products are different: evidence varies, some interact with medicines, and quality is uneven, so check with your doctor before taking them." },
+  { q: "Is strength training safe after 40?", a: "For most people, yes, and it is one of the most useful things you can do. Muscle and bone are lost steadily from midlife, and resistance training slows or reverses this, improves blood sugar control and lowers fall risk later. Start light, learn good form and build gradually; check with a doctor first if you have heart disease, uncontrolled blood pressure or joint problems." }
+];
 
 const structuredData = [
   {
@@ -8,6 +20,8 @@ const structuredData = [
     description: 'Longevity guidance for a longer, steadier life: food, Ayurveda, movement, sleep, and daily habits for healthy ageing, practical and rooted in Indian tradition.',
     url: 'https://www.thesecondspring.org/longevity',
   },
+  breadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Life Begins After 40', url: '/longevity' }]),
+  faqSchema(faqs.map((f) => ({ question: f.q, answer: f.a }))),
 ];
 ---
 
@@ -21,7 +35,7 @@ const structuredData = [
   <section class="hero">
     <div class="container hero-inner">
       <div class="hero-content">
-        <span class="eyebrow">Longevity for Every Stage of Life</span>
+        <span class="eyebrow">Longevity &amp; healthy ageing after 40 · India</span>
         <h1>Small habits, decades of difference.</h1>
         <p class="hero-sub">Longevity isn't a supplement stack or a biohacking routine. It's what you eat, how you move, how you sleep, and how you manage stress, done consistently, for decades. Ayurvedic wisdom and modern evidence, together.</p>
         <div class="hero-actions">
@@ -96,22 +110,22 @@ const structuredData = [
       <h2 class="dark-title">Four Things That Actually Move the Needle</h2>
       <div class="pillars-grid">
         <div class="pillar-box">
-          <div class="pillar-icon">🍛</div>
+          <div class="pillar-icon"></div>
           <h3 class="pillar-title">Food as medicine</h3>
           <p class="pillar-desc">Whole, seasonal, minimally processed food, the Ayurvedic principle of eating according to your constitution and the season, backed by modern nutrition science.</p>
         </div>
         <div class="pillar-box">
-          <div class="pillar-icon">🚶</div>
+          <div class="pillar-icon"></div>
           <h3 class="pillar-title">Daily movement</h3>
           <p class="pillar-desc">Not necessarily the gym. Walking, yoga, strength work, consistent movement matters more than intensity for long-term healthspan.</p>
         </div>
         <div class="pillar-box">
-          <div class="pillar-icon">🌙</div>
+          <div class="pillar-icon"></div>
           <h3 class="pillar-title">Rhythm & sleep</h3>
           <p class="pillar-desc">Ayurveda's dinacharya (daily routine) and consistent sleep timing both point to the same thing, your body thrives on rhythm, not randomness.</p>
         </div>
         <div class="pillar-box">
-          <div class="pillar-icon">🧘</div>
+          <div class="pillar-icon"></div>
           <h3 class="pillar-title">Mind & stress</h3>
           <p class="pillar-desc">Chronic stress accelerates ageing at a cellular level. Breathwork, meditation, and community connection are not optional extras, they're foundational.</p>
         </div>
@@ -143,6 +157,18 @@ const structuredData = [
     </div>
   </section>
 
+  <!-- MYTHS & FACTS -->
+  <section class="myths-home">
+    <div class="myths-wrap">
+      <p class="myths-kicker">Myths &amp; facts</p>
+      <h2>What you’ve been told vs what’s true</h2>
+      <MythsFacts items={LONGEVITY_MYTHS.slice(0, 4)} accent="#4E6B47" compact />
+      <p class="myths-more"><a href="/longevity/myths">All myths, answered →</a></p>
+    </div>
+  </section>
+
+  <ProgramLatestFaq collection="longevity-blog" base="/longevity/blog" journalName="Life Begins After 40 Journal" accent="#4E6B47" faqs={faqs} />
+
   <!-- FINAL CTA -->
   <section class="cta-section">
     <div class="container">
@@ -158,6 +184,14 @@ const structuredData = [
 </Layout>
 
 <style>
+  .myths-home { padding: 5rem 0 1rem; }
+  .myths-wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+  .myths-kicker { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #4E6B47; margin: 0 0 .6rem; }
+  .myths-home h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); margin: 0 0 1.6rem; }
+  .myths-more { margin-top: 1.4rem; font-weight: 600; }
+  /* Emoji icons removed for a calmer, more human look; hide their empty containers */
+  [class*="icon"]:empty { display: none; }
+
   /* HERO */
   .hero { padding: 5rem 0 4rem; border-bottom: 1.5px solid var(--line); }
   .hero-content { max-width: 640px; }

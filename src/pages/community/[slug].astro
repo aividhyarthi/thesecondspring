@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { getCollection } from 'astro:content';
-import { discussionSchema, breadcrumbSchema } from '../../lib/schema';
+import { seoTitle, discussionSchema, breadcrumbSchema } from '../../lib/schema';
 
 const { slug } = Astro.params;
 const all = await getCollection('community');
@@ -55,7 +55,7 @@ function getInitials(name: string): string {
 ---
 
 <Layout
-  title={`${data.question} | The Second Spring Community`}
+  title={seoTitle(data.question, "Her Midlife Community")}
   description={`${data.askerName} from ${data.askerCity} asks: "${data.question}" — answered by ${data.answeredBy}.`}
   structuredData={structuredData}
 >
@@ -79,7 +79,7 @@ function getInitials(name: string): string {
 
           <!-- Question block -->
           <div class="question-block" role="region" aria-label="Question">
-            <p class="question-text">{data.question}</p>
+            <h1 class="question-text">{data.question}</h1>
             <div class="question-meta">
               <span class="asker-text">
                 Asked by <strong>{data.askerName}</strong>, {data.askerAge} · {data.askerCity}
@@ -156,7 +156,7 @@ function getInitials(name: string): string {
             <div class="thread-cta-inner">
               <p class="thread-cta-text">Have a similar question?</p>
               <div class="thread-cta-actions">
-                <a href="/chat" class="btn btn-peach">Ask privately →</a>
+                <a href="/community" class="btn btn-peach">Browse more questions →</a>
                 <a href="/quiz" class="btn btn-outline">Take our symptom check →</a>
               </div>
             </div>
@@ -164,7 +164,7 @@ function getInitials(name: string): string {
 
           <!-- Submit question footer banner -->
           <div class="submit-q-footer">
-            <p>💬 <strong>Have a similar question?</strong> Email <a href="mailto:thesecondspringofficial@gmail.com?subject=Community Question">thesecondspringofficial@gmail.com</a> — we may feature it (anonymously) in our community.</p>
+            <p> <strong>Have a similar question?</strong> Email <a href="mailto:thesecondspringofficial@gmail.com?subject=Community Question">thesecondspringofficial@gmail.com</a> — we may feature it (anonymously) in our community.</p>
           </div>
 
           <!-- Back link -->
@@ -175,7 +175,7 @@ function getInitials(name: string): string {
         <aside class="thread-sidebar">
           <!-- Quiz CTA -->
           <div class="sidebar-card sidebar-quiz">
-            <div class="sc-icon">🌸</div>
+            <div class="sc-icon"></div>
             <h3>Check your symptoms</h3>
             <p>11 questions. 2 minutes. Understand if what you're experiencing could be perimenopause.</p>
             <a href="/quiz" class="btn btn-peach" style="display:block; text-align:center; margin-top:1rem;">Free symptom check →</a>
@@ -185,32 +185,32 @@ function getInitials(name: string): string {
           <div class="sidebar-card">
             <h3 class="sc-section-title">Topic Guides</h3>
             <div class="sc-links">
-              <a href="/guide/sleep" class="sc-link">🌙 Sleep</a>
-              <a href="/guide/weight" class="sc-link">⚖️ Weight & Belly Fat</a>
-              <a href="/guide/mood-memory" class="sc-link">🧠 Mood & Memory</a>
-              <a href="/guide/sexual-wellness" class="sc-link">🌸 Sexual Wellness</a>
-              <a href="/guide/hair-skin" class="sc-link">✨ Hair & Skin</a>
-              <a href="/menopause" class="sc-link">🌿 What Is Menopause?</a>
+              <a href="/guide/sleep" class="sc-link"> Sleep</a>
+              <a href="/guide/weight" class="sc-link"> Weight & Belly Fat</a>
+              <a href="/guide/mood-memory" class="sc-link"> Mood & Memory</a>
+              <a href="/guide/sexual-wellness" class="sc-link"> Sexual Wellness</a>
+              <a href="/guide/hair-skin" class="sc-link"> Hair & Skin</a>
+              <a href="/menopause" class="sc-link"> What Is Menopause?</a>
             </div>
           </div>
 
           <!-- Ask privately -->
           <div class="sidebar-card sidebar-chat">
-            <div class="sc-icon">💬</div>
+            <div class="sc-icon"></div>
             <h3>Ask privately</h3>
             <p>Questions answered privately, any time. No login, no judgment.</p>
-            <a href="/chat" class="sc-chat-btn">Talk privately →</a>
+            <a href="/quiz" class="sc-chat-btn">Check symptoms privately →</a>
           </div>
 
           <!-- Symptom library -->
           <div class="sidebar-card">
             <h3 class="sc-section-title">Symptom Library</h3>
             <div class="sc-links">
-              <a href="/guide/symptoms/hot-flashes" class="sc-link">🌡️ Hot Flashes</a>
-              <a href="/guide/symptoms/sleep-problems" class="sc-link">🌙 Sleep Problems</a>
-              <a href="/guide/symptoms/mood-swings" class="sc-link">😤 Mood Swings</a>
-              <a href="/guide/symptoms/brain-fog" class="sc-link">🧠 Brain Fog</a>
-              <a href="/guide/symptoms/anxiety" class="sc-link">💭 Anxiety</a>
+              <a href="/guide/symptoms/hot-flashes" class="sc-link"> Hot Flashes</a>
+              <a href="/guide/symptoms/sleep-problems" class="sc-link"> Sleep Problems</a>
+              <a href="/guide/symptoms/mood-swings" class="sc-link"> Mood Swings</a>
+              <a href="/guide/symptoms/brain-fog" class="sc-link"> Brain Fog</a>
+              <a href="/guide/symptoms/anxiety" class="sc-link"> Anxiety</a>
               <a href="/guide/symptoms" class="sc-link sc-link--more">View all symptoms →</a>
             </div>
           </div>
@@ -319,6 +319,8 @@ function getInitials(name: string): string {
   }
 
   .question-text {
+    font-family: inherit;
+    margin-top: 0;
     font-size: 1.4rem;
     font-weight: 800;
     color: var(--text);

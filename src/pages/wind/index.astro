@@ -1,5 +1,18 @@
 ---
+import MythsFacts from '../../components/MythsFacts.astro';
+import { HIS_MYTHS } from '../../lib/myths';
+import ProgramLatestFaq from '../../components/ProgramLatestFaq.astro';
+import { faqSchema, breadcrumbSchema } from '../../lib/schema';
 import Layout from '../../layouts/LayoutWind.astro';
+
+const faqs = [
+  { q: "What is andropause?", a: "Andropause is the popular name for the gradual fall in testosterone that some men experience from their late 30s or 40s onwards. Unlike menopause, it is not a sudden stop: levels drop slowly, roughly 1% a year. Doctors usually call symptomatic low testosterone in older men late-onset hypogonadism." },
+  { q: "What are the signs of low testosterone in men?", a: "The most specific signs are reduced sexual desire, fewer morning erections and erectile difficulties. Others include tiredness, low mood or irritability, poorer concentration, loss of muscle and strength, more belly fat and poor sleep. These overlap with stress, depression, thyroid problems and diabetes, so symptoms alone cannot confirm low testosterone." },
+  { q: "How is low testosterone diagnosed?", a: "A doctor looks at your symptoms and orders at least two early-morning blood tests (usually before 10am, when levels are highest), often with LH, FSH, prolactin, blood sugar and thyroid tests to find the cause. A single low reading, or a reading taken later in the day, is not enough." },
+  { q: "Can lifestyle changes raise testosterone?", a: "Yes, often meaningfully. Losing excess weight, especially belly fat, strength training, sleeping 7 to 8 hours, cutting down on alcohol, managing diabetes and treating sleep apnoea can all raise testosterone. For many Indian men, central obesity and diabetes are the biggest drivers, so these come first." },
+  { q: "Is testosterone replacement therapy (TRT) safe?", a: "TRT can help men with confirmed low testosterone and clear symptoms, but it needs a doctor's assessment and regular monitoring of blood count, PSA and side effects. It usually lowers sperm production, so it is not suitable for men trying to father a child. Testosterone bought without a prescription, or from gyms, is unsafe." },
+  { q: "Is His Midlife a medical service?", a: "No. His Midlife is the men's health education programme of The Second Spring. It explains symptoms, tests and options in plain language so you can have a better conversation with a doctor, such as a urologist, endocrinologist or andrologist. It does not diagnose or prescribe." }
+];
 
 const structuredData = [
   {
@@ -8,6 +21,8 @@ const structuredData = [
     description: 'Testosterone decline, energy, mood, and strength in midlife, explained clearly for Indian men.',
     url: 'https://www.thesecondspring.org/wind',
   },
+  breadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'His Midlife', url: '/wind' }]),
+  faqSchema(faqs.map((f) => ({ question: f.q, answer: f.a }))),
 ];
 ---
 
@@ -21,7 +36,7 @@ const structuredData = [
   <section class="hero">
     <div class="container hero-inner">
       <div class="hero-content">
-        <span class="eyebrow">For Indian Men, 35 and Up</span>
+        <span class="eyebrow">Andropause &amp; low testosterone · Indian men 35+</span>
         <h1>The strength doesn't have to fade quietly.</h1>
         <p class="hero-sub">Low energy, low mood, low drive, a body that doesn't respond the way it used to. It's often andropause, a slow, treatable hormonal shift. Not weakness. Not just age.</p>
         <div class="hero-actions">
@@ -112,14 +127,14 @@ const structuredData = [
       </div>
       <div class="symptoms-grid">
         {[
-          { emoji: '🔋', label: 'Low Energy & Fatigue' },
-          { emoji: '💪', label: 'Reduced Muscle & Strength' },
-          { emoji: '😔', label: 'Low Mood or Irritability' },
-          { emoji: '🌙', label: 'Disrupted Sleep' },
-          { emoji: '❤️', label: 'Lower Sex Drive' },
-          { emoji: '⚡', label: 'Erectile Changes' },
-          { emoji: '🧠', label: 'Reduced Focus' },
-          { emoji: '⚖️', label: 'Weight Gain' },
+          { emoji: '', label: 'Low Energy & Fatigue' },
+          { emoji: '', label: 'Reduced Muscle & Strength' },
+          { emoji: '', label: 'Low Mood or Irritability' },
+          { emoji: '', label: 'Disrupted Sleep' },
+          { emoji: '', label: 'Lower Sex Drive' },
+          { emoji: '', label: 'Erectile Changes' },
+          { emoji: '', label: 'Reduced Focus' },
+          { emoji: '', label: 'Weight Gain' },
         ].map(s => (
           <div class="sym-card">
             <span class="sym-emoji">{s.emoji}</span>
@@ -158,6 +173,18 @@ const structuredData = [
     </div>
   </section>
 
+  <!-- MYTHS & FACTS -->
+  <section class="myths-home">
+    <div class="myths-wrap">
+      <p class="myths-kicker">Myths &amp; facts</p>
+      <h2>What you’ve been told vs what’s true</h2>
+      <MythsFacts items={HIS_MYTHS.slice(0, 4)} accent="#2F4561" compact />
+      <p class="myths-more"><a href="/wind/myths">All myths, answered →</a></p>
+    </div>
+  </section>
+
+  <ProgramLatestFaq collection="wind-blog" base="/wind/blog" journalName="His Midlife Journal" accent="#2F4561" faqs={faqs} />
+
   <!-- FINAL CTA -->
   <section class="cta-section">
     <div class="container">
@@ -173,6 +200,14 @@ const structuredData = [
 </Layout>
 
 <style>
+  .myths-home { padding: 5rem 0 1rem; }
+  .myths-wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+  .myths-kicker { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #2F4561; margin: 0 0 .6rem; }
+  .myths-home h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); margin: 0 0 1.6rem; }
+  .myths-more { margin-top: 1.4rem; font-weight: 600; }
+  /* Emoji icons removed for a calmer, more human look; hide their empty containers */
+  [class*="icon"]:empty { display: none; }
+
   /* HERO */
   .hero { padding: 5rem 0 4rem; border-bottom: 1.5px solid var(--line); }
   .hero-content { max-width: 640px; }
