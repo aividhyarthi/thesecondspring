@@ -3,7 +3,7 @@ import Layout from '../../../layouts/LayoutLongevity.astro';
 import { getCollection } from 'astro:content';
 import { findRelated, VERTICAL_META } from '../../../lib/blog-related';
 import { LONGEVITY_TOPICS, pickPostGroups } from '../../../lib/interlink-topics';
-import { abs, articleExtras, countWords, faqSchema, parseFaqFromBody } from '../../../lib/schema';
+import { seoTitle, abs, articleExtras, countWords, faqSchema, parseFaqFromBody } from '../../../lib/schema';
 
 const SITE_URL = 'https://www.thesecondspring.org';
 const now = new Date();
@@ -72,7 +72,7 @@ const structuredData = [
 ---
 
 <Layout
-  title={`${post.data.title} – Life Begins After 40 Journal`}
+  title={seoTitle(post.data.title, "Life Begins After 40")}
   description={post.data.description}
   image={post.data.image}
   structuredData={structuredData}

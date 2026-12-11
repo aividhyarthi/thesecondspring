@@ -1,4 +1,5 @@
 ---
+import FamilyBar from '../components/FamilyBar.astro';
 import { organizationSchema, websiteSchema, programOrganizationSchema, SITE_URL } from '../lib/schema';
 
 interface Props {
@@ -21,7 +22,7 @@ interface Props {
 const {
   title = 'His Midlife – Andropause & Vitality for Indian Men',
   description = 'Testosterone decline, energy, mood, and strength in midlife, explained clearly for Indian men.',
-  image = 'https://thesecondspring.org/og-default.jpg',
+  image = 'https://www.thesecondspring.org/og-default.jpg',
   structuredData,
   canonical,
   ogType = 'website',
@@ -93,6 +94,7 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
     </script>
   </head>
   <body>
+    <FamilyBar current="his" />
 
     <nav class="navbar" id="navbar">
       <div class="container navbar-inner">
@@ -104,7 +106,6 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
           <span class="brand-name">His Midlife</span>
         </a>
         <ul class="nav-links" id="nav-links">
-          <li><a href="/wind" class:list={[{ active: isActive('/wind') && path === '/wind' }]}>Home</a></li>
           <li><a href="/wind/how-it-works" class:list={[{ active: isActive('/wind/how-it-works') }]}>How It Works</a></li>
           <li class="has-dropdown">
             <a href="/wind/guide" class:list={[{ active: isActive('/wind/guide') }]}>
@@ -122,14 +123,12 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
               <a href="/wind/guide/talk-to-doctor" class="dropdown-item"><span class="di-icon">🩺</span><span><span class="di-title">Talk to Your Doctor</span><span class="di-desc">How to prepare</span></span></a>
             </div>
           </li>
-          <li><a href="/wind/quiz" class:list={[{ active: isActive('/wind/quiz') }]}>Symptom Check</a></li>
           <li><a href="/wind/blog" class:list={[{ active: isActive('/wind/blog') }]}>Journal</a></li>
           <li class="mob-menu-cta">
             <a href="/wind/quiz" class="btn btn-primary mob-menu-cta-btn">Take the Symptom Check</a>
           </li>
         </ul>
         <div class="navbar-right">
-          <a href="/" class="all-programs-link">All programs ↗</a>
           <a href="/wind/quiz" class="btn btn-primary navbar-cta">Symptom Check</a>
           <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
             <svg id="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
@@ -161,6 +160,7 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
             <li><a href="/wind/how-it-works">How It Works</a></li>
             <li><a href="/wind/quiz">Symptom Check</a></li>
             <li><a href="/wind/blog">Journal</a></li>
+            <li><a href="/articles">All articles A–Z</a></li>
             <li><a href="/">All Programs</a></li>
           </ul>
         </div>
@@ -298,6 +298,7 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
   .di-desc { display: block; font-size: .76rem; color: var(--ink-muted); margin-top: .1rem; }
 
   .navbar-right { display: flex; align-items: center; gap: 1rem; margin-left: auto; }
+  .navbar .brand, .nav-links > li > a, .navbar-cta { white-space: nowrap; }
   .all-programs-link { font-size: .78rem; font-weight: 600; color: var(--ink-muted); white-space: nowrap; }
   .all-programs-link:hover { color: var(--ink); }
   .navbar-cta { padding: .55rem 1.2rem; font-size: .84rem; }

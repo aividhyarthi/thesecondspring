@@ -1,4 +1,5 @@
 ---
+import FamilyBar from '../components/FamilyBar.astro';
 import { organizationSchema, websiteSchema, programOrganizationSchema, SITE_URL } from '../lib/schema';
 
 interface Props {
@@ -26,7 +27,7 @@ interface Props {
 const {
   title = 'Her Midlife – Perimenopause Support for Indian Women',
   description = 'India\'s first private companion for women navigating perimenopause. Ask anything, understand what\'s happening, and find real support.',
-  image = 'https://thesecondspring.org/og-default.jpg',
+  image = 'https://www.thesecondspring.org/og-default.jpg',
   structuredData,
   canonical,
   ogType = 'website',
@@ -106,6 +107,7 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
   </head>
   <body>
 
+    {!bareLayout && <FamilyBar current="her" />}
     {!bareLayout && (
     <nav class="navbar" id="navbar">
       <div class="container navbar-inner">
@@ -120,10 +122,7 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
         </a>
 
         <ul class="nav-links" id="nav-links">
-          <li><a href="/spring" class:list={[{ active: isActive('/spring') && path === '/spring' }]}>Home</a></li>
-          <li><a href="/how-it-works" class:list={[{ active: isActive('/how-it-works') }]}>How It Works</a></li>
           <li><a href="/community" class:list={[{ active: isActive('/community') }]}>Community</a></li>
-          <li><a href="/stories" class:list={[{ active: isActive('/stories') }]}>Stories</a></li>
 
           <!-- Guide dropdown -->
           <li class="has-dropdown">
@@ -252,16 +251,13 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
               </div>
             </div>
           </li>
-          <li><a href="/team" class:list={[{ active: isActive('/team') }]}>Our Team</a></li>
-          <li><a href="/for-employers" class:list={[{ active: isActive('/for-employers') }]}>For Employers</a></li>
-          <li><a href="/contact" class:list={[{ active: isActive('/contact') }]}>Contact</a></li>
+          <li><a href="/team" class:list={[{ active: isActive('/team') }]}>About</a></li>
           <li class="mob-menu-cta">
             <a href="/quiz" class="btn btn-primary mob-menu-cta-btn">Take the Quiz</a>
           </li>
         </ul>
 
         <div class="navbar-right">
-          <a href="/" class="all-programs-link">All programs ↗</a>
           <a href="/quiz" class="btn btn-primary navbar-cta">Take the Quiz</a>
           <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
             <svg id="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
@@ -318,6 +314,8 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
               <li><a href="/perimenopause">Perimenopause</a></li>
               <li><a href="/for-employers">For Employers</a></li>
               <li><a href="/team">Team</a></li>
+              <li><a href="/stories">Stories</a></li>
+              <li><a href="/articles">All articles A–Z</a></li>
               <li><a href="/contact">Contact</a></li>
               <li><a href="/">All Programs (His Midlife & Life Begins After 40)</a></li>
             </ul>

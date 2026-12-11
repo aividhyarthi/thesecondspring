@@ -7,6 +7,9 @@ const SITE = 'https://www.thesecondspring.org';
 // Static pages with their priority and change frequency
 const staticPages = [
   { path: '/',                          changefreq: 'weekly',  priority: '0.9' },
+  { path: '/articles',                  changefreq: 'daily',   priority: '0.8' },
+  { path: '/stories',                   changefreq: 'monthly', priority: '0.6' },
+  { path: '/voices',                    changefreq: 'monthly', priority: '0.6' },
   { path: '/spring',                    changefreq: 'weekly',  priority: '1.0' },
   { path: '/perimenopause',             changefreq: 'monthly', priority: '0.9' },
   { path: '/perimenopause-explained',   changefreq: 'monthly', priority: '0.8' },
@@ -29,6 +32,8 @@ const staticPages = [
   { path: '/for-employers',             changefreq: 'monthly', priority: '0.6' },
   { path: '/events',                    changefreq: 'weekly',  priority: '0.6' },
   { path: '/contact',                   changefreq: 'yearly',  priority: '0.5' },
+  { path: '/privacy',                   changefreq: 'yearly',  priority: '0.3' },
+  { path: '/terms',                     changefreq: 'yearly',  priority: '0.3' },
   { path: '/myths',                     changefreq: 'monthly', priority: '0.7' },
   { path: '/wind',                      changefreq: 'weekly',  priority: '1.0' },
   { path: '/wind/how-it-works',         changefreq: 'monthly', priority: '0.8' },
@@ -162,6 +167,16 @@ export const GET: APIRoute = async () => {
       lastmod: formatDate(entry.data.date),
       changefreq: 'monthly',
       priority: '0.6',
+    });
+  }
+
+  // Web stories
+  const stories = await getCollection('stories');
+  for (const story of stories) {
+    xml += urlEntry(`${SITE}/stories/${story.id}`, {
+      lastmod: formatDate(story.data.pubDate),
+      changefreq: 'monthly',
+      priority: '0.5',
     });
   }
 

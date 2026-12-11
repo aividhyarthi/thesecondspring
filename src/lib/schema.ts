@@ -372,3 +372,13 @@ export function parseFaqFromBody(body: string | undefined | null): QA[] {
   saveCurrent();
   return results;
 }
+
+/**
+ * Page title for search results. Adds the brand suffix only when the full title
+ * still fits in roughly 62 characters, so the article's own headline is never
+ * cut off in Google, Bing or AI-search citations.
+ */
+export function seoTitle(title: string, suffix: string, max = 62): string {
+  const full = `${title} – ${suffix}`;
+  return full.length <= max ? full : title;
+}

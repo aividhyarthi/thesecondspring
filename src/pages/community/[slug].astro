@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { getCollection } from 'astro:content';
-import { discussionSchema, breadcrumbSchema } from '../../lib/schema';
+import { seoTitle, discussionSchema, breadcrumbSchema } from '../../lib/schema';
 
 const { slug } = Astro.params;
 const all = await getCollection('community');
@@ -55,7 +55,7 @@ function getInitials(name: string): string {
 ---
 
 <Layout
-  title={`${data.question} | The Second Spring Community`}
+  title={seoTitle(data.question, "Her Midlife Community")}
   description={`${data.askerName} from ${data.askerCity} asks: "${data.question}" — answered by ${data.answeredBy}.`}
   structuredData={structuredData}
 >
@@ -79,7 +79,7 @@ function getInitials(name: string): string {
 
           <!-- Question block -->
           <div class="question-block" role="region" aria-label="Question">
-            <p class="question-text">{data.question}</p>
+            <h1 class="question-text">{data.question}</h1>
             <div class="question-meta">
               <span class="asker-text">
                 Asked by <strong>{data.askerName}</strong>, {data.askerAge} · {data.askerCity}
@@ -156,7 +156,7 @@ function getInitials(name: string): string {
             <div class="thread-cta-inner">
               <p class="thread-cta-text">Have a similar question?</p>
               <div class="thread-cta-actions">
-                <a href="/chat" class="btn btn-peach">Ask privately →</a>
+                <a href="/community" class="btn btn-peach">Browse more questions →</a>
                 <a href="/quiz" class="btn btn-outline">Take our symptom check →</a>
               </div>
             </div>
@@ -199,7 +199,7 @@ function getInitials(name: string): string {
             <div class="sc-icon">💬</div>
             <h3>Ask privately</h3>
             <p>Questions answered privately, any time. No login, no judgment.</p>
-            <a href="/chat" class="sc-chat-btn">Talk privately →</a>
+            <a href="/quiz" class="sc-chat-btn">Check symptoms privately →</a>
           </div>
 
           <!-- Symptom library -->
@@ -319,6 +319,8 @@ function getInitials(name: string): string {
   }
 
   .question-text {
+    font-family: inherit;
+    margin-top: 0;
     font-size: 1.4rem;
     font-weight: 800;
     color: var(--text);

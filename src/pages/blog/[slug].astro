@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { getCollection } from 'astro:content';
-import { abs, articleSchema, breadcrumbSchema, countWords, faqSchema, parseFaqFromBody } from '../../lib/schema';
+import { seoTitle, abs, articleSchema, breadcrumbSchema, countWords, faqSchema, parseFaqFromBody } from '../../lib/schema';
 import { findRelated, VERTICAL_META } from '../../lib/blog-related';
 import { WOMEN_TOPICS, pickPostGroups } from '../../lib/interlink-topics';
 
@@ -59,7 +59,7 @@ const structuredData = [
 ---
 
 <Layout
-  title={`${post.data.title}: Her Midlife Journal`}
+  title={seoTitle(post.data.title, "Her Midlife")}
   description={post.data.description}
   image={post.data.image}
   structuredData={structuredData}

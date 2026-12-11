@@ -1,4 +1,5 @@
 import { defineCollection, z } from 'astro:content';
+import { fixImage } from '../lib/images';
 
 const blog = defineCollection({
   type: 'content',
@@ -11,7 +12,7 @@ const blog = defineCollection({
     tags:        z.array(z.string()).default([]),
     readTime:    z.string().default('5 min read'),
     featured:    z.boolean().default(false),
-    image:       z.string().optional(),
+    image:       z.string().optional().transform(fixImage),
     imageAlt:    z.string().optional(),
   }),
 });
@@ -49,7 +50,7 @@ const windBlog = defineCollection({
     tags:        z.array(z.string()).default([]),
     readTime:    z.string().default('5 min read'),
     featured:    z.boolean().default(false),
-    image:       z.string().optional(),
+    image:       z.string().optional().transform(fixImage),
     imageAlt:    z.string().optional(),
   }),
 });
@@ -65,7 +66,7 @@ const longevityBlog = defineCollection({
     tags:        z.array(z.string()).default([]),
     readTime:    z.string().default('5 min read'),
     featured:    z.boolean().default(false),
-    image:       z.string().optional(),
+    image:       z.string().optional().transform(fixImage),
     imageAlt:    z.string().optional(),
   }),
 });

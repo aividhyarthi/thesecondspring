@@ -1,0 +1,43 @@
+---
+// Slim umbrella bar shown above every programme's navigation. It keeps the
+// parent brand visible (one entity for search and AI assistants), and lets a
+// reader switch programme in one tap.
+interface Props { current?: 'her' | 'his' | 'longevity' }
+const { current } = Astro.props;
+const items = [
+  { key: 'her', label: 'Her Midlife', sub: 'Women', href: '/spring' },
+  { key: 'his', label: 'His Midlife', sub: 'Men', href: '/wind' },
+  { key: 'longevity', label: 'Life Begins After 40', sub: 'Everyone', href: '/longevity' },
+];
+---
+<div class="family-bar" role="navigation" aria-label="The Second Spring programmes">
+  <div class="fb-inner">
+    <a href="/" class="fb-brand">The Second Spring</a>
+    <ul class="fb-list">
+      {items.map((i) => (
+        <li>
+          <a href={i.href} class:list={['fb-link', { 'fb-current': i.key === current }]} aria-current={i.key === current ? 'page' : undefined}>
+            {i.label}<span class="fb-sub"> · {i.sub}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</div>
+<style>
+  .family-bar { background: #1A1A1A; color: #E9E6E1; font-family: 'Work Sans', -apple-system, sans-serif; font-size: .75rem; }
+  .fb-inner { max-width: 1180px; margin: 0 auto; padding: .42rem 1.25rem; display: flex; align-items: center; gap: 1.2rem; overflow-x: auto; scrollbar-width: none; }
+  .fb-inner::-webkit-scrollbar { display: none; }
+  .fb-brand { color: #fff; font-weight: 700; letter-spacing: .02em; text-decoration: none; white-space: nowrap; }
+  .fb-list { list-style: none; margin: 0 0 0 auto; padding: 0; display: flex; gap: .3rem; }
+  .fb-link { display: block; padding: .18rem .6rem; border-radius: 100px; color: #CFCBC4; text-decoration: none; white-space: nowrap; }
+  .fb-link:hover { color: #fff; background: rgba(255,255,255,.08); }
+  .fb-current { color: #1A1A1A; background: #fff; font-weight: 600; }
+  .fb-current:hover { color: #1A1A1A; background: #fff; }
+  .fb-sub { opacity: .6; }
+  @media (max-width: 640px) {
+    .fb-sub { display: none; }
+    .fb-brand { display: none; }
+    .fb-list { margin: 0 auto; }
+  }
+</style>
