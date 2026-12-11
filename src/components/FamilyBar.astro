@@ -12,7 +12,7 @@ const items = [
 ---
 <div class="family-bar" role="navigation" aria-label="The Second Spring programmes">
   <div class="fb-inner">
-    <a href="/" class="fb-brand">The Second Spring</a>
+    <a href="/" class="fb-brand" aria-label="The Second Spring home"><svg class="fb-house" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span class="fb-brand-text">The Second Spring</span></a>
     <ul class="fb-list">
       {items.map((i) => (
         <li>
@@ -28,6 +28,7 @@ const items = [
   .family-bar { background: #111111; color: #F5F5F5; font-family: 'Work Sans', -apple-system, sans-serif; font-size: .75rem; }
   .fb-inner { max-width: 1180px; margin: 0 auto; padding: .42rem 1.25rem; display: flex; align-items: center; gap: 1.2rem; overflow-x: auto; scrollbar-width: none; }
   .fb-inner::-webkit-scrollbar { display: none; }
+  .fb-house { display: none; vertical-align: -3px; }
   .fb-brand { color: #FFFFFF; font-weight: 700; letter-spacing: .02em; text-decoration: none; white-space: nowrap; }
   .fb-list { list-style: none; margin: 0 0 0 auto; padding: 0; display: flex; gap: .3rem; }
   .fb-link { display: block; padding: .18rem .6rem; border-radius: 100px; color: #DDDDDD; text-decoration: none; white-space: nowrap; }
@@ -36,8 +37,10 @@ const items = [
   .fb-current:hover { color: #111111; background: #FFFFFF; }
   .fb-sub { opacity: .6; }
   @media (max-width: 640px) {
+    .fb-house { display: inline-block; }
     .fb-sub { display: none; }
-    .fb-brand { display: none; }
-    .fb-list { margin: 0 auto; }
+    .fb-brand-text { display: none; }
+    .fb-list { margin: 0; }
+    .fb-inner { gap: .6rem; }
   }
 </style>
