@@ -3,15 +3,15 @@
    Loaded by every layout; deliberately overrides the old per-template styles
    so the site reads as one considered publication, not three templates. */
 :root {
-  --ts-paper: #FBF7F1;
-  --ts-paper-2: #F3ECE1;
-  --ts-ink: #2A221D;
-  --ts-ink-soft: #5E544B;
-  --ts-line: #E5DACB;
-  --ts-her: #9B3D3A;      /* clay / kumkum */
-  --ts-his: #2F4561;      /* indigo */
-  --ts-long: #4E6B47;     /* tulsi */
-  --ts-turmeric: #B07F2A;
+  --ts-paper: #FFFFFF;
+  --ts-paper-2: #F5F5F5;
+  --ts-ink: #111111;
+  --ts-ink-soft: #555555;
+  --ts-line: #DDDDDD;
+  --ts-her: #111111;      /* clay / kumkum */
+  --ts-his: #111111;      /* indigo */
+  --ts-long: #555555;     /* tulsi */
+  --ts-turmeric: #111111;
   --ts-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
 }
 
@@ -57,3 +57,13 @@ main [class*="card"], main .step-box, main .faq-item, main .symptom-card {
   font-family: var(--ts-serif) !important; font-weight: 500 !important;
   letter-spacing: -0.01em !important; text-transform: none !important;
 }
+
+/* Mono theme: kicker labels are plain dark text (they used to sit on coloured pills). */
+main .page-eyebrow, main .comm-eyebrow, main .hero-eyebrow, main .jh-label, main .intro-badge,
+main .g-eyebrow, main .eyebrow-badge { color: #555 !important; }
+
+/* Layout fixes found in the UX walkthrough */
+.featured-main { min-width: 0; }                       /* Journal slider no longer overflows phones */
+.page-hero::after, .page-hero::before { display: none !important; }  /* decorative droplet */
+.page-hero .hero-sub { color: #555 !important; }
+.page-hero .btn-outline-white { color: #111 !important; border-color: #111 !important; }

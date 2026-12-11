@@ -178,12 +178,12 @@ const structuredData = [
     <div class="myths-wrap">
       <p class="myths-kicker">Myths &amp; facts</p>
       <h2>What you’ve been told vs what’s true</h2>
-      <MythsFacts items={HIS_MYTHS.slice(0, 4)} accent="#2F4561" compact />
+      <MythsFacts items={HIS_MYTHS.slice(0, 4)} accent="#111111" compact />
       <p class="myths-more"><a href="/wind/myths">All myths, answered →</a></p>
     </div>
   </section>
 
-  <ProgramLatestFaq collection="wind-blog" base="/wind/blog" journalName="His Midlife Journal" accent="#2F4561" faqs={faqs} />
+  <ProgramLatestFaq collection="wind-blog" base="/wind/blog" journalName="His Midlife Journal" accent="#111111" faqs={faqs} />
 
   <!-- FINAL CTA -->
   <section class="cta-section">
@@ -202,7 +202,7 @@ const structuredData = [
 <style>
   .myths-home { padding: 5rem 0 1rem; }
   .myths-wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
-  .myths-kicker { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #2F4561; margin: 0 0 .6rem; }
+  .myths-kicker { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #111111; margin: 0 0 .6rem; }
   .myths-home h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); margin: 0 0 1.6rem; }
   .myths-more { margin-top: 1.4rem; font-weight: 600; }
   /* Emoji icons removed for a calmer, more human look; hide their empty containers */
@@ -257,17 +257,17 @@ const structuredData = [
     display: inline-block; font-size: .76rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
     color: #A8A8A8; background: rgba(255,255,255,.08); padding: .35rem .9rem; border-radius: 100px; margin-bottom: 1rem;
   }
-  .dark-title { font-family: 'Archivo', sans-serif; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 900; color: #fff; margin-bottom: 2.5rem; }
+  .dark-title { font-family: 'Archivo', sans-serif; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 900; color: #FFFFFF; margin-bottom: 2.5rem; }
   .steps-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
   .step-box { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1); border-radius: var(--radius-lg); padding: 1.75rem 1.4rem; }
-  .step-num { width: 36px; height: 36px; border-radius: 50%; background: #fff; color: #111; font-size: 1rem; font-weight: 900; display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; }
-  .step-title { font-size: .98rem; font-weight: 800; color: #fff; margin-bottom: .5rem; }
+  .step-num { width: 36px; height: 36px; border-radius: 50%; background: #FFFFFF; color: #111; font-size: 1rem; font-weight: 900; display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; }
+  .step-title { font-size: .98rem; font-weight: 800; color: #FFFFFF; margin-bottom: .5rem; }
   .step-desc { font-size: .84rem; color: #B0B0B0; line-height: 1.6; }
 
   /* SYMPTOMS */
   .symptoms-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
   .sym-card {
-    background: #fff; border: 1.5px solid var(--line); border-radius: var(--radius);
+    background: #FFFFFF; border: 1.5px solid var(--line); border-radius: var(--radius);
     padding: 1.75rem 1.25rem; display: flex; flex-direction: column; align-items: center;
     gap: .6rem; text-align: center; transition: all .18s;
   }
@@ -278,19 +278,19 @@ const structuredData = [
   /* WHAT HELPS */
   .section-mid { background: var(--bg-mid); }
   .helps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
-  .helps-card { background: #fff; border: 1.5px solid var(--line); border-radius: var(--radius); padding: 1.75rem 1.5rem; }
+  .helps-card { background: #FFFFFF; border: 1.5px solid var(--line); border-radius: var(--radius); padding: 1.75rem 1.5rem; }
   .helps-card h3 { font-family: 'Archivo', sans-serif; font-size: 1.05rem; font-weight: 800; margin-bottom: .6rem; }
   .helps-card p { font-size: .87rem; color: var(--ink-soft); line-height: 1.65; }
 
   /* FINAL CTA */
   .cta-section { background: var(--dark); padding: 6rem 0; text-align: center; }
   .cta-inner { display: flex; flex-direction: column; align-items: center; gap: 1.25rem; max-width: 600px; margin: 0 auto; }
-  .cta-title { font-family: 'Archivo', sans-serif; font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 900; color: #fff; line-height: 1.2; }
+  .cta-title { font-family: 'Archivo', sans-serif; font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 900; color: #FFFFFF; line-height: 1.2; }
   .cta-desc { font-size: 1.02rem; color: #B0B0B0; }
   .cta-fine { font-size: .78rem; color: #9C9C9C; margin-top: .5rem; }
   .cta-fine a { color: #C9C9C9; text-decoration: underline; }
-  .cta-fine a:hover { color: #fff; }
-  .cta-section .btn-primary { background: #fff; color: #111; border-color: #fff; }
+  .cta-fine a:hover { color: #FFFFFF; }
+  .cta-section .btn-primary { background: #FFFFFF; color: #111; border-color: #FFFFFF; }
   .cta-section .btn-primary:hover { background: #E8E8E8; }
 
   @media (max-width: 880px) {

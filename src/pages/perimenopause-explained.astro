@@ -151,7 +151,7 @@ const structuredData = [
           <!-- Perimenopause wavy -->
           <div class="graph-phase graph-phase--peri">
             <svg class="graph-wave" viewBox="0 0 260 80" preserveAspectRatio="none">
-              <polyline points="0,35 20,15 40,50 60,10 80,55 100,20 120,60 140,15 160,45 180,25 200,55 220,30 240,50 260,20" fill="none" stroke="#D4845A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <polyline points="0,35 20,15 40,50 60,10 80,55 100,20 120,60 140,15 160,45 180,25 200,55 220,30 240,50 260,20" fill="none" stroke="#111111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <div class="graph-phase-label">Perimenopause<br/><span>Erratic surges &amp; drops</span></div>
           </div>
@@ -205,16 +205,16 @@ const structuredData = [
         <div class="body-silhouette">
           <svg viewBox="0 0 120 260" xmlns="http://www.w3.org/2000/svg" class="silhouette-svg">
             <!-- Head -->
-            <ellipse cx="60" cy="28" rx="22" ry="26" fill="#D4845A" opacity=".18"/>
+            <ellipse cx="60" cy="28" rx="22" ry="26" fill="#111111" opacity=".18"/>
             <!-- Neck -->
-            <rect x="52" y="52" width="16" height="14" rx="4" fill="#D4845A" opacity=".15"/>
+            <rect x="52" y="52" width="16" height="14" rx="4" fill="#111111" opacity=".15"/>
             <!-- Body -->
-            <path d="M30 66 Q20 90 22 130 Q24 160 30 180 Q40 200 60 200 Q80 200 90 180 Q96 160 98 130 Q100 90 90 66 Q75 58 60 58 Q45 58 30 66Z" fill="#2F3F2B" opacity=".08"/>
+            <path d="M30 66 Q20 90 22 130 Q24 160 30 180 Q40 200 60 200 Q80 200 90 180 Q96 160 98 130 Q100 90 90 66 Q75 58 60 58 Q45 58 30 66Z" fill="#111111" opacity=".08"/>
             <!-- Glow dots for organs -->
-            <circle cx="60" cy="28" r="5" fill="#D4845A" opacity=".5"/>
-            <circle cx="60" cy="90" r="5" fill="#D4845A" opacity=".4"/>
-            <circle cx="60" cy="115" r="5" fill="#D4845A" opacity=".4"/>
-            <circle cx="60" cy="145" r="5" fill="#D4845A" opacity=".35"/>
+            <circle cx="60" cy="28" r="5" fill="#111111" opacity=".5"/>
+            <circle cx="60" cy="90" r="5" fill="#111111" opacity=".4"/>
+            <circle cx="60" cy="115" r="5" fill="#111111" opacity=".4"/>
+            <circle cx="60" cy="145" r="5" fill="#111111" opacity=".35"/>
           </svg>
         </div>
 
@@ -383,83 +383,83 @@ const structuredData = [
 <style>
   /* HERO */
   .ig-hero {
-    background: linear-gradient(135deg, #0F2A1A 0%, #2F3F2B 60%, #4E6B47 100%);
-    color: #fff;
+    background: linear-gradient(135deg, #111111 0%, #111111 60%, #555555 100%);
+    color: #FFFFFF;
     padding: 6rem 0 5rem;
     text-align: center;
   }
   .ig-hero-inner { max-width: 680px; margin: 0 auto; }
   .ig-eyebrow { display: inline-block; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2); color: rgba(255,255,255,.85); font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: .4rem 1rem; border-radius: 100px; margin-bottom: 1.25rem; }
-  .ig-hero h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 900; letter-spacing: -.03em; color: #fff; margin-bottom: 1rem; }
+  .ig-hero h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 900; letter-spacing: -.03em; color: #FFFFFF; margin-bottom: 1rem; }
   .ig-hero p { font-size: 1.1rem; color: rgba(255,255,255,.75); margin-bottom: 2rem; }
   .ig-share-row { display: flex; align-items: center; justify-content: center; gap: 1rem; flex-wrap: wrap; }
   .ig-share-label { font-size: .85rem; color: rgba(255,255,255,.55); }
   .ig-share-btn { font-size: .82rem; font-weight: 700; padding: .45rem 1rem; border-radius: 99px; text-decoration: none; }
-  .ig-wa { background: #25D366; color: #fff; }
+  .ig-wa { background: #111111; color: #FFFFFF; }
 
   /* SECTIONS */
   .ig-section { padding: 5rem 0; }
-  .bg-white { background: #fff; }
-  .bg-cream { background: var(--cream, #F9F5F0); }
-  .ig-card-label { font-size: .72rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--green, #2F3F2B); background: var(--green-light, #E8F0EB); display: inline-block; padding: .3rem .9rem; border-radius: 99px; margin-bottom: 1rem; }
+  .bg-white { background: #FFFFFF; }
+  .bg-cream { background: var(--cream, #FFFFFF); }
+  .ig-card-label { font-size: .72rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--green, #111111); background: var(--green-light, #F5F5F5); display: inline-block; padding: .3rem .9rem; border-radius: 99px; margin-bottom: 1rem; }
   .ig-card-label.center { display: block; text-align: center; }
-  .ig-section-title { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 900; letter-spacing: -.025em; color: var(--text, #2A221D); margin-bottom: .75rem; text-align: center; }
+  .ig-section-title { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 900; letter-spacing: -.025em; color: var(--text, #111111); margin-bottom: .75rem; text-align: center; }
   .ig-section-sub { font-size: 1rem; color: var(--text-secondary, #555); line-height: 1.7; text-align: center; max-width: 600px; margin: 0 auto 3rem; }
-  .ig-card--full { background: var(--cream, #F9F5F0); border-radius: 20px; padding: 2.5rem; }
-  .ig-card-title { font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 900; color: var(--text, #2A221D); letter-spacing: -.02em; margin-bottom: 2rem; }
-  .ig-card-title em { font-style: normal; color: var(--green, #2F3F2B); }
+  .ig-card--full { background: var(--cream, #FFFFFF); border-radius: 20px; padding: 2.5rem; }
+  .ig-card-title { font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 900; color: var(--text, #111111); letter-spacing: -.02em; margin-bottom: 2rem; }
+  .ig-card-title em { font-style: normal; color: var(--green, #111111); }
 
   /* TIMELINE */
   .timeline-wrap { display: flex; flex-direction: column; gap: 0; max-width: 640px; }
   .tl-item { display: flex; gap: 1.5rem; align-items: flex-start; padding-bottom: .5rem; }
   .tl-line { width: 2px; background: var(--border, #e0e0e0); height: 2rem; margin-left: 11px; }
   .tl-dot { width: 24px; height: 24px; border-radius: 50%; flex-shrink: 0; margin-top: .2rem; }
-  .tl-dot--green { background: var(--green, #2F3F2B); }
-  .tl-dot--peach { background: #D4845A; box-shadow: 0 0 0 6px rgba(212,132,90,.2); }
+  .tl-dot--green { background: var(--green, #111111); }
+  .tl-dot--peach { background: #111111; box-shadow: 0 0 0 6px rgba(17,17,17,.2); }
   .tl-dot--pulse { animation: pulse 2s infinite; }
-  @keyframes pulse { 0%,100% { box-shadow: 0 0 0 4px rgba(212,132,90,.2); } 50% { box-shadow: 0 0 0 10px rgba(212,132,90,.08); } }
+  @keyframes pulse { 0%,100% { box-shadow: 0 0 0 4px rgba(17,17,17,.2); } 50% { box-shadow: 0 0 0 10px rgba(17,17,17,.08); } }
   .tl-dot--muted { background: var(--border, #ccc); }
   .tl-dot--light { background: #ddd; }
   .tl-age { font-size: .75rem; font-weight: 700; color: var(--text-muted, #888); text-transform: uppercase; letter-spacing: .06em; margin-bottom: .2rem; }
-  .tl-label { font-size: 1rem; font-weight: 800; color: var(--text, #2A221D); margin-bottom: .3rem; }
-  .tl-label--highlight { color: #D4845A; }
+  .tl-label { font-size: 1rem; font-weight: 800; color: var(--text, #111111); margin-bottom: .3rem; }
+  .tl-label--highlight { color: #111111; }
   .tl-desc { font-size: .88rem; color: var(--text-secondary, #555); line-height: 1.6; }
 
   /* CALLOUT */
-  .ig-callout { display: flex; gap: 1rem; align-items: flex-start; background: var(--green-light, #E8F0EB); border-left: 4px solid var(--green, #2F3F2B); border-radius: 0 12px 12px 0; padding: 1.1rem 1.25rem; margin-top: 2rem; font-size: .9rem; color: var(--text, #2A221D); line-height: 1.65; }
-  .ig-callout--peach { background: #FEF3EC; border-color: #D4845A; }
+  .ig-callout { display: flex; gap: 1rem; align-items: flex-start; background: var(--green-light, #F5F5F5); border-left: 4px solid var(--green, #111111); border-radius: 0 12px 12px 0; padding: 1.1rem 1.25rem; margin-top: 2rem; font-size: .9rem; color: var(--text, #111111); line-height: 1.65; }
+  .ig-callout--peach { background: #FFFFFF; border-color: #111111; }
   .ig-callout-icon { font-size: 1.3rem; flex-shrink: 0; }
 
   /* HORMONES */
   .hormone-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2rem; }
   .hormone-card { border-radius: 20px; padding: 2rem; }
-  .hormone-card--oestrogen { background: linear-gradient(135deg, #FEF3EC, #FDDCC8); border: 2px solid #D4845A; }
-  .hormone-card--progesterone { background: linear-gradient(135deg, #E8F0EB, #C8DDD0); border: 2px solid var(--green, #2F3F2B); }
+  .hormone-card--oestrogen { background: linear-gradient(135deg, #FFFFFF, #F5F5F5); border: 2px solid #111111; }
+  .hormone-card--progesterone { background: linear-gradient(135deg, #F5F5F5, #DDDDDD); border: 2px solid var(--green, #111111); }
   .hormone-icon { font-size: 2.5rem; margin-bottom: .75rem; }
   .hormone-name { font-size: 1.4rem; font-weight: 900; letter-spacing: -.02em; margin-bottom: .2rem; }
-  .hormone-card--oestrogen .hormone-name { color: #9D4E1E; }
-  .hormone-card--progesterone .hormone-name { color: #2F3F2B; }
+  .hormone-card--oestrogen .hormone-name { color: #111111; }
+  .hormone-card--progesterone .hormone-name { color: #111111; }
   .hormone-subtitle { font-size: .83rem; font-weight: 600; opacity: .65; margin-bottom: 1.25rem; text-transform: uppercase; letter-spacing: .06em; }
   .hormone-list { list-style: none; display: flex; flex-direction: column; gap: .4rem; margin-bottom: 1.5rem; }
-  .hormone-list li { font-size: .88rem; padding-left: 1.2rem; position: relative; color: var(--text, #2A221D); }
+  .hormone-list li { font-size: .88rem; padding-left: 1.2rem; position: relative; color: var(--text, #111111); }
   .hormone-list li::before { content: '✓'; position: absolute; left: 0; font-size: .75rem; font-weight: 700; }
-  .hormone-card--oestrogen .hormone-list li::before { color: #D4845A; }
-  .hormone-card--progesterone .hormone-list li::before { color: var(--green, #2F3F2B); }
+  .hormone-card--oestrogen .hormone-list li::before { color: #111111; }
+  .hormone-card--progesterone .hormone-list li::before { color: var(--green, #111111); }
   .hormone-what-happens { border-radius: 10px; padding: .85rem 1rem; }
-  .hormone-card--oestrogen .hormone-what-happens { background: rgba(212,132,90,.12); }
-  .hormone-card--progesterone .hormone-what-happens { background: rgba(26,61,43,.1); }
+  .hormone-card--oestrogen .hormone-what-happens { background: rgba(17,17,17,.12); }
+  .hormone-card--progesterone .hormone-what-happens { background: rgba(17,17,17,.1); }
   .hwh-label { font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; margin-bottom: .35rem; }
-  .hormone-card--oestrogen .hwh-label { color: #9D4E1E; }
-  .hormone-card--progesterone .hwh-label { color: #2F3F2B; }
+  .hormone-card--oestrogen .hwh-label { color: #111111; }
+  .hormone-card--progesterone .hwh-label { color: #111111; }
   .hwh-desc { font-size: .85rem; line-height: 1.6; }
 
   /* GRAPH */
-  .graph-wrap { background: #F9F5F0; border-radius: 20px; padding: 2rem; margin: 2rem 0; }
+  .graph-wrap { background: #FFFFFF; border-radius: 20px; padding: 2rem; margin: 2rem 0; }
   .graph-y-label { font-size: .75rem; font-weight: 700; color: var(--text-muted, #888); text-transform: uppercase; letter-spacing: .06em; margin-bottom: .75rem; }
   .graph-area { display: flex; align-items: flex-end; gap: 0; height: 100px; border-bottom: 2px solid var(--border, #e0e0e0); border-left: 2px solid var(--border, #e0e0e0); margin-bottom: .5rem; }
   .graph-phase { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; position: relative; padding-bottom: .5rem; }
-  .graph-line-stable { position: absolute; top: 38%; left: 0; right: 0; height: 3px; background: var(--green, #2F3F2B); border-radius: 2px; }
-  .graph-line-low { position: absolute; top: 78%; left: 0; right: 0; height: 3px; background: #D4845A; border-radius: 2px; opacity: .5; }
+  .graph-line-stable { position: absolute; top: 38%; left: 0; right: 0; height: 3px; background: var(--green, #111111); border-radius: 2px; }
+  .graph-line-low { position: absolute; top: 78%; left: 0; right: 0; height: 3px; background: #111111; border-radius: 2px; opacity: .5; }
   .graph-phase--peri { flex: 2; }
   .graph-wave { width: 100%; height: 80px; }
   .graph-phase-label { font-size: .72rem; font-weight: 700; color: var(--text-muted, #888); text-align: center; line-height: 1.4; padding: 0 .5rem; }
@@ -468,67 +468,67 @@ const structuredData = [
 
   /* BODY MAP */
   .body-map-wrap { display: grid; grid-template-columns: 1fr 140px 1fr; gap: 1.5rem; align-items: center; margin-top: 2rem; }
-  .bm-item { background: #fff; border-radius: 14px; padding: 1rem 1.1rem; margin-bottom: .75rem; border: 1.5px solid var(--border-light, #eee); }
+  .bm-item { background: #FFFFFF; border-radius: 14px; padding: 1rem 1.1rem; margin-bottom: .75rem; border: 1.5px solid var(--border-light, #eee); }
   .bm-item--right { text-align: right; }
-  .bm-organ { font-size: .88rem; font-weight: 800; color: var(--text, #2A221D); margin-bottom: .2rem; }
+  .bm-organ { font-size: .88rem; font-weight: 800; color: var(--text, #111111); margin-bottom: .2rem; }
   .bm-effect { font-size: .78rem; color: var(--text-muted, #888); margin-bottom: .25rem; }
-  .bm-symptom { font-size: .8rem; color: #D4845A; font-weight: 600; }
+  .bm-symptom { font-size: .8rem; color: #111111; font-weight: 600; }
   .body-silhouette { display: flex; justify-content: center; }
   .silhouette-svg { width: 100%; max-width: 120px; }
 
   /* STAGES */
   .stages-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2rem; }
   .stage-card { border-radius: 20px; padding: 2rem; }
-  .stage-card--early { background: #FEF9F5; border: 2px solid #FDDCC8; }
-  .stage-card--late { background: #F0F5F2; border: 2px solid #C8DDD0; }
-  .stage-badge { display: inline-block; font-size: .75rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; padding: .3rem .85rem; border-radius: 99px; margin-bottom: .6rem; background: #D4845A; color: #fff; }
-  .stage-badge--late { background: var(--green, #2F3F2B); }
+  .stage-card--early { background: #FFFFFF; border: 2px solid #F5F5F5; }
+  .stage-card--late { background: #F0F5F2; border: 2px solid #DDDDDD; }
+  .stage-badge { display: inline-block; font-size: .75rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; padding: .3rem .85rem; border-radius: 99px; margin-bottom: .6rem; background: #111111; color: #FFFFFF; }
+  .stage-badge--late { background: var(--green, #111111); }
   .stage-duration { font-size: .82rem; color: var(--text-muted, #888); margin-bottom: 1.25rem; }
   .stage-hormones { display: flex; flex-direction: column; gap: .6rem; margin-bottom: 1.5rem; }
   .sh-row { display: flex; align-items: center; gap: .75rem; }
-  .sh-name { font-size: .75rem; font-weight: 700; width: 90px; flex-shrink: 0; color: var(--text, #2A221D); }
+  .sh-name { font-size: .75rem; font-weight: 700; width: 90px; flex-shrink: 0; color: var(--text, #111111); }
   .sh-bar { flex: 1; height: 8px; background: #e5e5e5; border-radius: 99px; overflow: hidden; }
   .sh-fill { height: 100%; border-radius: 99px; }
-  .sh-fill--erratic { width: 70%; background: linear-gradient(90deg, #D4845A, #FBBF81, #D4845A); background-size: 200%; animation: shimmer 2s infinite; }
+  .sh-fill--erratic { width: 70%; background: linear-gradient(90deg, #111111, #DDDDDD, #111111); background-size: 200%; animation: shimmer 2s infinite; }
   @keyframes shimmer { 0% { background-position: 0% } 100% { background-position: 200% } }
-  .sh-fill--low { background: var(--green, #2F3F2B); opacity: .5; }
-  .sh-fill--declining { background: #D4845A; }
-  .sh-fill--verylow { background: #D4845A; opacity: .4; }
+  .sh-fill--low { background: var(--green, #111111); opacity: .5; }
+  .sh-fill--declining { background: #111111; }
+  .sh-fill--verylow { background: #111111; opacity: .4; }
   .sh-note { font-size: .72rem; color: var(--text-muted, #888); width: 110px; flex-shrink: 0; }
   .stage-symptoms .ss-title { font-size: .75rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--text-muted, #888); margin-bottom: .5rem; }
   .stage-symptoms ul { list-style: none; display: flex; flex-direction: column; gap: .35rem; }
-  .stage-symptoms li { font-size: .85rem; color: var(--text, #2A221D); padding-left: 1.1rem; position: relative; line-height: 1.5; }
-  .stage-symptoms li::before { content: '·'; position: absolute; left: 0; font-size: 1.2rem; line-height: 1; color: #D4845A; font-weight: 900; }
+  .stage-symptoms li { font-size: .85rem; color: var(--text, #111111); padding-left: 1.1rem; position: relative; line-height: 1.5; }
+  .stage-symptoms li::before { content: '·'; position: absolute; left: 0; font-size: 1.2rem; line-height: 1; color: #111111; font-weight: 900; }
 
   /* INDIA GRID */
   .india-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 2rem; }
-  .india-card { background: #fff; border-radius: 16px; padding: 1.5rem; border: 1.5px solid var(--border-light, #eee); }
+  .india-card { background: #FFFFFF; border-radius: 16px; padding: 1.5rem; border: 1.5px solid var(--border-light, #eee); }
   .india-icon { font-size: 2rem; margin-bottom: .75rem; }
-  .india-title { font-size: .97rem; font-weight: 800; color: var(--text, #2A221D); margin-bottom: .4rem; }
+  .india-title { font-size: .97rem; font-weight: 800; color: var(--text, #111111); margin-bottom: .4rem; }
   .india-desc { font-size: .85rem; color: var(--text-secondary, #555); line-height: 1.65; }
 
   /* HELPS */
   .helps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2rem; }
-  .helps-col { background: var(--cream, #F9F5F0); border-radius: 16px; padding: 1.5rem; }
+  .helps-col { background: var(--cream, #FFFFFF); border-radius: 16px; padding: 1.5rem; }
   .helps-head { font-size: .9rem; font-weight: 800; margin-bottom: 1rem; padding-bottom: .75rem; border-bottom: 2px solid; }
-  .helps-head--medical { border-color: #D4845A; color: #9D4E1E; }
-  .helps-head--lifestyle { border-color: var(--green, #2F3F2B); color: var(--green, #2F3F2B); }
-  .helps-head--support { border-color: #7FB89A; color: #4E6B47; }
+  .helps-head--medical { border-color: #111111; color: #111111; }
+  .helps-head--lifestyle { border-color: var(--green, #111111); color: var(--green, #111111); }
+  .helps-head--support { border-color: #111111; color: #555555; }
   .helps-list { list-style: none; display: flex; flex-direction: column; gap: .6rem; }
-  .helps-list li { font-size: .85rem; color: var(--text, #2A221D); line-height: 1.55; padding-left: 1rem; position: relative; }
-  .helps-list li::before { content: '→'; position: absolute; left: 0; color: var(--green, #2F3F2B); font-size: .75rem; }
+  .helps-list li { font-size: .85rem; color: var(--text, #111111); line-height: 1.55; padding-left: 1rem; position: relative; }
+  .helps-list li::before { content: '→'; position: absolute; left: 0; color: var(--green, #111111); font-size: .75rem; }
 
   /* CTA */
-  .ig-cta-section { background: linear-gradient(135deg, #0F2A1A, #2F3F2B); padding: 5rem 0; color: #fff; }
+  .ig-cta-section { background: linear-gradient(135deg, #111111, #111111); padding: 5rem 0; color: #FFFFFF; }
   .ig-cta-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
-  .ig-cta-left h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 900; letter-spacing: -.03em; color: #fff; margin-bottom: .75rem; }
+  .ig-cta-left h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 900; letter-spacing: -.03em; color: #FFFFFF; margin-bottom: .75rem; }
   .ig-cta-left p { font-size: 1rem; color: rgba(255,255,255,.75); margin-bottom: 1.75rem; line-height: 1.65; }
   .ig-cta-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
-  .btn-outline-white { display: inline-flex; align-items: center; padding: .75rem 1.5rem; border: 2px solid rgba(255,255,255,.4); color: #fff; border-radius: 99px; font-weight: 700; font-size: .9rem; text-decoration: none; transition: all .18s; }
+  .btn-outline-white { display: inline-flex; align-items: center; padding: .75rem 1.5rem; border: 2px solid rgba(255,255,255,.4); color: #FFFFFF; border-radius: 99px; font-weight: 700; font-size: .9rem; text-decoration: none; transition: all .18s; }
   .btn-outline-white:hover { background: rgba(255,255,255,.1); }
   .ig-stat-col { display: flex; flex-direction: column; gap: 1rem; }
   .ig-stat { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); border-radius: 14px; padding: 1.25rem 1.5rem; display: flex; flex-direction: column; gap: .25rem; }
-  .ig-stat-num { font-size: 2rem; font-weight: 900; color: #FBBF81; letter-spacing: -.03em; }
+  .ig-stat-num { font-size: 2rem; font-weight: 900; color: #DDDDDD; letter-spacing: -.03em; }
   .ig-stat-label { font-size: .83rem; color: rgba(255,255,255,.7); line-height: 1.4; }
 
   /* RESPONSIVE */

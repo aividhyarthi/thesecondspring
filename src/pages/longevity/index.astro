@@ -162,12 +162,12 @@ const structuredData = [
     <div class="myths-wrap">
       <p class="myths-kicker">Myths &amp; facts</p>
       <h2>What you’ve been told vs what’s true</h2>
-      <MythsFacts items={LONGEVITY_MYTHS.slice(0, 4)} accent="#4E6B47" compact />
+      <MythsFacts items={LONGEVITY_MYTHS.slice(0, 4)} accent="#555555" compact />
       <p class="myths-more"><a href="/longevity/myths">All myths, answered →</a></p>
     </div>
   </section>
 
-  <ProgramLatestFaq collection="longevity-blog" base="/longevity/blog" journalName="Life Begins After 40 Journal" accent="#4E6B47" faqs={faqs} />
+  <ProgramLatestFaq collection="longevity-blog" base="/longevity/blog" journalName="Life Begins After 40 Journal" accent="#555555" faqs={faqs} />
 
   <!-- FINAL CTA -->
   <section class="cta-section">
@@ -186,7 +186,7 @@ const structuredData = [
 <style>
   .myths-home { padding: 5rem 0 1rem; }
   .myths-wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
-  .myths-kicker { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #4E6B47; margin: 0 0 .6rem; }
+  .myths-kicker { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #555555; margin: 0 0 .6rem; }
   .myths-home h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); margin: 0 0 1.6rem; }
   .myths-more { margin-top: 1.4rem; font-weight: 600; }
   /* Emoji icons removed for a calmer, more human look; hide their empty containers */
@@ -228,17 +228,17 @@ const structuredData = [
   .hbar-group { display: flex; flex-direction: column; gap: 1.1rem; }
   .hbar-row { display: flex; align-items: center; gap: 1rem; }
   .hbar-name { width: 90px; flex-shrink: 0; font-size: .84rem; font-weight: 700; color: var(--ink); }
-  .hbar-track { flex: 1; background: #fff; border: 1px solid var(--line); border-radius: 99px; height: 30px; overflow: hidden; }
+  .hbar-track { flex: 1; background: #FFFFFF; border: 1px solid var(--line); border-radius: 99px; height: 30px; overflow: hidden; }
   .hbar-fill { height: 100%; border-radius: 99px; display: flex; align-items: center; justify-content: flex-end; padding-right: .75rem; }
   .hbar-fill--full { background: var(--accent-deep); }
   .hbar-fill--partial { background: var(--accent); }
-  .hbar-val { font-size: .76rem; font-weight: 800; color: #fff; white-space: nowrap; }
+  .hbar-val { font-size: .76rem; font-weight: 800; color: #FFFFFF; white-space: nowrap; }
   .chart-note { font-size: .76rem; color: var(--ink-muted); margin-top: 1.25rem; line-height: 1.55; }
 
   /* FACTS */
   .facts-section { background: var(--bg-mid); }
   .facts-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
-  .fact-card { background: #fff; border: 1.5px solid var(--line); border-radius: var(--radius); padding: 1.75rem 1.4rem; }
+  .fact-card { background: #FFFFFF; border: 1.5px solid var(--line); border-radius: var(--radius); padding: 1.75rem 1.4rem; }
   .fact-num { font-family: 'Lora', serif; font-size: 2rem; font-weight: 700; color: var(--accent-deep); margin-bottom: .6rem; }
   .fact-text { font-size: .84rem; color: var(--ink-soft); line-height: 1.6; }
   @media (max-width: 880px) {
@@ -250,32 +250,32 @@ const structuredData = [
   }
 
   /* DARK SECTION */
-  .section-dark { background: var(--accent-deep); color: #D3E0D0; }
+  .section-dark { background: var(--accent-deep); color: #DDDDDD; }
   .label-light {
     display: inline-block; font-size: .76rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
-    color: #C3D6C0; background: rgba(255,255,255,.1); padding: .35rem .9rem; border-radius: 100px; margin-bottom: 1rem;
+    color: #DDDDDD; background: rgba(255,255,255,.1); padding: .35rem .9rem; border-radius: 100px; margin-bottom: 1rem;
   }
-  .dark-title { font-family: 'Lora', serif; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 700; color: #fff; margin-bottom: 2.5rem; }
+  .dark-title { font-family: 'Lora', serif; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 700; color: #FFFFFF; margin-bottom: 2.5rem; }
   .pillars-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
   .pillar-box { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: var(--radius-lg); padding: 1.75rem 1.4rem; }
   .pillar-icon { font-size: 1.8rem; margin-bottom: 1rem; }
-  .pillar-title { font-size: .98rem; font-weight: 700; color: #fff; margin-bottom: .5rem; }
-  .pillar-desc { font-size: .84rem; color: #B7C8B4; line-height: 1.6; }
+  .pillar-title { font-size: .98rem; font-weight: 700; color: #FFFFFF; margin-bottom: .5rem; }
+  .pillar-desc { font-size: .84rem; color: #DDDDDD; line-height: 1.6; }
 
   /* APPROACH */
   .section-mid { background: var(--bg-mid); }
   .approach-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
-  .approach-card { background: #fff; border: 1.5px solid var(--line); border-radius: var(--radius); padding: 1.75rem 1.5rem; }
+  .approach-card { background: #FFFFFF; border: 1.5px solid var(--line); border-radius: var(--radius); padding: 1.75rem 1.5rem; }
   .approach-card h3 { font-family: 'Lora', serif; font-size: 1.1rem; font-weight: 700; margin-bottom: .6rem; color: var(--accent-deep); }
   .approach-card p { font-size: .88rem; color: var(--ink-soft); line-height: 1.65; }
 
   /* FINAL CTA */
   .cta-section { background: var(--accent-deep); padding: 6rem 0; text-align: center; }
   .cta-inner { display: flex; flex-direction: column; align-items: center; gap: 1.25rem; max-width: 600px; margin: 0 auto; }
-  .cta-title { font-family: 'Lora', serif; font-size: clamp(1.7rem, 4vw, 2.3rem); font-weight: 700; color: #fff; line-height: 1.2; }
-  .cta-desc { font-size: 1.02rem; color: #C3D6C0; }
-  .cta-fine { font-size: .78rem; color: #8FA48C; margin-top: .5rem; }
-  .cta-section .btn-primary { background: #fff; color: var(--accent-deep); border-color: #fff; }
+  .cta-title { font-family: 'Lora', serif; font-size: clamp(1.7rem, 4vw, 2.3rem); font-weight: 700; color: #FFFFFF; line-height: 1.2; }
+  .cta-desc { font-size: 1.02rem; color: #DDDDDD; }
+  .cta-fine { font-size: .78rem; color: #777777; margin-top: .5rem; }
+  .cta-section .btn-primary { background: #FFFFFF; color: var(--accent-deep); border-color: #FFFFFF; }
   .cta-section .btn-primary:hover { background: var(--accent-pale); }
 
   @media (max-width: 880px) {

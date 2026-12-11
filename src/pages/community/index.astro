@@ -28,16 +28,16 @@ const categories = [
 ];
 
 const categoryColours: Record<string, { bg: string; color: string }> = {
-  'Sleep':            { bg: '#E8F4F8', color: '#2B7A9E' },
-  'Weight':           { bg: '#FEF9EC', color: '#9B6E00' },
-  'Mood':             { bg: '#F3EFFE', color: '#6B46C1' },
-  'Periods':          { bg: '#FEE2E2', color: '#C53030' },
-  'Hot Flashes':      { bg: '#FFF0E6', color: '#C05621' },
-  'Brain Fog':        { bg: '#E6F6FF', color: '#2C5F8A' },
-  'Sexual Wellness':  { bg: '#FEF0F5', color: '#9B2C5F' },
-  'HRT':              { bg: '#F0FEF4', color: '#276749' },
-  'Hair & Skin':      { bg: '#FFFBEB', color: '#92400E' },
-  'General':          { bg: '#F7F7F7', color: '#4A5568' },
+  'Sleep':            { bg: '#F5F5F5', color: '#111111' },
+  'Weight':           { bg: '#FFFFFF', color: '#111111' },
+  'Mood':             { bg: '#FFFFFF', color: '#111111' },
+  'Periods':          { bg: '#F5F5F5', color: '#111111' },
+  'Hot Flashes':      { bg: '#F5F5F5', color: '#111111' },
+  'Brain Fog':        { bg: '#F5F5F5', color: '#111111' },
+  'Sexual Wellness':  { bg: '#FFFFFF', color: '#111111' },
+  'HRT':              { bg: '#FFFFFF', color: '#111111' },
+  'Hair & Skin':      { bg: '#FFFFFF', color: '#111111' },
+  'General':          { bg: '#FFFFFF', color: '#555555' },
 };
 ---
 
@@ -200,13 +200,13 @@ const categoryColours: Record<string, { bg: string; color: string }> = {
 <style>
   /* ── Filter section ── */
   .filter-section {
-    background: #fff;
+    background: #FFFFFF;
     border-bottom: 1.5px solid var(--border);
     padding: 1.25rem 0;
     position: sticky;
     top: var(--nav-h);
     z-index: 100;
-    box-shadow: 0 2px 8px rgba(26,46,34,.05);
+    box-shadow: 0 2px 8px rgba(17,17,17,.05);
   }
 
   .filter-bar {
@@ -227,7 +227,7 @@ const categoryColours: Record<string, { bg: string; color: string }> = {
     padding: .38rem .9rem;
     border-radius: 100px;
     border: 1.5px solid var(--border);
-    background: #fff;
+    background: #FFFFFF;
     color: var(--text-secondary);
     font-size: .82rem;
     font-weight: 600;
@@ -244,17 +244,17 @@ const categoryColours: Record<string, { bg: string; color: string }> = {
   .filter-chip.active {
     background: var(--green);
     border-color: var(--green);
-    color: #fff;
+    color: #FFFFFF;
   }
 
   /* ── Submit question banner ── */
   .sqb-section {
-    background: #fff;
+    background: #FFFFFF;
     padding: 1.5rem 0 0;
   }
   .submit-question-banner {
-    background: #F5E3DA;
-    border: 1.5px solid #E3B3A3;
+    background: #F5F5F5;
+    border: 1.5px solid #DDDDDD;
     border-radius: var(--radius-lg);
     padding: 1.1rem 1.5rem;
     margin-bottom: 2rem;
@@ -268,10 +268,10 @@ const categoryColours: Record<string, { bg: string; color: string }> = {
   }
   .sqb-text { font-size: .9rem; color: var(--text-secondary); }
   .sqb-text strong { color: var(--text); margin-right: .35rem; }
-  .sqb-text a { color: #9B3D3A; text-decoration: underline; }
+  .sqb-text a { color: #111111; text-decoration: underline; }
   .sqb-btn {
-    background: #9B3D3A;
-    color: #fff;
+    background: #111111;
+    color: #FFFFFF;
     border-radius: 99px;
     padding: .5rem 1.25rem;
     font-size: .82rem;
@@ -280,7 +280,7 @@ const categoryColours: Record<string, { bg: string; color: string }> = {
     white-space: nowrap;
     flex-shrink: 0;
   }
-  .sqb-btn:hover { background: #B5584A; }
+  .sqb-btn:hover { background: #111111; }
 
   /* ── Cards section ── */
   .cards-section {
@@ -305,7 +305,7 @@ const categoryColours: Record<string, { bg: string; color: string }> = {
 
   /* ── Question card ── */
   .q-card {
-    background: #fff;
+    background: #FFFFFF;
     border: 1.5px solid var(--border);
     border-radius: var(--radius);
     padding: 1.5rem 1.6rem 1.35rem;
@@ -316,7 +316,7 @@ const categoryColours: Record<string, { bg: string; color: string }> = {
   }
   .q-card:hover {
     border-color: var(--green);
-    box-shadow: 0 8px 28px rgba(61,122,95,.1);
+    box-shadow: 0 8px 28px rgba(17,17,17,.1);
     transform: translateY(-2px);
   }
 
@@ -404,7 +404,7 @@ const categoryColours: Record<string, { bg: string; color: string }> = {
   }
 
   .cta-box {
-    background: var(--green, #B5584A);
+    background: var(--green, #111111);
     border-radius: var(--radius-lg);
     padding: 3rem 2.5rem;
     text-align: center;
@@ -422,7 +422,7 @@ const categoryColours: Record<string, { bg: string; color: string }> = {
   .cta-title {
     font-size: 1.75rem;
     font-weight: 900;
-    color: #fff;
+    color: #FFFFFF;
     letter-spacing: -.025em;
   }
 

@@ -1,7 +1,7 @@
 ---
 import type { Myth } from '../lib/myths';
 interface Props { items: Myth[]; accent?: string; compact?: boolean }
-const { items, accent = '#2A221D', compact = false } = Astro.props;
+const { items, accent = '#111111', compact = false } = Astro.props;
 ---
 <ol class:list={['mf', { 'mf--compact': compact }]} style={`--mf-accent:${accent}`}>
   {items.map((m, i) => (
@@ -20,13 +20,13 @@ const { items, accent = '#2A221D', compact = false } = Astro.props;
   ))}
 </ol>
 <style>
-  .mf { list-style: none; margin: 0; padding: 0; border-top: 1px solid #DDD8D0; }
-  .mf-row { display: grid; grid-template-columns: 3rem 1fr 1.4fr; gap: 1.5rem; padding: 1.4rem 0; border-bottom: 1px solid #DDD8D0; }
+  .mf { list-style: none; margin: 0; padding: 0; border-top: 1px solid #DDDDDD; }
+  .mf-row { display: grid; grid-template-columns: 3rem 1fr 1.4fr; gap: 1.5rem; padding: 1.4rem 0; border-bottom: 1px solid #DDDDDD; }
   .mf-num { font-family: 'Fraunces', Georgia, serif; font-size: 1.3rem; color: var(--mf-accent); opacity: .55; line-height: 1.3; }
-  .mf-label { display: block; font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #8A8178; margin-bottom: .35rem; }
+  .mf-label { display: block; font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #777777; margin-bottom: .35rem; }
   .mf-label--fact { color: var(--mf-accent); }
-  .mf-myth p { margin: 0; font-family: 'Fraunces', Georgia, serif; font-size: 1.12rem; line-height: 1.4; color: #5A534C; text-decoration: line-through; text-decoration-color: rgba(0,0,0,.25); text-decoration-thickness: 1px; }
-  .mf-fact p { margin: 0 0 .4rem; line-height: 1.65; color: #2A2622; }
+  .mf-myth p { margin: 0; font-family: 'Fraunces', Georgia, serif; font-size: 1.12rem; line-height: 1.4; color: #555555; text-decoration: line-through; text-decoration-color: rgba(0,0,0,.25); text-decoration-thickness: 1px; }
+  .mf-fact p { margin: 0 0 .4rem; line-height: 1.65; color: #111111; }
   .mf-fact a { font-size: .88rem; font-weight: 600; color: var(--mf-accent); }
   .mf--compact .mf-row { padding: 1.1rem 0; }
   @media (max-width: 760px) {
