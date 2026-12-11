@@ -155,6 +155,24 @@ const structuredData = [
     </div>
   </section>
 
+  <!-- CHOOSE YOUR PATH (photo tiles) -->
+  <section class="wrap sec">
+    <div class="blk-head"><h2 class="blk-title">Start with you</h2></div>
+    <div class="paths">
+      {feeds.map((f) => (
+        <a class={`ptile ptile--${f.cls}`} href={f.home}>
+          {f.items[0]?.p.data.image && <img src={f.items[0].p.data.image} alt="" loading="lazy" />}
+          <span class="ptile-shade"></span>
+          <span class="ptile-text">
+            <small>{f.cls === 'her' ? 'For women' : f.cls === 'his' ? 'For men' : 'For everyone over 40'}</small>
+            <strong class="serif">{f.sub}</strong>
+            <span>{f.cls === 'her' ? 'Perimenopause & menopause' : f.cls === 'his' ? 'Andropause & low testosterone' : 'Longevity & healthy ageing'} →</span>
+          </span>
+        </a>
+      ))}
+    </div>
+  </section>
+
   <!-- THE DATA -->
   <section class="data-band">
     <div class="wrap">
@@ -303,4 +321,17 @@ const structuredData = [
   .hl a, .rows a { display: flex !important; flex-direction: row !important; align-items: flex-start; justify-content: space-between; gap: .9rem; }
   .hl-txt { display: block; flex: 1; min-width: 0; }
   .thumb { flex: 0 0 104px; width: 104px; height: 78px; object-fit: cover; background: #ddd; border-radius: 4px; }
+  .paths { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+  .ptile { position: relative; aspect-ratio: 4 / 5; border-radius: 10px; overflow: hidden; background: #ddd; color: #fff; text-decoration: none; display: block; }
+  .ptile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+  .ptile:hover img { transform: scale(1.05); }
+  .ptile-shade { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.85), rgba(0,0,0,.05) 65%); }
+  .ptile-text { position: absolute; left: 1.1rem; right: 1.1rem; bottom: 1.1rem; display: flex; flex-direction: column; gap: .3rem; }
+  .ptile-text small { font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: #ddd; }
+  .ptile-text strong { font-size: 1.5rem; line-height: 1.15; font-weight: 600; }
+  .ptile-text span { font-size: .9rem; color: #eee; }
+  @media (max-width: 700px) {
+    .paths { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+    .ptile { flex: 0 0 78%; scroll-snap-align: start; }
+  }
 </style>
