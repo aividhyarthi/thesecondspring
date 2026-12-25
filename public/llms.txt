@@ -46,6 +46,11 @@ The Second Spring brings together three distinct editorial programmes. Its purpo
 - [All articles A–Z](https://www.thesecondspring.org/articles): Every published article across the three programmes.
 - Every article is also available as Markdown by adding `.md` to its URL.
 
+## Short surveys
+- [Women's survey](https://www.thesecondspring.org/survey/women)
+- [Men's survey](https://www.thesecondspring.org/survey/men)
+- [40+ survey](https://www.thesecondspring.org/survey/40-plus)
+
 ## Important health information
 
 The website provides general educational information. It is not a medical service and does not replace professional medical advice, diagnosis, or treatment. Do not use its content as a basis for self-diagnosis, medication changes, or emergency decisions.

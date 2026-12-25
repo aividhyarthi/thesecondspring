@@ -3,6 +3,8 @@
 import { getCollection } from 'astro:content';
 import LayoutSpring from '../layouts/LayoutSpring.astro';
 import ArticleCard from './ArticleCard.astro';
+import Nudge from './Nudge.astro';
+import { todaysPicks } from '../lib/rotate';
 
 interface Props {
   section: 'her' | 'his' | 'long';
@@ -20,6 +22,7 @@ const posts = (await getCollection(p.collection))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const chosen = p.starters.map((s) => posts.find((x) => x.slug === s)).filter((x) => x !== undefined);
 const newest = posts.filter((x) => !chosen.includes(x)).slice(0, 4);
+const picks = todaysPicks(posts.filter((x) => !chosen.includes(x) && !newest.includes(x)), 4, p.section);
 ---
 <LayoutSpring section={p.section} title={p.title} description={p.description} structuredData={p.structuredData}>
   <div class="in hero">
@@ -50,6 +53,10 @@ const newest = posts.filter((x) => !chosen.includes(x)).slice(0, 4);
       <div class="cards">
         {newest.map((x) => <ArticleCard href={`${p.blogBase}/${x.slug}`} title={x.data.title} sub={x.data.readTime} image={x.data.image} />)}
       </div>
+      <h2 class="next">Today’s picks</h2>
+      <div class="cards">
+        {picks.map((x) => <ArticleCard href={`${p.blogBase}/${x.slug}`} title={x.data.title} sub={x.data.readTime} image={x.data.image} />)}
+      </div>
       <a class="btn line all" href={p.blogBase}>See all articles</a>
     </div>
   </section>
@@ -58,6 +65,7 @@ const newest = posts.filter((x) => !chosen.includes(x)).slice(0, 4);
     <h2>Common questions</h2>
     {p.faqs.map((f) => <details><summary>{f.q}</summary><p class="muted">{f.a}</p></details>)}
   </section>
+  <Nudge href={p.surveyHref} />
 </LayoutSpring>
 
 <style>

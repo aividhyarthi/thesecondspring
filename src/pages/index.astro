@@ -1,5 +1,6 @@
 ---
 import LayoutHub from '../layouts/LayoutHub.astro';
+import { todaysPicks } from '../lib/rotate';
 import MythsFacts from '../components/MythsFacts.astro';
 import { getCollection } from 'astro:content';
 import { HER_MYTHS, HIS_MYTHS, LONGEVITY_MYTHS } from '../lib/myths';
@@ -109,7 +110,13 @@ const tagged = [
   ...his.slice(0, 12).map((p) => ({ p, href: `/wind/blog/${p.slug}`, prog: 'His Midlife', cls: 'his' })),
   ...lon.slice(0, 12).map((p) => ({ p, href: `/longevity/blog/${p.slug}`, prog: 'Life Begins After 40', cls: 'long' })),
 ].sort((a, b) => b.p.data.pubDate.valueOf() - a.p.data.pubDate.valueOf());
-const lead = tagged[0];
+// The top story changes daily among the six newest articles.
+const lead = tagged[Math.floor((Date.now() + 5.5 * 3600_000) / 86400_000) % Math.min(6, tagged.length)];
+const picks = [
+  { cls: 'her', name: 'For women', base: '/blog', list: todaysPicks(her, 4, 'home-her') },
+  { cls: 'his', name: 'For men', base: '/wind/blog', list: todaysPicks(his, 4, 'home-his') },
+  { cls: 'long', name: 'Over 40', base: '/longevity/blog', list: todaysPicks(lon, 4, 'home-long') },
+];
 const leadKey = lead.href;
 const byProg = (c: string) => tagged.filter((t) => t.cls === c && t.href !== leadKey);
 const headlines = [0, 1].flatMap((i) => ['her', 'his', 'long'].map((c) => byProg(c)[i])).filter(Boolean);
@@ -158,6 +165,18 @@ const structuredData = [
           <li><a href={h.href}><span class="hl-txt"><span class="kicker">{h.prog}</span><span class="hl-title">{h.p.data.title}</span><span class="hl-meta">{fmt(h.p.data.pubDate)}</span></span>{h.p.data.image && <img class="thumb" src={h.p.data.image} alt="" loading="lazy" />}</a></li>
         ))}
       </ol>
+    </div>
+  </section>
+
+  <section class="wrap sec">
+    <div class="blk-head"><h2 class="blk-title">Worth reading today</h2><a class="more" href="/articles">All articles →</a></div>
+    <div class="picks">
+      {picks.map((g) => (
+        <div class={`pick pick--${g.cls}`}>
+          <h3 class="serif">{g.name}</h3>
+          {g.list.map((x) => <a href={`${g.base}/${x.slug}`}>{x.data.title}</a>)}
+        </div>
+      ))}
     </div>
   </section>
 
@@ -314,8 +333,16 @@ const structuredData = [
   .door { display: flex; flex-direction: column; gap: .3rem; padding: 1.2rem; border-radius: 16px; text-decoration: none; }
   .door small { font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
   .door strong { font-size: 1.45rem; line-height: 1.2; font-weight: 600; }
-  .door--her { background: #F6E3E6; } .door--her small { color: #9C3D54; }
-  .door--his { background: #E0EBF5; } .door--his small { color: #1F4E79; }
-  .door--long { background: #E1EFE6; } .door--long small { color: #2F6B4F; }
+  .door--her { background: #FBDFE8; } .door--her small { color: #AD2E5B; }
+  .door--his { background: #DAEAFB; } .door--his small { color: #14589E; }
+  .door--long { background: #DAF1E3; } .door--long small { color: #1C7A50; }
+  .door--her { background: #AD2E5B; } .door--his { background: #14589E; } .door--long { background: #1C7A50; }
+  .door, .door small, .door--her small, .door--his small, .door--long small { color: #fff !important; }
+  .picks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .pick { border-radius: 16px; padding: 1.1rem 1.2rem; }
+  .pick--her { background: #FBDFE8; } .pick--his { background: #DAEAFB; } .pick--long { background: #DAF1E3; }
+  .pick h3 { margin: 0 0 .5rem; }
+  .pick a { display: block; padding: .6rem 0; border-top: 1px solid rgba(42,35,32,.14); font-weight: 600; line-height: 1.35; text-decoration: none; }
+  @media (max-width: 860px) { .picks { grid-template-columns: minmax(0, 1fr); } }
   @media (max-width: 700px) { .doors { grid-template-columns: minmax(0, 1fr); } }
 </style>

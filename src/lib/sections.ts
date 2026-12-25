@@ -2,10 +2,10 @@
 export type SectionKey = 'site' | 'her' | 'his' | 'long';
 
 export const THEME: Record<SectionKey, { name: string; home: string; color: string; tint: string }> = {
-  site: { name: 'The Second Spring',  home: '/',          color: '#8A4A24', tint: '#F5E6DA' },
-  her:  { name: 'Her Midlife',        home: '/spring',    color: '#9C3D54', tint: '#F6E3E6' },
-  his:  { name: 'His Midlife',        home: '/wind',      color: '#1F4E79', tint: '#E0EBF5' },
-  long: { name: 'Life Begins After 40', home: '/longevity', color: '#2F6B4F', tint: '#E1EFE6' },
+  site: { name: 'The Second Spring',  home: '/',          color: '#A4501C', tint: '#FBE6D6' },
+  her:  { name: 'Her Midlife',        home: '/spring',    color: '#AD2E5B', tint: '#FBDFE8' },
+  his:  { name: 'His Midlife',        home: '/wind',      color: '#14589E', tint: '#DAEAFB' },
+  long: { name: 'Life Begins After 40', home: '/longevity', color: '#1C7A50', tint: '#DAF1E3' },
 };
 
 export const MENU: Record<SectionKey, [string, string][]> = {

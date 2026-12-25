@@ -1,23 +1,29 @@
 ---
 import ArticleCard from './ArticleCard.astro';
+import Nudge from './Nudge.astro';
 interface Link { label: string; href: string }
 interface Props {
   back: string; surveyHref: string; checkHref?: string;
   title: string; summary: string; author: string; published: Date; updated?: Date; readTime?: string;
   image?: string; imageAlt?: string; tags: string[];
+  headings: { depth: number; slug: string; text: string }[];
+  section: Link;
+  picks: Link[];
   topics: Link[]; more: { label: string; links: Link[] }[];
   related: { href: string; title: string; sub: string; image?: string }[];
 }
 const p = Astro.props;
+const toc = p.headings.filter((h) => h.depth === 2);
 const date = (d: Date) => d.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
 ---
+<div class="art-wrap">
 <div class="art">
-  <a class="back" href={p.back}>← All articles</a>
+  <nav class="back" aria-label="Breadcrumb"><a href={p.section.href}>{p.section.label}</a> › <a href={p.back}>All articles</a></nav>
   {p.tags[0] && <p class="label">{p.tags[0]}</p>}
-  <h1>{p.title}</h1>
+  <h1 class="post-title">{p.title}</h1>
   <p class="by">By {p.author} · <time datetime={p.published.toISOString()}>{date(p.published)}</time>{p.updated && <> · Updated <time datetime={p.updated.toISOString()}>{date(p.updated)}</time></>}{p.readTime && <> · {p.readTime}</>}</p>
   {p.image && <img class="photo" src={p.image} alt={p.imageAlt || p.title} />}
-  <div class="short"><strong>Short answer</strong><p>{p.summary}</p></div>
+  <div class="short"><strong>Short answer</strong><p class="post-desc">{p.summary}</p></div>
   <article class="body"><slot /></article>
   <a class="btn" href={p.surveyHref}>Take the 1-minute survey</a>
   {p.checkHref && <a class="btn line" href={p.checkHref}>Take the symptom check</a>}
@@ -31,16 +37,48 @@ const date = (d: Date) => d.toLocaleDateString('en-IN', { day: 'numeric', month:
       <div class="list">{p.related.map((r) => <ArticleCard href={r.href} title={r.title} sub={r.sub} image={r.image} />)}</div>
     </section>
   )}
-  {(p.topics.length > 0 || p.more.length > 0) && (
+  {p.topics.length > 0 && (
     <nav class="topics" aria-label="Topics">
-      {p.topics.length > 0 && <p><strong>More on:</strong> {p.topics.map((t) => <a href={t.href}>{t.label}</a>)}</p>}
-      {p.more.map((g) => <p><strong>{g.label}:</strong> {g.links.map((l) => <a href={l.href}>{l.label}</a>)}</p>)}
+      <p><strong>More on:</strong> {p.topics.map((t) => <a href={t.href}>{t.label}</a>)}</p>
     </nav>
   )}
 </div>
+<aside class="side">
+  {toc.length > 1 && (
+    <nav class="sbox" aria-label="On this page">
+      <h2>On this page</h2>
+      {toc.map((h) => <a href={`#${h.slug}`}>{h.text}</a>)}
+    </nav>
+  )}
+  {p.checkHref && (
+    <div class="sbox tinted">
+      <h2>Symptom check</h2>
+      <p>2 minutes. No name or phone needed.</p>
+      <a class="sbtn line" href={p.checkHref}>Start the check</a>
+    </div>
+  )}
+  <nav class="sbox" aria-label="Also worth reading">
+    <h2>Also worth reading</h2>
+    {p.picks.map((l) => <a href={l.href}>{l.label}</a>)}
+  </nav>
+  {p.more.map((g) => (
+    <nav class="sbox" aria-label={g.label}>
+      <h2>{g.label}</h2>
+      {g.links.map((l) => <a href={l.href}>{l.label}</a>)}
+    </nav>
+  ))}
+  <div class="sbox solid">
+    <h2>Got 1 minute?</h2>
+    <p>Tell us what bothers you most.</p>
+    <a class="sbtn" href={p.surveyHref}>Take the survey</a>
+  </div>
+</aside>
+</div>
+<Nudge href={p.surveyHref} />
 
 <style is:global>
-  .art { max-width: 720px; margin: 0 auto; padding: 22px 20px 8px; display: flex; flex-direction: column; gap: 16px; color: #2A2320; }
+  .art-wrap { max-width: 1120px; margin: 0 auto; padding: 22px 20px 8px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .art { min-width: 0; display: flex; flex-direction: column; gap: 16px; color: #2A2320; }
   .art .back { font-size: .9rem; color: #5F544D; }
   .art .label { font-size: .82rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin: 0; }
   .art h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); margin: 0; }
@@ -64,4 +102,43 @@ const date = (d: Date) => d.toLocaleDateString('en-IN', { day: 'numeric', month:
   .art .list { display: grid; gap: 12px; }
   .art .topics { font-size: .92rem; line-height: 2; }
   .art .topics a { margin-right: .9rem; }
+  .art .body h2 { scroll-margin-top: 16px; }
+  .side { display: flex; flex-direction: column; gap: 16px; color: #2A2320; }
+  .sbox { background: #fff; border-radius: 16px; padding: 16px 18px; border-top: 5px solid var(--accent); box-shadow: 0 2px 10px rgba(42,35,32,.06); }
+  .sbox h2 { font-size: 1.1rem; margin: 0 0 .5rem; }
+  .sbox p { margin: 0 0 .7rem; font-size: .92rem; }
+  nav.sbox a { display: block; padding: .55rem 0; border-top: 1px solid #E7DCCF; font-size: .93rem; font-weight: 600; line-height: 1.35; text-decoration: none; color: #2A2320; }
+  .sbox.tinted { background: var(--tint); }
+  .sbox.solid { background: var(--accent); color: #fff; }
+  .sbtn { display: block; text-align: center; padding: .75rem; border-radius: 10px; font-weight: 600; text-decoration: none; background: #fff; color: var(--accent); }
+  .sbtn.line { background: var(--accent); color: #fff; }
+  @media (min-width: 1000px) {
+    .art-wrap { grid-template-columns: minmax(0, 1fr) 320px; gap: 44px; }
+    .side .sbox.solid { position: sticky; top: 16px; }
+  }
+
+  /* Summary boxes and diagrams written inside articles */
+  .art .body .tldr { background: var(--tint); border-left: 5px solid var(--accent); border-radius: 0 14px 14px 0; padding: 1.2rem 1.4rem; margin: 1.5rem 0 1.8rem; }
+  .art .body .tldr-label { font-size: .75rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: .5rem; }
+  .art .body .tldr ul { margin-bottom: 0; }
+  .art .body .ig { margin: 2rem 0; border-radius: 16px; overflow: hidden; border: 1px solid #E7DCCF; font-size: .95rem; line-height: 1.55; }
+  .art .body .ig-head { background: var(--accent); color: #fff; padding: .85rem 1.2rem; display: flex; align-items: center; gap: .6rem; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+  .art .body .ig-body { background: #fff; padding: 1.2rem; display: flex; flex-direction: column; gap: 1rem; }
+  .art .body .ig-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: .5rem 1rem; }
+  .art .body .ig-label { width: 130px; flex-shrink: 0; font-weight: 700; font-size: .87rem; }
+  .art .body .ig-track { flex: 1; height: 12px; background: #EEE5DB; border-radius: 99px; overflow: hidden; margin-top: .35rem; }
+  .art .body .ig-fill-green { height: 100%; background: var(--accent); border-radius: 99px; }
+  .art .body .ig-fill-peach { height: 100%; background: #B4560F; border-radius: 99px; }
+  .art .body .ig-fill-muted { height: 100%; background: #6B615A; border-radius: 99px; }
+  .art .body .ig-row > span[class^="ig-fill-"] { height: auto; width: 148px; flex-shrink: 0; padding: .4rem .7rem; border-radius: 8px; color: #fff; font-size: .8rem; font-weight: 700; text-align: center; }
+  .art .body .ig-row > span:last-child:not([class]) { flex: 1; min-width: 180px; }
+  .art .body .ig-note { font-size: .8rem; color: #5F544D; width: 90px; text-align: right; }
+  .art .body .ig-steps { display: flex; flex-direction: column; gap: .7rem; }
+  .art .body .ig-step { display: flex; gap: .8rem; align-items: flex-start; }
+  .art .body .ig-step-num { width: 28px; height: 28px; flex-shrink: 0; border-radius: 50%; background: var(--accent); color: #fff; font-size: .8rem; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+  .art .body .ig-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+  .art .body .ig-col { border: 1px solid #E7DCCF; border-radius: 10px; padding: 1rem; }
+  .art .body .ig-col-title { font-size: .76rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; margin-bottom: .5rem; color: var(--accent); }
+  .art .body .ig-col ul { margin: 0; padding-left: 1.1rem; }
+  .art .body .ig-caption { font-size: .8rem; color: #5F544D; font-style: italic; text-align: center; }
 </style>

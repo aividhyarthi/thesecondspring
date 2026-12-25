@@ -3,6 +3,9 @@
   header.top .in, footer.sitefoot .in { max-width: 1120px; margin: 0 auto; padding-left: 20px; padding-right: 20px; }
   header.top a, footer.sitefoot a { color: #2A2320; }
   header.top a.brand { color: var(--accent); }
+  header.top { background: var(--accent) !important; }
+  header.top a.brand, header.top .wide a, header.top .menu summary { color: #fff !important; }
+  header.top .menu nav a { color: #2A2320; }
   header.top { background: #fff; border-bottom: 3px solid var(--accent); }
   .bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 68px; }
   .brand { font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 1.35rem; color: var(--accent); text-decoration: none; }
@@ -19,3 +22,5 @@
   footer.sitefoot .links { display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; margin-top: .6rem; }
   footer.sitefoot .links a { padding: .3rem 0; }
 
+  footer.sitefoot { background: #2A2320 !important; color: #E9DFD6; border-top: 5px solid var(--accent); }
+  footer.sitefoot a, footer.sitefoot p, footer.sitefoot span, footer.sitefoot strong, footer.sitefoot div { color: #E9DFD6; }

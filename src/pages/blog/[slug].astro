@@ -1,6 +1,7 @@
 ---
 import { CATEGORIES, postInCategory } from '../../lib/blog-categories';
 import Layout from '../../layouts/Layout.astro';
+import { todaysPicks } from '../../lib/rotate';
 import ArticleView from '../../components/ArticleView.astro';
 import { getCollection } from 'astro:content';
 import { seoTitle, abs, articleSchema, breadcrumbSchema, countWords, faqSchema, parseFaqFromBody } from '../../lib/schema';
@@ -14,7 +15,7 @@ const post  = posts.find(p => p.slug === slug);
 
 if (!post || post.data.pubDate > now) return Astro.redirect('/blog');
 
-const { Content } = await post.render();
+const { Content, headings } = await post.render();
 
 function formatDate(d: Date) {
   return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -73,7 +74,9 @@ const structuredData = [
   author={post.data.author}
   markdownUrl={mdUrl}
 >
-  <ArticleView back="/blog" surveyHref="/survey/women" checkHref="/quiz"
+  <ArticleView headings={headings} section={{ label: 'Her Midlife', href: '/spring' }}
+    picks={todaysPicks(posts.filter((x) => x.data.pubDate <= now && x.slug !== post.slug), 5, post.slug).map((x) => ({ label: x.data.title, href: `/blog/${x.slug}` }))}
+    back="/blog" surveyHref="/survey/women" checkHref="/quiz"
     title={post.data.title} summary={post.data.description} author={post.data.author}
     published={post.data.pubDate} updated={post.data.updatedDate} readTime={post.data.readTime}
     image={post.data.image} imageAlt={post.data.imageAlt} tags={post.data.tags}
