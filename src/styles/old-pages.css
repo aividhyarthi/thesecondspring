@@ -1,0 +1,14 @@
+/* Gives the older page templates the section colour. */
+body[data-theme] {
+  --green: var(--accent); --green-dark: var(--accent); --green-mid: var(--accent); --peach: var(--accent); --peach-dark: var(--accent);
+  --green-light: var(--tint); --peach-light: var(--tint); --cream: #FBF6EF; --cream-mid: #F4ECE2; --bg: #FBF6EF; --bg-mid: #F4ECE2;
+  --ink: #2A2320; --text: #2A2320; --ink-soft: #5F544D; --text-secondary: #5F544D; --line: #E7DCCF; --border: #E7DCCF; --dark: var(--accent);
+}
+body[data-theme] main .btn-primary, body[data-theme] main .btn-peach { background: var(--accent) !important; border-color: var(--accent) !important; color: #fff !important; }
+body[data-theme] main .btn-outline { color: var(--accent) !important; border-color: var(--accent) !important; }
+body[data-theme] main .eyebrow, body[data-theme] main .section-label, body[data-theme] main .page-eyebrow { color: var(--accent) !important; }
+/* Topic pages: light top instead of black */
+body[data-theme] .cat-hero { background: var(--tint) !important; }
+body[data-theme] .cat-hero, body[data-theme] .cat-hero * { color: #2A2320 !important; }
+body[data-theme] .cat-hero a { color: var(--accent) !important; }
+body[data-theme] .cat-hero-icon { display: none; }

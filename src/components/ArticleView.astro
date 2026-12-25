@@ -1,0 +1,67 @@
+---
+import ArticleCard from './ArticleCard.astro';
+interface Link { label: string; href: string }
+interface Props {
+  back: string; surveyHref: string; checkHref?: string;
+  title: string; summary: string; author: string; published: Date; updated?: Date; readTime?: string;
+  image?: string; imageAlt?: string; tags: string[];
+  topics: Link[]; more: { label: string; links: Link[] }[];
+  related: { href: string; title: string; sub: string; image?: string }[];
+}
+const p = Astro.props;
+const date = (d: Date) => d.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<div class="art">
+  <a class="back" href={p.back}>← All articles</a>
+  {p.tags[0] && <p class="label">{p.tags[0]}</p>}
+  <h1>{p.title}</h1>
+  <p class="by">By {p.author} · <time datetime={p.published.toISOString()}>{date(p.published)}</time>{p.updated && <> · Updated <time datetime={p.updated.toISOString()}>{date(p.updated)}</time></>}{p.readTime && <> · {p.readTime}</>}</p>
+  {p.image && <img class="photo" src={p.image} alt={p.imageAlt || p.title} />}
+  <div class="short"><strong>Short answer</strong><p>{p.summary}</p></div>
+  <article class="body"><slot /></article>
+  <a class="btn" href={p.surveyHref}>Take the 1-minute survey</a>
+  {p.checkHref && <a class="btn line" href={p.checkHref}>Take the symptom check</a>}
+  <div class="note">
+    <p><strong>Medical disclaimer:</strong> This article is for information only and is not medical advice. Please speak to a qualified doctor about your own health.</p>
+    <p>In a medical emergency, call <strong>112</strong>. For mental health support, iCall is on <strong>9152987821</strong> (Mon–Sat, 8am–10pm).</p>
+  </div>
+  {p.related.length > 0 && (
+    <section>
+      <h2>Read next</h2>
+      <div class="list">{p.related.map((r) => <ArticleCard href={r.href} title={r.title} sub={r.sub} image={r.image} />)}</div>
+    </section>
+  )}
+  {(p.topics.length > 0 || p.more.length > 0) && (
+    <nav class="topics" aria-label="Topics">
+      {p.topics.length > 0 && <p><strong>More on:</strong> {p.topics.map((t) => <a href={t.href}>{t.label}</a>)}</p>}
+      {p.more.map((g) => <p><strong>{g.label}:</strong> {g.links.map((l) => <a href={l.href}>{l.label}</a>)}</p>)}
+    </nav>
+  )}
+</div>
+
+<style is:global>
+  .art { max-width: 720px; margin: 0 auto; padding: 22px 20px 8px; display: flex; flex-direction: column; gap: 16px; color: #2A2320; }
+  .art .back { font-size: .9rem; color: #5F544D; }
+  .art .label { font-size: .82rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin: 0; }
+  .art h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); margin: 0; }
+  .art .by { margin: 0; font-size: .9rem; color: #5F544D; }
+  .art .photo { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 16px; background: var(--tint); }
+  .art .short { background: var(--tint); border-radius: 14px; padding: 18px; }
+  .art .short p { margin: .3rem 0 0; }
+  .art .body { font-size: 1.1rem; line-height: 1.75; overflow-wrap: anywhere; min-width: 0; }
+  .art .body h2 { font-size: 1.5rem; margin: 2rem 0 .7rem; }
+  .art .body h3 { font-size: 1.2rem; margin: 1.5rem 0 .5rem; }
+  .art .body p, .art .body ul, .art .body ol { margin: 0 0 1rem; }
+  .art .body li { margin-bottom: .4rem; }
+  .art .body a { color: var(--accent); }
+  .art .body table { display: block; overflow-x: auto; border-collapse: collapse; }
+  .art .body th, .art .body td { border: 1px solid #E7DCCF; padding: .5rem .7rem; text-align: left; }
+  .art .body img { max-width: 100%; height: auto; }
+  .art .body blockquote { margin: 0 0 1rem; padding: 14px 18px; background: #fff; border-radius: 12px; }
+  .art .note { background: #fff; border: 1px solid #E7DCCF; border-radius: 14px; padding: 18px; font-size: .9rem; display: grid; gap: .6rem; }
+  .art .note p { margin: 0; }
+  .art h2 { margin-top: .6rem; }
+  .art .list { display: grid; gap: 12px; }
+  .art .topics { font-size: .92rem; line-height: 2; }
+  .art .topics a { margin-right: .9rem; }
+</style>

@@ -15,6 +15,7 @@ export const POST: APIRoute = async ({ request }) => {
   // The Google Sheet has no "website" column, so it is written at the start of "level".
   let level: string;
   if (body.type === 'survey') level = `${section} | Survey | ${text(body.answers)}`;
+  else if (body.type === 'contact') level = `Contact message | ${text(body.topic)} | ${text(body.name)} | ${String(body.message ?? '').slice(0, 1200)}`;
   else if (body.type === 'updates') level = `${section} | Wants updates`;
   else level = `${section} | ${text(body.level) || 'Symptom check started'}`;
 

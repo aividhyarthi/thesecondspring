@@ -1,0 +1,21 @@
+/* Header, menu and footer shared by every page. Colour comes from --accent on <body>. */
+  header.top *, footer.sitefoot * { box-sizing: border-box; }
+  header.top .in, footer.sitefoot .in { max-width: 1120px; margin: 0 auto; padding-left: 20px; padding-right: 20px; }
+  header.top a, footer.sitefoot a { color: #2A2320; }
+  header.top a.brand { color: var(--accent); }
+  header.top { background: #fff; border-bottom: 3px solid var(--accent); }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 68px; }
+  .brand { font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 1.35rem; color: var(--accent); text-decoration: none; }
+  .wide { display: none; gap: 1.6rem; }
+  .wide a { text-decoration: none; font-weight: 600; font-size: .95rem; }
+  .menu { position: relative; }
+  .menu summary { list-style: none; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+  .menu summary::-webkit-details-marker { display: none; }
+  .menu nav { position: absolute; right: 0; top: 52px; z-index: 20; width: min(280px, 80vw); background: #fff; border: 1px solid #E7DCCF; border-radius: 14px; padding: 6px 0; box-shadow: 0 12px 30px rgba(42,35,32,.15); }
+  .menu nav a { display: block; padding: .8rem 1.1rem; text-decoration: none; font-weight: 600; }
+  @media (min-width: 900px) { .wide { display: flex; } .menu { display: none; } }
+
+  footer.sitefoot { background: #fff; margin-top: 3rem; padding: 1.6rem 0 2rem; font-size: .88rem; color: #5F544D; }
+  footer.sitefoot .links { display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; margin-top: .6rem; }
+  footer.sitefoot .links a { padding: .3rem 0; }
+

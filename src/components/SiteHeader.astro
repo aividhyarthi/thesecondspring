@@ -1,0 +1,20 @@
+---
+import { THEME, MENU, type SectionKey } from '../lib/sections';
+import '../styles/chrome.css';
+interface Props { section: SectionKey; }
+const { section } = Astro.props;
+const theme = THEME[section];
+---
+    <header class="top">
+      <div class="in bar">
+        <a class="brand" href={theme.home}>{theme.name}</a>
+        <nav class="wide" aria-label="Main">{MENU[section].map(([t, h]) => <a href={h}>{t}</a>)}</nav>
+        <details class="menu">
+          <summary aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary>
+          <nav aria-label="Menu">
+            {MENU[section].map(([t, h]) => <a href={h}>{t}</a>)}
+            {section !== 'site' && <a href="/">The Second Spring home</a>}
+          </nav>
+        </details>
+      </div>
+    </header>

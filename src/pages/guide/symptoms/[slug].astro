@@ -291,234 +291,47 @@ const structuredData = [
 >
 
 
-  <!-- Hero -->
-  <section class="sym-hero">
-    <div class="sym-hero-img" style={`background-image: url('${symptom.image}')`}></div>
-    <div class="sym-hero-overlay"></div>
-    <div class="container sym-hero-inner">
-      <a href="/guide/symptoms" class="sym-back">← All symptoms</a>
-      <div class="sym-emoji-big">{symptom.emoji}</div>
-      <h1>{symptom.name} in Perimenopause</h1>
-      <p class="sym-tagline">{symptom.tagline}</p>
-      <div class="sym-tags">
-        {symptom.tags.map(t => <span class="sym-tag">{t}</span>)}
-      </div>
-    </div>
-  </section>
-
-  <div class="container sym-layout">
-
-    <!-- Main content -->
-    <main class="sym-main">
-
-      <!-- Quick answer box — LLM and featured-snippet optimised -->
-      <div class="sym-quick-answer">
-        <div class="sqa-label">Quick answer</div>
-        <p>{symptom.tagline} {symptom.feel.split('.')[0]}.</p>
-      </div>
-
-      <div class="sym-block">
-        <h2>What does {symptom.name.toLowerCase()} feel like?</h2>
-        <p>{symptom.feel}</p>
-      </div>
-
-      <div class="sym-block sym-block--why">
-        <h2>Why does perimenopause cause {symptom.name.toLowerCase()}?</h2>
-        <p>{symptom.why}</p>
-      </div>
-
-      <!-- Quiz CTA mid-article -->
-      <div class="sym-quiz-cta">
-        <div class="sqc-text">
-          <strong>Could your symptoms be perimenopause?</strong>
-          <p>Our free 3-minute symptom check is designed for Indian women.</p>
-        </div>
-        <a href="/quiz" class="btn btn-peach">Check my symptoms →</a>
-      </div>
-
-      <div class="sym-block">
-        <h2>What helps with {symptom.name.toLowerCase()} during perimenopause?</h2>
-        <ul class="sym-help-list">
-          {symptom.help.map(h => (
-            <li class="sym-help-item">
-              <span class="shi-dot"></span>
-              <span>{h}</span>
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      <!-- FAQ — also rendered as JSON-LD schema above for Google -->
-      <div class="sym-block">
-        <h2>Frequently asked questions about {symptom.name.toLowerCase()} and perimenopause</h2>
-        <div class="sym-faqs">
-          {symptom.faqs.map((faq, i) => (
-            <details class="sym-faq" open={i === 0}>
-              <summary class="sym-faq-q">
-                <span>{faq.q}</span>
-                <svg class="faq-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-              </summary>
-              <p class="sym-faq-a">{faq.a}</p>
-            </details>
-          ))}
-        </div>
-      </div>
-
-    </main>
-
-    <!-- Sidebar -->
-    <aside class="sym-sidebar">
-      <div class="sib-card">
-        <div class="sib-icon"></div>
-        <h3>Talk to The Second Spring</h3>
-        <p>Ask anything about this symptom — privately, any time. No login, no judgement.</p>
-        <a href="/quiz" class="btn btn-peach sib-btn">Take the free symptom check →</a>
-      </div>
-
-      <div class="sib-card">
-        <div class="sib-icon"></div>
-        <h3>Free Symptom Check</h3>
-        <p>3 minutes. Built for Indian women. Tells you whether your symptoms match perimenopause.</p>
-        <a href="/quiz" class="btn btn-outline sib-btn">Take the quiz →</a>
-      </div>
-
-      <div class="sib-card sib-card--plain">
-        <h3>Other symptoms</h3>
-        <ul class="sib-sym-list">
-          {Object.entries(symptoms).filter(([s]) => s !== slug).slice(0, 6).map(([s, sym]) => (
-            <li><a href={`/guide/symptoms/${s}`}>{sym.emoji} {sym.name}</a></li>
-          ))}
-        </ul>
-        <a href="/guide/symptoms" class="sib-all-link">View all symptoms →</a>
-      </div>
-
-      <div class="sib-disclaimer">
-        <strong>Medical disclaimer</strong>
-        This information is for educational purposes only and is not a substitute for professional medical advice. Always consult your doctor or a qualified gynaecologist for personal medical decisions. Mental health support in India: iCall 9152987821 (Mon–Sat, 8am–10pm). Emergency: 112.
-      </div>
-    </aside>
-
+  <div class="sg">
+    <a class="back" href="/guide/symptoms">← All symptoms</a>
+    <p class="label">Symptom guide</p>
+    <h1>{symptom.name} in Perimenopause</h1>
+    <p class="intro">{symptom.tagline}</p>
+    <img src={symptom.image} alt="" />
+    <section class="box tint"><h2>Is this you?</h2><p>{symptom.feel}</p></section>
+    <section><h2>Why it happens</h2><p>{symptom.why}</p></section>
+    <section class="box"><h2>What can help</h2><ul>{symptom.help.map((h) => <li>{h}</li>)}</ul></section>
+    <section class="box"><h2>See a doctor if</h2><p>Symptoms are affecting your sleep, relationships, work or quality of life. You do not need to wait until things are unbearable.</p></section>
+    <a class="btn" href="/survey/women">Take the 1-minute survey</a>
+    <a class="btn line" href="/quiz">Take the symptom check</a>
+    <section>
+      <h2>Common questions</h2>
+      {symptom.faqs.map((faq) => <details><summary>{faq.q}</summary><p>{faq.a}</p></details>)}
+    </section>
+    <section>
+      <h2>Other symptoms</h2>
+      <p class="others">{Object.entries(symptoms).filter(([s]) => s !== slug).map(([s, sym]) => <a href={`/guide/symptoms/${s}`}>{sym.name}</a>)}</p>
+    </section>
+    <p class="small">This information is for education only and is not medical advice. Mental health support in India: iCall 9152987821 (Mon–Sat, 8am–10pm). Emergency: 112.</p>
   </div>
 
 </Layout>
 
 <style>
-  .sym-hero {
-    position: relative;
-    min-height: 380px;
-    display: flex;
-    align-items: flex-end;
-    overflow: hidden;
-  }
-  .sym-hero-img {
-    position: absolute;
-    inset: 0;
-    background-size: cover;
-    background-position: center;
-  }
-  .sym-hero-overlay {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(to top, rgba(17,17,17,.92) 0%, rgba(17,17,17,.55) 60%, rgba(17,17,17,.2) 100%);
-  }
-  .sym-hero-inner {
-    position: relative;
-    z-index: 1;
-    padding-bottom: 3rem;
-    padding-top: 5rem;
-    color: #FFFFFF;
-  }
-  .sym-back {
-    display: inline-block;
-    font-size: .8rem;
-    font-weight: 600;
-    color: rgba(255,255,255,.7);
-    text-decoration: none;
-    margin-bottom: 1rem;
-    transition: color .15s;
-  }
-  .sym-back:hover { color: #FFFFFF; }
-  .sym-emoji-big { font-size: 2.5rem; margin-bottom: .5rem; }
-  .sym-hero-inner h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 900; letter-spacing: -.03em; color: #FFFFFF; margin-bottom: .6rem; }
-  .sym-tagline { font-size: 1rem; color: rgba(255,255,255,.8); max-width: 560px; line-height: 1.65; margin-bottom: 1rem; }
-  .sym-tags { display: flex; gap: .5rem; flex-wrap: wrap; }
-  .sym-tag { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; background: rgba(255,255,255,.15); color: rgba(255,255,255,.9); padding: .25rem .7rem; border-radius: 99px; }
-
-  .sym-layout {
-    display: grid;
-    grid-template-columns: 1fr 320px;
-    gap: 3rem;
-    padding-top: 3rem;
-    padding-bottom: 4rem;
-    align-items: start;
-  }
-
-  /* Quick answer box */
-  .sym-quick-answer {
-    background: #F0F7F4;
-    border-left: 4px solid var(--green, #111111);
-    border-radius: 0 12px 12px 0;
-    padding: 1.1rem 1.4rem;
-    margin-bottom: 2.5rem;
-  }
-  .sqa-label {
-    font-size: .7rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: .1em;
-    color: var(--green, #111111);
-    margin-bottom: .45rem;
-  }
-  .sym-quick-answer p {
-    font-size: .95rem;
-    color: #111111;
-    line-height: 1.7;
-    margin: 0;
-  }
-
-  .sym-block { margin-bottom: 2.5rem; }
-  .sym-block h2 { font-size: 1.3rem; font-weight: 800; color: var(--text); letter-spacing: -.02em; margin-bottom: 1rem; padding-bottom: .6rem; border-bottom: 2px solid var(--green-light); }
-  .sym-block p { font-size: .97rem; color: var(--text-secondary); line-height: 1.8; }
-  .sym-block--why { background: var(--green-light); border-radius: 16px; padding: 1.5rem; border-left: 4px solid var(--green); }
-  .sym-block--why h2 { border-bottom-color: rgba(17,17,17,.15); }
-
-  .sym-help-list { list-style: none; display: flex; flex-direction: column; gap: .75rem; }
-  .sym-help-item { display: flex; gap: .85rem; align-items: flex-start; font-size: .93rem; color: var(--text); line-height: 1.65; }
-  .shi-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); flex-shrink: 0; margin-top: .45rem; }
-
-  .sym-quiz-cta { background: linear-gradient(135deg, #111111, #555555); border-radius: 16px; padding: 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 2.5rem; }
-  .sqc-text strong { display: block; color: #FFFFFF; font-size: 1rem; margin-bottom: .3rem; }
-  .sqc-text p { color: rgba(255,255,255,.75); font-size: .88rem; margin: 0; }
-
-  .sym-faqs { display: flex; flex-direction: column; gap: .6rem; }
-  .sym-faq { background: var(--cream); border: 1.5px solid var(--border-light); border-radius: 12px; overflow: hidden; }
-  .sym-faq[open] { border-color: var(--green); }
-  .sym-faq-q { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.15rem; cursor: pointer; list-style: none; font-size: .93rem; font-weight: 700; color: var(--text); }
-  .sym-faq-q::-webkit-details-marker { display: none; }
-  .sym-faq[open] .sym-faq-q { background: var(--green-light); }
-  .faq-chev { flex-shrink: 0; color: var(--green); transition: transform .2s; }
-  .sym-faq[open] .faq-chev { transform: rotate(180deg); }
-  .sym-faq-a { padding: 1rem 1.15rem 1.15rem; font-size: .88rem; color: var(--text-secondary); line-height: 1.75; }
-
-  /* Sidebar */
-  .sym-sidebar { display: flex; flex-direction: column; gap: 1.25rem; position: sticky; top: 80px; }
-  .sib-card { background: #FFFFFF; border: 1.5px solid var(--border-light); border-radius: 16px; padding: 1.5rem; }
-  .sib-card--plain { background: var(--cream); }
-  .sib-icon { font-size: 1.75rem; margin-bottom: .75rem; }
-  .sib-card h3 { font-size: 1rem; font-weight: 800; color: var(--text); margin-bottom: .4rem; }
-  .sib-card p { font-size: .85rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem; }
-  .sib-btn { display: block; text-align: center; }
-  .btn-outline { display: inline-flex; align-items: center; justify-content: center; padding: .65rem 1.25rem; border: 2px solid var(--green); color: var(--green); border-radius: 99px; font-weight: 700; font-size: .88rem; text-decoration: none; transition: all .18s; }
-  .btn-outline:hover { background: var(--green); color: #FFFFFF; }
-  .sib-sym-list { list-style: none; display: flex; flex-direction: column; gap: .4rem; margin-bottom: .85rem; }
-  .sib-sym-list li a { font-size: .85rem; color: var(--text-secondary); text-decoration: none; transition: color .15s; }
-  .sib-sym-list li a:hover { color: var(--green); }
-  .sib-all-link { font-size: .82rem; font-weight: 700; color: var(--green); text-decoration: none; }
-  .sib-disclaimer { font-size: .77rem; color: var(--text-muted); line-height: 1.6; padding: 1rem; background: var(--cream); border-radius: 10px; border: 1px solid var(--border-light); }
-  .sib-disclaimer strong { display: block; margin-bottom: .3rem; }
-
-  @media (max-width: 900px) {
-    .sym-layout { grid-template-columns: 1fr; }
-    .sym-sidebar { position: static; }
-  }
+  .sg { max-width: 720px; margin: 0 auto; padding: 22px 20px 8px; display: flex; flex-direction: column; gap: 16px; }
+  .sg h1 { margin: 0; font-size: clamp(1.8rem, 5vw, 2.6rem); }
+  .sg h2 { font-size: 1.35rem; margin: 0 0 .5rem; }
+  .sg p { margin: 0; line-height: 1.7; }
+  .back { font-size: .9rem; color: #5F544D; }
+  .label { font-size: .82rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+  .intro { font-size: 1.1rem; color: #5F544D; }
+  img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 16px; background: var(--tint); }
+  .box { background: #fff; border-radius: 14px; padding: 18px; }
+  .box.tint { background: var(--tint); }
+  ul { margin: 0; padding-left: 1.2rem; }
+  li { margin-bottom: .5rem; }
+  details { border-bottom: 1px solid #E7DCCF; }
+  summary { cursor: pointer; padding: .9rem 0; font-weight: 600; }
+  details p { padding-bottom: 1rem; }
+  .others a { display: inline-block; margin: 0 .9rem .5rem 0; }
+  .small { font-size: .85rem; color: #5F544D; }
 </style>

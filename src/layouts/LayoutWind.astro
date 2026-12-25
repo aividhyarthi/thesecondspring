@@ -1,7 +1,9 @@
 ---
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { THEME } from '../lib/sections';
+import '../styles/old-pages.css';
 import '../styles/brand.css';
-import FamilyBar from '../components/FamilyBar.astro';
-import MobileBottomNav from '../components/MobileBottomNav.astro';
 import { organizationSchema, websiteSchema, programOrganizationSchema, SITE_URL } from '../lib/schema';
 
 interface Props {
@@ -98,143 +100,18 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
       gtag('config', 'G-NK9589CRHZ');
     </script>
   </head>
-  <body>
-    <FamilyBar current="his" />
-
-    <nav class="navbar" id="navbar">
-      <div class="container navbar-inner">
-        <a href="/wind" class="brand">
-          <svg class="brand-icon" width="26" height="26" viewBox="0 0 32 32" fill="none">
-            <path d="M6 20c4-8 8-12 10-12s6 4 10 12" stroke="#111111" stroke-width="2" stroke-linecap="round"/>
-            <path d="M6 24c4-6 8-9 10-9s6 3 10 9" stroke="#111111" stroke-width="2" stroke-linecap="round" opacity=".45"/>
-          </svg>
-          <span class="brand-name">His Midlife</span>
-        </a>
-        <ul class="nav-links" id="nav-links">
-          <!-- Same menu, same order, in all three programmes: Guides · Myths & Facts · Journal · About -->
-          <li class="has-dropdown">
-            <a href="/wind/guide" class:list={[{ active: isActive('/wind/guide') || isActive('/wind/how-it-works') }]}>
-              Guides
-              <svg class="chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
-            </a>
-            <div class="dropdown">
-                <a href="/wind/guide" class="dropdown-item"><span><span class="di-title">Andropause explained</span><span class="di-desc">Start here</span></span></a>
-                <a href="/wind/guide/symptoms" class="dropdown-item"><span><span class="di-title">Symptom library</span><span class="di-desc">Signs of low testosterone</span></span></a>
-                <a href="/wind/guide/energy" class="dropdown-item"><span><span class="di-title">Energy & fatigue</span></span></a>
-                <a href="/wind/guide/muscle" class="dropdown-item"><span><span class="di-title">Muscle & strength</span></span></a>
-                <a href="/wind/guide/mood" class="dropdown-item"><span><span class="di-title">Mood & focus</span></span></a>
-                <a href="/wind/guide/sleep" class="dropdown-item"><span><span class="di-title">Sleep</span></span></a>
-                <a href="/wind/guide/sexual-health" class="dropdown-item"><span><span class="di-title">Sexual health</span></span></a>
-                <a href="/wind/guide/talk-to-doctor" class="dropdown-item"><span><span class="di-title">Talking to your doctor</span><span class="di-desc">Tests and how to prepare</span></span></a>
-              </div>
-          </li>
-          <li><a href="/wind/myths" class:list={[{ active: isActive('/wind/myths') }]}>Myths &amp; Facts</a></li>
-          <li><a href="/wind/blog" class:list={[{ active: isActive('/wind/blog') }]}>Journal</a></li>
-          <li><a href="/about" class:list={[{ active: isActive('/about') }]}>About</a></li>
-          <li class="mob-menu-cta">
-            <a href="/wind/quiz" class="btn btn-primary mob-menu-cta-btn">Free symptom check</a>
-          </li>
-        </ul>
-        <div class="navbar-right">
-          <a href="/wind/quiz" class="btn btn-primary navbar-cta">Free symptom check</a>
-          <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
-            <svg id="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-            <svg id="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-          </button>
-        </div>
-      </div>
-    </nav>
+  <body data-theme style={`--accent:${THEME.his.color};--tint:${THEME.his.tint}`}>
+    <SiteHeader section="his" />
 
     <main>
       <slot />
     </main>
 
-    <footer class="footer">
-      <div class="container footer-grid">
-        <div class="footer-about">
-          <div class="footer-brand">His Midlife</div>
-          <p class="footer-tagline">The strength doesn't have to fade quietly.</p>
-          <p class="footer-sub-tagline">Andropause and midlife vitality support for Indian men. Information and support, not medical advice.</p>
-          <div class="footer-disclaimer">
-            This service provides general health information only. It is not a substitute for professional medical advice, diagnosis, or treatment. Always consult your doctor or a qualified healthcare professional.
-          </div>
-          <p class="footer-programs-link"><a href="/">Explore our other programs →</a></p>
-        </div>
-        <div>
-          <h4>Explore</h4>
-          <ul>
-            <li><a href="/wind">Home</a></li>
-            <li><a href="/wind/how-it-works">How It Works</a></li>
-            <li><a href="/wind/quiz">Symptom Check</a></li>
-            <li><a href="/wind/blog">Journal</a></li>
-            <li><a href="/articles">All articles A–Z</a></li>
-            <li><a href="/">All Programs</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Guide</h4>
-          <ul>
-            <li><a href="/wind/guide">Overview</a></li>
-            <li><a href="/wind/guide/symptoms">Symptom Library</a></li>
-            <li><a href="/wind/guide/energy">Energy & Fatigue</a></li>
-            <li><a href="/wind/guide/muscle">Muscle & Strength</a></li>
-            <li><a href="/wind/guide/mood">Mood & Mind</a></li>
-            <li><a href="/wind/guide/sleep">Sleep</a></li>
-            <li><a href="/wind/guide/sexual-health">Sexual Health</a></li>
-            <li><a href="/wind/guide/talk-to-doctor">Talk to Your Doctor</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Talk to Us</h4>
-          <ul>
-            <li><a href="https://wa.me/919266032660" target="_blank" rel="noopener noreferrer">WhatsApp Us</a></li>
-            <li><a href="mailto:thesecondspringofficial@gmail.com">thesecondspringofficial@gmail.com</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; {new Date().getFullYear()} His Midlife. General health information only, not medical advice.</p>
-      </div>
-    </footer>
-
-    <MobileBottomNav home="/wind" guide="/wind/guide" centerHref="/wind/quiz" centerLabel="Check" thirdHref="/wind/blog" thirdLabel="Journal" />
+    <SiteFooter />
   </body>
 </html>
 
-<script>
-  const toggle    = document.getElementById('mobile-toggle');
-  const links     = document.getElementById('nav-links');
-  const iconMenu  = document.getElementById('icon-menu');
-  const iconClose = document.getElementById('icon-close');
 
-  function closeMenu() {
-    links?.classList.remove('open');
-    if (iconMenu)  (iconMenu as HTMLElement).style.display  = 'block';
-    if (iconClose) (iconClose as HTMLElement).style.display = 'none';
-  }
-
-  toggle?.addEventListener('click', () => {
-    const open = links?.classList.toggle('open');
-    if (iconMenu)  (iconMenu as HTMLElement).style.display  = open ? 'none'  : 'block';
-    if (iconClose) (iconClose as HTMLElement).style.display = open ? 'block' : 'none';
-  });
-
-  document.addEventListener('click', (e) => {
-    if (toggle && links && !toggle.contains(e.target as Node) && !links.contains(e.target as Node)) {
-      closeMenu();
-    }
-  });
-
-  document.querySelectorAll('.has-dropdown > a').forEach(link => {
-    link.addEventListener('click', (e) => {
-      if (window.innerWidth <= 768 && document.getElementById("nav-links")?.classList.contains("open")) {
-        e.preventDefault();
-        const li = link.parentElement as HTMLElement;
-        li.classList.toggle('mob-open');
-      }
-    });
-  });
-</script>
 
 <style is:global>
   :root {

@@ -1,7 +1,9 @@
 ---
 // The new page design: cream background, one colour per section, simple menu.
 import { organizationSchema, websiteSchema, programOrganizationSchema, SITE_URL } from '../lib/schema';
-import { THEME, MENU, type SectionKey } from '../lib/sections';
+import { THEME, type SectionKey } from '../lib/sections';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
 
 interface Props { section: SectionKey; title: string; description: string; structuredData?: object | object[]; }
 const { section, title, description, structuredData } = Astro.props;
@@ -50,26 +52,9 @@ const jsonLd = JSON.stringify({
     </script>
   </head>
   <body style={`--accent:${theme.color};--tint:${theme.tint}`}>
-    <header class="top">
-      <div class="in bar">
-        <a class="brand" href={theme.home}>{theme.name}</a>
-        <nav class="wide" aria-label="Main">{MENU[section].map(([t, h]) => <a href={h}>{t}</a>)}</nav>
-        <details class="menu">
-          <summary aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary>
-          <nav aria-label="Menu">
-            {MENU[section].map(([t, h]) => <a href={h}>{t}</a>)}
-            {section !== 'site' && <a href="/">The Second Spring home</a>}
-          </nav>
-        </details>
-      </div>
-    </header>
+    <SiteHeader section={section} />
     <main><slot /></main>
-    <footer>
-      <div class="in">
-        <p>Health information only, not medical advice.</p>
-        <p class="links"><a href="/">Home</a><a href="/spring">Women</a><a href="/wind">Men</a><a href="/longevity">40+</a><a href="/articles">All articles</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></p>
-      </div>
-    </footer>
+    <SiteFooter />
   </body>
 </html>
 
@@ -87,22 +72,6 @@ const jsonLd = JSON.stringify({
   .btn.line { background: transparent; color: var(--accent); }
   :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
   [hidden] { display: none !important; }
-
-  header.top { background: #fff; border-bottom: 3px solid var(--accent); }
-  .bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 68px; }
-  .brand { font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 1.35rem; color: var(--accent); text-decoration: none; }
-  .wide { display: none; gap: 1.6rem; }
-  .wide a { text-decoration: none; font-weight: 600; font-size: .95rem; }
-  .menu { position: relative; }
-  .menu summary { list-style: none; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; cursor: pointer; }
-  .menu summary::-webkit-details-marker { display: none; }
-  .menu nav { position: absolute; right: 0; top: 52px; z-index: 20; width: min(280px, 80vw); background: #fff; border: 1px solid #E7DCCF; border-radius: 14px; padding: 6px 0; box-shadow: 0 12px 30px rgba(42,35,32,.15); }
-  .menu nav a { display: block; padding: .8rem 1.1rem; text-decoration: none; font-weight: 600; }
-  @media (min-width: 900px) { .wide { display: flex; } .menu { display: none; } }
-
-  footer { background: #fff; margin-top: 3rem; padding: 1.6rem 0 2rem; font-size: .88rem; color: #5F544D; }
-  footer .links { display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; margin-top: .6rem; }
-  footer .links a { padding: .3rem 0; }
 
   .cards { display: grid; gap: 12px; grid-template-columns: 1fr; }
   @media (min-width: 800px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

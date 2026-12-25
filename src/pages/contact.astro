@@ -17,7 +17,7 @@ const quickFaqs = [
 ];
 ---
 
-<Layout
+<Layout brand="site"
   title="Contact – The Second Spring"
   description="Get in touch with The Second Spring — for general enquiries, employer partnerships, media, or feedback."
 >
@@ -87,12 +87,7 @@ const quickFaqs = [
             <h2 class="section-title">Write to us</h2>
           </div>
 
-          <form
-            class="contact-form"
-            action="mailto:thesecondspringofficial@gmail.com"
-            method="get"
-            enctype="text/plain"
-          >
+          <form class="contact-form" id="contact-form">
             <div class="form-row">
               <div class="form-group">
                 <label for="name" class="form-label">Your name</label>
@@ -100,7 +95,7 @@ const quickFaqs = [
               </div>
               <div class="form-group">
                 <label for="email" class="form-label">Email address</label>
-                <input type="email" id="email" name="email" class="form-input" placeholder="priya@example.com" />
+                <input type="email" id="email" name="email" class="form-input" placeholder="priya@example.com" required />
               </div>
             </div>
 
@@ -126,12 +121,14 @@ const quickFaqs = [
                 class="form-input form-textarea"
                 placeholder="Tell us how we can help…"
                 rows="6"
+                maxlength="1200"
+                required
               ></textarea>
             </div>
 
             <div class="form-footer">
               <button type="submit" class="btn btn-primary btn-lg">Send message →</button>
-              <p class="form-note">This form opens your email client. Alternatively, email us directly at <a href="mailto:thesecondspringofficial@gmail.com">thesecondspringofficial@gmail.com</a></p>
+              <p class="form-note" id="contact-msg" role="status">You can also email us at <a href="mailto:thesecondspringofficial@gmail.com">thesecondspringofficial@gmail.com</a></p>
             </div>
           </form>
         </div>
@@ -175,6 +172,25 @@ const quickFaqs = [
     </div>
   </section>
 
+<script>
+  const form = document.getElementById('contact-form') as HTMLFormElement;
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const msg = document.getElementById('contact-msg')!;
+    const button = form.querySelector('button')!;
+    button.disabled = true;
+    msg.textContent = 'Sending…';
+    const data = Object.fromEntries(new FormData(form));
+    const res = await fetch('/api/collect-lead', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ type: 'contact', name: data.name, email: data.email, topic: data.subject, message: data.body }),
+    }).then((r) => r.json()).catch(() => ({ ok: false }));
+    if (res.ok) { form.reset(); msg.textContent = 'Sent. Thank you, we will read it.'; }
+    else msg.textContent = 'That did not send. Please email thesecondspringofficial@gmail.com.';
+    button.disabled = false;
+  });
+</script>
 </Layout>
 
 <style>
