@@ -1,0 +1,88 @@
+---
+// The same layout for Women, Men and 40+; only words and colour change.
+import { getCollection } from 'astro:content';
+import LayoutSpring from '../layouts/LayoutSpring.astro';
+import ArticleCard from './ArticleCard.astro';
+
+interface Props {
+  section: 'her' | 'his' | 'long';
+  title: string; description: string; structuredData: object[];
+  headline: string; intro: string;
+  photo: string; photoAlt: string;
+  surveyHref: string; guideHref: string; checkHref?: string;
+  tilesTitle: string; tiles: [string, string][];
+  collection: 'blog' | 'wind-blog' | 'longevity-blog'; blogBase: string; starters: string[];
+  faqs: { q: string; a: string }[];
+}
+const p = Astro.props;
+const posts = (await getCollection(p.collection))
+  .filter((x) => x.data.pubDate <= new Date())
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const chosen = p.starters.map((s) => posts.find((x) => x.slug === s)).filter((x) => x !== undefined);
+const newest = posts.filter((x) => !chosen.includes(x)).slice(0, 4);
+---
+<LayoutSpring section={p.section} title={p.title} description={p.description} structuredData={p.structuredData}>
+  <div class="in hero">
+    <img class="photo" src={p.photo} alt={p.photoAlt} fetchpriority="high" />
+    <div class="words">
+      <h1>{p.headline}</h1>
+      <p class="muted lead">{p.intro}</p>
+      <div class="actions">
+        <a class="btn" href={p.surveyHref}>Take the 1-minute survey</a>
+        <a class="btn line" href={p.guideHref}>Read the guide</a>
+      </div>
+      {p.checkHref && <p class="check">Want to check your symptoms? <a href={p.checkHref}>Take the symptom check</a></p>}
+    </div>
+  </div>
+
+  <section class="in block">
+    <h2>{p.tilesTitle}</h2>
+    <div class="tiles">{p.tiles.map(([t, h]) => <a href={h}>{t}</a>)}</div>
+  </section>
+
+  <section class="band">
+    <div class="in">
+      <h2>Start here</h2>
+      <div class="cards">
+        {chosen.map((x) => <ArticleCard href={`${p.blogBase}/${x.slug}`} title={x.data.title} sub={x.data.readTime} image={x.data.image} />)}
+      </div>
+      <h2 class="next">New articles</h2>
+      <div class="cards">
+        {newest.map((x) => <ArticleCard href={`${p.blogBase}/${x.slug}`} title={x.data.title} sub={x.data.readTime} image={x.data.image} />)}
+      </div>
+      <a class="btn line all" href={p.blogBase}>See all articles</a>
+    </div>
+  </section>
+
+  <section class="in block faq">
+    <h2>Common questions</h2>
+    {p.faqs.map((f) => <details><summary>{f.q}</summary><p class="muted">{f.a}</p></details>)}
+  </section>
+</LayoutSpring>
+
+<style>
+  .hero { display: grid; gap: 22px; padding-top: 24px; padding-bottom: 12px; }
+  .photo { width: 100%; height: 220px; object-fit: cover; border-radius: 18px; background: var(--tint); }
+  .lead { font-size: 1.1rem; margin-top: .8rem; }
+  .actions { display: grid; gap: 12px; margin-top: 1.2rem; }
+  .check { margin-top: 1rem; font-size: .92rem; }
+  .check a { color: var(--accent); font-weight: 600; }
+  @media (min-width: 860px) {
+    .hero { grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; padding-top: 56px; padding-bottom: 36px; }
+    .photo { order: 2; height: 400px; }
+    .actions { grid-template-columns: max-content max-content; }
+  }
+  .block { padding-top: 32px; padding-bottom: 32px; }
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  @media (min-width: 860px) { .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .tiles a { display: flex; align-items: center; justify-content: center; min-height: 64px; padding: 12px; border-radius: 14px; background: var(--tint); font-weight: 600; text-align: center; text-decoration: none; }
+  .band { background: var(--tint); padding: 32px 0; }
+  .next { margin-top: 2rem; }
+  .all { margin: 1.2rem auto 0; max-width: 360px; }
+  details { border-bottom: 1px solid #E7DCCF; }
+  summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 1rem; padding: 1rem 0; font-weight: 600; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: '+'; color: var(--accent); }
+  details[open] summary::after { content: '–'; }
+  details p { padding-bottom: 1rem; max-width: 70ch; }
+</style>

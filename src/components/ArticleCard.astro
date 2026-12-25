@@ -1,0 +1,8 @@
+---
+interface Props { href: string; title: string; sub: string; image?: string; }
+const { href, title, sub, image } = Astro.props;
+---
+<a class="card" href={href}>
+  {image ? <img class="pic" src={image} alt="" loading="lazy" /> : <span class="pic"></span>}
+  <span><strong>{title}</strong><small>{sub}</small></span>
+</a>

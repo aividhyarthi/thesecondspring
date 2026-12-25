@@ -3,9 +3,9 @@
    Loaded by every layout; deliberately overrides the old per-template styles
    so the site reads as one considered publication, not three templates. */
 :root {
-  --ts-paper: #FFFFFF;
+  --ts-paper: #FBF6EF;
   --ts-paper-2: #F5F5F5;
-  --ts-ink: #111111;
+  --ts-ink: #2A2320;
   --ts-ink-soft: #555555;
   --ts-line: #DDDDDD;
   --ts-her: #111111;      /* clay / kumkum */
@@ -45,7 +45,7 @@ main [class*="card"], main .step-box, main .faq-item, main .symptom-card {
 }
 
 /* Navbars sit on the same warm paper. */
-.navbar { background: var(--ts-paper) !important; }
+.navbar { background: #FFFFFF !important; }
 
 /* Wordmarks: same serif voice as the umbrella brand. */
 .brand-second, .brand-spring {

@@ -14,7 +14,7 @@ import Layout from '../../layouts/LayoutWind.astro';
     <div class="q-wrap">
       <div class="intro-badge">Free · 2 min · Private</div>
       <h1 class="intro-h1">Could your symptoms<br/>be linked to testosterone?</h1>
-      <p class="intro-sub">10 simple questions. Instant personalised result. Nothing stored or shared.</p>
+      <p class="intro-sub">10 simple questions. Instant personalised result. No name or phone needed.</p>
       <div class="intro-pills">
         <span> Low energy</span>
         <span> Muscle loss</span>
@@ -123,7 +123,7 @@ import Layout from '../../layouts/LayoutWind.astro';
           <span class="meter-emoji" id="meter-emoji"></span>
         </div>
       </div>
-      <p class="q-foot"> Your answers are private and not stored</p>
+      <p class="q-foot"> Nothing is saved unless you choose to share your contact</p>
     </div>
   </div>
 
@@ -250,7 +250,7 @@ document.getElementById('btn-privacy-ok')!.onclick = () => {
   try {
     const existing = JSON.parse(sessionStorage.getItem('tss_lead') || '{}');
     if (existing && (existing.phone || existing.email)) {
-      fetch('/api/collect-lead', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({phone: existing.phone || '', email: existing.email || '', stage:'wind_quiz_start_prefilled'}) }).catch(()=>{});
+      fetch('/api/collect-lead', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({phone: existing.phone || '', email: existing.email || '', stage:'wind_quiz_start_prefilled',vertical:'wind'}) }).catch(()=>{});
       startQuiz();
       return;
     }
@@ -270,7 +270,7 @@ document.getElementById('lead-form')!.addEventListener('submit', e => {
   err.style.display = 'none';
   try {
     sessionStorage.setItem('tss_lead', JSON.stringify({phone, email}));
-    fetch('/api/collect-lead', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({phone,email,stage:'wind_quiz_start'}) }).catch(()=>{});
+    fetch('/api/collect-lead', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({phone,email,stage:'wind_quiz_start',vertical:'wind'}) }).catch(()=>{});
   } catch(_) {}
   startQuiz();
 });
@@ -351,7 +351,7 @@ function showResult() {
 
   try {
     const lead = JSON.parse(sessionStorage.getItem('tss_lead') || '{}');
-    fetch('/api/collect-lead', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({email:lead.email||'',phone:lead.phone||'',age:ageAnswer,score,level:r.level,vertical:'wind'}) }).catch(()=>{});
+    if (lead.email || lead.phone) fetch('/api/collect-lead', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({email:lead.email||'',phone:lead.phone||'',age:ageAnswer,score,level:r.level,vertical:'wind'}) }).catch(()=>{});
     sessionStorage.removeItem('tss_lead');
   } catch(_) {}
 

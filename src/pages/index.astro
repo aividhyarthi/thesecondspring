@@ -133,7 +133,13 @@ const structuredData = [
 <LayoutHub title={title} description={description} structuredData={structuredData}>
 
   <div class="wrap">
-    <h1 class="tagline serif">Midlife health, explained for India. <em>What is happening, and what helps.</em></h1>
+    <h1 class="tagline serif">Midlife health, explained for India</h1>
+    <p class="start-line">Choose where you want to start.</p>
+    <div class="doors">
+      <a class="door door--her" href="/spring"><small>For women</small><strong class="serif">Her Midlife</strong><span>Perimenopause and menopause</span></a>
+      <a class="door door--his" href="/wind"><small>For men</small><strong class="serif">His Midlife</strong><span>Energy, mood and testosterone</span></a>
+      <a class="door door--long" href="/longevity"><small>For everyone over 40</small><strong class="serif">Life Begins After 40</strong><span>Healthy ageing</span></a>
+    </div>
   </div>
 
   <!-- TOP STORY + HEADLINES -->
@@ -152,24 +158,6 @@ const structuredData = [
           <li><a href={h.href}><span class="hl-txt"><span class="kicker">{h.prog}</span><span class="hl-title">{h.p.data.title}</span><span class="hl-meta">{fmt(h.p.data.pubDate)}</span></span>{h.p.data.image && <img class="thumb" src={h.p.data.image} alt="" loading="lazy" />}</a></li>
         ))}
       </ol>
-    </div>
-  </section>
-
-  <!-- CHOOSE YOUR PATH (photo tiles) -->
-  <section class="wrap sec">
-    <div class="blk-head"><h2 class="blk-title">Start with you</h2></div>
-    <div class="paths">
-      {feeds.map((f) => (
-        <a class={`ptile ptile--${f.cls}`} href={f.home}>
-          {f.items[0]?.p.data.image && <img src={f.items[0].p.data.image} alt="" loading="lazy" />}
-          <span class="ptile-shade"></span>
-          <span class="ptile-text">
-            <small>{f.cls === 'her' ? 'For women' : f.cls === 'his' ? 'For men' : 'For everyone over 40'}</small>
-            <strong class="serif">{f.sub}</strong>
-            <span>{f.cls === 'her' ? 'Perimenopause & menopause' : f.cls === 'his' ? 'Andropause & low testosterone' : 'Longevity & healthy ageing'} →</span>
-          </span>
-        </a>
-      ))}
     </div>
   </section>
 
@@ -321,17 +309,13 @@ const structuredData = [
   .hl a, .rows a { display: flex !important; flex-direction: row !important; align-items: flex-start; justify-content: space-between; gap: .9rem; }
   .hl-txt { display: block; flex: 1; min-width: 0; }
   .thumb { flex: 0 0 104px; width: 104px; height: 78px; object-fit: cover; background: #ddd; border-radius: 4px; }
-  .paths { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-  .ptile { position: relative; aspect-ratio: 4 / 5; border-radius: 10px; overflow: hidden; background: #ddd; color: #fff; text-decoration: none; display: block; }
-  .ptile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
-  .ptile:hover img { transform: scale(1.05); }
-  .ptile-shade { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.85), rgba(0,0,0,.05) 65%); }
-  .ptile-text { position: absolute; left: 1.1rem; right: 1.1rem; bottom: 1.1rem; display: flex; flex-direction: column; gap: .3rem; }
-  .ptile-text small { font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: #ddd; }
-  .ptile-text strong { font-size: 1.5rem; line-height: 1.15; font-weight: 600; }
-  .ptile-text span { font-size: .9rem; color: #eee; }
-  @media (max-width: 700px) {
-    .paths { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
-    .ptile { flex: 0 0 78%; scroll-snap-align: start; }
-  }
+  .start-line { margin: 0 0 1rem; color: var(--ink-soft); }
+  .doors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .door { display: flex; flex-direction: column; gap: .3rem; padding: 1.2rem; border-radius: 16px; text-decoration: none; }
+  .door small { font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+  .door strong { font-size: 1.45rem; line-height: 1.2; font-weight: 600; }
+  .door--her { background: #F6E3E6; } .door--her small { color: #9C3D54; }
+  .door--his { background: #E0EBF5; } .door--his small { color: #1F4E79; }
+  .door--long { background: #E1EFE6; } .door--long small { color: #2F6B4F; }
+  @media (max-width: 700px) { .doors { grid-template-columns: minmax(0, 1fr); } }
 </style>
