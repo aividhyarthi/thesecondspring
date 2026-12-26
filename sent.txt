@@ -1110,3 +1110,6 @@ https://www.thesecondspring.org/longevity/blog/category/body-skin-senses	2026-12
 https://www.thesecondspring.org/stories/3am-wake-up	2026-12-24
 https://www.thesecondspring.org/stories/5-signs-perimenopause	2026-12-24
 https://www.thesecondspring.org/stories/hrt-myths	2026-12-24
+https://www.thesecondspring.org/survey/women	2026-12-26
+https://www.thesecondspring.org/survey/men	2026-12-26
+https://www.thesecondspring.org/survey/40-plus	2026-12-26
