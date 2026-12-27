@@ -99,3 +99,9 @@ Anovulatory cycles reduce fertility significantly, but occasional ovulation can 
 
 **Is anovulation the same as menopause?**
 No. Anovulation is common throughout perimenopause, the transition phase before menopause. Menopause itself is confirmed only after 12 consecutive months without any period.
+
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [Menstrual cycle changes approaching menopause (2018)](https://pubmed.ncbi.nlm.nih.gov/30401545/)

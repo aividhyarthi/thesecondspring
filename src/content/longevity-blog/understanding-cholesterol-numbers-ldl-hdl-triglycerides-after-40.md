@@ -28,7 +28,7 @@ This article walks through what a standard cholesterol test actually measures, w
 
 ## What does a standard lipid profile actually measure?
 
-**A lipid profile, sometimes called a cholesterol panel, typically reports four main numbers: total cholesterol, LDL cholesterol, HDL cholesterol, and triglycerides.** It is usually done after a period of fasting, though some labs now offer non-fasting versions that are considered reasonably accurate for most purposes. The test is widely available and affordable across India, often costing somewhere between ₹300 and ₹800 at most diagnostic labs, and many doctors recommend it as a baseline test starting around 35 to 40, repeated every few years if results are normal, or more often if not.
+**A lipid profile, sometimes called a cholesterol panel, typically reports four main numbers: total cholesterol, LDL cholesterol, HDL cholesterol, and triglycerides.** You do not always need to fast: the Cardiological Society of India recommends a non-fasting test for estimating risk and guiding treatment. The test is widely available and affordable across India, often costing somewhere between ₹300 and ₹800 at most diagnostic labs, The same guideline advises that everyone have a first lipid profile by age 18. If you are over 40 and have never had one, get it now, and ask your doctor how often to repeat it.
 
 ### LDL: the one most people worry about
 
@@ -62,7 +62,7 @@ This article walks through what a standard cholesterol test actually measures, w
 </div>
 </div>
 
-**This is exactly why many cardiologists in India apply somewhat stricter LDL targets for Indian patients than a global guideline chart might suggest at first glance, particularly for anyone with diabetes, a family history of early heart disease, or abdominal weight gain.** It is also a strong argument for not waiting until your 50s to get a first lipid profile done.
+**This is exactly why many cardiologists in India apply somewhat stricter LDL targets for Indian patients than a global guideline chart might suggest at first glance, particularly for anyone with diabetes, a family history of early heart disease, or abdominal weight gain.** It is also a strong argument for not putting off your first lipid profile.
 
 ## What actually moves these numbers
 
@@ -75,7 +75,7 @@ This article walks through what a standard cholesterol test actually measures, w
 ## Frequently Asked Questions
 
 **At what age should I get my first lipid profile done?**
-Most doctors in India suggest a baseline test by your mid-30s to 40, earlier if you have a family history of heart disease, diabetes, or high blood pressure. After that, every two to three years is a common interval if results are normal, more frequently if not.
+The Cardiological Society of India advises a first test by age 18. If you have never had one, do not wait. Your doctor will suggest how often to repeat it, usually sooner if you have a family history of heart disease, diabetes or high blood pressure.
 
 **Can I lower my cholesterol through diet alone, without medication?**
 For many people, yes, meaningfully, especially with sustained changes to diet, weight, and activity. For others, particularly those with a strong genetic component or very high initial LDL, lifestyle changes alone may not be enough, and your doctor may recommend medication alongside them, not instead of them.
@@ -84,9 +84,15 @@ For many people, yes, meaningfully, especially with sustained changes to diet, w
 Not necessarily. Total cholesterol includes both LDL and HDL, so a high total number driven mainly by a high HDL level is a very different picture from one driven by high LDL. This is exactly why doctors look at the individual components, not just the total.
 
 **Do I need to fast before a cholesterol test?**
-Traditionally yes, usually 9 to 12 hours, though some labs now offer validated non-fasting lipid tests. Triglycerides in particular are the most affected by recent food intake, so follow whatever instructions your lab or doctor gives you for the most accurate result.
+Usually not. The Cardiological Society of India recommends non-fasting testing for estimating risk and guiding treatment. Your doctor may still ask for a fasting test in some cases, so follow their instructions.
 
 Cholesterol numbers are easier to act on once you understand what they actually represent. If your last report left you confused or worried, the next useful step is a conversation with your doctor about your personal risk picture, not a guess based on a reference range printed in small font at the bottom of the page.
+
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [Cardiological Society of India: cholesterol guideline summary](https://pmc.ncbi.nlm.nih.gov/articles/PMC11019331/)
 
 ---
 

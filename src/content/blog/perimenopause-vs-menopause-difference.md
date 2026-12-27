@@ -77,6 +77,13 @@ For most women, the stage is worked out from your pattern of periods and symptom
 
 Perimenopause is the journey; menopause is a single milestone along it; post-menopause is everything after. Knowing which stage you are in turns confusion into a clear picture — and a clearer picture is easier to act on.
 
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [Stages of Reproductive Ageing (STRAW+10)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3340903/)
+- [Age at menopause in India: review (2021)](https://pubmed.ncbi.nlm.nih.gov/33524647/)
+
 ---
 
 *The Second Spring is an information resource, not a medical provider. For personal advice, speak with your doctor or gynaecologist. Write to us at thesecondspringofficial@gmail.com*

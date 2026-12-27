@@ -138,3 +138,10 @@ If your periods are still fairly regular but you're noticing symptoms like mood 
 No single test gives a countdown. A consistently high FSH and a very low AMH, tested at least three months apart, suggest you're in late perimenopause, but the only definitive confirmation of menopause is 12 consecutive months without a period.
 
 ---
+
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [How long the menopause transition lasts: SWAN study (2017)](https://pubmed.ncbi.nlm.nih.gov/27676632/)
+- [Age at menopause in India: review (2021)](https://pubmed.ncbi.nlm.nih.gov/33524647/)

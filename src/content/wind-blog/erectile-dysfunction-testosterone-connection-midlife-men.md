@@ -77,6 +77,13 @@ A short, factual description of what you have noticed and for how long is suffic
 
 Erectile difficulty after 40 is common, usually has an identifiable cause, and is very often manageable once that cause is understood. Staying silent about it, or trying to self-treat with unregulated products, tends to delay exactly the kind of evaluation that gets a man real answers and real options.
 
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [Massachusetts Male Aging Study (1994)](https://pubmed.ncbi.nlm.nih.gov/8254833/)
+- [American Urological Association: erectile dysfunction guideline (2018)](https://pubmed.ncbi.nlm.nih.gov/29746858/)
+
 ---
 
 *His Midlife is an information resource, not a medical provider. For personal advice, speak with your doctor. Write to us at thesecondspringofficial@gmail.com*

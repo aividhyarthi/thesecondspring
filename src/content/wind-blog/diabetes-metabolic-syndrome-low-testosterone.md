@@ -14,11 +14,11 @@ A man diagnosed with type 2 diabetes in his 40s is often given diet sheets, gluc
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Low testosterone and type 2 diabetes share common underlying drivers, particularly excess abdominal fat and insulin resistance, and each condition can worsen the other. Roughly a third to half of men with type 2 diabetes have lower than normal testosterone, which is why testing for one increasingly means testing for both.</p>
+<p>Low testosterone and type 2 diabetes share common underlying drivers, particularly excess abdominal fat and insulin resistance, and each condition can worsen the other. At least a third of men with type 2 diabetes have low testosterone, so it is worth asking about one if you have the other.</p>
 <ul>
 <li>Abdominal fat and insulin resistance are the shared root causes behind both conditions</li>
 <li>Low testosterone raises the risk of developing type 2 diabetes over time, and diabetes lowers testosterone in return</li>
-<li>Men with diabetes are two to three times more likely to have low testosterone than men without it</li>
+<li>Men with type 2 diabetes tend to have lower testosterone than men without it</li>
 <li>Managing weight and metabolic health improves both conditions together, more effectively than treating either alone</li>
 </ul>
 </div>
@@ -31,11 +31,11 @@ The connection runs through a shared underlying process rather than one conditio
 
 ## How common is this overlap really?
 
-**Research consistently finds that roughly a third to half of men with type 2 diabetes have lower than normal testosterone, compared to a much smaller proportion of men without diabetes.** Some studies put the risk of low testosterone at two to three times higher in men with diabetes than in men without it. This is a large enough overlap that several diabetes care guidelines now recommend testosterone screening as part of managing type 2 diabetes in men, rather than treating it as an unrelated, optional add-on.
+**Research suggests that at least a third of men with type 2 diabetes have low testosterone.** A review of 37 studies also found lower testosterone in men with diabetes than in men without it, even after allowing for age and body weight. This overlap is large enough that it is worth raising with your doctor as part of managing diabetes.
 
 | Condition present | Approximate likelihood of the other condition | What this means practically |
 |---|---|---|
-| Type 2 diabetes | Roughly a third to half also have low testosterone | Worth requesting a testosterone test alongside diabetes management |
+| Type 2 diabetes | At least a third also have low testosterone | Worth asking about a testosterone test alongside diabetes management |
 | Low testosterone alone | Meaningfully raised long-term risk of developing type 2 diabetes | Worth monitoring blood sugar and waist circumference over time |
 | Both conditions together | Each tends to worsen the other without combined management | Treating both together tends to work better than treating either alone |
 
@@ -48,7 +48,7 @@ The connection runs through a shared underlying process rather than one conditio
 <div class="ig-body">
 <div class="ig-row"><span class="ig-fill-peach">Abdominal fat drives both</span><span>Visceral fat lowers testosterone and worsens insulin resistance at the same time</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Each condition worsens the other</span><span>Low testosterone raises diabetes risk, and diabetes further lowers testosterone</span></div>
-<div class="ig-row"><span class="ig-fill-muted">The overlap is common, not rare</span><span>Roughly a third to half of men with type 2 diabetes also have low testosterone</span></div>
+<div class="ig-row"><span class="ig-fill-muted">The overlap is common, not rare</span><span>At least a third of men with type 2 diabetes have low testosterone</span></div>
 <div class="ig-row"><span class="ig-fill-green">Managing both together works best</span><span>Weight and metabolic improvements tend to raise testosterone alongside better glucose control</span></div>
 </div>
 </div>
@@ -66,7 +66,7 @@ If you have type 2 diabetes, prediabetes, or a waist circumference that has crep
 ## Frequently Asked Questions
 
 **Should every man with type 2 diabetes get a testosterone test?**
-Many diabetes care guidelines now recommend it, since roughly a third to half of men with type 2 diabetes have lower than normal testosterone. It is reasonable to request this test directly if your doctor has not already suggested it.
+It is worth discussing, especially if you have symptoms such as low sex drive, erection problems or tiredness, since at least a third of men with type 2 diabetes have low testosterone. Ask your doctor whether testing makes sense for you.
 
 **Can losing weight actually raise testosterone in a diabetic man?**
 Yes, for many men. Meaningful weight loss and improved blood sugar control are associated with measurable increases in testosterone, sometimes enough to move a man out of the low range without hormone treatment, though results vary by individual.
@@ -78,6 +78,13 @@ Both directions are real. Low testosterone raises the long-term risk of developi
 Waist circumference reflects abdominal fat specifically, which is more closely tied to both insulin resistance and low testosterone than total body weight. It is a useful additional marker to track, not a full replacement for other health measures.
 
 Low testosterone and metabolic health are more closely tied than most men realise, and neither condition is best managed in isolation. If you are dealing with one, it is worth finding out honestly whether the other is quietly part of the picture too.
+
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [Low testosterone in men with type 2 diabetes: review (2009)](https://pubmed.ncbi.nlm.nih.gov/19491539/)
+- [Type 2 diabetes and testosterone: meta-analysis (2011)](https://pubmed.ncbi.nlm.nih.gov/20969599/)
 
 ---
 

@@ -62,6 +62,14 @@ For most women in perimenopause, the genuinely worthwhile short list is: **get y
 
 Supplements can play a real supporting role, but only a few, and only when they fill a genuine gap. Spend your money where the evidence is, not where the marketing is.
 
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [NICE: Menopause guideline](https://www.nice.org.uk/guidance/ng23/chapter/Recommendations)
+- [NHS: Menopause, things you can do](https://www.nhs.uk/conditions/menopause/things-you-can-do/)
+- [NHS: Vitamin D](https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/)
+
 ---
 
 *The Second Spring is an information resource, not a medical provider. For personal advice, speak with your doctor or gynaecologist. Write to us at thesecondspringofficial@gmail.com*

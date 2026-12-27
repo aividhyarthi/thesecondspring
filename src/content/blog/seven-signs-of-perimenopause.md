@@ -139,3 +139,10 @@ Yes, significantly. Fatigue, weight changes, mood changes, brain fog, and sleep 
 
 **How long do perimenopause signs last?**
 Most women experience perimenopausal symptoms for 4 to 8 years. For some the transition is shorter; for others it extends to 10 years. Symptoms typically ease in the years after menopause as hormone levels stabilise at a lower baseline.
+
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [NHS: Symptoms of menopause and perimenopause](https://www.nhs.uk/conditions/menopause/symptoms/)
+- [Memory during the menopause transition (2009)](https://pubmed.ncbi.nlm.nih.gov/19470968/)

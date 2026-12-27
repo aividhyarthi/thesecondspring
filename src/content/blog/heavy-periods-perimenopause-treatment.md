@@ -182,3 +182,11 @@ No. Hysterectomy is one option among several, including tranexamic acid, hormona
 Go to a hospital the same day if you're soaking a pad every 15-30 minutes for more than two hours, feel faint or dizzy, have a racing heart or chest pain, or are passing very large clots continuously. Call 112 if you or someone else loses consciousness from blood loss.
 
 ---
+
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [NICE: Heavy menstrual bleeding guideline](https://www.nice.org.uk/guidance/ng88/chapter/Recommendations)
+- [Cochrane review: tranexamic acid for heavy bleeding (2018)](https://pubmed.ncbi.nlm.nih.gov/29656433/)
+- [NHS: Heavy periods](https://www.nhs.uk/conditions/heavy-periods/)

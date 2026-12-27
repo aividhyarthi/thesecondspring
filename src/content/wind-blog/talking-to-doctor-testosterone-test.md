@@ -81,6 +81,12 @@ Depending on your symptoms, it is reasonable to ask about free testosterone, LH,
 
 Raising a concern about your own hormonal health is not an overreaction, and it does not need a perfect script to be worth doing. Most doctors take a clear, specific, symptom-based request seriously, and going in prepared makes it far more likely the conversation leads somewhere useful the first time.
 
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [Endocrine Society: testosterone therapy guideline (2018)](https://pubmed.ncbi.nlm.nih.gov/29562364/)
+
 ---
 
 *His Midlife is an information resource, not a medical provider. For personal advice, speak with your doctor. Write to us at thesecondspringofficial@gmail.com*

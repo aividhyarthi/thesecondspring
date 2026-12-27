@@ -34,7 +34,7 @@ This is perhaps the most clinically significant respiratory change in perimenopa
 
 Oestrogen and progesterone both have a protective effect on the muscles of the upper airway. They help keep the throat open during sleep and maintain regular breathing rhythm. As these hormones decline during perimenopause and menopause, the upper airway becomes more prone to collapse during sleep. The result is an increased risk of obstructive sleep apnoea, a condition where breathing repeatedly stops and starts during the night.
 
-Studies suggest the risk of sleep apnoea increases significantly after menopause, and that the transition begins in perimenopause. Sleep apnoea in women is frequently missed because the presentation is different from men. Women are less likely to report loud snoring and more likely to describe insomnia, fatigue, low mood, and brain fog, symptoms that overlap closely with perimenopause itself.
+Research shows that sleep-disordered breathing, including sleep apnoea, is clearly more common after menopause. During perimenopause any rise is smaller and less certain. Sleep apnoea in women is frequently missed because the presentation is different from men. Women are less likely to report loud snoring and more likely to describe insomnia, fatigue, low mood, and brain fog, symptoms that overlap closely with perimenopause itself.
 
 If you are sleeping what seems like enough hours but waking exhausted, feeling foggy through the day, or your partner has noticed that you gasp or stop breathing in the night, a sleep study is worth discussing with your doctor. Sleep apnoea is treatable, CPAP (continuous positive airway pressure) therapy is highly effective once a diagnosis is confirmed.
 
@@ -116,7 +116,7 @@ You can explore whether your symptoms fit a perimenopause pattern using [our fre
 
 ### Can perimenopause cause shortness of breath?
 
-Yes. Perimenopause can contribute to breathlessness through several mechanisms: anxiety and hyperventilation, sleep apnoea (increased risk as oestrogen declines), breathlessness during hot flashes, and anaemia from heavy periods. However, breathlessness always warrants medical assessment to rule out heart, lung, and blood conditions first.
+Yes. Perimenopause can contribute to breathlessness through several mechanisms: anxiety and hyperventilation, sleep apnoea (clearly more common after menopause), breathlessness during hot flashes, and anaemia from heavy periods. However, breathlessness always warrants medical assessment to rule out heart, lung, and blood conditions first.
 
 ### Why do I feel breathless during a hot flash?
 
@@ -124,7 +124,7 @@ During a hot flash, your blood vessels dilate rapidly and your heart rate rises.
 
 ### Does perimenopause increase the risk of sleep apnoea?
 
-Yes. Oestrogen and progesterone help maintain muscle tone in the upper airway during sleep. As these hormones decline in perimenopause and menopause, the risk of obstructive sleep apnoea increases. Women with sleep apnoea are less likely to have classic loud snoring and more likely to present with fatigue, poor sleep, brain fog, and low mood, symptoms that overlap with perimenopause. If you are concerned, a sleep study is the definitive way to assess this.
+It may, though the clear rise is seen after menopause. Oestrogen and progesterone are thought to help keep the upper airway toned during sleep. Women with sleep apnoea are less likely to have classic loud snoring and more likely to present with fatigue, poor sleep, brain fog, and low mood, symptoms that overlap with perimenopause. If you are concerned, a sleep study is the definitive way to assess this.
 
 ### When is breathlessness during perimenopause an emergency?
 
@@ -133,3 +133,9 @@ Breathlessness is an emergency if it comes on suddenly and severely, occurs at r
 ### Can HRT improve breathing problems during perimenopause?
 
 HRT may improve breathing difficulties that are driven by hormonal mechanisms. It can reduce the frequency and severity of hot flashes (which cause breathing discomfort), improve anxiety (which drives hyperventilation and chest tightness), and may offer some benefit in sleep-disordered breathing by partially restoring airway muscle tone. HRT does not treat asthma, COPD, or heart conditions. Discuss whether HRT is appropriate for your specific situation with your gynaecologist.
+
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [Menopause and sleep-disordered breathing: Wisconsin Sleep Cohort (2003)](https://pubmed.ncbi.nlm.nih.gov/12615621/)

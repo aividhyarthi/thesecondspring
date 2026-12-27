@@ -82,6 +82,13 @@ Both help, and research suggests breaking up long sitting periods with short, fr
 
 Walking will never look as impressive as a heavy lift or a personal best time, and that is part of why it gets overlooked. But the research is unusually consistent for a habit this simple, more daily movement, sustained over years, is one of the more reliable ways to add both years to your life and life to your years. If you are starting from a fairly sedentary baseline, a short daily walk is one of the highest-value habits you can add, and it costs you nothing to begin today.
 
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [Daily steps and health: meta-analysis (2025)](https://pubmed.ncbi.nlm.nih.gov/40713949/)
+- [Daily steps and mortality: meta-analysis (2022)](https://pubmed.ncbi.nlm.nih.gov/35247352/)
+
 ---
 
 *Life Begins After 40 is an information resource, not a medical provider. For personal advice, speak with your doctor. Write to us at thesecondspringofficial@gmail.com*

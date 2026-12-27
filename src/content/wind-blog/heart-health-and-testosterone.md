@@ -14,7 +14,7 @@ Few men connect a low testosterone diagnosis with their heart, yet the two are m
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Low testosterone is associated with a higher risk of cardiovascular disease, largely because it shares underlying drivers like obesity, insulin resistance, and inflammation with heart disease itself. Testosterone replacement therapy is generally considered safe for most men when properly monitored, but men with existing heart disease need individualised evaluation before starting it.</p>
+<p>Low testosterone is associated with a higher risk of cardiovascular disease, largely because it shares underlying drivers like obesity, insulin resistance, and inflammation with heart disease itself. A large 2023 trial (TRAVERSE) of men with low testosterone who had heart disease or a high risk of it found that treatment did not cause more major heart events than a placebo. It did find more irregular heartbeat (atrial fibrillation), sudden kidney injury and blood clots in the lung in men on testosterone. Discuss these risks with your doctor before starting.</p>
 <ul>
 <li>Low testosterone and heart disease share common risk drivers, including abdominal fat and insulin resistance</li>
 <li>Men with low testosterone have a higher observed rate of cardiovascular events in research studies</li>
@@ -33,7 +33,7 @@ Few men connect a low testosterone diagnosis with their heart, yet the two are m
 
 This question has genuinely evolved over the past decade as more research has accumulated, and the current answer is more reassuring than earlier concerns suggested, with important caveats. **Large, well-controlled studies published in recent years have generally found that testosterone replacement therapy, when properly prescribed and monitored, does not meaningfully increase cardiovascular risk in most men, including many with pre-existing heart disease risk factors.** This has shifted medical guidance away from the more cautious stance held roughly a decade ago.
 
-**That said, "properly monitored" is doing real work in that sentence.** Testosterone therapy can increase red blood cell count in some men, which raises blood thickness and, in rare cases, clotting risk if left unchecked. This is why regular blood monitoring is a standard part of treatment, not an optional extra, and why men should never obtain testosterone treatment without medical supervision and monitoring.
+**That is not the same as risk-free.** A large 2023 trial (TRAVERSE) of men with low testosterone who had heart disease or a high risk of it found that treatment did not cause more major heart events than a placebo. It did find more irregular heartbeat (atrial fibrillation), sudden kidney injury and blood clots in the lung in men on testosterone. Testosterone therapy can also increase red blood cell count in some men, which thickens the blood and raises clotting risk if left unchecked. Tell your doctor before starting if you have had an irregular heartbeat, kidney problems or a blood clot, and seek urgent care for sudden breathlessness, chest pain or a racing heart. Never take testosterone without medical supervision and monitoring.
 
 | Situation | General current guidance | What it means for you |
 |---|---|---|
@@ -54,7 +54,8 @@ In practice, cost and access pressures in India mean this evaluation step is som
 <div class="ig-head">TESTOSTERONE AND HEART HEALTH, IN CONTEXT</div>
 <div class="ig-body">
 <div class="ig-row"><span class="ig-fill-peach">Low testosterone tracks with heart risk</span><span>Largely through shared drivers like abdominal fat, insulin resistance, and blood pressure</span></div>
-<div class="ig-row"><span class="ig-fill-green">Modern research is more reassuring</span><span>Properly monitored TRT generally does not raise cardiovascular risk in most men</span></div>
+<div class="ig-row"><span class="ig-fill-green">Heart attack and stroke</span><span>A large trial found no increase with monitored treatment in men with low testosterone</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Other risks were higher</span><span>Irregular heartbeat, sudden kidney injury and blood clots in the lung</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Monitoring is what makes it safe</span><span>Regular blood count and blood pressure checks catch issues early during treatment</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Existing heart disease needs extra care</span><span>Cardiology input is important before starting treatment in these cases</span></div>
 </div>
@@ -74,7 +75,7 @@ If you are considering testosterone testing or treatment and have any cardiovasc
 The relationship is more about shared risk factors, including abdominal fat, insulin resistance, and blood pressure, than testosterone directly causing heart disease on its own. Low testosterone is a marker associated with higher cardiovascular risk rather than a confirmed sole cause.
 
 **Is testosterone replacement therapy dangerous for the heart?**
-Current large studies generally find that properly monitored testosterone replacement therapy does not meaningfully raise cardiovascular risk in most men, though men with existing heart disease need individualised evaluation before starting treatment.
+A large 2023 trial found that monitored testosterone treatment did not cause more heart attacks or strokes than a placebo in men with low testosterone and high heart risk. It did find more irregular heartbeat, sudden kidney injury and blood clots in the lung, so discuss your history carefully with your doctor first.
 
 **What tests should be done before starting testosterone treatment?**
 Most doctors will want a blood pressure check, a cholesterol panel, and a general cardiovascular risk assessment, with cardiology input added if you have existing heart disease or significant risk factors.
@@ -83,6 +84,13 @@ Most doctors will want a blood pressure check, a cholesterol panel, and a genera
 Often yes. Reducing abdominal fat, improving blood pressure and cholesterol, and staying physically active address shared underlying drivers of both conditions and can support testosterone levels alongside cardiovascular health.
 
 The connection between testosterone and heart health is real but rarely simple, and the safest path for most men is proper testing, honest disclosure of your full health history, and ongoing monitoring rather than either avoiding treatment out of outdated fear or pursuing it without medical oversight.
+
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [Cardiovascular safety of testosterone therapy: TRAVERSE trial (2023)](https://pubmed.ncbi.nlm.nih.gov/37326322/)
+- [Low testosterone and cardiovascular risk: meta-analysis (2018)](https://pubmed.ncbi.nlm.nih.gov/30145097/)
 
 ---
 

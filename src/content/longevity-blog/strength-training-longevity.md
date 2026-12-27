@@ -82,6 +82,12 @@ Sarcopenia is the medical term for significant age-related muscle loss, which be
 
 Cardio will always have a place in a longevity-minded life, but it should not be the whole plan. Strength, and the muscle it builds and preserves, is what carries you through the daily tasks and eventual decades that define whether extra years are years you can actually use. Adding two or three sessions of resistance work to whatever cardio you already do, alongside more movement scattered through your ordinary day, is a small shift with a genuinely large payoff over time.
 
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [Muscle-strengthening activity and risk of death: meta-analysis (2022)](https://pubmed.ncbi.nlm.nih.gov/35228201/)
+
 ---
 
 *Life Begins After 40 is an information resource, not a medical provider. For personal advice, speak with your doctor. Write to us at thesecondspringofficial@gmail.com*

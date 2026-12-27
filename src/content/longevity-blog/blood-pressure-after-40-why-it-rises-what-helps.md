@@ -101,6 +101,13 @@ A reading above 180/120 combined with chest pain, severe headache, confusion, vi
 
 Blood pressure is one of the few longevity-relevant numbers that is both easy to measure and genuinely responsive to change. Checking it regularly, rather than only when something feels wrong, is one of the simplest things a 40-plus adult can do for their future self.
 
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [WHO: Hypertension](https://www.who.int/news-room/fact-sheets/detail/hypertension)
+- [WHO: Sodium reduction](https://www.who.int/news-room/fact-sheets/detail/salt-reduction)
+
 ---
 
 *Life Begins After 40 is an information resource, not a medical provider. For personal advice, speak with your doctor. Write to us at thesecondspringofficial@gmail.com*

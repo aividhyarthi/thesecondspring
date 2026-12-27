@@ -1,6 +1,6 @@
 ---
 title: "Does Perimenopause Cause Water Retention?"
-description: "Yes — perimenopause directly causes water retention through two hormonal mechanisms. Here is the biology behind the bloating, puffiness, and sudden heaviness, and what actually helps."
+description: "Many women feel puffy or bloated during perimenopause, and hormone changes may play a part. Here is what is known, what is not, what helps, and when to see a doctor."
 pubDate: 2026-05-28
 author: "Kavita Menon"
 image: "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=1200&h=675&fit=crop&q=80"
@@ -9,47 +9,47 @@ tags: ["perimenopause", "water retention", "bloating", "weight", "hormones", "sy
 readTime: "7 min read"
 ---
 
-Yes — perimenopause causes water retention, and it is one of the most common complaints that women in their early-to-mid 40s bring to gynaecologists. The puffy face first thing in the morning, the rings that suddenly do not fit, the feeling of having gained several kilograms overnight without eating differently — these are not imagined. They are the direct consequence of two hormonal mechanisms that operate simultaneously during the perimenopausal transition.
+Perimenopause may contribute to water retention, but this has not been firmly proven. Many women in their 40s notice a puffy face in the morning, tight rings or a heavy, bloated feeling. Hormone changes are one likely explanation, but salt, long hours of sitting or standing, some medicines and health problems can also cause fluid build-up.
 
 ---
 
-## The two hormonal mechanisms behind water retention
+## How hormones might affect water retention
 
-Understanding water retention during perimenopause requires looking at two hormones: oestrogen and progesterone. They affect fluid balance in opposite ways — and during perimenopause, the balance tips significantly toward retention.
+Oestrogen and progesterone can both influence how the body handles salt and fluid. The explanation below is a theory based on how these hormones work. It has not been confirmed as the cause of water retention in perimenopause.
 
 <div class="ig">
-  <div class="ig-head">💧 How Perimenopause Causes Fluid Retention</div>
+  <div class="ig-head">💧 A Possible Explanation for Fluid Retention</div>
   <div class="ig-body">
     <div class="ig-steps">
       <div class="ig-step">
         <div class="ig-step-num">1</div>
-        <div class="ig-step-text"><strong>Progesterone falls first.</strong> Progesterone is a natural diuretic — it signals the kidneys to excrete sodium and fluid. As it declines in early perimenopause, this diuretic effect is lost.</div>
+        <div class="ig-step-text"><strong>Progesterone can be low.</strong> Progesterone has a mild water-clearing effect. When ovulation is missed, less of it is made.</div>
       </div>
       <div class="ig-step">
         <div class="ig-step-num">2</div>
-        <div class="ig-step-text"><strong>Oestrogen surges unopposed.</strong> Oestrogen causes the kidneys to retain sodium. Without progesterone's counterbalancing effect, oestrogen-driven sodium retention goes unchecked.</div>
+        <div class="ig-step-text"><strong>Oestrogen swings up and down.</strong> Higher levels may encourage the kidneys to hold on to salt.</div>
       </div>
       <div class="ig-step">
         <div class="ig-step-num">3</div>
-        <div class="ig-step-text"><strong>Water follows sodium.</strong> Sodium draws water into the tissues. This is basic physiology — wherever sodium is retained, water accumulates alongside it.</div>
+        <div class="ig-step-text"><strong>Water follows salt.</strong> When the body holds more salt, it holds more water with it.</div>
       </div>
       <div class="ig-step">
         <div class="ig-step-num">4</div>
-        <div class="ig-step-text"><strong>Fluid builds in tissues.</strong> The result is oedema — fluid in the tissues of the face, hands, abdomen, and lower legs. This is what creates the bloating, puffiness, and weight fluctuation.</div>
+        <div class="ig-step-text"><strong>Fluid may collect.</strong> This could show up as puffiness or bloating. The link in perimenopause is not proven.</div>
       </div>
     </div>
   </div>
 </div>
 
-**Oestrogen and the kidneys:** Oestrogen stimulates the renin-angiotensin-aldosterone system (RAAS) — the body's fluid-regulating mechanism. Specifically, it increases aldosterone activity, causing the kidneys to retain sodium. Water follows sodium at the cellular level. When oestrogen fluctuates at higher-than-normal levels during perimenopause (which is common in early perimenopause before the eventual decline), this effect is amplified.
+**Oestrogen and the kidneys:** Oestrogen can affect the renin-angiotensin-aldosterone system, which regulates fluid, and may encourage the body to hold on to sodium. Levels swing widely during perimenopause, which could make this more noticeable.
 
-**Progesterone as a diuretic:** Progesterone competes with aldosterone at the receptor level, partially blocking the fluid-retention signal. It encourages the kidneys to excrete sodium and fluid. Since progesterone is typically the first hormone to fall in perimenopause — often declining before oestrogen does — this protective, diuretic effect disappears early in the transition. The result is that oestrogen's fluid-retaining effects operate without opposition.
+**Progesterone and fluid:** Progesterone partly blocks aldosterone, the hormone that tells the kidneys to keep salt. When ovulation is missed, progesterone stays low, which might tip the balance towards holding fluid.
 
 ---
 
-## What perimenopausal water retention looks and feels like
+## What water retention looks and feels like
 
-The experience is distinct enough from ordinary bloating to be recognisable once you know what to look for:
+Common signs of water retention, whatever the cause, include:
 
 - **Morning facial puffiness** — particularly around the eyes and cheeks, improving as the day goes on
 - **Ring tightness** — fingers swell noticeably, particularly in warm weather or after salty food
@@ -58,7 +58,7 @@ The experience is distinct enough from ordinary bloating to be recognisable once
 - **A general heaviness** — the body feels denser and more sluggish than usual
 - **Weight fluctuations of 1–3 kg in 24–48 hours** — impossible to explain with food alone
 
-The cyclical pattern is a key distinguishing feature. Water retention from perimenopause typically worsens in the second half of the menstrual cycle — the luteal phase, when progesterone would normally be rising but does not rise adequately in perimenopausal cycles. Once bleeding starts, many women notice fluid releasing rapidly.
+Some women find it is worse in the days before a period and eases once bleeding starts.
 
 ---
 
@@ -95,15 +95,15 @@ This is a question many women have — and the distinction matters for understan
   </div>
 </div>
 
-It is important to note that perimenopause also causes genuine fat redistribution — particularly to the abdomen — driven by declining oestrogen shifting fat storage patterns. Some women experience both simultaneously: a real increase in abdominal fat alongside cyclical water retention layered on top of it. The two are different mechanisms with different management strategies.
+Perimenopause and midlife are also linked to more fat around the abdomen. You can have this and water retention at the same time, and they are managed differently.
 
 ---
 
 ## What actually helps
 
-Managing perimenopausal water retention requires working with the hormonal context, not just fighting the symptom.
+These everyday steps may help.
 
-**Reduce sodium intake significantly.** Sodium is the primary driver. Processed foods, restaurant food, pickles, papads, instant noodles, and packaged snacks are the largest sources. Even reducing sodium by 1–2 grams per day creates a noticeable improvement in fluid retention within a few days for most women.
+**Eat less salt.** Salty food can cause fluid to build up. Processed foods, restaurant food, pickles, papads, instant noodles and packaged snacks are common sources. The World Health Organization advises less than 5 grams of salt a day.
 
 **Drink more water, not less.** Dehydration signals the body to hold on to whatever fluid it has. When well-hydrated, the kidneys are more efficient at clearing excess fluid. Aim for 2–2.5 litres of water daily.
 
@@ -119,11 +119,11 @@ Managing perimenopausal water retention requires working with the hormonal conte
 
 ## When to speak to a doctor
 
-Most perimenopausal water retention is manageable with lifestyle measures. However, speak to your doctor if:
+Mild puffiness often improves with these steps. Do not assume swelling is hormonal: speak to your doctor if:
 
 - Swelling is **sudden, severe, or only on one side** of the body
 - You experience **shortness of breath, chest pain, or palpitations** alongside swelling
-- Swelling **does not respond** at all to dietary changes after two weeks
+- Swelling **does not go away** on its own
 - You have a history of heart, kidney, liver, or thyroid conditions
 - You are concerned the swelling may have a non-hormonal cause
 
@@ -135,20 +135,28 @@ These scenarios are uncommon but require investigation.
 
 ### Why am I suddenly bloated and puffy in my 40s with no change in diet?
 
-Fluctuating oestrogen and falling progesterone during perimenopause alter how your kidneys regulate sodium and fluid. This is one of the most common perimenopausal symptoms — the body is retaining more fluid than it used to, regardless of what you eat.
+Hormone changes may be part of it, but this is not firmly proven. Salt, sitting or standing for long periods, some medicines, and heart or thyroid problems can also cause swelling, so see a doctor if it persists.
 
 ### Does water retention get worse before a period in perimenopause?
 
-Yes. The luteal phase (second half of the cycle) is when progesterone would normally rise and counterbalance oestrogen's fluid-retaining effects. In perimenopause, progesterone does not rise adequately, so oestrogen's effects go unopposed. Fluid retention peaks before the period and typically improves once bleeding starts.
+Many women notice more bloating before a period. Low progesterone may play a part, but the exact reason in perimenopause is not established.
 
 ### How much weight can you gain from perimenopausal water retention?
 
-Fluid retention in perimenopause can add 1–3 kg of water weight within 24–48 hours. This is entirely fluid — not fat. It can make clothes fit very differently day to day. True fat gain is slower and more consistent.
+Weight can move by a kilogram or so from day to day because of fluid. A large or sudden gain, especially with swelling or breathlessness, needs a doctor.
 
 ### Will perimenopausal water retention go away on its own?
 
-For most women, it improves as hormone levels stabilise — either naturally as perimenopause progresses or with hormonal treatment. Lifestyle measures (sodium, hydration, movement) significantly reduce symptoms in the meantime.
+It often comes and goes. Hormone therapy is not a treatment for water retention, and some medicines, including hormone therapy, can themselves cause swelling. Ask your doctor to review your medicines.
 
 ### Is there a connection between perimenopausal bloating and gut health?
 
-Yes. Oestrogen also affects gut motility and the gut microbiome. Some of what women experience as perimenopausal bloating is digestive rather than water retention. The two can be hard to distinguish — gut bloating tends to improve after a bowel movement and is not associated with puffiness in the face and hands.
+Bloating can also come from digestion, for example constipation or a food intolerance. Digestive bloating often eases after a bowel movement and does not cause a puffy face or hands.
+
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [NHS: Swollen ankles, feet and legs (oedema)](https://www.nhs.uk/conditions/oedema/)
+- [NHS: Bloating](https://www.nhs.uk/conditions/bloating/)
+- [WHO: Sodium reduction](https://www.who.int/news-room/fact-sheets/detail/salt-reduction)

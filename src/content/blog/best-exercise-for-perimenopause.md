@@ -82,6 +82,12 @@ Start gently if you are new to exercise or have joint issues, and build up. Prot
 
 The best exercise for perimenopause is not about punishing cardio or chasing your younger body. It is about building strength, protecting your bones, and moving in a way that supports your mood and heart. Lift something heavy, walk often, stretch and breathe — your future self will feel the difference.
 
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [Strength exercise and menopause symptoms: systematic review (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9864448/)
+
 ---
 
 *The Second Spring is an information resource, not a medical provider. For personal advice, speak with your doctor or gynaecologist. Write to us at thesecondspringofficial@gmail.com*

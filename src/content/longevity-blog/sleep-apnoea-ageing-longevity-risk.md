@@ -1,6 +1,6 @@
 ---
 title: "Sleep Apnoea and Ageing: The Underdiagnosed Longevity Risk"
-description: "Sleep apnoea becomes more common with age and quietly raises the risk of heart disease, stroke, and cognitive decline, yet most cases in India go undiagnosed. Here is what to watch for."
+description: "Sleep apnoea becomes more common with age and quietly is linked to heart disease, stroke, and problems with thinking, yet most cases in India go undiagnosed. Here is what to watch for."
 pubDate: 2026-09-10T11:30:00Z
 author: "Sanjay Verma"
 tags: ["sleep apnoea", "sleep", "longevity", "heart health", "fatigue"]
@@ -14,11 +14,11 @@ You can eat well, exercise regularly, and still be quietly undermining your long
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Sleep apnoea is repeated breathing interruption during sleep that becomes more common after 40, especially with weight gain, and is linked to higher long-term risk of high blood pressure, heart disease, stroke, and cognitive decline. Loud snoring with gasping, morning headaches, and persistent daytime fatigue are the classic warning signs, and it is diagnosed with a sleep study, not guesswork.</p>
+<p>Sleep apnoea is repeated breathing interruption during sleep that becomes more common after 40, especially with weight gain, and is linked to higher long-term risk of high blood pressure, heart disease, stroke, and problems with thinking. Loud snoring with gasping, morning headaches, and persistent daytime fatigue are the classic warning signs, and it is diagnosed with a sleep study, not guesswork.</p>
 <ul>
 <li>Risk rises with age, excess weight, and neck circumference, but apnoea also occurs in people who are not overweight</li>
 <li>Loud, irregular snoring with pauses and gasping is the most recognisable warning sign, often noticed by a partner first</li>
-<li>Untreated apnoea is linked to higher long-term risk of hypertension, heart disease, stroke, and memory problems</li>
+<li>Untreated apnoea is linked to higher long-term risk of hypertension, heart disease, stroke, and thinking problems</li>
 <li>A sleep study, done at a sleep clinic or increasingly at home, is the only way to confirm a diagnosis</li>
 <li>Effective treatments exist, from lifestyle changes to CPAP therapy, and most people improve significantly once treated</li>
 </ul>
@@ -32,7 +32,7 @@ Ageing changes the throat and airway tissue in ways that make this more likely: 
 
 ## Why does this matter for long-term health, not just tiredness?
 
-**The daytime fatigue is often the least worrying part.** Each breathing pause triggers a small stress response, a surge in blood pressure and heart rate as the body fights to reopen the airway. Repeated nightly for years, this contributes measurably to hypertension that is harder to control, irregular heart rhythms, and elevated risk of heart attack and stroke. Large observational studies have also linked moderate to severe untreated sleep apnoea with faster cognitive decline and higher dementia risk over time, likely connected to both oxygen deprivation and disrupted deep sleep, the stage most important for the brain's overnight clearance processes.
+**The daytime fatigue is often the least worrying part.** Each breathing pause triggers a small stress response, a surge in blood pressure and heart rate as the body fights to reopen the airway. Repeated nightly for years, this contributes measurably to hypertension that is harder to control, irregular heart rhythms, and elevated risk of heart attack and stroke. A review of population studies also found that people with sleep-disordered breathing were somewhat more likely to develop cognitive impairment (problems with thinking). This shows a link, not proof that apnoea causes it.
 
 **It also affects metabolic health.** Fragmented sleep and repeated oxygen dips are associated with worse blood sugar control and higher risk of type 2 diabetes, creating a two-way relationship since excess weight is itself a major risk factor for apnoea in the first place.
 
@@ -85,6 +85,14 @@ No. CPAP is highly effective for moderate to severe cases, but weight management
 Many of the cardiovascular and metabolic risks associated with sleep apnoea can improve significantly once it is properly treated, particularly blood pressure control and daytime energy levels. Earlier diagnosis and treatment generally lead to better long-term outcomes, which is exactly why the underdiagnosis problem matters.
 
 Sleep apnoea sits in a strange blind spot: it is common, treatable, and consequential, yet it rarely gets diagnosed until someone connects the dots between loud snoring and years of unexplained fatigue or stubborn blood pressure. If any of this sounds familiar, a conversation with your doctor and a proper sleep evaluation is a genuinely high-value step for your long-term health.
+
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [American Heart Association: sleep apnoea and cardiovascular disease (2021)](https://pubmed.ncbi.nlm.nih.gov/34148375/)
+- [Sleep apnoea and type 2 diabetes: meta-analysis (2013)](https://pubmed.ncbi.nlm.nih.gov/22988888/)
+- [Sleep-disordered breathing and cognitive impairment: meta-analysis (2017)](https://pubmed.ncbi.nlm.nih.gov/28846764/)
 
 ---
 

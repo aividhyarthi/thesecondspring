@@ -84,3 +84,9 @@ Not usually for acute anxiety or panic. SSRIs are generally the faster, more dir
 
 **Is it normal to need both at some point in perimenopause?**
 Yes, this is common and not a sign that either treatment failed. Many women's needs shift as perimenopause progresses, and combining approaches is a normal part of adjusting treatment over time.
+
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [NICE: Menopause guideline](https://www.nice.org.uk/guidance/ng23/chapter/Recommendations)
