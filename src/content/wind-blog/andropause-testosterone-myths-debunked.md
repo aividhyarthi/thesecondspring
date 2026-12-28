@@ -29,7 +29,7 @@ No, and the distinction matters clinically, not just semantically. Menopause in 
 
 ## Will every man develop noticeable symptoms?
 
-Testosterone does decline gradually with age for most men, typically around 1 to 2 percent per year after 30, but this does not mean every man develops significant symptoms or a diagnosable deficiency. **Many men stay within a healthy, functional range well into their 60s and 70s.** Late-onset hypogonadism refers specifically to cases where testosterone falls low enough, combined with clear symptoms, to warrant medical attention, not to the natural, gradual decline that happens to everyone regardless. Treating normal ageing as if it were automatically a medical condition needing intervention is not accurate, and it is part of what makes some marketing in this space misleading.
+Testosterone does decline gradually with age for most men, typically around 1 to 2 percent per year in midlife, but this does not mean every man develops significant symptoms or a diagnosable deficiency. **Many men stay within a healthy, functional range well into their 60s and 70s.** Late-onset hypogonadism refers specifically to cases where testosterone falls low enough, combined with clear symptoms, to warrant medical attention, not to the natural, gradual decline that happens to everyone regardless. Treating normal ageing as if it were automatically a medical condition needing intervention is not accurate, and it is part of what makes some marketing in this space misleading.
 
 ## Can supplements actually raise my testosterone?
 
@@ -38,17 +38,17 @@ This is probably the most persistent and profitable myth in the entire category.
 | Common claim | What the evidence actually shows |
 |---|---|
 | "This herbal blend boosts testosterone naturally" | Little to no meaningful effect in men with already-normal levels |
-| "Zinc and vitamin D supplements raise testosterone" | Helps mainly if you are genuinely deficient in that specific nutrient |
+| "Zinc and vitamin D supplements raise testosterone" | Vitamin D has not reliably raised testosterone in trials, even in men who started low. Take these only to treat a shortage your doctor has confirmed |
 | "These products are natural, so they are safe" | Independent testing has found some unregulated products contain undisclosed or mislabelled ingredients |
 | "Supplements are a substitute for a doctor's evaluation" | A blood test, not a bottle, is what actually confirms low testosterone |
 
 <div class="ig">
 <div class="ig-head">SUPPLEMENTS: WHAT THE EVIDENCE ACTUALLY SHOWS</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-muted">Correcting a real deficiency helps</span><span>If you are genuinely deficient in zinc or vitamin D, correcting that deficiency can support normal hormone function</span></div>
+<div class="ig-row"><span class="ig-fill-muted">Treat a real shortage</span><span>A confirmed shortage of zinc or vitamin D is worth correcting for your health, not as a testosterone booster</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Boosting already-normal levels rarely works</span><span>Most marketed testosterone-boosting supplements show little to no meaningful effect in men with normal baseline levels</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Regulation is inconsistent</span><span>Supplement products are not held to the same testing and purity standards as prescription medication in India</span></div>
-<div class="ig-row"><span class="ig-fill-green">Lifestyle levers are the proven ones</span><span>Sleep, resistance training, weight management, and limiting alcohol have the strongest evidence behind them</span></div>
+<div class="ig-row"><span class="ig-fill-green">Lifestyle levers are the proven ones</span><span>Losing excess weight has the clearest evidence; sleep, strength training and less alcohol are good for your health</span></div>
 </div>
 </div>
 
@@ -72,7 +72,7 @@ Public discussion of testosterone replacement therapy (TRT) tends to swing betwe
 No. Menopause is a defined biological event marking the end of fertility over a few years. Testosterone decline in men is gradual, spans decades, does not end fertility, and has no fixed endpoint, which is why doctors use the terms andropause or late-onset hypogonadism (LOH) instead.
 
 **Do testosterone-boosting supplements actually work?**
-For most men with normal baseline testosterone, no meaningful effect has been shown. They may help only if you have a specific, confirmed nutrient deficiency, such as low zinc or vitamin D. A blood test is what actually tells you whether supplementation makes sense.
+For most men with normal baseline testosterone, no meaningful effect has been shown. A confirmed shortage of zinc or vitamin D is worth treating for your health, but vitamin D trials have not shown a reliable rise in testosterone. A blood test tells you whether you have a shortage.
 
 **What are the real symptoms of low testosterone besides libido?**
 Persistent fatigue, loss of muscle mass or strength, low mood or motivation, poor concentration, reduced bone density, and disrupted sleep can all reflect declining testosterone, sometimes without any noticeable change in sex drive at all.
@@ -81,6 +81,15 @@ Persistent fatigue, loss of muscle mass or strength, low mood or motivation, poo
 For men with confirmed, clinically significant low testosterone, TRT can be safe and effective under proper medical supervision, with regular monitoring of cardiovascular health and blood counts. It is not appropriate for every man, and it should only be started after a doctor confirms genuine deficiency through blood tests.
 
 The honest picture of andropause is less dramatic than either the alarmist marketing or the dismissive "just get older" framing suggests. It is real, it is diagnosable with a proper blood test, and where treatment is warranted, it is a decision made with your doctor, not something you can shortcut with a supplement bottle.
+
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [Massachusetts Male Aging Study: testosterone and age (2002)](https://pubmed.ncbi.nlm.nih.gov/11836290/)
+- [Identifying late-onset hypogonadism (2010)](https://pubmed.ncbi.nlm.nih.gov/20554979/)
+- [Vitamin D and testosterone: meta-analysis of trials (2019)](https://pubmed.ncbi.nlm.nih.gov/31332821/)
+- [Endocrine Society: testosterone therapy guideline (2018)](https://pubmed.ncbi.nlm.nih.gov/29562364/)
 
 ---
 

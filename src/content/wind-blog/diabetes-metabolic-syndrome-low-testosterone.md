@@ -31,7 +31,7 @@ The connection runs through a shared underlying process rather than one conditio
 
 ## How common is this overlap really?
 
-**Research suggests that at least a third of men with type 2 diabetes have low testosterone.** A review of 37 studies also found lower testosterone in men with diabetes than in men without it, even after allowing for age and body weight. This overlap is large enough that it is worth raising with your doctor as part of managing diabetes.
+**Estimates vary. International reviews suggest at least a third of men with type 2 diabetes have low testosterone, while Indian studies have found closer to 1 in 5.** A review of 37 studies also found lower testosterone in men with diabetes than in men without it, even after allowing for age and body weight. This overlap is large enough that it is worth raising with your doctor as part of managing diabetes.
 
 | Condition present | Approximate likelihood of the other condition | What this means practically |
 |---|---|---|
@@ -85,6 +85,7 @@ These support specific points in this article. They are not a medical review of 
 
 - [Low testosterone in men with type 2 diabetes: review (2009)](https://pubmed.ncbi.nlm.nih.gov/19491539/)
 - [Type 2 diabetes and testosterone: meta-analysis (2011)](https://pubmed.ncbi.nlm.nih.gov/20969599/)
+- [Low testosterone in Indian men with diabetes (2020)](https://pubmed.ncbi.nlm.nih.gov/32755825/)
 
 ---
 

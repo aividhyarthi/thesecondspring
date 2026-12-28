@@ -34,7 +34,7 @@ Manoj, 45, lives in Chennai, spends most of his year under bright sun, and was s
 
 ## What does vitamin D actually have to do with testosterone?
 
-**Vitamin D receptors are present in testicular tissue, and several observational studies have found that men with adequate vitamin D levels tend to have higher testosterone than men with a deficiency.** A few smaller clinical trials correcting the deficiency have shown modest testosterone increases in men who were deficient to begin with, though the effect appears limited mainly to those men, not a general testosterone booster for everyone.
+**Vitamin D receptors are present in testicular tissue, and several observational studies have found that men with adequate vitamin D levels tend to have higher testosterone than men with a deficiency.** However, reviews that pool supplement trials have not found that vitamin D reliably raises testosterone, even in men who started low.
 
 <div class="ig">
 <div class="ig-head">WHAT THE EVIDENCE ACTUALLY SUPPORTS</div>
@@ -45,7 +45,7 @@ Manoj, 45, lives in Chennai, spends most of his year under bright sun, and was s
 </div>
 </div>
 
-**This distinction matters: vitamin D correction is not a treatment for low testosterone on its own, it's a correction for a separate, common deficiency that happens to overlap with testosterone health.** A man with normal vitamin D shouldn't expect it to move the needle much, while a man who is both testosterone-low and vitamin D-deficient may see some benefit from correcting the deficiency, alongside whatever else his doctor recommends.
+**This distinction matters: correcting a vitamin D deficiency is good for your bones and muscles, but it is not a treatment for low testosterone.** If you have symptoms of low testosterone, ask your doctor to check that separately.
 
 ## Which foods actually contain meaningful vitamin D?
 
@@ -76,12 +76,19 @@ A simple blood test, 25-hydroxyvitamin D, is the only reliable way to know. It's
 It's difficult but not impossible, since very few foods contain substantial amounts naturally. Most people rely on some combination of sun exposure and food sources, and a doctor may recommend supplementation specifically if a blood test confirms a genuine deficiency that diet and sun exposure alone haven't corrected.
 
 **Does eating more vitamin D rich food directly raise testosterone?**
-Only indirectly, and only if you were genuinely deficient in the first place. Vitamin D rich foods correct a deficiency that happens to overlap with testosterone health in some men, they aren't a direct testosterone booster for someone whose vitamin D levels are already adequate.
+It has not been shown to. Vitamin D rich foods help correct a deficiency, which matters for your bones and muscles, but they are not a testosterone booster.
 
 **Is it safe to get sun exposure for vitamin D if I'm also worried about skin damage?**
 Yes, with the same short, deliberate exposure window described above, ten to twenty minutes on exposed skin, a few times a week, outside of the most intense midday hours in peak summer. This is a very different amount of exposure from prolonged, unprotected sun that raises skin damage risk.
 
 Manoj's fatigue wasn't cured by vitamin D alone, but correcting a genuine deficiency, through a few egg yolks a week and a short daily walk with his sleeves rolled up, was one piece of a picture his doctor helped him put together properly. Sunshine outside your window doesn't automatically mean sunshine on your skin.
+
+## Sources
+
+These support specific points in this article. They are not a medical review of it.
+
+- [Vitamin D and testosterone: meta-analysis of trials (2019)](https://pubmed.ncbi.nlm.nih.gov/31332821/)
+- [Vitamin D supplementation and testosterone: systematic review (2020)](https://pubmed.ncbi.nlm.nih.gov/32446600/)
 
 ---
 
