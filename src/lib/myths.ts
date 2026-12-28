@@ -11,7 +11,7 @@ export interface Myth {
 export const HER_MYTHS: Myth[] = [
   {
     myth: 'Menopause symptoms only start after your periods stop.',
-    fact: 'Most symptoms start in perimenopause, on average about four years before the last period. Mood changes, poor sleep and irregular periods often come first, while periods are still happening.',
+    fact: 'Symptoms often start in perimenopause, years before the last period. Mood changes, poor sleep and irregular periods often come first, while periods are still happening.',
     href: '/perimenopause',
   },
   {
