@@ -6,7 +6,7 @@ import { getCollection } from 'astro:content';
 import { HER_MYTHS, HIS_MYTHS, LONGEVITY_MYTHS } from '../lib/myths';
 import { webPageSchema, faqSchema, programOrganizationSchema, SITE_URL, PROGRAMS } from '../lib/schema';
 
-const title = 'The Second Spring: Perimenopause, Andropause & Healthy Ageing in India';
+const title = 'The Second Spring: Perimenopause, Andropause & Healthy Ageing';
 
 const now = new Date();
 const live = <T extends { data: { pubDate: Date } }>(posts: T[]) =>
@@ -16,7 +16,7 @@ const his = live(await getCollection('wind-blog'));
 const lon = live(await getCollection('longevity-blog'));
 const total = her.length + his.length + lon.length;
 const totalStr = total.toLocaleString('en-IN');
-const description = `What perimenopause, menopause and andropause really are, what the data says for India, and what actually helps. Free private symptom checks and ${totalStr} plain-language guides.`;
+const description = `What perimenopause, menopause and andropause really are, what the data says, and what actually helps. Free private symptom checks and ${totalStr} plain-language guides.`;
 
 const paths = [
   { cls: 'her', who: 'For women', name: 'Her Midlife', topic: 'Perimenopause & menopause', href: '/spring' },
@@ -140,7 +140,7 @@ const structuredData = [
 <LayoutHub title={title} description={description} structuredData={structuredData}>
 
   <div class="wrap">
-    <h1 class="tagline serif">Midlife health, explained for India</h1>
+    <h1 class="tagline serif">Midlife health, explained clearly</h1>
     <p class="start-line">Choose where you want to start.</p>
     <div class="doors">
       <a class="door door--her" href="/spring"><small>For women</small><strong class="serif">Her Midlife</strong><span>Perimenopause and menopause</span></a>

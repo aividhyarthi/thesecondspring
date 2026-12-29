@@ -98,7 +98,7 @@ const topics = [
 const structuredData = [
   collectionPageSchema({
     name: 'Topic Guides — The Second Spring',
-    description: 'Deep-dive guides on weight, sleep, mood, sexual wellness, hair, skin, hormones, and HRT during perimenopause — written for Indian women.',
+    description: 'Deep-dive guides on weight, sleep, mood, sexual wellness, hair, skin, hormones, and HRT during perimenopause — written for women.',
     url: '/guide/topics',
     items: topics.filter((t: any) => t.href).map((t: any) => ({ name: t.title, url: t.href })),
   }),
@@ -112,7 +112,7 @@ const structuredData = [
 
 <Layout
   title="Topic Guides — The Second Spring"
-  description="Deep-dive guides on weight, sleep, mood, sexual wellness, hair, skin, hormones, and HRT during perimenopause — written for Indian women."
+  description="Deep-dive guides on weight, sleep, mood, sexual wellness, hair, skin, hormones, and HRT during perimenopause — written for women."
   structuredData={structuredData}
 >
 

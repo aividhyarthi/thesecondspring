@@ -10,7 +10,7 @@ const { section, title, description, structuredData } = Astro.props;
 const theme = THEME[section];
 const path = Astro.url.pathname;
 const canonicalUrl = `${SITE_URL}${path !== '/' ? path.replace(/\/$/, '') : ''}`;
-const icon = section === 'his' ? '/favicon-wind.svg' : section === 'long' ? '/favicon-longevity.svg' : '/favicon.svg';
+const icon = section === 'his' ? '/favicon-wind.svg' : section === 'long' ? '/favicon-longevity.svg' : section === 'her' ? '/favicon-her.svg' : '/favicon.svg';
 const nodes = structuredData ? (Array.isArray(structuredData) ? structuredData : [structuredData]) : [];
 const jsonLd = JSON.stringify({
   '@context': 'https://schema.org',

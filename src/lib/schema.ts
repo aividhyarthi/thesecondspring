@@ -13,15 +13,15 @@ export const PROGRAMS = [
     slug: 'her',
     name: 'Her Midlife',
     url: `${SITE_URL}/spring`,
-    logo: `${SITE_URL}/favicon.svg`,
-    description: 'Education and support about perimenopause, menopause, symptoms, and midlife health for women in India.',
+    logo: `${SITE_URL}/favicon-her.svg`,
+    description: 'Education and support about perimenopause, menopause, symptoms, and midlife health for women.',
   },
   {
     slug: 'his',
     name: 'His Midlife',
     url: `${SITE_URL}/wind`,
     logo: `${SITE_URL}/favicon-wind.svg`,
-    description: 'Education about andropause, age-related hormonal changes, energy, mood, strength, and midlife health for men in India.',
+    description: 'Education about andropause, age-related hormonal changes, energy, mood, strength, and midlife health for men.',
   },
   {
     slug: 'longevity',
@@ -52,7 +52,7 @@ export function organizationSchema() {
     name: SITE_NAME,
     url: SITE_URL,
     logo: { '@type': 'ImageObject', url: SITE_LOGO },
-    description: 'The Second Spring is an India-focused health education platform with three programmes covering women’s midlife health, men’s midlife health, and longevity and healthy ageing. It publishes accessible, evidence-aware information to help people understand life-stage changes and make informed decisions with qualified healthcare professionals.',
+    description: 'The Second Spring is a health education platform with three programmes covering women’s midlife health, men’s midlife health, and longevity and healthy ageing. It publishes accessible, evidence-aware information to help people understand life-stage changes and make informed decisions with qualified healthcare professionals.',
     email: 'thesecondspringofficial@gmail.com',
     areaServed: { '@type': 'Country', name: 'India' },
     subOrganization: PROGRAMS.map((program) => ({

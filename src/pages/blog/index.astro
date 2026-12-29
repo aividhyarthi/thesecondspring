@@ -14,12 +14,12 @@ const covered = new Set(hubSections.flatMap((s) => (s as any).all.map((x: any) =
 const rest = posts.filter((x) => !covered.has(x.slug));
 const sections = [...hubSections.map(({ all, ...s }: any) => s), ...(rest.length ? [{ slug: 'more', label: 'More articles', desc: 'Everything else in the journal.', href: '/articles', posts: rest.slice(0, 8), count: rest.length }] : [])];
 const structuredData = [
-  collectionPageSchema({ name: 'The Her Midlife Journal', description: 'Honest, science-backed writing on perimenopause, hormones, and thriving through midlife. Journals written for Indian women.', url: '/blog' }),
+  collectionPageSchema({ name: 'The Her Midlife Journal', description: 'Honest, science-backed writing on perimenopause, hormones, and thriving through midlife. Journals written for women.', url: '/blog' }),
   breadcrumbSchema([{ name: 'Home', url: '/spring' }, { name: 'Journal', url: '/blog' }]),
   itemListSchema(posts.slice(0, 20).map((p) => ({ name: p.data.title, url: `/blog/${p.slug}` }))),
 ];
 ---
-<Layout title='The Her Midlife Journal: Perimenopause Insights for Indian Women' description='Honest, science-backed writing on perimenopause, hormones, and thriving through midlife. Journals written for Indian women.' structuredData={structuredData}>
+<Layout title='The Her Midlife Journal: Perimenopause Insights for Women' description='Honest, science-backed writing on perimenopause, hormones, and thriving through midlife. Journals written for women.' structuredData={structuredData}>
   <JournalHome
     label='Her Midlife'
     h1='Honest writing on perimenopause, hormones and thriving in midlife'

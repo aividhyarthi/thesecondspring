@@ -2,8 +2,8 @@
 import LayoutHub from '../layouts/LayoutHub.astro';
 import { webPageSchema, breadcrumbSchema, SITE_URL, ORG_ID } from '../lib/schema';
 
-const title = 'About The Second Spring – Midlife Health Education for India';
-const description = 'Who we are, what we cover and how we write: plain-language education on perimenopause, menopause, andropause and healthy ageing for Indian readers.';
+const title = 'About The Second Spring – Midlife Health Education';
+const description = 'Who we are, what we cover and how we write: plain-language education on perimenopause, menopause, andropause and healthy ageing for everyday life.';
 const structuredData = [
   { ...webPageSchema({ name: title, description, url: '/about' }), '@type': 'AboutPage', about: { '@id': ORG_ID } },
   breadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'About', url: '/about' }]),

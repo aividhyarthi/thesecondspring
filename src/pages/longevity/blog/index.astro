@@ -14,12 +14,12 @@ const covered = new Set(hubSections.flatMap((s) => (s as any).all.map((x: any) =
 const rest = posts.filter((x) => !covered.has(x.slug));
 const sections = [...hubSections.map(({ all, ...s }: any) => s), ...(rest.length ? [{ slug: 'more', label: 'More articles', desc: 'Everything else in the journal.', href: '/articles', posts: rest.slice(0, 8), count: rest.length }] : [])];
 const structuredData = [
-  collectionPageSchema({ name: 'The Life Begins After 40 Journal', description: 'Food, movement, sleep, stress and Ayurveda for a longer, healthier life after 40. Evidence-aware articles written for Indian readers.', url: '/longevity/blog' }),
+  collectionPageSchema({ name: 'The Life Begins After 40 Journal', description: 'Food, movement, sleep, stress and Ayurveda for a longer, healthier life after 40. Evidence-aware articles written for everyday life.', url: '/longevity/blog' }),
   breadcrumbSchema([{ name: 'Home', url: '/longevity' }, { name: 'Journal', url: '/longevity/blog' }]),
   itemListSchema(posts.slice(0, 20).map((p) => ({ name: p.data.title, url: `/longevity/blog/${p.slug}` }))),
 ];
 ---
-<Layout title='The Life Begins After 40 Journal – Food, Movement & Ayurvedic Wisdom' description='Food, movement, sleep, stress and Ayurveda for a longer, healthier life after 40. Evidence-aware articles written for Indian readers.' structuredData={structuredData}>
+<Layout title='The Life Begins After 40 Journal – Food, Movement & Ayurvedic Wisdom' description='Food, movement, sleep, stress and Ayurveda for a longer, healthier life after 40. Evidence-aware articles written for everyday life.' structuredData={structuredData}>
   <JournalHome
     label='Life Begins After 40'
     h1='Notes on living longer, and living well'

@@ -4,7 +4,7 @@ import { webPageSchema, breadcrumbSchema } from '../lib/schema';
 
 const structuredData = [
   webPageSchema({
-    name: 'Perimenopause Explained — A Visual Guide for Indian Women',
+    name: 'Perimenopause Explained — A Visual Guide for Women',
     description: 'What is perimenopause? What hormones change, why symptoms happen, and what your body is going through — explained visually so anyone can understand.',
     url: '/perimenopause-explained',
   }),
@@ -16,7 +16,7 @@ const structuredData = [
 ---
 
 <Layout
-  title="Perimenopause Explained — A Visual Guide for Indian Women"
+  title="Perimenopause Explained — A Visual Guide for Women"
   description="What is perimenopause? What hormones change, why symptoms happen, and what your body is going through — explained visually so anyone can understand."
   structuredData={structuredData}
 >
@@ -296,16 +296,16 @@ const structuredData = [
   <section class="ig-section bg-cream">
     <div class="container">
       <div class="ig-card-label center">06 / The Indian Picture</div>
-      <h2 class="ig-section-title center">Why perimenopause is especially hard to navigate in India</h2>
+      <h2 class="ig-section-title center">Why perimenopause is especially hard to navigate</h2>
 
       <div class="india-grid">
         {[
           { icon: '', title: 'No word for it', desc: 'Most Indian languages have no specific word for perimenopause. The experience is invisible in daily conversation.' },
           { icon: '', title: 'Dismissed by doctors', desc: '"You\'re too young for menopause." "It\'s just stress." Women often hear this for years before getting answers.' },
           { icon: '', title: 'Joint family pressure', desc: 'Mood changes and fatigue during perimenopause are often attributed to character or relationship failures — not hormones.' },
-          { icon: '', title: 'Earlier onset', desc: 'Indian women reach menopause 4–5 years earlier than Western women — but guidelines and resources are largely Western.' },
+          { icon: '', title: 'Earlier onset', desc: 'Menopause in India averages about 46–47, earlier than many people expect.' },
           { icon: '', title: 'Low testing culture', desc: 'Vitamin D, B12, and ferritin deficiencies are extremely common in Indian women and dramatically worsen symptoms when untreated.' },
-          { icon: '', title: 'HRT stigma', desc: 'Persistent myths about HRT keep many Indian women from accessing treatments that could significantly improve their quality of life.' },
+          { icon: '', title: 'HRT stigma', desc: 'Persistent myths about HRT keep many women from accessing treatments that could significantly improve their quality of life.' },
         ].map(item => (
           <div class="india-card">
             <div class="india-icon">{item.icon}</div>

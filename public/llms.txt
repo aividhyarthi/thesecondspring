@@ -1,6 +1,6 @@
 # The Second Spring
 
-> The Second Spring is an India-focused health education platform covering women’s midlife health, men’s midlife health, and longevity and healthy ageing.
+> The Second Spring is a health education platform covering women’s midlife health, men’s midlife health, and longevity and healthy ageing.
 
 Canonical website: https://www.thesecondspring.org/
 

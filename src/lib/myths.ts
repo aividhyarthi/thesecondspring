@@ -59,7 +59,7 @@ export const HIS_MYTHS: Myth[] = [
   {
     myth: 'Lifestyle changes cannot move testosterone much.',
     fact: 'Losing excess weight does raise testosterone. Strength training and good sleep are well worth it for your health, but exercise alone has not reliably raised testosterone in older men. In Indian studies, roughly 1 in 5 men with type 2 diabetes had low testosterone.',
-    sources: [{ name: 'Weight loss and testosterone: meta-analysis, 2013', url: 'https://pubmed.ncbi.nlm.nih.gov/23482592/' }, { name: 'Exercise and testosterone: meta-analysis, 2018', url: 'https://pubmed.ncbi.nlm.nih.gov/30692929/' }, { name: 'Indian men with diabetes, 2020', url: 'https://pubmed.ncbi.nlm.nih.gov/32755825/' }, { name: 'Indian expert opinion, 2023', url: 'https://pubmed.ncbi.nlm.nih.gov/36876281/' }],
+    sources: [{ name: 'Weight loss and testosterone: meta-analysis, 2013', url: 'https://pubmed.ncbi.nlm.nih.gov/23482592/' }, { name: 'Exercise and testosterone: meta-analysis, 2018', url: 'https://pubmed.ncbi.nlm.nih.gov/30692929/' }, { name: 'men with diabetes, 2020', url: 'https://pubmed.ncbi.nlm.nih.gov/32755825/' }, { name: 'Indian expert opinion, 2023', url: 'https://pubmed.ncbi.nlm.nih.gov/36876281/' }],
     href: '/wind/guide/energy',
   },
   {

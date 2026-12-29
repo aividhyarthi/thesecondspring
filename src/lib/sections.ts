@@ -1,11 +1,11 @@
 // One place for the three sections: names, colours, links and survey questions.
 export type SectionKey = 'site' | 'her' | 'his' | 'long';
 
-export const THEME: Record<SectionKey, { name: string; home: string; color: string; tint: string }> = {
-  site: { name: 'The Second Spring',  home: '/',          color: '#A4501C', tint: '#FBE6D6' },
-  her:  { name: 'Her Midlife',        home: '/spring',    color: '#AD2E5B', tint: '#FBDFE8' },
-  his:  { name: 'His Midlife',        home: '/wind',      color: '#14589E', tint: '#DAEAFB' },
-  long: { name: 'Life Begins After 40', home: '/longevity', color: '#1C7A50', tint: '#DAF1E3' },
+export const THEME: Record<SectionKey, { name: string; tag: string; mark: string; home: string; color: string; tint: string }> = {
+  site: { name: 'The Second Spring',  tag: 'Midlife health', mark: '/favicon.svg', home: '/',          color: '#A4501C', tint: '#FBE6D6' },
+  her:  { name: 'Her Midlife',        tag: 'Women’s health after 40', mark: '/favicon-her.svg', home: '/spring',    color: '#AD2E5B', tint: '#FBDFE8' },
+  his:  { name: 'His Midlife',        tag: 'Men’s health after 40', mark: '/favicon-wind.svg', home: '/wind',      color: '#14589E', tint: '#DAEAFB' },
+  long: { name: 'Life Begins After 40', tag: 'Healthy ageing', mark: '/favicon-longevity.svg', home: '/longevity', color: '#1C7A50', tint: '#DAF1E3' },
 };
 
 export const MENU: Record<SectionKey, [string, string][]> = {
