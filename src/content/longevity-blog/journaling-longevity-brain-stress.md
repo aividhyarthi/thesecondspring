@@ -50,9 +50,9 @@ Gratitude journaling has become something of a wellness cliché, which makes it 
 
 For many people, yes, and the mechanism is straightforward. **A brief practice of writing down tomorrow's to-do list or unresolved worries before bed has been shown in research to reduce the time it takes to fall asleep**, likely because it gives the mind somewhere to "park" unfinished thoughts rather than turning them over while lying in the dark. This is a distinct practice from gratitude journaling and works well paired with it, worry list first, gratitude note after, as part of a wind-down routine.
 
-## Is there an Indian or traditional angle to reflective writing?
+## Is there an or traditional angle to reflective writing?
 
-Reflective practices are not new to Indian tradition, even if the specific format of a bound journal is a more recent habit. **Swadhyaya, self-study and reflection, is a recognised concept in yogic philosophy**, and many spiritual and philosophical traditions in India have long emphasised structured self-reflection as part of daily practice. Modern journaling can be understood as a secular, accessible version of that same underlying idea, taking a few quiet minutes to notice your own mind rather than letting the day pass entirely on autopilot. It sits comfortably alongside practices like a brief period of quiet reflection or prayer that many Indian households already build into their day.
+Reflective practices are not new to tradition, even if the specific format of a bound journal is a more recent habit. **Swadhyaya, self-study and reflection, is a recognised concept in yogic philosophy**, and many spiritual and philosophical traditions in India have long emphasised structured self-reflection as part of daily practice. Modern journaling can be understood as a secular, accessible version of that same underlying idea, taking a few quiet minutes to notice your own mind rather than letting the day pass entirely on autopilot. It sits comfortably alongside practices like a brief period of quiet reflection or prayer that many households already build into their day.
 
 <div class="ig">
 <div class="ig-head">A SIMPLE JOURNALING HABIT TO START WITH</div>

@@ -41,7 +41,7 @@ Maybe you have lit the same lamp every morning for twenty years and lately find 
 
 ## Why Are Some Women Suddenly More Drawn to Prayer or Spirituality Than Before?
 
-**For others, perimenopause works the other way, opening a door to spirituality that wasn't there before, or wasn't this strong before.** A harder, more uncertain stage of life often makes people look for meaning and steadiness wherever they can find it, and for many Indian women, that search naturally moves toward familiar spiritual frameworks, whether that's a daily puja, meditation, reading scripture, or simply sitting in quiet reflection for the first time in years. This is a normal response to a genuinely destabilising life stage, not a sign of anything unusual.
+**For others, perimenopause works the other way, opening a door to spirituality that wasn't there before, or wasn't this strong before.** A harder, more uncertain stage of life often makes people look for meaning and steadiness wherever they can find it, and for many women, that search naturally moves toward familiar spiritual frameworks, whether that's a daily puja, meditation, reading scripture, or simply sitting in quiet reflection for the first time in years. This is a normal response to a genuinely destabilising life stage, not a sign of anything unusual.
 
 ## Is This the Same as the Temple Purity Rules Question?
 
@@ -51,7 +51,7 @@ Maybe you have lit the same lamp every morning for twenty years and lately find 
 
 **Give yourself permission to shorten or simplify a ritual rather than abandon it entirely.** A two-minute prayer instead of a twenty-minute one still counts, and many women find that lowering the bar keeps the practice alive through a low-energy stretch rather than losing it altogether out of guilt at not doing it "properly". **If you are newly drawn to spiritual practice, there is no need to justify it or explain the timing to anyone.** Starting to meditate, pray, or attend satsang in your forties is not a sign of crisis, it is a legitimate response to a genuinely reflective life stage. **Talk to someone you trust if the flatness feels like more than just ritual fatigue.** A spiritual guide, a close friend, or your doctor can help you tell the difference between a passing hormonal dip in ritual energy and something like depression that deserves its own attention.
 
-## In the Indian Context
+## In everyday life
 
 **Extended family often has strong opinions about religious observance**, and a woman who suddenly prays less, or suddenly prays more, may face questions from in-laws or parents either way. It is reasonable to say simply that you are going through a stage where your energy and reflection needs have changed, without owing a longer explanation. **If low mood, hopelessness, or a loss of interest in things you used to care about (including faith) lasts most days for two weeks or more**, that crosses from a spiritual shift into something worth discussing with a doctor, since depression during perimenopause is common, treatable, and distinct from a normal fluctuation in devotion. If you or someone you know is in crisis, iCall (9152987821, Mon to Sat, 8am to 10pm) offers confidential mental health support, and 112 is India's emergency number for immediate danger.
 

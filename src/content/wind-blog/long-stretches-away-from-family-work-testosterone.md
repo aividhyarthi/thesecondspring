@@ -7,14 +7,14 @@ tags: ["relationships", "loneliness", "occupational health", "testosterone", "an
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man video-calling his family from a hotel room, looking at his phone"
+imageAlt: "A middle-aged man video-calling his family from a hotel room, looking at his phone"
 ---
 
 A man in his 40s working a site posting or an offshore rotation spends ten months of the year living out of a company guesthouse or a rented flat in another city, coming home for a few weeks at a stretch. He video-calls his kids every evening, sends money home reliably, and by every external measure is a devoted father and husband. But he also eats alone most nights, has few people to talk to about anything beyond work, and has quietly noticed his marriage feels more like a logistics arrangement than a relationship lately. This particular kind of midlife strain, long physical separation from family for work, gets little attention, but it carries a real emotional and hormonal cost worth naming.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Long periods away from family for work create sustained loneliness and relationship strain that many Indian men in roles like site postings, offshore work, or extended travel absorb silently, and chronic loneliness and poor sleep in these situations can contribute to lower testosterone over time. Protecting real connection during separation and being honest about the toll, with your spouse and with a doctor, matters more than simply "managing" through it.</p>
+<p>Long periods away from family for work create sustained loneliness and relationship strain that many men in India in roles like site postings, offshore work, or extended travel absorb silently, and chronic loneliness and poor sleep in these situations can contribute to lower testosterone over time. Protecting real connection during separation and being honest about the toll, with your spouse and with a doctor, matters more than simply "managing" through it.</p>
 <ul>
 <li>Extended family separation is a distinct source of chronic stress, separate from workload itself</li>
 <li>Loneliness and disrupted routines away from home can affect sleep and hormonal health</li>
@@ -27,7 +27,7 @@ A man in his 40s working a site posting or an offshore rotation spends ten month
 
 **Physical distance from family is a distinct stressor from workload, and it often goes unacknowledged as such.** A demanding job at home at least allows for a shared dinner, a child's bedtime, a spouse to decompress with at the end of a hard day. A posting away from home removes all of that structural support at once, even if the job itself isn't more difficult. Men in this situation frequently describe managing the work fine, but struggling with the accumulated weight of doing it entirely alone, night after night, for months.
 
-**This affects a specific and sizeable group of Indian men: offshore oil and gas workers, merchant navy sailors, site engineers on infrastructure projects, defence postings, and increasingly, IT professionals on long onsite client deployments abroad.** These roles often come with genuine financial benefits, which makes the personal cost harder to voice; a man earning well and providing for his family can feel he has no legitimate grounds to say the arrangement is taking a toll on him.
+**This affects a specific and sizeable group of men: offshore oil and gas workers, merchant navy sailors, site engineers on infrastructure projects, defence postings, and increasingly, IT professionals on long onsite client deployments abroad.** These roles often come with genuine financial benefits, which makes the personal cost harder to voice; a man earning well and providing for his family can feel he has no legitimate grounds to say the arrangement is taking a toll on him.
 
 ### What men in these situations commonly describe
 

@@ -7,7 +7,7 @@ tags: ["brain fog", "memory", "andropause", "testosterone", "midlife health", "f
 readTime: "6 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man patting his pockets, searching for his wallet and keys before leaving home"
+imageAlt: "A midlife man patting his pockets, searching for his wallet and keys before leaving home"
 ---
 
 A man who prided himself on never forgetting anything finds himself patting his pockets at the door for the third time this week, wallet missing, then discovering it on the kitchen counter where he set it down to answer his phone. His wife jokes that he's getting absent-minded, and he laughs along, but privately it bothers him more than he lets on.

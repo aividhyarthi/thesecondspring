@@ -9,7 +9,7 @@ image: "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=1200&h=67
 imageAlt: "A small bowl of chia seeds and chia pudding, a fibre and omega-3 rich food discussed for perimenopause"
 ---
 
-Somewhere in the last decade, a tiny black seed that most Indian kitchens had never heard of turned up in smoothies, overnight oats, and lemon water at every wellness-focused office canteen and Instagram feed. Chia seeds are now sold in nearly every Indian supermarket, usually priced like a specialty item despite being, nutritionally, a fairly straightforward seed. For perimenopausal women navigating constipation, blood sugar swings, and a general sense that their old diet no longer agrees with them the way it used to, chia seeds get recommended constantly. Some of that recommendation holds up. Some of it is simply good marketing attached to a genuinely useful food.
+Somewhere in the last decade, a tiny black seed that most kitchens had never heard of turned up in smoothies, overnight oats, and lemon water at every wellness-focused office canteen and Instagram feed. Chia seeds are now sold in nearly every supermarket, usually priced like a specialty item despite being, nutritionally, a fairly straightforward seed. For perimenopausal women navigating constipation, blood sugar swings, and a general sense that their old diet no longer agrees with them the way it used to, chia seeds get recommended constantly. Some of that recommendation holds up. Some of it is simply good marketing attached to a genuinely useful food.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -19,7 +19,7 @@ Somewhere in the last decade, a tiny black seed that most Indian kitchens had ne
 <li>A good plant source of ALA omega-3, though the body converts this to the more active forms inefficiently</li>
 <li>Contain meaningful calcium, relevant to the bone density changes that accelerate around this life stage</li>
 <li>No evidence they balance hormones or reduce hot flashes directly</li>
-<li>Easy and affordable to add to an Indian diet, no specialty "superfood" pricing required if bought smart</li>
+<li>Easy and affordable to add to a diet, no specialty "superfood" pricing required if bought smart</li>
 </ul>
 </div>
 
@@ -57,13 +57,13 @@ Somewhere in the last decade, a tiny black seed that most Indian kitchens had ne
 
 **There is no benefit to eating large quantities beyond this.** Chia seeds are calorie-dense for their size, and their fibre content, helpful in moderate amounts, can cause bloating or digestive discomfort if increased too quickly, so adding them gradually over a week or two is more comfortable than starting with several tablespoons at once.
 
-## In the Indian Context
+## In everyday life
 
-**Chia seeds are now available in most Indian supermarkets and online grocery platforms, typically priced between ₹300 and ₹600 for a 200 gram pack**, noticeably more expensive gram-for-gram than comparable traditional options like sabja (basil seeds) or flaxseed, both of which offer meaningfully overlapping fibre and omega-3 benefits at a lower cost. If budget is a concern, rotating between chia, flaxseed (covered in our piece on flaxseed for hot flashes), and sabja seeds captures most of the same nutritional ground without needing to rely on the more expensive option specifically.
+**Chia seeds are now available in most supermarkets and online grocery platforms, typically priced between ₹300 and ₹600 for a 200 gram pack**, noticeably more expensive gram-for-gram than comparable traditional options like sabja (basil seeds) or flaxseed, both of which offer meaningfully overlapping fibre and omega-3 benefits at a lower cost. If budget is a concern, rotating between chia, flaxseed (covered in our piece on flaxseed for hot flashes), and sabja seeds captures most of the same nutritional ground without needing to rely on the more expensive option specifically.
 
 **If digestive symptoms, blood sugar swings, or bone health are a significant concern**, [our free symptom check](/quiz) can help clarify what else may be contributing, since chia seeds are a sound addition to the diet but not a substitute for a proper medical evaluation when symptoms are more than mild.
 
-| Nutrient | What it does | Comparable, cheaper Indian option |
+| Nutrient | What it does | Comparable, cheaper option |
 |---|---|---|
 | Soluble fibre | Eases constipation, steadies blood sugar | Sabja (basil) seeds, flaxseed |
 | ALA omega-3 | Heart health, mild anti-inflammatory effect | Flaxseed, walnuts |

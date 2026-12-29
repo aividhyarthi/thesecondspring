@@ -22,7 +22,7 @@ This article walks through the common new skin growths that show up with age, wh
 <li>New moles can appear at any age, most are benign, but changing moles need checking</li>
 <li>The ABCDE rule helps you quickly screen any mole that concerns you</li>
 <li>A yearly skin self-check takes a few minutes and catches most concerning changes early</li>
-<li>Indian summers and high UV exposure make sun protection relevant to this topic too</li>
+<li>summers and high UV exposure make sun protection relevant to this topic too</li>
 </ul>
 </div>
 
@@ -74,7 +74,7 @@ Beyond tags and moles, a few other common age-related skin changes are worth kno
 | Professional skin check by a doctor | Yearly after 40, sooner if you have many moles or a family history of skin cancer | A trained eye catches subtle signs a self-check can miss |
 | Sun protection: shade, covering up, sunscreen on exposed skin | Daily, especially given India's high UV exposure for much of the year | Reduces the ongoing risk of new concerning growths over time |
 
-**India's intense sun exposure for much of the year makes sun protection genuinely relevant here**, not just for wrinkles and tanning but because cumulative sun exposure is a known risk factor for skin cancers, even though rates in Indian populations with more melanin are lower than in fair-skinned populations. Covering exposed skin, seeking shade during peak sun hours, and using sunscreen on exposed areas like the face, neck, and hands remain sensible habits regardless of skin tone.
+**India's intense sun exposure for much of the year makes sun protection genuinely relevant here**, not just for wrinkles and tanning but because cumulative sun exposure is a known risk factor for skin cancers, even though rates in populations in India with more melanin are lower than in fair-skinned populations. Covering exposed skin, seeking shade during peak sun hours, and using sunscreen on exposed areas like the face, neck, and hands remain sensible habits regardless of skin tone.
 
 ## Frequently Asked Questions
 

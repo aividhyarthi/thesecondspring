@@ -6,7 +6,7 @@ author: "Meera Pillai"
 tags: ["symptoms", "diet", "hot flashes", "digestion"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian thali with spices and curries, representing changing food tolerance in perimenopause"
+imageAlt: "Thali with spices and curries, representing changing food tolerance in perimenopause"
 ---
 
 You grew up eating your mother's mutton curry without blinking, could handle a plate of pani puri loaded with extra green chilli, and never thought twice about a Sunday of fried pakoras. Now, somewhere in your 40s, the same meal leaves you with heartburn, a flushed face, a racing heart, or a hot flash that arrives within minutes of the first bite. If your spice tolerance and your stomach for oily food have both quietly changed, and you are wondering whether that is really connected to perimenopause or just "getting older," you are not imagining it.
@@ -51,7 +51,7 @@ You grew up eating your mother's mutton curry without blinking, could handle a p
 
 **Oily food is a slower, heavier burden on digestion rather than an instant trigger like chilli.** Fat takes longer to digest than carbohydrates or protein, so a heavy fried meal sits in the stomach longer, which can worsen bloating, a feeling of fullness that does not ease, and reflux, especially if you lie down or sit hunched over a desk soon after eating. **When gut motility is already slower because of hormonal fluctuation, that effect compounds.** A plate of pakoras that once digested without issue can now leave you sluggish, gassy, and uncomfortable for hours.
 
-**Fried and processed oils can also worsen low-grade inflammation for some women, which may in turn aggravate joint aches, skin flare-ups, or general fatigue that already tends to show up more in perimenopause.** This does not mean oil is the enemy; ghee and cooking oils used in moderation are a normal, valuable part of Indian cooking, but the quantity your body comfortably handles may genuinely be lower than it was a decade ago.
+**Fried and processed oils can also worsen low-grade inflammation for some women, which may in turn aggravate joint aches, skin flare-ups, or general fatigue that already tends to show up more in perimenopause.** This does not mean oil is the enemy; ghee and cooking oils used in moderation are a normal, valuable part of cooking, but the quantity your body comfortably handles may genuinely be lower than it was a decade ago.
 
 ## What Actually Helps
 
@@ -63,9 +63,9 @@ You grew up eating your mother's mutton curry without blinking, could handle a p
 
 **Timing your biggest, richest, spiciest meal for midday rather than late evening gives your gut hours of upright, active digestion time before you lie down**, which meaningfully reduces reflux compared with a heavy dinner eaten close to bedtime.
 
-## In the Indian Context
+## In everyday life
 
-**Indian cooking is built around spice and oil in a way that makes "just eat blander food" impractical and, frankly, an unnecessary sacrifice for most women.** The goal is not to strip flavour out of your food but to recalibrate quantity, timing, and technique so a badam halwa or a Sunday mutton curry remains something you can enjoy without paying for it with a flash or a night of heartburn.
+**Cooking is built around spice and oil in a way that makes "just eat blander food" impractical and, frankly, an unnecessary sacrifice for most women.** The goal is not to strip flavour out of your food but to recalibrate quantity, timing, and technique so a badam halwa or a Sunday mutton curry remains something you can enjoy without paying for it with a flash or a night of heartburn.
 
 **Joint-family kitchens complicate this further, since meals are often cooked once for everyone and adjusting your own plate separately can feel like extra work or draw questions.** A practical workaround many women use is serving themselves earlier from the pot before the final oil tempering (tadka) is added, or keeping a bowl of curd or raita on the table as a personal buffer rather than asking the whole household to cook differently.
 

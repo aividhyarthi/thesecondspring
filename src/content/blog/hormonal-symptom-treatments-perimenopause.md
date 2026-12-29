@@ -8,7 +8,7 @@ tags: ["treatment", "HRT", "hormones", "perimenopause"]
 readTime: "9 min read"
 featured: true
 image: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman in a consultation with a healthcare professional, both looking at information together"
+imageAlt: "Woman in a consultation with a healthcare professional, both looking at information together"
 ---
 
 If you've been struggling with perimenopausal symptoms (the sleeplessness, the hot flashes, the mood changes, the heavy periods, the brain fog) you may have been told to "try yoga" or "eat better" and left to manage on your own.
@@ -98,12 +98,12 @@ What has real evidence:
 - **Strength training**: Preserves muscle mass, improves bone density, and has a positive effect on mood and metabolism.
 - **Yoga and mindfulness**: Modest evidence for reducing hot flash perception and improving sleep quality.
 - **Reducing alcohol**: Alcohol is a direct trigger for hot flashes and worsens sleep quality.
-- **Phytoestrogen-rich foods**: Soy, flaxseed (alsi), sesame seeds (til), and lentils contain plant compounds with mild oestrogenic activity. Indian diets can be naturally rich in these.
+- **Phytoestrogen-rich foods**: Soy, flaxseed (alsi), sesame seeds (til), and lentils contain plant compounds with mild oestrogenic activity. Diets can be naturally rich in these.
 - **Prioritising sleep**: Poor sleep worsens every other symptom.
 
 ---
 
-## The Indian Reality: Accessing Good Care
+## The Reality: Accessing Good Care
 
 **HRT stigma is real.** In India, HRT is often described by family members or even some doctors as "unnatural," "risky," or "something Western women do." These attitudes are not based on current evidence. You deserve access to accurate information and appropriate treatment.
 
@@ -135,7 +135,7 @@ If you're not sure how to describe what you're testing for before this conversat
 **What is the most effective treatment for perimenopausal symptoms?**
 Hormone replacement therapy (HRT) (combining oestrogen and progesterone) is the most effective treatment for the majority of perimenopausal symptoms including hot flashes, sleep disruption, mood changes, brain fog, and vaginal dryness. It also protects bone density and reduces cardiovascular risk when started early in the menopause transition.
 
-**Is HRT safe for Indian women?**
+**Is HRT safe for women?**
 Yes, for most women. Modern body-identical HRT has an excellent safety profile, particularly when started before age 60 or within 10 years of menopause. The risks are small and depend on individual health history. The outdated fear of HRT stems from a 2002 study that has since been significantly reinterpreted. Discuss your personal risk factors with a menopause-aware gynaecologist.
 
 **What non-hormonal treatments exist for perimenopause?**

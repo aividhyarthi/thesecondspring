@@ -43,7 +43,7 @@ The study is particularly relevant because it examined women from a South Asian 
 
 The study's median menopause age of 46 among women who reached natural menopause during follow-up should not be treated as a universal estimate for every South Asian woman. The cohort has its own age distribution, recruitment and follow-up characteristics. Menopause timing varies between individuals and populations.
 
-For Indian readers, the practical message is not to predict menopause from a blood pressure reading. It is to avoid treating blood pressure as a concern only for older adults. Regular measurement and appropriate clinical follow-up matter during the reproductive years and through midlife.
+For readers, the practical message is not to predict menopause from a blood pressure reading. It is to avoid treating blood pressure as a concern only for older adults. Regular measurement and appropriate clinical follow-up matter during the reproductive years and through midlife.
 
 ## What should women do with this information?
 

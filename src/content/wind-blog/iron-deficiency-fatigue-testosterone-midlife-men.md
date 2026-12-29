@@ -34,9 +34,9 @@ A man in his late forties mentions to his doctor that he is tired all the time, 
 
 The symptom overlap is substantial and is the main reason this confusion happens so often. Both low testosterone and iron deficiency can independently cause persistent fatigue, difficulty concentrating, low mood, reduced exercise tolerance, and a general sense of being "flat." A man experiencing all of these can reasonably assume it is his hormones, when a basic blood count might reveal a far simpler and more fixable cause sitting alongside, or instead of, any hormonal change.
 
-## What causes iron deficiency in midlife Indian men?
+## What causes iron deficiency in midlife men in India?
 
-**Diet is one major factor.** Iron from plant sources (non-heme iron, found in lentils, spinach, and other greens common in Indian vegetarian diets) is absorbed by the body considerably less efficiently than iron from meat and fish (heme iron). A largely vegetarian diet is not automatically iron-deficient, but it does mean the margin for error is thinner, particularly if intake of vitamin C, which helps iron absorption, is also low, or if tea or coffee, which can inhibit iron absorption, is consumed with meals.
+**Diet is one major factor.** Iron from plant sources (non-heme iron, found in lentils, spinach, and other greens common in vegetarian diets) is absorbed by the body considerably less efficiently than iron from meat and fish (heme iron). A largely vegetarian diet is not automatically iron-deficient, but it does mean the margin for error is thinner, particularly if intake of vitamin C, which helps iron absorption, is also low, or if tea or coffee, which can inhibit iron absorption, is consumed with meals.
 
 **Medication is another, often-missed factor.** Long-term use of proton pump inhibitors or other acid-reducing medication, commonly taken for acidity and reflux, can reduce the stomach acid needed to absorb dietary iron efficiently over months or years of continuous use. This is a particularly relevant blind spot for midlife men, since acidity medication use tends to climb in this age group alongside everything else layered into a busy, stressful life.
 
@@ -55,7 +55,7 @@ Yes, and this is actually common. A man can have both borderline-low testosteron
 
 ## What does the testing and treatment actually look like?
 
-**A full blood count along with ferritin (the body's iron storage marker) is a simple, inexpensive blood test** that most Indian diagnostic labs offer, often alongside a testosterone panel if your doctor orders both together when you describe fatigue. Ferritin specifically tends to be a more sensitive early marker than haemoglobin alone, since haemoglobin can stay in a normal range even as the body's iron stores are being depleted.
+**A full blood count along with ferritin (the body's iron storage marker) is a simple, inexpensive blood test** that most diagnostic labs offer, often alongside a testosterone panel if your doctor orders both together when you describe fatigue. Ferritin specifically tends to be a more sensitive early marker than haemoglobin alone, since haemoglobin can stay in a normal range even as the body's iron stores are being depleted.
 
 | Finding | What it suggests | Typical next step |
 |---|---|---|

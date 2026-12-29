@@ -1,13 +1,13 @@
 ---
 title: "The Post-Festival Crash: Why Returning to Routine After Festival Season Hits Harder After 40"
-description: "The exhaustion many Indian men feel once Navratri, Diwali, and wedding season finally wind down is real, and it's more pronounced after 40. Here's why, and how to recover properly instead of pushing through it."
+description: "The exhaustion many men in India feel once Navratri, Diwali, and wedding season finally wind down is real, and it's more pronounced after 40. Here's why, and how to recover properly instead of pushing through it."
 pubDate: 2026-10-01T08:17:35Z
 author: "Rohan Kapoor"
 tags: ["fatigue", "sleep", "routine", "andropause", "testosterone", "midlife health"]
 readTime: "6 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man sitting quietly at his desk on the first day back at work after festival season, looking drained"
+imageAlt: "A midlife man sitting quietly at his desk on the first day back at work after festival season, looking drained"
 ---
 
 A man who hosted guests through Navratri, decorated and entertained through Diwali, and attended three weddings in the weeks around it finally gets a normal Monday back, and instead of feeling relieved, he feels worse than he did during the festivities themselves. His body aches in a vague, low-grade way, his sleep is off, and he can't seem to get back up to speed at work even a week later.
@@ -32,7 +32,7 @@ This post-festival crash is a real and fairly predictable pattern, and for men i
 
 ### Weeks, not days, of disrupted routine add up
 
-A typical Indian festival stretch, Navratri through Diwali and into wedding season, can mean weeks of late nights, richer and more irregular meals, more alcohol than usual, and constant social obligation with very little true downtime. **That's a meaningfully long stretch of disrupted sleep and nutrition, not a single bad night**, and the resulting fatigue debt is proportionally larger and takes longer to pay off.
+A typical festival stretch, Navratri through Diwali and into wedding season, can mean weeks of late nights, richer and more irregular meals, more alcohol than usual, and constant social obligation with very little true downtime. **That's a meaningfully long stretch of disrupted sleep and nutrition, not a single bad night**, and the resulting fatigue debt is proportionally larger and takes longer to pay off.
 
 ## Why does this land harder after 40 than it did at 25?
 

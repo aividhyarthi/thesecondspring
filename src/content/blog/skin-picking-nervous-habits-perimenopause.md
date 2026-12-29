@@ -66,7 +66,7 @@ You catch yourself mid-act: picking at a patch of skin on your arm, worrying a c
 
 **Keep a physical barrier or substitute within reach.** A textured object to hold, gloves at night if picking happens mostly while asleep or half-asleep, a barrier balm on frequently picked spots, all reduce the ease of acting on the urge without requiring constant willpower.
 
-## In the Indian Context
+## In everyday life
 
 **If a mother-in-law or relative comments on visible marks or a habit they've noticed**, a simple, calm line like "it's a stress habit I'm working on, it happens more with the hormonal changes I'm going through" tends to close the conversation without needing to over-explain or feel defensive about it.
 

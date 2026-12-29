@@ -7,10 +7,10 @@ tags: ["spousal caregiving", "caregiving", "stress", "testosterone", "andropause
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man sitting quietly beside his wife's hospital bed"
+imageAlt: "A midlife man sitting quietly beside his wife's hospital bed"
 ---
 
-When Arvind's wife was diagnosed with a chronic autoimmune condition two years ago, he became her caregiver almost overnight: managing her medication schedule, driving her to appointments, handling the household his mother-in-law used to help with, all while continuing his full-time job. He hasn't had his own health checkup since. Ask him how he's doing and he'll say "fine, she's the one who needs looking after." This is an extremely common pattern among midlife Indian men, and it carries real hormonal consequences that rarely get acknowledged.
+When Arvind's wife was diagnosed with a chronic autoimmune condition two years ago, he became her caregiver almost overnight: managing her medication schedule, driving her to appointments, handling the household his mother-in-law used to help with, all while continuing his full-time job. He hasn't had his own health checkup since. Ask him how he's doing and he'll say "fine, she's the one who needs looking after." This is an extremely common pattern among midlife men, and it carries real hormonal consequences that rarely get acknowledged.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -26,7 +26,7 @@ When Arvind's wife was diagnosed with a chronic autoimmune condition two years a
 
 ## Why does caregiving hit a man's hormonal health so hard?
 
-Caregiving for a spouse is fundamentally different from caring for an ageing parent, which Indian families at least culturally expect and plan around. **A husband caring for a chronically ill wife is often navigating unfamiliar territory: medical decisions, financial pressure, and household roles he may never have handled before, all while worried about losing his partner.** That combination of novelty, responsibility, and emotional weight is a potent driver of chronic stress.
+Caregiving for a spouse is fundamentally different from caring for an ageing parent, which families at least culturally expect and plan around. **A husband caring for a chronically ill wife is often navigating unfamiliar territory: medical decisions, financial pressure, and household roles he may never have handled before, all while worried about losing his partner.** That combination of novelty, responsibility, and emotional weight is a potent driver of chronic stress.
 
 ### The cortisol connection
 
@@ -61,7 +61,7 @@ None of the usual advice about "self-care" fully accounts for the reality that y
 | Emotional support | Carrying it alone because "she has bigger problems" | A support group, counsellor, or even one friend who checks in regularly |
 | Your own checkups | Postponed indefinitely while hers take priority | Book your own annual bloodwork on the same trip, or right after a hospital visit while you're already out |
 
-**Involving extended family, even in small, specific ways, takes real pressure off.** Indian joint families, for all their complications, can be a genuine resource here: a sister-in-law who does one grocery run a week, a cousin who sits with your wife for two hours on a Saturday so you can sleep or exercise. Asking for this kind of specific, bounded help is far easier for relatives to say yes to than a vague request for "support," and it directly protects the sleep and movement that your hormonal health depends on.
+**Involving extended family, even in small, specific ways, takes real pressure off.** joint families, for all their complications, can be a genuine resource here: a sister-in-law who does one grocery run a week, a cousin who sits with your wife for two hours on a Saturday so you can sleep or exercise. Asking for this kind of specific, bounded help is far easier for relatives to say yes to than a vague request for "support," and it directly protects the sleep and movement that your hormonal health depends on.
 
 ## Is it selfish to think about your own testosterone right now?
 
@@ -73,7 +73,7 @@ None of the usual advice about "self-care" fully accounts for the reality that y
 Chronic stress alone, through sustained cortisol elevation and lifestyle disruption, can meaningfully lower testosterone even without any other underlying condition. It's one of the recognised non-medical causes doctors consider when a man presents with andropause symptoms during a period of major life stress.
 
 **How do I even find time for a doctor's visit when I'm managing everything for her?**
-Book your own basic bloodwork for the same day as one of her routine appointments, many diagnostic labs in Indian cities offer home collection, which removes the need for a separate trip entirely. Treat it as one line item on the same to-do list you're already managing for her care.
+Book your own basic bloodwork for the same day as one of her routine appointments, many diagnostic labs in cities offer home collection, which removes the need for a separate trip entirely. Treat it as one line item on the same to-do list you're already managing for her care.
 
 **Is it normal to feel resentment or exhaustion even though I love my wife?**
 Yes, this is an extremely common and understandable reaction to sustained caregiving, and it doesn't reflect on how much you love your partner. If these feelings persist or intensify, speaking with a counsellor, or your doctor about your own mental health, is a reasonable and often helpful step.

@@ -1,15 +1,15 @@
 ---
 title: "Lentils and Dals for Perimenopause: Plant Protein, Fibre, and Blood Sugar"
-description: "Dal is already on most Indian plates daily, but does it do anything specific for perimenopause? Here's what the protein, fibre, and blood sugar evidence on lentils and other dals actually shows."
+description: "Dal is already on most plates daily, but does it do anything specific for perimenopause? Here's what the protein, fibre, and blood sugar evidence on lentils and other dals actually shows."
 pubDate: 2026-10-25T04:17:42Z
 author: "Priya Nair"
 tags: ["natural remedies", "nutrition", "blood sugar", "india"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A bowl of cooked lentils and dal with Indian kitchen staples in the background"
+imageAlt: "A bowl of cooked lentils and dal with kitchen staples in the background"
 ---
 
-Dal is one of those foods most Indian households eat so often it barely registers as a deliberate health choice, it's just dinner. Which makes it an interesting question when you start reading about perimenopause nutrition and protein needs: is the dal you've been eating your whole life already doing useful work for you, or does perimenopause change what you should actually be getting from it?
+Dal is one of those foods most households eat so often it barely registers as a deliberate health choice, it's just dinner. Which makes it an interesting question when you start reading about perimenopause nutrition and protein needs: is the dal you've been eating your whole life already doing useful work for you, or does perimenopause change what you should actually be getting from it?
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -17,7 +17,7 @@ Dal is one of those foods most Indian households eat so often it barely register
 <ul>
 <li>Dals provide meaningful plant protein, roughly 18 to 25 grams per 100 grams dry weight depending on the variety</li>
 <li>Their soluble fibre slows sugar absorption, which helps smooth out the blood sugar swings many women notice more in perimenopause</li>
-<li>Combining dal with rice or roti, a pairing most Indian meals already do, creates a more complete amino acid profile</li>
+<li>Combining dal with rice or roti, a pairing most meals already do, creates a more complete amino acid profile</li>
 <li>Regular dal consumption is linked to better cholesterol and heart health markers, relevant given perimenopause's rise in cardiovascular risk</li>
 <li>No single dal is "best"; variety across moong, masoor, chana, toor, and urad gives a broader nutrient spread than relying on just one</li>
 </ul>
@@ -30,16 +30,16 @@ Dal is one of those foods most Indian households eat so often it barely register
 <div class="ig-step"><div class="ig-step-num">1</div><div class="ig-step-text"><strong>Protein needs rise.</strong> Muscle loss accelerates as oestrogen declines, and most women need more daily protein than they did in their 20s and 30s, not less.</div></div>
 <div class="ig-step"><div class="ig-step-num">2</div><div class="ig-step-text"><strong>Blood sugar gets less stable.</strong> Insulin resistance increases for many women in perimenopause, and dal's fibre and protein combination slows the sugar spike from a meal.</div></div>
 <div class="ig-step"><div class="ig-step-num">3</div><div class="ig-step-text"><strong>Heart risk starts climbing.</strong> Cardiovascular risk rises after oestrogen declines, and legume-rich diets are consistently linked to better cholesterol profiles.</div></div>
-<div class="ig-step"><div class="ig-step-num">4</div><div class="ig-step-text"><strong>It's already affordable and familiar.</strong> Unlike many newer "superfoods," dal requires no special sourcing, no supplement aisle, and fits every regional Indian cuisine already.</div></div>
+<div class="ig-step"><div class="ig-step-num">4</div><div class="ig-step-text"><strong>It's already affordable and familiar.</strong> Unlike many newer "superfoods," dal requires no special sourcing, no supplement aisle, and fits every regional cuisine already.</div></div>
 </div>
 </div>
 </div>
 
 ## How much protein is actually in dal?
 
-**Dals are one of the more protein-dense plant foods available in an ordinary Indian kitchen**, typically offering somewhere between 18 and 25 grams of protein per 100 grams in dry, uncooked form, depending on the variety. Moong and masoor tend to sit toward the lower end of that range, while chana and urad run slightly higher. Once cooked, the protein is diluted by the water absorbed during cooking, so a typical bowl of cooked dal provides roughly 7 to 9 grams of protein, a meaningful but not enormous contribution that works best as part of a day that also includes other protein sources like dairy, eggs, or meat and fish if you eat them.
+**Dals are one of the more protein-dense plant foods available in an ordinary kitchen**, typically offering somewhere between 18 and 25 grams of protein per 100 grams in dry, uncooked form, depending on the variety. Moong and masoor tend to sit toward the lower end of that range, while chana and urad run slightly higher. Once cooked, the protein is diluted by the water absorbed during cooking, so a typical bowl of cooked dal provides roughly 7 to 9 grams of protein, a meaningful but not enormous contribution that works best as part of a day that also includes other protein sources like dairy, eggs, or meat and fish if you eat them.
 
-**The amino acid gap matters here, and it's already solved by tradition.** Lentils are somewhat low in one essential amino acid, methionine, while rice and wheat are relatively low in another, lysine. Eating dal with rice or roti, the way almost every Indian meal already does, fills in that gap and creates a more complete protein profile than either food provides alone. This is worth knowing not because you need to change anything, but because it explains why this particular food pairing has persisted across regional Indian cuisines for so long.
+**The amino acid gap matters here, and it's already solved by tradition.** Lentils are somewhat low in one essential amino acid, methionine, while rice and wheat are relatively low in another, lysine. Eating dal with rice or roti, the way almost every meal already does, fills in that gap and creates a more complete protein profile than either food provides alone. This is worth knowing not because you need to change anything, but because it explains why this particular food pairing has persisted across regional cuisines for so long.
 
 ## Does dal actually help with perimenopausal blood sugar swings?
 
@@ -53,11 +53,11 @@ Dal is one of those foods most Indian households eat so often it barely register
 
 **Some women notice bloating when they increase dal intake quickly**, which is a real and common adjustment issue, not a sign that dal doesn't agree with them long term. Soaking dal before cooking, cooking it thoroughly, and increasing the amount gradually rather than all at once tends to reduce this considerably.
 
-## In the Indian Context: Variety, Cost, and What's Already Working
+## In everyday life: Variety, Cost, and What's Already Working
 
 **Different dals offer genuinely different nutrient profiles**, and rotating between them gives a broader spread than relying on one variety out of habit. Chana dal and rajma bring more fibre and a lower glycaemic impact; masoor cooks quickly and is iron-rich; urad is traditionally paired with fermentation (idli, dosa batter) which may offer additional gut benefits; moong is gentle on digestion and often recommended during illness or recovery for exactly that reason.
 
-**Cost makes this one of the more accessible nutrition recommendations available.** At roughly ₹120 to ₹200 per kilogram depending on the variety and region, dal remains one of the most affordable protein sources in an Indian kitchen, considerably cheaper than many fish, meat, or supplement-based protein options, which matters given how much perimenopause nutrition advice assumes an unlimited grocery budget.
+**Cost makes this one of the more accessible nutrition recommendations available.** At roughly ₹120 to ₹200 per kilogram depending on the variety and region, dal remains one of the most affordable protein sources in a kitchen, considerably cheaper than many fish, meat, or supplement-based protein options, which matters given how much perimenopause nutrition advice assumes an unlimited grocery budget.
 
 | Dal variety | Notable strength | Good to know |
 |---|---|---|

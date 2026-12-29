@@ -34,9 +34,9 @@ For a lot of men in their 40s and 50s, mornings have quietly become a scramble: 
 
 ### Light exposure first, screens second
 
-**Getting outdoor light, even just standing on a balcony or by a window for 10 minutes, in the first half hour after waking helps anchor the body's circadian rhythm, which governs both cortisol and testosterone timing.** Most Indian cities offer enough natural morning light for this even without deliberate sun-seeking, but the habit of reaching for the phone the instant the alarm goes off, in a dim bedroom, works against this signal rather than with it. Where possible, delaying the first phone check by even 15 to 20 minutes, and getting some daylight in that window instead, is a small change with outsized rhythm benefits.
+**Getting outdoor light, even just standing on a balcony or by a window for 10 minutes, in the first half hour after waking helps anchor the body's circadian rhythm, which governs both cortisol and testosterone timing.** Most cities offer enough natural morning light for this even without deliberate sun-seeking, but the habit of reaching for the phone the instant the alarm goes off, in a dim bedroom, works against this signal rather than with it. Where possible, delaying the first phone check by even 15 to 20 minutes, and getting some daylight in that window instead, is a small change with outsized rhythm benefits.
 
-**Delaying work messages and news specifically, not just screens in general, matters because these are the content categories most likely to trigger a cortisol spike before the body's natural awakening response has settled.** A man who wakes, checks a group chat about a work crisis, then scrolls news headlines, has essentially front-loaded stress onto a system that was already ramping up cortisol naturally. This is a genuinely common pattern among Indian professionals with international clients or early markets to track, and it is worth being deliberate about even a short buffer before that first login.
+**Delaying work messages and news specifically, not just screens in general, matters because these are the content categories most likely to trigger a cortisol spike before the body's natural awakening response has settled.** A man who wakes, checks a group chat about a work crisis, then scrolls news headlines, has essentially front-loaded stress onto a system that was already ramping up cortisol naturally. This is a genuinely common pattern among professionals with international clients or early markets to track, and it is worth being deliberate about even a short buffer before that first login.
 
 ### Movement, even briefly
 
@@ -44,7 +44,7 @@ For a lot of men in their 40s and 50s, mornings have quietly become a scramble: 
 
 ### A breakfast that includes protein
 
-**Skipping breakfast or relying on just tea and biscuits is common in many Indian households, but a breakfast with some protein, such as eggs, paneer, dal, curd, or nuts, tends to support steadier energy and blood sugar than a carbohydrate-only start.** This connects to broader research on protein intake and testosterone-supportive nutrition in midlife men, where adequate protein, spread reasonably through the day rather than loaded entirely at dinner, appears to support better metabolic and muscle outcomes.
+**Skipping breakfast or relying on just tea and biscuits is common in many households, but a breakfast with some protein, such as eggs, paneer, dal, curd, or nuts, tends to support steadier energy and blood sugar than a carbohydrate-only start.** This connects to broader research on protein intake and testosterone-supportive nutrition in midlife men, where adequate protein, spread reasonably through the day rather than loaded entirely at dinner, appears to support better metabolic and muscle outcomes.
 
 | Morning habit | Hormonal effect | Practical swap |
 |---|---|---|

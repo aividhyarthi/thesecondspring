@@ -64,9 +64,9 @@ It is worth saying plainly: having ADHD, a stress response, or depression does n
 
 **A practical way to raise this** with a doctor who has already given you a different diagnosis: "I want to understand whether perimenopause could also be contributing to this, given the timing and my period changes. Can we look at that alongside my current diagnosis, not instead of it?"
 
-## In the Indian Context
+## In everyday life
 
-Many Indian women describe a particularly long road to any diagnosis at all, often because symptoms are first attributed to being "too stressed," managing too much at home and at work, or simply getting older, none of which get formally coded or treated as anything specific. Getting even a stress or depression diagnosis, though incomplete, can feel like validation after being dismissed outright, which makes it genuinely hard to push further and ask whether something else is also going on. It is worth doing anyway. A gynaecologist experienced in perimenopause, alongside your existing psychiatrist or physician if you have one, is often the missing piece that finally joins the picture together.
+Many women describe a particularly long road to any diagnosis at all, often because symptoms are first attributed to being "too stressed," managing too much at home and at work, or simply getting older, none of which get formally coded or treated as anything specific. Getting even a stress or depression diagnosis, though incomplete, can feel like validation after being dismissed outright, which makes it genuinely hard to push further and ask whether something else is also going on. It is worth doing anyway. A gynaecologist experienced in perimenopause, alongside your existing psychiatrist or physician if you have one, is often the missing piece that finally joins the picture together.
 
 If low mood or hopelessness ever becomes severe, treat it as urgent no matter what the underlying cause turns out to be: call 112 in an emergency, or iCall at 9152987821 (Monday to Saturday, 8am to 10pm).
 

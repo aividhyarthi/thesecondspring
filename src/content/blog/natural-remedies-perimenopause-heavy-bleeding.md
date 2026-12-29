@@ -56,7 +56,7 @@ Natural remedies for heavy bleeding work through two main pathways: **reducing t
 
 Heavy bleeding causes iron loss. Ongoing iron loss causes iron deficiency. Iron deficiency causes fatigue, brain fog, breathlessness, and cold extremities — and it worsens the overall perimenopause experience significantly. The first nutritional priority with heavy perimenopausal bleeding is ensuring adequate iron intake to replace what is being lost.
 
-**Haem iron** (from animal sources) is best absorbed: lean red meat, chicken, fish, and eggs. **Non-haem iron** (from plant sources) is abundant in Indian diets: green leafy vegetables (palak, methi, amaranth), dried beans and lentils (rajma, chana, masoor dal), dried apricots, and jaggery. Absorption of non-haem iron is significantly increased by consuming it alongside vitamin C — a glass of lime water with dal, or tomatoes in a sabzi.
+**Haem iron** (from animal sources) is best absorbed: lean red meat, chicken, fish, and eggs. **Non-haem iron** (from plant sources) is abundant in diets: green leafy vegetables (palak, methi, amaranth), dried beans and lentils (rajma, chana, masoor dal), dried apricots, and jaggery. Absorption of non-haem iron is significantly increased by consuming it alongside vitamin C — a glass of lime water with dal, or tomatoes in a sabzi.
 
 Avoid drinking chai with iron-rich meals — tannins in tea reduce iron absorption by up to 60%.
 
@@ -66,7 +66,7 @@ Avoid drinking chai with iron-rich meals — tannins in tea reduce iron absorpti
 
 ## 2. Vitamin K-rich foods
 
-Vitamin K plays a direct role in blood clotting. While eating more vitamin K will not stop hormonally-driven heavy bleeding at its source, ensuring adequate vitamin K intake supports the clotting mechanisms that limit blood loss. Indian diets rich in leafy greens — methi, palak, coriander, curry leaves — naturally provide good vitamin K. Prioritising these foods during heavy periods is practical and evidence-supported.
+Vitamin K plays a direct role in blood clotting. While eating more vitamin K will not stop hormonally-driven heavy bleeding at its source, ensuring adequate vitamin K intake supports the clotting mechanisms that limit blood loss. Diets rich in leafy greens — methi, palak, coriander, curry leaves — naturally provide good vitamin K. Prioritising these foods during heavy periods is practical and evidence-supported.
 
 Note: if you are on anticoagulant medication for any reason, discuss dietary vitamin K with your doctor before making significant changes.
 

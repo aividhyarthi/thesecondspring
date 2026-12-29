@@ -51,9 +51,9 @@ You forget a term everyone under thirty seems to know instantly. You're in a mee
 
 **Institutional memory, pattern recognition, and judgment built over years are genuinely valuable and often underestimated in the moment, including by you.** Knowing why a past approach failed, how a client actually behaves under pressure, or which shortcuts create bigger problems later are not soft, sentimental advantages, they're the kind of judgment that takes time to build and that younger colleagues, however sharp, simply haven't had time to accumulate yet.
 
-## In the Indian Context
+## In everyday life
 
-**Indian workplaces are shifting faster on hierarchy and age norms than they were a decade ago**, particularly in urban, tech-adjacent, and startup-influenced sectors, which means more women in their 40s are navigating flatter structures and younger managers than earlier generations typically did. **This shift is genuinely disorienting and worth acknowledging out loud with peers going through the same thing**, rather than assuming you're the only one struggling with it. If brain fog or confidence dips are making this transition harder than it should be, `/quiz` can help clarify whether other perimenopause symptoms are compounding the difficulty, and `/community` connects you with other Indian women navigating similar workplace shifts at the same life stage.
+**Workplaces are shifting faster on hierarchy and age norms than they were a decade ago**, particularly in urban, tech-adjacent, and startup-influenced sectors, which means more women in their 40s are navigating flatter structures and younger managers than earlier generations typically did. **This shift is genuinely disorienting and worth acknowledging out loud with peers going through the same thing**, rather than assuming you're the only one struggling with it. If brain fog or confidence dips are making this transition harder than it should be, `/quiz` can help clarify whether other perimenopause symptoms are compounding the difficulty, and `/community` connects you with other women in India navigating similar workplace shifts at the same life stage.
 
 <div class="ig">
 <div class="ig-head">Working Across the Generation Gap</div>

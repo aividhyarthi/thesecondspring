@@ -7,10 +7,10 @@ tags: ["midlife identity", "andropause", "confidence", "hobbies", "decision maki
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Middle-aged Indian man standing beside a motorcycle, looking thoughtful"
+imageAlt: "Middle-aged man standing beside a motorcycle, looking thoughtful"
 ---
 
-It's a familiar scene in Indian families: a man in his late 40s, steady job, settled life, suddenly brings home a motorcycle he's never ridden before, or starts seriously pricing out a sports car he has no obvious need for. Family members roll their eyes, call it a "midlife crisis," and move on. But the urge behind that impulse purchase is usually more specific, and more explainable, than the joke suggests.
+It's a familiar scene in families: a man in his late 40s, steady job, settled life, suddenly brings home a motorcycle he's never ridden before, or starts seriously pricing out a sports car he has no obvious need for. Family members roll their eyes, call it a "midlife crisis," and move on. But the urge behind that impulse purchase is usually more specific, and more explainable, than the joke suggests.
 
 This article looks at what's actually driving the midlife urge to buy something fast, loud, or attention-getting, what it has and hasn't got to do with testosterone, and how to tell a healthy indulgence from a decision you'll regret.
 

@@ -6,7 +6,7 @@ author: "Divya Krishnan"
 tags: ["natural remedies", "homeopathy", "HRT", "india"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman speaking honestly with her gynaecologist, representing disclosing complementary remedy use alongside hormone therapy"
+imageAlt: "Woman speaking honestly with her gynaecologist, representing disclosing complementary remedy use alongside hormone therapy"
 ---
 
 It is more common than most doctors probably realise: a woman starts hormone therapy for her perimenopausal symptoms, and quietly continues taking homeopathic drops or tablets a family member or local homeopathic doctor recommended months earlier, without mentioning it at her gynaecology appointments. Not out of deception, usually, but because the two feel like separate conversations, or because she worries about being told to stop something that feels harmless and familiar. This piece is about why that silence is worth reconsidering, and how to actually bring it up without feeling judged.
@@ -53,11 +53,11 @@ It is more common than most doctors probably realise: a woman starts hormone the
 
 **If your doctor reacts dismissively or mockingly, notice that, but don't let it stop you from having disclosed the information.** A good doctor can hold two things at once: being honest with you that the scientific evidence for homeopathy treating perimenopausal symptoms is weak, while still respectfully noting what you've told them and factoring it in. If a doctor's reaction to this kind of disclosure feels consistently belittling rather than simply honest about the evidence, that is worth noticing as a sign the relationship with that particular doctor may not be the right long-term fit, and switching to someone you can be fully open with is a reasonable response.
 
-## In the Indian Context
+## In everyday life
 
 **Homeopathy's official AYUSH recognition in India means many women have grown up seeing it treated as a legitimate, parallel system of medicine, not a fringe choice, which is part of why disclosure can feel unnecessary, "everyone does this."** That cultural normalcy is real and understandable, but it does not change the practical case for telling your treating gynaecologist what you are taking, since their training and their ability to interpret your case are rooted in conventional medicine, regardless of how legitimate homeopathy's standing is elsewhere in the health system.
 
-**It is also common in Indian families for a homeopathic doctor and a gynaecologist to be consulted in parallel, sometimes without either knowing about the other.** If you are in this situation, consider mentioning to each provider that you are also seeing the other, framed simply as wanting both to have an accurate picture, not as asking either to approve of the other's approach.
+**It is also common in families for a homeopathic doctor and a gynaecologist to be consulted in parallel, sometimes without either knowing about the other.** If you are in this situation, consider mentioning to each provider that you are also seeing the other, framed simply as wanting both to have an accurate picture, not as asking either to approve of the other's approach.
 
 | Situation | What's reasonable to do |
 |---|---|

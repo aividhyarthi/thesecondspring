@@ -7,7 +7,7 @@ tags: ["Durga Puja", "Dussehra", "festivals", "late nights", "sleep", "fatigue",
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man resting after a long evening out"
+imageAlt: "A middle-aged man resting after a long evening out"
 ---
 
 A man who once closed every pandal in the neighbourhood during Durga Puja, moving from one to the next well past midnight, now finds himself calculating how early he can slip away without his children noticing. The Ravana Dahan crowds, the standing around for hours, the late dinner after, all of it used to be pure enjoyment. Now it's enjoyable and exhausting at the same time, and the next day costs more than it used to. That shift is common in midlife, and it has real, explainable causes beyond simply "getting old."

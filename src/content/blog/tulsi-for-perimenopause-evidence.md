@@ -1,6 +1,6 @@
 ---
 title: "Tulsi (Holy Basil) for Perimenopause: Traditional Use and What the Evidence Shows"
-description: "Tulsi grows in nearly every Indian courtyard and is reached for during almost any ailment, including perimenopause. Here is what it is traditionally used for and what the research actually supports."
+description: "Tulsi grows in nearly every courtyard and is reached for during almost any ailment, including perimenopause. Here is what it is traditionally used for and what the research actually supports."
 pubDate: 2026-10-18T02:00:00Z
 author: "Kavita Menon"
 tags: ["natural remedies", "ayurveda", "stress", "india"]
@@ -36,7 +36,7 @@ There is a good chance tulsi is growing within fifty metres of wherever you are 
 
 ## What Is Tulsi Actually Used For, Traditionally?
 
-**In Ayurveda, tulsi is classified as a rasayana, a category of herbs believed to promote longevity, resilience, and balance across body systems, rather than a remedy aimed at one specific complaint.** It is used for respiratory infections, digestive upset, skin conditions, and, very commonly, as a general tonic for stress and fatigue, usually as a tea, a chewed fresh leaf, or a kadha brewed with ginger and black pepper. Its near-universal presence in Indian households, often grown as a sacred plant (Tulsi Vrindavan) rather than purely a medicinal one, means most women reaching for it already have a lifelong relationship with it, long before perimenopause enters the picture.
+**In Ayurveda, tulsi is classified as a rasayana, a category of herbs believed to promote longevity, resilience, and balance across body systems, rather than a remedy aimed at one specific complaint.** It is used for respiratory infections, digestive upset, skin conditions, and, very commonly, as a general tonic for stress and fatigue, usually as a tea, a chewed fresh leaf, or a kadha brewed with ginger and black pepper. Its near-universal presence in households, often grown as a sacred plant (Tulsi Vrindavan) rather than purely a medicinal one, means most women reaching for it already have a lifelong relationship with it, long before perimenopause enters the picture.
 
 **More recently, tulsi has been studied specifically as an adaptogen**, a term used for substances thought to help the body resist and recover from stress more efficiently, a category that also includes ashwagandha, already covered in our piece on ashwagandha for perimenopause stress.
 
@@ -56,9 +56,9 @@ There is a good chance tulsi is growing within fifty metres of wherever you are 
 
 **For most healthy women, tulsi taken as tea or a modest daily supplement is considered low risk, reflecting its long history of food-level use.** The main caution is for women on blood-thinning medication, since some research suggests tulsi may have a mild effect on blood clotting, and for women on diabetes medication, since its blood-sugar-lowering effect could add to that of their prescribed treatment and increase the risk of symptoms like dizziness or shakiness from blood sugar running too low. Pregnant women are typically advised to avoid medicinal doses, though this is less relevant in perimenopause itself.
 
-## In the Indian Context
+## In everyday life
 
-**Tulsi has an advantage almost no other herb in this series has: it is already free or nearly free for most Indian households, grown at home rather than bought from a pharmacy.** This makes it an easy, zero-cost first step for stress management, though it is worth being clear with family that drinking tulsi tea alongside, not instead of, medical care for significant symptoms is the sensible approach, rather than treating a home remedy and a doctor's visit as competing choices.
+**Tulsi has an advantage almost no other herb in this series has: it is already free or nearly free for most households, grown at home rather than bought from a pharmacy.** This makes it an easy, zero-cost first step for stress management, though it is worth being clear with family that drinking tulsi tea alongside, not instead of, medical care for significant symptoms is the sensible approach, rather than treating a home remedy and a doctor's visit as competing choices.
 
 **If tulsi is already part of your daily routine**, there is little reason to stop, and mentioning it to your doctor at your next visit, particularly if you are starting hormone therapy or diabetes medication, is a simple, worthwhile habit.
 

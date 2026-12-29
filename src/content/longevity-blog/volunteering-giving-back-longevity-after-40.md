@@ -1,6 +1,6 @@
 ---
 title: "Volunteering After 40: What Giving Back Actually Does for a Longer, Healthier Life"
-description: "From temple seva to NGO mentoring, volunteering is woven into Indian life. Here is what the research actually shows about why giving back may genuinely add years and quality of life."
+description: "From temple seva to NGO mentoring, volunteering is woven into life. Here is what the research actually shows about why giving back may genuinely add years and quality of life."
 pubDate: 2026-10-18T06:17:48Z
 author: "Rohan Kapoor"
 tags: ["volunteering", "purpose", "social connection", "stress", "longevity"]
@@ -53,7 +53,7 @@ That caveat matters, but it does not erase the pattern. Even accounting for reve
 
 **India has an unusually rich, informal volunteering culture already built into daily life**, even if it is not always labelled that way. Temple and gurdwara seva, helping run a local Durga Puja or Ganesh Chaturthi committee, informal tutoring for neighbourhood children, mentoring younger colleagues or family members starting a business, and formal registration with an NGO working on education, healthcare, or environmental causes are all genuine routes in. For many readers, some version of this is already part of life, and the research suggests continuing or slightly expanding it is worth the effort.
 
-Formal NGOs in most Indian cities also actively welcome volunteers over 40 and 50 for skills-based roles, teaching, accounting, mentoring, legal aid, and administrative support, often valuing the experience this age group brings more than raw time availability.
+Formal NGOs in most cities also actively welcome volunteers over 40 and 50 for skills-based roles, teaching, accounting, mentoring, legal aid, and administrative support, often valuing the experience this age group brings more than raw time availability.
 
 <div class="ig">
 <div class="ig-head">WHY VOLUNTEERING SUPPORTS HEALTHY AGEING</div>

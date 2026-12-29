@@ -1,17 +1,17 @@
 ---
 title: "Foods to Avoid During Perimenopause"
-description: "You do not need a restrictive diet in perimenopause, but a few common foods and drinks genuinely make symptoms worse — from hot flashes to broken sleep to mood swings. Here is what to cut back, and why, in an Indian context."
+description: "You do not need a restrictive diet in perimenopause, but a few common foods and drinks genuinely make symptoms worse — from hot flashes to broken sleep to mood swings. Here is what to cut back, and why,."
 pubDate: 2026-06-30
 author: "Priya Nair"
 image: "https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian foods and drinks to cut back on during perimenopause"
+imageAlt: "Foods and drinks to cut back on during perimenopause"
 tags: ["natural remedies", "lifestyle", "diet", "nutrition"]
 category: "Natural Remedies"
 ---
 
 Let us be clear from the start: perimenopause does not require a punishing, restrictive diet, and no single food is forbidden. But some common foods and drinks genuinely worsen the symptoms many women struggle with — hot flashes, poor sleep, mood swings, energy crashes, and bloating. Cutting back on these, rather than cutting them out entirely, often makes a real and noticeable difference.
 
-Here is an honest, Indian-friendly guide to what is worth moderating and why.
+Here is an honest, friendly guide to what is worth moderating and why.
 
 ## Why Food Affects Symptoms So Much
 
@@ -31,13 +31,13 @@ As oestrogen falls and fluctuates, the body becomes more sensitive to things tha
 ## The Main Ones to Moderate
 
 ### Caffeine
-Tea and coffee are woven into daily Indian life, so this is about balance, not giving up. But caffeine is a well-known trigger for hot flashes, and it worsens both sleep and anxiety — two of the hardest parts of perimenopause. If you have flashes, disturbed sleep, or new anxiety, try cutting back, and in particular avoid caffeine from the afternoon onwards so it does not disturb your night. Many women are surprised how much a smaller evening dose helps their sleep.
+Tea and coffee are woven into daily life, so this is about balance, not giving up. But caffeine is a well-known trigger for hot flashes, and it worsens both sleep and anxiety — two of the hardest parts of perimenopause. If you have flashes, disturbed sleep, or new anxiety, try cutting back, and in particular avoid caffeine from the afternoon onwards so it does not disturb your night. Many women are surprised how much a smaller evening dose helps their sleep.
 
 ### Alcohol
 Alcohol is one of the most common triggers for hot flashes and night sweats, and it fragments sleep even when it seems to help you fall asleep. It also contributes to bone loss at a time when bones are already vulnerable. Reducing how often and how much you drink often eases flashes and improves sleep quickly.
 
 ### Sugar and Refined Carbohydrates
-Indian sweets, biscuits, white bread, and sugary snacks cause sharp rises and falls in blood sugar. Those swings produce energy crashes, worsen mood, and can create a jittery, anxious feeling that is easily mistaken for a hormonal flash. They also make weight gain around the middle — already more likely in perimenopause — harder to manage. You do not have to give up mithai forever; the aim is to make these occasional rather than daily, and to pair any sweet with protein or fibre to soften the spike.
+Sweets, biscuits, white bread, and sugary snacks cause sharp rises and falls in blood sugar. Those swings produce energy crashes, worsen mood, and can create a jittery, anxious feeling that is easily mistaken for a hormonal flash. They also make weight gain around the middle — already more likely in perimenopause — harder to manage. You do not have to give up mithai forever; the aim is to make these occasional rather than daily, and to pair any sweet with protein or fibre to soften the spike.
 
 ### Very Salty and Ultra-Processed Foods
 Pickles, papad, namkeen, packaged snacks, and processed foods are very high in salt. Excess salt increases bloating and water retention, raises blood pressure, and increases calcium loss through urine — a real concern for bone health as oestrogen falls. Cutting back on the most heavily salted items protects both your bones and your heart.

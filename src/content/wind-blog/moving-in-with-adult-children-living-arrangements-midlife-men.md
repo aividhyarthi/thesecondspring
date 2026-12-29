@@ -7,7 +7,7 @@ tags: ["living arrangements", "adult children", "joint family", "identity", "fam
 readTime: "9 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man sitting quietly in a new living room with moving boxes still around him"
+imageAlt: "A midlife man sitting quietly in a new living room with moving boxes still around him"
 ---
 
 Prakash, 54, spent three decades building a two-bedroom flat exactly the way he liked it, every routine, every shelf, every silence, his own. Then his son's job transferred him back to the same city after a layoff elsewhere, and within a month the flat held three adults and a toddler instead of two. Prakash isn't complaining, he's glad to have them close. But he's also noticed he's more tired, more short-tempered, and oddly unmoored in a home he's lived in for twenty years, simply because the shape of daily life inside it has changed completely. He didn't expect a change in who lives where to feel this physical.
@@ -30,7 +30,7 @@ Prakash, 54, spent three decades building a two-bedroom flat exactly the way he 
 
 ### When an adult child moves back in
 
-**An adult child returning home, often after a job loss, a failed relationship, or simply the cost of independent housing in a major Indian city, is now common enough that it rarely carries the stigma it once did, but it still requires genuine renegotiation of space, money, and authority within the household.** A father who spent years building independence after his children left can find the return, even when welcome, surprisingly disruptive to a routine he'd settled into.
+**An adult child returning home, often after a job loss, a failed relationship, or simply the cost of independent housing in a major city, is now common enough that it rarely carries the stigma it once did, but it still requires genuine renegotiation of space, money, and authority within the household.** A father who spent years building independence after his children left can find the return, even when welcome, surprisingly disruptive to a routine he'd settled into.
 
 ### When a father moves in with a married child
 
@@ -55,7 +55,7 @@ Yes, in both directions, and recognising the overlap helps separate what's hormo
 
 ## How do families actually make this work without resentment building up?
 
-**Explicit conversations about money, space, chores, and decision-making, had early and revisited periodically, prevent far more conflict than either side simply hoping things will sort themselves out naturally.** Indian joint-family culture often assumes these things don't need to be said aloud, but the households that adjust most smoothly are usually the ones where expectations, contribution to expenses, who decides what, whose name is on which decision, got discussed directly rather than left to assumption and eventual frustration.
+**Explicit conversations about money, space, chores, and decision-making, had early and revisited periodically, prevent far more conflict than either side simply hoping things will sort themselves out naturally.** joint-family culture often assumes these things don't need to be said aloud, but the households that adjust most smoothly are usually the ones where expectations, contribution to expenses, who decides what, whose name is on which decision, got discussed directly rather than left to assumption and eventual frustration.
 
 | Transition type | Common friction point | What helps |
 |---|---|---|

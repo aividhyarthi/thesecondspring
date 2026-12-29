@@ -114,7 +114,7 @@ Phytoestrogens are plant compounds that bind weakly to oestrogen receptors in th
         <div class="ig-step-text"><strong>Studies show 20–45% reduction in hot flash frequency.</strong> Results vary. Effect is more pronounced with regular daily intake over 8–12 weeks — not immediate. Food sources are preferred over concentrated supplements.</div>
       </div>
     </div>
-    <p class="ig-caption">Indian diets rich in dal, chana, rajma, tofu, and til are natural sources of phytoestrogens. Regular consumption supports the best effect.</p>
+    <p class="ig-caption">diets rich in dal, chana, rajma, tofu, and til are natural sources of phytoestrogens. Regular consumption supports the best effect.</p>
   </div>
 </div>
 
@@ -142,7 +142,7 @@ Since hot flashes are triggered by even small increases in ambient temperature:
 - Sleep in a cool, well-ventilated room; use moisture-wicking bedding
 - Carry a handheld fan for travel, public transport, and crowded spaces
 
-These are management strategies rather than treatments, but in a hot Indian summer, environmental control makes a meaningful practical difference to quality of life.
+These are management strategies rather than treatments, but in a hot summer, environmental control makes a meaningful practical difference to quality of life.
 
 ---
 

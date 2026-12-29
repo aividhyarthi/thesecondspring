@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1758272422634-e8ed8e252a14?w=1200&h=67
 imageAlt: "A middle-aged professional sitting thoughtfully at a desk in an office setting"
 ---
 
-It rarely announces itself outright. It shows up as being left off a new project because "someone younger might bring fresher energy," a joke about being "too senior to learn new software," or simply noticing that promotions keep going to people a decade younger with noticeably less experience. Ageism at work after 40 is common across Indian workplaces, particularly in fast-moving sectors like technology and startups, and it is subtle enough that many people spend years wondering if they are imagining it before realising they are not.
+It rarely announces itself outright. It shows up as being left off a new project because "someone younger might bring fresher energy," a joke about being "too senior to learn new software," or simply noticing that promotions keep going to people a decade younger with noticeably less experience. Ageism at work after 40 is common across workplaces, particularly in fast-moving sectors like technology and startups, and it is subtle enough that many people spend years wondering if they are imagining it before realising they are not.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -30,11 +30,11 @@ It rarely announces itself outright. It shows up as being left off a new project
 
 **Comments framed as compliments or jokes, such as being called the "office elder" or told you're "set in your ways," often carry a genuine undertone that is easy to dismiss individually but adds up over time.** The cumulative effect, rather than any single incident, is usually what makes people start questioning whether something structural is going on.
 
-## Why does this show up so often in Indian workplaces specifically?
+## Why does this show up so often in workplaces specifically?
 
 ### Startup and tech culture's youth bias
 
-**Many fast-growing Indian companies, particularly in technology and startups, have built a culture that implicitly equates youth with energy, adaptability, and lower cost, which can translate into real disadvantages for people past 40 during hiring, promotion, and restructuring decisions.** This bias is rarely stated as policy, but shows up clearly in who gets hired, promoted, and retained during downsizing.
+**Many fast-growing companies, particularly in technology and startups, have built a culture that implicitly equates youth with energy, adaptability, and lower cost, which can translate into real disadvantages for people past 40 during hiring, promotion, and restructuring decisions.** This bias is rarely stated as policy, but shows up clearly in who gets hired, promoted, and retained during downsizing.
 
 ### Assumptions about technology and adaptability
 

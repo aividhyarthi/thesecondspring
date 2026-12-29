@@ -7,7 +7,7 @@ tags: ["homeopathy", "testosterone replacement therapy", "andropause", "doctor c
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man discussing his treatment options with a doctor across a desk"
+imageAlt: "A midlife man discussing his treatment options with a doctor across a desk"
 ---
 
 A man starts testosterone replacement therapy (TRT) under his doctor's supervision, follows the prescribed plan, and also, quietly, continues the homeopathic remedy his mother has sworn by for decades, or one a friend recommended for general vitality. He does not mention it at his next follow-up appointment, partly because it does not occur to him as relevant, and partly because he is not sure how his doctor will react. This exact situation is more common than most men realise, and it is worth addressing directly rather than leaving it unspoken.

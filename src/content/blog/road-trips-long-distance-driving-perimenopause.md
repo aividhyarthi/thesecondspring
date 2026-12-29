@@ -54,7 +54,7 @@ A weekend drive to your parents' town or a family road trip used to mean packing
 
 **This has direct safety implications and deserves to be taken seriously rather than pushed through.** If you notice your eyes getting heavy, your concentration drifting, or a wave of fatigue that feels sudden and strong, treat it as a signal to stop, not something to power through with more coffee or a rolled-down window. Sharing the drive with someone else, timing the trip for your naturally more alert hours, or breaking a long journey into two shorter days are all legitimate choices, not signs of weakness.
 
-## In the Indian Context
+## In everyday life
 
 **Highway infrastructure varies enormously across India, and clean, reliable toilet access is not guaranteed on every route, which makes advance planning particularly important rather than optional.** Apps that map petrol pumps, reputable highway restaurant chains, and known rest stops along your specific route are worth checking before a long trip, especially on less-travelled roads.
 

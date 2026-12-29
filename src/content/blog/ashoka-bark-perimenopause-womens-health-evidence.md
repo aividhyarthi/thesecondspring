@@ -37,7 +37,7 @@ If you've spent any time around Ayurvedic women's health formulations in India, 
 
 ## What Is Ashoka Traditionally Used For?
 
-**Among Ayurvedic herbs relevant to women's health, ashoka stands out for how specifically it's tied to menstrual complaints rather than general vitality or stress.** Where herbs like ashwagandha are framed broadly around stress and resilience, and shatavari is framed around reproductive nourishment more generally, ashoka's classical reputation is narrower and more targeted: cycle irregularity, heavy or prolonged bleeding, and uterine discomfort specifically. This specificity is part of why it shows up so often in Ayurvedic formulations marketed for "women's cycle support" in Indian pharmacies.
+**Among Ayurvedic herbs relevant to women's health, ashoka stands out for how specifically it's tied to menstrual complaints rather than general vitality or stress.** Where herbs like ashwagandha are framed broadly around stress and resilience, and shatavari is framed around reproductive nourishment more generally, ashoka's classical reputation is narrower and more targeted: cycle irregularity, heavy or prolonged bleeding, and uterine discomfort specifically. This specificity is part of why it shows up so often in Ayurvedic formulations marketed for "women's cycle support" in pharmacies.
 
 **It is traditionally prepared as a decoction (kashayam) or as part of a compound formulation, rarely taken as an isolated extract in classical practice.** A qualified Ayurvedic practitioner would typically assess your constitution and specific symptom pattern before recommending a preparation, often combining it with other herbs rather than prescribing ashoka alone, which is quite different from picking up a single-herb bottle off a pharmacy shelf.
 
@@ -66,9 +66,9 @@ If you've spent any time around Ayurvedic women's health formulations in India, 
 | Typical preparation | Decoction or multi-herb formulation via practitioner | OTC single-herb products vary widely in quality and dose |
 | Role relative to medical care | Complementary, within classical Ayurvedic practice | Never a substitute for evaluating cause of abnormal bleeding |
 
-## In the Indian Context
+## In everyday life
 
-**Ashoka-containing formulations are widely available in Indian pharmacies, often without any requirement to consult a practitioner first, which makes self-treatment easy but not necessarily wise.** The packaging on many of these products doesn't distinguish between a classical individualised prescription and a generic combination formula, so it's worth asking a qualified Ayurvedic doctor (not just the pharmacist) whether a specific product and dose actually suit your situation.
+**Ashoka-containing formulations are widely available in pharmacies, often without any requirement to consult a practitioner first, which makes self-treatment easy but not necessarily wise.** The packaging on many of these products doesn't distinguish between a classical individualised prescription and a generic combination formula, so it's worth asking a qualified Ayurvedic doctor (not just the pharmacist) whether a specific product and dose actually suit your situation.
 
 **If a family elder recommends ashoka based on what helped her, it's worth remembering that perimenopausal bleeding has several distinct possible causes, and what helped her may not apply to your specific pattern.** A loving suggestion is not a diagnosis, and bringing it up with your own gynaecologist, rather than dismissing either the suggestion or the need for evaluation, tends to serve you best.
 

@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1775433205046-86e060feff06?w=1200&h=67
 imageAlt: "A bottle of warm sesame oil beside folded towels, set up for a traditional oil massage"
 ---
 
-In many Indian households, oil massage is one of the earliest memories of care: a grandmother warming mustard or coconut oil between her palms before a winter morning bath, an aunt insisting a head massage before exams or a long journey. Ayurveda formalised this instinct centuries ago into abhyanga, a daily self-massage with warm oil, listed among the recommended practices of dinacharya, or daily routine, specifically for its role in supporting long-term health and slowing the effects of ageing.
+In many households, oil massage is one of the earliest memories of care: a grandmother warming mustard or coconut oil between her palms before a winter morning bath, an aunt insisting a head massage before exams or a long journey. Ayurveda formalised this instinct centuries ago into abhyanga, a daily self-massage with warm oil, listed among the recommended practices of dinacharya, or daily routine, specifically for its role in supporting long-term health and slowing the effects of ageing.
 
 The question worth asking now is what actually holds up when this centuries-old practice meets modern research. This article looks at what abhyanga involves, what evidence does and doesn't support, and how to think about it as a genuinely useful addition to a healthy-ageing routine, not a replacement for medical care.
 

@@ -48,7 +48,7 @@ Resveratrol is only one polyphenol among thousands found in plant foods. Others 
 | Whole grapes, berries | Fresh fruit | Reasonable evidence for general cardiovascular benefit as part of a varied diet |
 | Green tea (as a beverage) | Brewed tea leaves | Reasonable evidence for modest metabolic and cardiovascular benefits |
 | Isolated green tea extract supplement | Concentrated capsule form | Mixed results, and high doses have been linked to rare liver concerns |
-| Turmeric in food | Cooking spice, used daily in most Indian kitchens | Genuinely supported as part of overall dietary pattern |
+| Turmeric in food | Cooking spice, used daily in most kitchens | Genuinely supported as part of overall dietary pattern |
 
 <div class="ig">
 <div class="ig-head">SUPPLEMENT VERSUS WHOLE FOOD, AT A GLANCE</div>

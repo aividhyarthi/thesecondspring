@@ -26,7 +26,7 @@ Ask most people over 40 when they last had their hearing tested, and the answer 
 
 ## Why does hearing loss creep up on people without them noticing?
 
-**Age-related hearing loss, called presbycusis, typically affects the higher frequencies first**, the pitches used in consonant sounds like "s", "f", and "th". This means speech can start sounding muffled or unclear, particularly in noisy settings like a crowded family gathering or a busy Indian street, well before someone would describe themselves as having trouble "hearing" in any obvious sense. Because the decline happens over years, the brain compensates by filling in gaps and relying more on context, which is precisely why people are often the last to notice their own hearing loss even as family members start noticing it first.
+**Age-related hearing loss, called presbycusis, typically affects the higher frequencies first**, the pitches used in consonant sounds like "s", "f", and "th". This means speech can start sounding muffled or unclear, particularly in noisy settings like a crowded family gathering or a busy street, well before someone would describe themselves as having trouble "hearing" in any obvious sense. Because the decline happens over years, the brain compensates by filling in gaps and relying more on context, which is precisely why people are often the last to notice their own hearing loss even as family members start noticing it first.
 
 **The other reason it goes unaddressed is stigma.** Hearing aids are still widely associated with old age and are often avoided long after they would help, in a way that eyeglasses, worn from childhood in many cases, simply are not. This delay matters, because research suggests that longer periods of untreated hearing loss are associated with worse outcomes than addressing it early.
 
@@ -36,11 +36,11 @@ Ask most people over 40 when they last had their hearing tested, and the answer 
 
 **This is not a reason for alarm, but it is a reason for action.** Some of the more encouraging recent research suggests that using hearing aids when hearing loss is present may help reduce this excess cognitive risk, particularly in people who already have other risk factors for cognitive decline. That makes treating hearing loss one of the more concrete, actionable items in a longevity plan, not just a comfort or convenience issue.
 
-**Hearing also plays an underappreciated role in balance and fall risk.** The inner ear's hearing and balance systems are physically connected, and hearing loss has been linked in research to a higher risk of falls, independent of other balance factors. For older adults navigating uneven Indian pavements, stairs without railings, or dimly lit stairwells at home, this connection is worth taking seriously.
+**Hearing also plays an underappreciated role in balance and fall risk.** The inner ear's hearing and balance systems are physically connected, and hearing loss has been linked in research to a higher risk of falls, independent of other balance factors. For older adults navigating uneven pavements, stairs without railings, or dimly lit stairwells at home, this connection is worth taking seriously.
 
-## How much noise exposure is actually a problem in daily Indian life?
+## How much noise exposure is actually a problem in daily life?
 
-**Loud, sustained noise is one of the more preventable causes of hearing damage, and Indian cities offer no shortage of it.** Traffic noise, construction, loudspeakers during festivals and weddings, and firecrackers can all reach volumes capable of causing lasting damage with repeated or prolonged exposure. Personal headphone use, especially at high volume for long commutes, adds a more individually controllable source of risk.
+**Loud, sustained noise is one of the more preventable causes of hearing damage, and cities offer no shortage of it.** Traffic noise, construction, loudspeakers during festivals and weddings, and firecrackers can all reach volumes capable of causing lasting damage with repeated or prolonged exposure. Personal headphone use, especially at high volume for long commutes, adds a more individually controllable source of risk.
 
 **A rough but genuinely useful guide is the "arm's length" test:** if someone standing an arm's length away has to raise their voice for you to hear them clearly over the ambient noise, the environment is likely loud enough to risk hearing damage with prolonged exposure. In such settings, simple ear protection (foam earplugs are inexpensive and widely available) is a small habit with a real long-term payoff, particularly for anyone regularly exposed to loud traffic, machinery, or amplified music.
 
@@ -78,8 +78,8 @@ Multiple large studies have found an association between untreated hearing loss 
 **Are hearing aids the only option for early hearing loss?**
 No. Depending on the type and severity of hearing loss, options range from simple lifestyle adjustments (facing the person speaking, reducing background noise) to amplification devices and a range of hearing aid technologies. A doctor or audiologist can recommend what is appropriate for your specific situation.
 
-**Can loud Indian festivals and weddings really cause permanent hearing damage?**
-Yes, prolonged exposure to loud sound, including from loudspeakers, DJs, and firecrackers common at Indian festivals and weddings, can contribute to lasting hearing damage over time, particularly with repeated exposure. Simple ear protection during such events is a reasonable and inexpensive precaution.
+**Can loud festivals and weddings really cause permanent hearing damage?**
+Yes, prolonged exposure to loud sound, including from loudspeakers, DJs, and firecrackers common at festivals and weddings, can contribute to lasting hearing damage over time, particularly with repeated exposure. Simple ear protection during such events is a reasonable and inexpensive precaution.
 
 Hearing health rarely gets the same attention as heart health or blood sugar, but the evidence connecting it to cognitive ageing, social wellbeing, and even physical safety makes a strong case for treating it as part of the same longevity conversation. A hearing test is quick, inexpensive, and one of the more overlooked ways to protect the years ahead.
 

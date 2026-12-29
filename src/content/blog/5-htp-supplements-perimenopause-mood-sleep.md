@@ -53,7 +53,7 @@ If you have searched for "natural mood support" or "natural sleep aid" anywhere 
 
 **5-HTP is available through pharmacies and online supplement platforms in India, but like most supplements here, it is not regulated with the same rigour as a prescription medicine.** Dose, purity, and the presence of other added ingredients can vary between brands, and there is no guarantee that the labelled dose matches what is actually in the capsule. This is a general feature of India's supplement market worth understanding before buying any product in this category, not something specific to 5-HTP alone.
 
-## In the Indian Context
+## In everyday life
 
 **If you are managing perimenopausal mood or sleep symptoms significant enough to consider a supplement, start the conversation with your gynaecologist or a doctor rather than a pharmacy counter recommendation.** Mood symptoms in perimenopause are genuinely treatable, through hormone therapy, antidepressants, therapy, or a combination, and a supplement with a real interaction risk is not the place to experiment without medical input, particularly in joint-family households where a relative's casual suggestion ("try this, it's natural") can carry more social weight than it should.
 

@@ -7,7 +7,7 @@ tags: ["psychology", "testosterone", "andropause", "workplace", "mood"]
 readTime: "9 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "An Indian man in his fifties looking thoughtfully out a window"
+imageAlt: "A man in his fifties looking thoughtfully out a window"
 ---
 
 A man in his late forties walks into a board meeting he has prepared for all week, sits at the head of the table because the role now requires it, and spends the next hour quietly convinced that everyone else can tell he doesn't actually belong there. He built an entire career to reach this room, and yet the feeling of being a fraud who got lucky has only grown louder with each promotion, not quieter.

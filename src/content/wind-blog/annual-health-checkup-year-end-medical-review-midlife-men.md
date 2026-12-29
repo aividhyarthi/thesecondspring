@@ -1,13 +1,13 @@
 ---
 title: "The Habit of the Annual Health Checkup: Why Year-End Medical Reviews Matter More After 40"
-description: "Many Indian men treat the annual health checkup as an optional errand they keep postponing. Here's why a yearly review matters more after 40, and how to actually make it a habit."
+description: "Many men treat the annual health checkup as an optional errand they keep postponing. Here's why a yearly review matters more after 40, and how to actually make it a habit."
 pubDate: 2026-09-30T02:17:00Z
 author: "Rajesh Kumar"
 tags: ["health checkup", "preventive care", "testosterone test", "andropause", "midlife health"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man reviewing medical reports with a doctor in a clinic"
+imageAlt: "A middle-aged man reviewing medical reports with a doctor in a clinic"
 ---
 
 Every year around this time, a familiar thought shows up: "I should get a full checkup done before the year ends." Then the festival calendar fills up, work deadlines pile on, and the thought quietly disappears until next September brings it back. If that pattern sounds familiar, you're not alone, and it's worth understanding why the habit matters more now than it did in your 30s.
@@ -62,7 +62,7 @@ A single year's numbers rarely tell the full story on their own. What matters mo
 | Lipid profile | Cardiovascular risk rises alongside testosterone decline | Every year |
 | Testosterone (if symptomatic) | Fatigue, low mood, and libido changes may have a hormonal component | As advised by your doctor |
 | Blood pressure | Often the first marker to shift, easy to miss without checking | Every year, more often if elevated |
-| Vitamin D and B12 | Common Indian deficiencies that worsen fatigue and mood | Every 1-2 years |
+| Vitamin D and B12 | Common deficiencies that worsen fatigue and mood | Every 1-2 years |
 | Weight and waist circumference | A simple, cheap early signal for metabolic changes | Every year |
 
 **None of these numbers mean much in isolation.** A single slightly-high glucose reading or a testosterone level at the lower end of normal isn't automatically a diagnosis. What your doctor is actually looking for is a pattern across multiple years, which is exactly why skipping a year or two makes the whole exercise less useful.

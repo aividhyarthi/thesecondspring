@@ -7,7 +7,7 @@ tags: ["wedding season", "fatigue", "sleep", "testosterone", "andropause", "midl
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A tired midlife Indian man at a wedding function, loosening his tie late at night"
+imageAlt: "A tired midlife man at a wedding function, loosening his tie late at night"
 ---
 
 Ashok, 51, has three weddings and two engagement functions lined up over the next six weeks, all involving extended family. In his thirties, back-to-back wedding season felt like fun chaos, late nights, rich food, dancing at the sangeet, catching up with relatives he only saw once a year. Now, one wedding leaves him wiped out for two days afterward. He's not imagining it. The same wedding season that used to energise him now genuinely depletes him, and there are specific, identifiable reasons why.
@@ -26,7 +26,7 @@ Ashok, 51, has three weddings and two engagement functions lined up over the nex
 
 ## Why does one wedding wipe you out for two days now?
 
-The honest answer is that almost every element of a typical Indian wedding function works against the things your midlife body needs to function well, and the effect compounds across a multi-day event or a season with several events close together.
+The honest answer is that almost every element of a typical wedding function works against the things your midlife body needs to function well, and the effect compounds across a multi-day event or a season with several events close together.
 
 ### Sleep debt builds faster and clears slower
 
@@ -65,7 +65,7 @@ You don't need to skip the events or become the relative who leaves early every 
 | Keep your morning routine even on low-sleep days | Anchors your body clock despite disrupted nights | Same wake time, even 30 minutes of light movement or a walk |
 | Say no to at least one event in a packed week | Prevents total depletion across the season | Pick the one with lowest social cost to skip |
 
-**The goal isn't to opt out of wedding season, which is rarely realistic or desirable in Indian family life, it's to build in enough recovery that you're not starting each function already running on empty.**
+**The goal isn't to opt out of wedding season, which is rarely realistic or desirable in family life, it's to build in enough recovery that you're not starting each function already running on empty.**
 
 ## Frequently Asked Questions
 

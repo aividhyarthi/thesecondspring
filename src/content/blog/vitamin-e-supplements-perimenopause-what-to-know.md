@@ -27,7 +27,7 @@ Vitamin E tends to come up in perimenopause conversations in a particular way: a
 <div class="ig-head">Before Starting Vitamin E</div>
 <div class="ig-body">
 <div class="ig-steps">
-<div class="ig-step"><div class="ig-step-num">1</div><div class="ig-step-text"><strong>Ask whether you actually need a supplement at all.</strong> Many Indian diets already include reasonable vitamin E sources, nuts, seeds, and cooking oils, and a supplement may add little if your intake is already adequate.</div></div>
+<div class="ig-step"><div class="ig-step-num">1</div><div class="ig-step-text"><strong>Ask whether you actually need a supplement at all.</strong> Many diets already include reasonable vitamin E sources, nuts, seeds, and cooking oils, and a supplement may add little if your intake is already adequate.</div></div>
 <div class="ig-step"><div class="ig-step-num">2</div><div class="ig-step-text"><strong>Check your current bleeding pattern with your doctor.</strong> If you're already dealing with heavy or unpredictable perimenopausal periods, your doctor needs to factor in vitamin E's mild effect on clotting before you start.</div></div>
 <div class="ig-step"><div class="ig-step-num">3</div><div class="ig-step-text"><strong>Disclose any other medication or supplement you're taking.</strong> This matters most if you're on hormone therapy, blood thinners, or chemotherapy, since vitamin E can interact with each of these differently.</div></div>
 <div class="ig-step"><div class="ig-step-num">4</div><div class="ig-step-text"><strong>Set a realistic expectation.</strong> If it helps at all, the effect on hot flashes tends to be modest, not dramatic, so it's worth trying alongside other strategies rather than instead of them.</div></div>
@@ -47,9 +47,9 @@ Vitamin E tends to come up in perimenopause conversations in a particular way: a
 
 **Because it means your body stores it rather than simply excreting the excess.** Water-soluble vitamins, like vitamin C or the B vitamins, are relatively forgiving if you take a bit too much, your body flushes out what it doesn't need. Fat-soluble vitamins, including vitamin E, vitamin D, and vitamin A, behave differently, they can accumulate in fatty tissue over time. At very high doses, sustained over a long period, this has been linked in some research to an increased bleeding risk and other concerns. This doesn't mean standard doses are dangerous for most healthy women, but it does mean "more is better" isn't a safe assumption, and self-prescribing a high dose without medical guidance isn't the same as eating vitamin E-rich foods as part of a normal diet.
 
-## In the Indian Context
+## In everyday life
 
-**India's over-the-counter supplement market is loosely regulated, and vitamin E capsules sold without a prescription vary meaningfully in dose, purity, and quality between brands.** Buying from an established pharmacy and asking your doctor or pharmacist to recommend a specific, appropriately dosed product is a more reliable approach than picking whichever bottle is cheapest or most heavily advertised online. Many common Indian kitchen staples, almonds, sunflower seeds, groundnut and sunflower oil, and green leafy vegetables, already provide meaningful vitamin E, and increasing these in your daily meals is a reasonable first step before adding a capsule on top. If you are on hormone therapy, always mention any supplement you're taking or considering to your gynaecologist, since the interaction risk, while generally low, is simply not worth guessing about. A basic bottle of vitamin E capsules typically costs somewhere in the range of a few hundred rupees for a month's supply, but price alone tells you nothing about quality, your doctor's recommendation matters more than the label.
+**India's over-the-counter supplement market is loosely regulated, and vitamin E capsules sold without a prescription vary meaningfully in dose, purity, and quality between brands.** Buying from an established pharmacy and asking your doctor or pharmacist to recommend a specific, appropriately dosed product is a more reliable approach than picking whichever bottle is cheapest or most heavily advertised online. Many common kitchen staples, almonds, sunflower seeds, groundnut and sunflower oil, and green leafy vegetables, already provide meaningful vitamin E, and increasing these in your daily meals is a reasonable first step before adding a capsule on top. If you are on hormone therapy, always mention any supplement you're taking or considering to your gynaecologist, since the interaction risk, while generally low, is simply not worth guessing about. A basic bottle of vitamin E capsules typically costs somewhere in the range of a few hundred rupees for a month's supply, but price alone tells you nothing about quality, your doctor's recommendation matters more than the label.
 
 <div class="ig">
 <div class="ig-head">Where the Evidence Stands</div>
@@ -65,7 +65,7 @@ Vitamin E tends to come up in perimenopause conversations in a particular way: a
 | Source | What it offers | Things to know |
 |---|---|---|
 | Almonds, sunflower seeds | Meaningful vitamin E alongside fibre, healthy fats | Easy to add to daily meals, no dosing concerns |
-| Groundnut, sunflower, sesame oil | Everyday cooking oils with reasonable vitamin E content | Already part of many Indian diets |
+| Groundnut, sunflower, sesame oil | Everyday cooking oils with reasonable vitamin E content | Already part of many diets |
 | Green leafy vegetables | Smaller but genuine contribution | Adds other nutrients too, low risk |
 | Standard-dose capsule | Concentrated, consistent dose | Discuss with your doctor first, especially with heavy bleeding or hormone therapy |
 | High-dose, long-term supplementation | Not generally recommended without medical supervision | Accumulation and bleeding-risk concerns increase with dose and duration |

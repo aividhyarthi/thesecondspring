@@ -7,7 +7,7 @@ tags: ["Diwali", "festival hosting", "deep cleaning", "fatigue", "testosterone",
 readTime: "9 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man decorating the home with diyas and lights before Diwali"
+imageAlt: "A middle-aged man decorating the home with diyas and lights before Diwali"
 ---
 
 Diwali prep is its own category of exhausting. It isn't one task, it's weeks of them stacked together: the deep clean that goes into every corner of the house, the decorating, the diyas and lights, the furniture rearranged for guests, and then the actual days of hosting once everyone arrives. Many men in their 40s and 50s notice they're the ones up on the ladder stringing lights or moving heavy furniture at 11pm, and that the recovery the next day takes longer than it once did.
@@ -25,7 +25,7 @@ Diwali prep is its own category of exhausting. It isn't one task, it's weeks of 
 
 ## Why does Diwali prep specifically feel different from other festivals?
 
-Most Indian festivals involve cooking and hosting, but Diwali adds a distinct layer: the deep clean and decorate phase that precedes it. **This is genuinely more physically demanding** than the cooking-and-hosting duty covered by ordinary festival entertaining, because it involves ladders, moving furniture, scrubbing surfaces that haven't been touched all year, and hanging lights in places that require balance and stretching, often in the evening after a full workday.
+Most festivals involve cooking and hosting, but Diwali adds a distinct layer: the deep clean and decorate phase that precedes it. **This is genuinely more physically demanding** than the cooking-and-hosting duty covered by ordinary festival entertaining, because it involves ladders, moving furniture, scrubbing surfaces that haven't been touched all year, and hanging lights in places that require balance and stretching, often in the evening after a full workday.
 
 Add to that the shopping for gifts and sweets, distributing them to relatives and neighbors, and then several consecutive days of guests arriving in waves, and Diwali becomes less a single event and more a multi-week physical and logistical marathon.
 
@@ -52,7 +52,7 @@ Both matter, but they compound each other. **The volume is objectively large:** 
 
 **Spreading physical tasks across several weekends beats one final push.** Starting the deep clean and decorating in early October, a room or task at a time, avoids the compressed final-week crunch that hits hardest on the body. A ladder job done once a week over a month is far less taxing than the same amount of ladder work compressed into three days.
 
-**Delegating the heaviest cleaning is a practical decision, not a lapse in duty.** Hiring help for a one-time deep clean before Diwali is common and affordable in most Indian cities, and it frees your own energy for the decorating and hosting parts you may actually enjoy more.
+**Delegating the heaviest cleaning is a practical decision, not a lapse in duty.** Hiring help for a one-time deep clean before Diwali is common and affordable in most cities, and it frees your own energy for the decorating and hosting parts you may actually enjoy more.
 
 ### A simple prep checklist that spreads the load
 

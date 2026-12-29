@@ -1,18 +1,18 @@
 ---
 title: "Kitchen Duty Fatigue: Why Meal Planning and Cooking Feel Harder When You're Sharing the Load After 40"
-description: "As more Indian men take on daily meal planning and cooking duties at home, many notice the mental and physical load hits harder after 40. Here's what's actually going on, and how to make it sustainable."
+description: "As more men in India take on daily meal planning and cooking duties at home, many notice the mental and physical load hits harder after 40. Here's what's actually going on, and how to make it sustainable."
 pubDate: 2026-10-01T02:17:35Z
 author: "Rajesh Kumar"
 tags: ["cooking", "meal planning", "decision fatigue", "andropause", "testosterone", "midlife health"]
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man standing at the kitchen counter with a notepad, planning the week's meals while cooking"
+imageAlt: "A midlife man standing at the kitchen counter with a notepad, planning the week's meals while cooking"
 ---
 
 A man who barely entered the kitchen in his twenties now finds himself deciding what to cook three nights a week, checking what vegetables are left in the fridge, and trying to remember whether his son has a school tiffin to pack tomorrow. His wife works full time too now, and splitting the load only seemed fair. What he didn't expect is how drained the planning part leaves him, more than the actual cooking ever does.
 
-This is a genuinely new experience for a lot of midlife Indian men, and it's landing at the exact decade when energy, patience, and mental bandwidth are already shifting under the surface. Here's why kitchen duty can feel disproportionately heavy after 40, and what actually makes it sustainable.
+This is a genuinely new experience for a lot of midlife men, and it's landing at the exact decade when energy, patience, and mental bandwidth are already shifting under the surface. Here's why kitchen duty can feel disproportionately heavy after 40, and what actually makes it sustainable.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>

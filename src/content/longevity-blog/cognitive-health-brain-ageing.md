@@ -82,7 +82,7 @@ A useful signal is whether the change is a pattern rather than an occasional sli
 The evidence for dedicated brain training games is weaker than commonly assumed, they tend to improve the specific game more than general cognitive function. Learning a genuinely new skill, staying physically active, and maintaining social connection have stronger supporting evidence.
 
 **Is there a specific diet that protects brain health?**
-No single diet is proven definitively, but eating patterns rich in vegetables, whole grains, legumes, and healthy fats, similar to traditional Indian home-cooked meals built around dal, vegetables, and minimally processed grains, are associated with better cognitive outcomes in research, likely through their effect on blood vessel and metabolic health.
+No single diet is proven definitively, but eating patterns rich in vegetables, whole grains, legumes, and healthy fats, similar to traditional home-cooked meals built around dal, vegetables, and minimally processed grains, are associated with better cognitive outcomes in research, likely through their effect on blood vessel and metabolic health.
 
 **Can stress actually affect memory and thinking?**
 Yes, chronic, unmanaged stress affects concentration, memory, and mental clarity in the short term, and there is growing evidence it may contribute to faster cognitive ageing over the long term through its effects on sleep, blood pressure, and inflammation. Managing chronic stress is a legitimate part of a brain health strategy, not a separate concern.

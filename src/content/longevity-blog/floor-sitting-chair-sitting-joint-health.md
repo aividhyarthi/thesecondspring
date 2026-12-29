@@ -1,6 +1,6 @@
 ---
 title: "Floor-Sitting or Chair-Sitting: Which Is Actually Better for Your Joints After 40"
-description: "Indian homes have long mixed floor-sitting and chair-sitting, but which is actually better for ageing hips and knees? Here is what the evidence on joint health, mobility, and sitting posture actually shows."
+description: "Homes have long mixed floor-sitting and chair-sitting, but which is actually better for ageing hips and knees? Here is what the evidence on joint health, mobility, and sitting posture actually shows."
 pubDate: 2026-09-17T08:17:06Z
 author: "Ananya Rao"
 tags: ["joint health", "mobility", "longevity", "healthy ageing", "movement"]
@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1532029837206-abbe2b7620e3?w=1200&h=67
 imageAlt: "A person sitting cross-legged on the floor near a window"
 ---
 
-Most Indian households still move between the two worlds daily, a dining chair at breakfast, the floor for pooja, a low stool for chopping vegetables, cross-legged seating at a family gathering. As joints start to protest a little more after 40, a genuine question comes up: is getting up and down off the floor several times a day actually good for ageing hips and knees, or is it quietly wearing them out?
+Most households still move between the two worlds daily, a dining chair at breakfast, the floor for pooja, a low stool for chopping vegetables, cross-legged seating at a family gathering. As joints start to protest a little more after 40, a genuine question comes up: is getting up and down off the floor several times a day actually good for ageing hips and knees, or is it quietly wearing them out?
 
 The honest answer sits somewhere in between, and depends more on how you sit and move than on which surface you choose. Here is what the evidence on floor-sitting, chair-sitting, and joint health actually says.
 
@@ -34,7 +34,7 @@ There is, and it comes from a well-known area of longevity research. **A widely 
 
 ## Does floor-sitting keep joints more mobile, or does it wear them down?
 
-Both things can be true depending on how it is done. **Cross-legged and other floor-sitting postures require and therefore maintain a range of hip external rotation, knee flexion, and ankle flexibility that chair-sitting simply does not demand**, which is part of why people who sit on the floor regularly throughout life, common in Indian households for eating, praying, and socialising, often retain more hip and ankle mobility into later years than those who rarely leave a chair.
+Both things can be true depending on how it is done. **Cross-legged and other floor-sitting postures require and therefore maintain a range of hip external rotation, knee flexion, and ankle flexibility that chair-sitting simply does not demand**, which is part of why people who sit on the floor regularly throughout life, common in households for eating, praying, and socialising, often retain more hip and ankle mobility into later years than those who rarely leave a chair.
 
 **However, for someone who already has knee osteoarthritis, a meniscus problem, or a hip condition, deep floor positions like squatting or kneeling can genuinely aggravate pain, and forcing them is not the right approach.** In that situation, the joint problem needs addressing first, ideally with a doctor's or physiotherapist's guidance, rather than pushing through floor-sitting for its own sake.
 
@@ -72,7 +72,7 @@ This is a fair concern, and it depends heavily on how long you stay in one posit
 
 ## Frequently Asked Questions
 
-**Is squatting to use an Indian-style toilet good or bad for the knees?**
+**Is squatting to use an style toilet good or bad for the knees?**
 For people without existing knee problems, the squat position is generally a healthy range of motion to maintain. For those with significant knee arthritis or a knee replacement, it can be uncomfortable or unsuitable, and a raised seat or modification may be more appropriate, ideally discussed with a doctor.
 
 **I already have knee pain. Should I stop sitting on the floor completely?**

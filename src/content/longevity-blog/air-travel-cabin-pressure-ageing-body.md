@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=67
 imageAlt: "An older adult looking out of an airplane window during a flight"
 ---
 
-A flight from Mumbai to Delhi rarely bothers anyone. But a long-haul flight to visit children settled abroad, or even a five-hour domestic hop with a tight connection, tends to hit differently after 50 than it did at 30. Swollen ankles, a headache that was not there before boarding, breathlessness climbing a flight of stairs at the destination, these are common enough complaints among older Indian travellers that frequent flyers half-joke about needing a day just to recover.
+A flight from Mumbai to Delhi rarely bothers anyone. But a long-haul flight to visit children settled abroad, or even a five-hour domestic hop with a tight connection, tends to hit differently after 50 than it did at 30. Swollen ankles, a headache that was not there before boarding, breathlessness climbing a flight of stairs at the destination, these are common enough complaints among older travellers that frequent flyers half-joke about needing a day just to recover.
 
 This is not simply jet lag or tiredness from travel logistics. A pressurised cabin at cruising altitude is a genuinely different physiological environment from sea level, and an ageing cardiovascular and respiratory system responds to it differently than a younger one does. Understanding what is actually happening makes it far easier to travel safely and comfortably.
 
@@ -34,7 +34,7 @@ This surprises most people. **Commercial aircraft cabins are not pressurised to 
 
 ## What does the low humidity actually do besides make skin feel dry?
 
-Cabin air is dried deliberately as part of how aircraft systems work, and humidity levels during a flight often fall below 20 percent, considerably drier than even a hot, dry Indian summer day indoors. **This accelerates fluid loss through the skin and respiratory tract, which compounds with the diuretic effect of coffee or alcohol often consumed during a flight, leaving many travellers meaningfully dehydrated by landing without realising it.**
+Cabin air is dried deliberately as part of how aircraft systems work, and humidity levels during a flight often fall below 20 percent, considerably drier than even a hot, dry summer day indoors. **This accelerates fluid loss through the skin and respiratory tract, which compounds with the diuretic effect of coffee or alcohol often consumed during a flight, leaving many travellers meaningfully dehydrated by landing without realising it.**
 
 Dehydration on its own causes fatigue and headache, but it also thickens the blood slightly, which becomes relevant to the next issue: clotting risk during long periods of sitting.
 

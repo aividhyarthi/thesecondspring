@@ -63,9 +63,9 @@ For some women, perimenopause means the makeup drawer barely gets opened anymore
 
 **If either shift is accompanied by a broader loss of interest in things you used to enjoy, persistent low mood, or a sense of not caring about yourself at all, it is worth gently checking whether that reflects a mood symptom worth discussing with a doctor, rather than simply a lifestyle preference.**
 
-## In the Indian Context
+## In everyday life
 
-**Appearance and grooming carry particular social weight for many Indian women, tied to family expectations, festival and wedding culture, and sometimes direct commentary from relatives about how you "look tired" or have "let yourself go."** This can make pulling back from makeup during perimenopause feel like it invites unwanted comment in a way it might not elsewhere, adding a layer of social pressure on top of an already difficult adjustment.
+**Appearance and grooming carry particular social weight for many women, tied to family expectations, festival and wedding culture, and sometimes direct commentary from relatives about how you "look tired" or have "let yourself go."** This can make pulling back from makeup during perimenopause feel like it invites unwanted comment in a way it might not elsewhere, adding a layer of social pressure on top of an already difficult adjustment.
 
 **It is worth deciding, deliberately, how much weight you want to give that commentary.** A brief, matter-of-fact response, "I'm just more comfortable like this these days," tends to close the conversation faster than a lengthy explanation, and you are not obligated to justify a change in your own routine to satisfy someone else's expectations of how you should present yourself.
 

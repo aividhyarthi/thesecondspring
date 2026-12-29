@@ -56,15 +56,15 @@ Perimenopause brings a characteristic redistribution of body fat, away from the 
 
 Increased abdominal weight shifts the body's centre of gravity forward. This increases the curve of the lumbar spine (lumbar lordosis) and places greater mechanical load on the lower back. This is a direct biomechanical cause of lower back pain, and it is distinct from, but may compound, the inflammatory and muscular mechanisms described above.
 
-## Vitamin D Deficiency: The Indian Factor
+## Vitamin D Deficiency: The Factor
 
-Vitamin D deficiency is extremely prevalent in India, across urban and rural populations, across age groups, and across skin tones. Despite abundant sunlight, factors including clothing, indoor lifestyles, high melanin content (which reduces cutaneous vitamin D synthesis), and air pollution mean that many Indian women are significantly deficient.
+Vitamin D deficiency is extremely prevalent in India, across urban and rural populations, across age groups, and across skin tones. Despite abundant sunlight, factors including clothing, indoor lifestyles, high melanin content (which reduces cutaneous vitamin D synthesis), and air pollution mean that many women in India are significantly deficient.
 
 Vitamin D is critical for both bone health and musculoskeletal function. Deficiency worsens bone density loss, increases muscle weakness and pain, and contributes to a syndrome of diffuse body aching that can be mistaken for (or layered on top of) perimenopause-related back pain.
 
 Every woman in perimenopause in India should have her vitamin D levels checked. If deficient, supplementation is simple and can produce meaningful improvement in musculoskeletal symptoms. Calcium levels should also be checked in this context.
 
-Dietary sources of calcium relevant to the Indian diet include ragi (finger millet), til (sesame seeds), paneer, dahi (curd), and dark leafy greens. Supplementation is often needed alongside dietary sources.
+Dietary sources of calcium relevant to the diet include ragi (finger millet), til (sesame seeds), paneer, dahi (curd), and dark leafy greens. Supplementation is often needed alongside dietary sources.
 
 ## Conditions to Distinguish from Perimenopause-Related Back Pain
 
@@ -103,7 +103,7 @@ Standard dietary calcium recommendations for women around menopause are approxim
 
 ### Anti-Inflammatory Diet
 
-While no single food will eliminate back pain, an overall dietary pattern low in ultra-processed foods and high in vegetables, legumes, whole grains, and healthy fats (such as mustard oil, nuts, and oily fish) reduces systemic inflammatory burden. Turmeric (curcumin) is a traditional anti-inflammatory used widely in Indian cooking, evidence for its effects on joint pain is modest but plausible.
+While no single food will eliminate back pain, an overall dietary pattern low in ultra-processed foods and high in vegetables, legumes, whole grains, and healthy fats (such as mustard oil, nuts, and oily fish) reduces systemic inflammatory burden. Turmeric (curcumin) is a traditional anti-inflammatory used widely in cooking, evidence for its effects on joint pain is modest but plausible.
 
 ### Physiotherapy
 

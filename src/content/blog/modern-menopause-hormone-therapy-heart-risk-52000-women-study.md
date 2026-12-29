@@ -73,11 +73,11 @@ Women with existing heart disease, previous blood clots, certain cancers, unexpl
 
 Do not start, stop or change prescribed hormone therapy because of a headline or conference report.
 
-## What should Indian women take from this?
+## What should women take from this?
 
-The study was conducted in Israel and included a selected group of women. It does not provide a direct estimate of risk for Indian women, whose health profiles, access to care and treatment patterns may differ.
+The study was conducted in Israel and included a selected group of women. It does not provide a direct estimate of risk for women in India, whose health profiles, access to care and treatment patterns may differ.
 
-For an Indian woman considering hormone therapy, the practical next step is to discuss her own symptoms and medical history with a qualified gynaecologist or menopause specialist. Depending on her history, the conversation may include blood pressure, cholesterol, blood glucose, smoking, migraine, previous clots, cardiovascular conditions, cancer history and family history.
+For a woman considering hormone therapy, the practical next step is to discuss her own symptoms and medical history with a qualified gynaecologist or menopause specialist. Depending on her history, the conversation may include blood pressure, cholesterol, blood glucose, smoking, migraine, previous clots, cardiovascular conditions, cancer history and family history.
 
 A clinician can explain whether hormone therapy is appropriate, what alternatives exist and how treatment should be reviewed. The study should inform that conversation, not make the decision.
 

@@ -26,7 +26,7 @@ export const VERTICALS: Vertical[] = [
     name: 'Her Midlife',
     homePath: '/spring',
     blogPath: '/blog',
-    summary: 'Perimenopause and menopause: symptoms, tests, treatment options and daily life for Indian women.',
+    summary: 'Perimenopause and menopause: symptoms, tests, treatment options and daily life for women.',
   },
   {
     key: 'men',
@@ -34,7 +34,7 @@ export const VERTICALS: Vertical[] = [
     name: 'His Midlife',
     homePath: '/wind',
     blogPath: '/wind/blog',
-    summary: 'Andropause and midlife health for Indian men: testosterone, energy, mood, strength, sleep and sexual health.',
+    summary: 'Andropause and midlife health for men: testosterone, energy, mood, strength, sleep and sexual health.',
   },
   {
     key: 'longevity',
@@ -42,7 +42,7 @@ export const VERTICALS: Vertical[] = [
     name: 'Life Begins After 40',
     homePath: '/longevity',
     blogPath: '/longevity/blog',
-    summary: 'Longevity for adults over 40: food, movement, sleep, stress and Ayurveda, rooted in Indian life.',
+    summary: 'Longevity for adults over 40: food, movement, sleep, stress and Ayurveda, rooted in life.',
   },
 ];
 
@@ -247,7 +247,7 @@ ${cats}
   <channel>
     <title>${PUBLISHER_NAME}</title>
     <link>${SITE_URL}/</link>
-    <description>Evidence-aware health guidance for Indian adults in midlife: Her Midlife, His Midlife and Life Begins After 40.</description>
+    <description>Evidence-aware health guidance for adults in India in midlife: Her Midlife, His Midlife and Life Begins After 40.</description>
     <language>en-IN</language>
     <lastBuildDate>${last.toUTCString()}</lastBuildDate>
     <atom:link href="${SITE_URL}/rss.xml" rel="self" type="application/rss+xml" />

@@ -1,6 +1,6 @@
 ---
 title: "Perimenopause Symptoms in Your 40s: What to Expect at Age 40–45"
-description: "Most Indian women enter perimenopause between 40 and 45. Here are the specific symptoms to watch for at this age, and why they happen."
+description: "Most women in India enter perimenopause between 40 and 45. Here are the specific symptoms to watch for at this age, and why they happen."
 pubDate: 2026-05-27
 author: "Sunita Reddy"
 image: "https://images.unsplash.com/photo-1558017487-06bf9f82613a?w=1200&h=675&fit=crop&q=80"
@@ -9,7 +9,7 @@ tags: ["symptoms", "perimenopause", "40s", "hormones", "periods"]
 readTime: "9 min read"
 ---
 
-If you are between 40 and 45 and something feels different (your periods, your sleep, your mood, your memory) perimenopause is the most likely explanation. For most Indian women, the hormonal transition begins in the early 40s, several years before the average menopause age of 46 to 47. You are not imagining it, and you are not too young.
+If you are between 40 and 45 and something feels different (your periods, your sleep, your mood, your memory) perimenopause is the most likely explanation. For most women in India, the hormonal transition begins in the early 40s, several years before the average menopause age of 46 to 47. You are not imagining it, and you are not too young.
 
 ## What Are the First Symptoms of Perimenopause in Your 40s?
 
@@ -135,7 +135,7 @@ Perimenopause is primarily diagnosed from symptoms and cycle history, not from a
 
 - **FSH and LH**: Elevated FSH suggests declining ovarian function. Levels fluctuate widely, so a single normal result doesn't rule out perimenopause.
 - **Oestradiol**: Provides context alongside FSH
-- **Thyroid panel (TSH, free T3, T4)**: Hypothyroidism is very common in Indian women and overlaps significantly with perimenopausal symptoms
+- **Thyroid panel (TSH, free T3, T4)**: Hypothyroidism is very common in women in India and overlaps significantly with perimenopausal symptoms
 - **Ferritin (iron stores)**: Heavy periods deplete iron. Ferritin below 30 µg/L causes significant fatigue even when haemoglobin is "normal"
 - **Vitamin D and B12**: Deficiencies are very common in India and worsen fatigue, mood, and cognitive function
 
@@ -168,7 +168,7 @@ If you're still trying to piece together whether what you're experiencing is per
 ## Frequently Asked Questions
 
 **Can perimenopause start at 40?**
-Yes. For Indian women, perimenopause typically begins between 40 and 45, sometimes earlier. India's average menopause age is 46 to 47, meaning the transition leading to it often begins in the early 40s. If you are 40 with worsening PMS, heavier periods, sleep disruption, or new anxiety, perimenopause is a plausible explanation.
+Yes. For women in India, perimenopause typically begins between 40 and 45, sometimes earlier. India's average menopause age is 46 to 47, meaning the transition leading to it often begins in the early 40s. If you are 40 with worsening PMS, heavier periods, sleep disruption, or new anxiety, perimenopause is a plausible explanation.
 
 **What is the most common first symptom of perimenopause in the 40s?**
 For most women, the first noticeable changes are in the menstrual cycle (shorter cycles, heavier periods, worsening PMS) or in sleep (early morning waking). Hot flashes are more typical of mid-to-late perimenopause and are not usually the first symptom.
@@ -246,7 +246,7 @@ Perimenopause is primarily diagnosed from symptoms and cycle history, not from a
 
 - **FSH and LH**: Elevated FSH suggests declining ovarian function. Levels fluctuate widely, so a single normal result doesn't rule out perimenopause.
 - **Oestradiol**: Provides context alongside FSH
-- **Thyroid panel (TSH, free T3, T4)**: Hypothyroidism is very common in Indian women and overlaps significantly with perimenopausal symptoms
+- **Thyroid panel (TSH, free T3, T4)**: Hypothyroidism is very common in women in India and overlaps significantly with perimenopausal symptoms
 - **Ferritin (iron stores)**: Heavy periods deplete iron. Ferritin below 30 µg/L causes significant fatigue even when haemoglobin is "normal"
 - **Vitamin D and B12**: Deficiencies are very common in India and worsen fatigue, mood, and cognitive function
 
@@ -279,7 +279,7 @@ If you're still trying to piece together whether what you're experiencing is per
 ## Frequently Asked Questions
 
 **Can perimenopause start at 40?**
-Yes. For Indian women, perimenopause typically begins between 40 and 45, sometimes earlier. India's average menopause age is 46 to 47, meaning the transition leading to it often begins in the early 40s. If you are 40 with worsening PMS, heavier periods, sleep disruption, or new anxiety, perimenopause is a plausible explanation.
+Yes. For women in India, perimenopause typically begins between 40 and 45, sometimes earlier. India's average menopause age is 46 to 47, meaning the transition leading to it often begins in the early 40s. If you are 40 with worsening PMS, heavier periods, sleep disruption, or new anxiety, perimenopause is a plausible explanation.
 
 **What is the most common first symptom of perimenopause in the 40s?**
 For most women, the first noticeable changes are in the menstrual cycle (shorter cycles, heavier periods, worsening PMS) or in sleep (early morning waking). Hot flashes are more typical of mid-to-late perimenopause and are not usually the first symptom.

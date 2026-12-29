@@ -1,6 +1,6 @@
 ---
 title: "Training for a Half Marathon After 40: The Midlife Running Boom and What It Does to Your Testosterone"
-description: "More Indian men in their 40s and 50s are signing up for half marathons than ever. Here's what sensible training does for testosterone, and how overtraining can work against you."
+description: "More men in India in their 40s and 50s are signing up for half marathons than ever. Here's what sensible training does for testosterone, and how overtraining can work against you."
 pubDate: 2026-10-26T21:00:00Z
 author: "Sanjay Verma"
 tags: ["exercise", "running", "testosterone", "andropause", "fatigue"]
@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=67
 imageAlt: "A middle-aged man in running gear stretching before a run at dawn"
 ---
 
-Every major Indian city now has at least one office WhatsApp group dedicated to training for the next half marathon, usually full of men in their 40s and 50s who haven't run seriously since college. A milestone birthday, a health scare in a friend circle, or simply watching a colleague cross a finish line can be enough to trigger a sign-up. What follows is often a genuinely good decision made with very little understanding of how a 45-year-old body needs to train differently from a 25-year-old one.
+Every major city now has at least one office WhatsApp group dedicated to training for the next half marathon, usually full of men in their 40s and 50s who haven't run seriously since college. A milestone birthday, a health scare in a friend circle, or simply watching a colleague cross a finish line can be enough to trigger a sign-up. What follows is often a genuinely good decision made with very little understanding of how a 45-year-old body needs to train differently from a 25-year-old one.
 
 This article looks at what running actually does for testosterone, where the evidence is encouraging, and where overtraining without proper recovery can work against the very goal you started running for.
 
@@ -26,9 +26,9 @@ This article looks at what running actually does for testosterone, where the evi
 </ul>
 </div>
 
-## Why are so many midlife Indian men suddenly training for half marathons?
+## Why are so many midlife men suddenly training for half marathons?
 
-**The running boom among Indian men in their 40s and 50s has a recognisable set of triggers.** A milestone birthday often prompts it, the same "turning 50 hits differently" psychology that shows up elsewhere in midlife, alongside corporate running challenges, friend-circle peer pressure after someone else finishes a race, or a health scare that makes fitness feel urgent rather than optional. Training groups have made this more social and more visible than it used to be, with early morning runs and finisher medal photos becoming their own kind of milestone marker.
+**The running boom among men in India in their 40s and 50s has a recognisable set of triggers.** A milestone birthday often prompts it, the same "turning 50 hits differently" psychology that shows up elsewhere in midlife, alongside corporate running challenges, friend-circle peer pressure after someone else finishes a race, or a health scare that makes fitness feel urgent rather than optional. Training groups have made this more social and more visible than it used to be, with early morning runs and finisher medal photos becoming their own kind of milestone marker.
 
 **For many men, it is also one of the first forms of structured exercise they've attempted in years, which means the learning curve on pacing, fueling, and recovery is steep, even when motivation is high.**
 
@@ -60,7 +60,7 @@ This article looks at what running actually does for testosterone, where the evi
 
 **A pre-training health checkup is worth taking seriously at this age, particularly for men who have been largely sedentary, carry other cardiovascular risk factors, or have noticed breathlessness climbing stairs.** A basic cardiac screening and general fitness assessment before committing to half marathon training is a sensible precaution rather than an overreaction, and it costs far less than the alternative. Stop immediately and seek emergency care (112) if you experience chest pain, unusual breathlessness, or severe dizziness during training, rather than pushing through it.
 
-**Beyond the medical check, the practical training adjustments that matter most are a gradual mileage build rather than ambitious early jumps, strength training at least twice a week to protect joints and preserve the muscle mass that endurance training alone tends to erode, and proper attention to hydration and electrolytes, especially training outdoors in Indian heat and humidity.** Running shoes suited to your gait, replaced before they're worn out, also meaningfully reduce the joint strain that derails many first attempts.
+**Beyond the medical check, the practical training adjustments that matter most are a gradual mileage build rather than ambitious early jumps, strength training at least twice a week to protect joints and preserve the muscle mass that endurance training alone tends to erode, and proper attention to hydration and electrolytes, especially training outdoors in heat and humidity.** Running shoes suited to your gait, replaced before they're worn out, also meaningfully reduce the joint strain that derails many first attempts.
 
 ## Frequently Asked Questions
 

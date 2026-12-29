@@ -28,7 +28,7 @@ Most longevity advice is written as if 42 and 68 need the same things: walk more
 
 **The 40s are, in many ways, the most leverage-heavy decade for long-term healthspan, because this is when age-related decline first becomes measurable, but is still highly responsive to intervention.** Muscle mass begins its gradual decline from around this age if strength training is not part of the routine, making this the ideal decade to start, rather than waiting until noticeable weakness appears later. This is also the decade to establish baseline health numbers, blood pressure, blood sugar, cholesterol, and a general checkup, so that any future changes have a clear starting point for comparison.
 
-**Metabolic health deserves particular attention here.** Blood sugar regulation can begin shifting quietly in the 40s, well before a diabetes diagnosis would appear, and India's relatively high rates of type 2 diabetes at comparatively younger ages make this an especially relevant decade for Indian readers specifically. Simple steps, consistent movement, reducing ultra-processed and sugary foods, and a yearly blood sugar check, are disproportionately valuable started now rather than in the 50s.
+**Metabolic health deserves particular attention here.** Blood sugar regulation can begin shifting quietly in the 40s, well before a diabetes diagnosis would appear, and India's relatively high rates of type 2 diabetes at comparatively younger ages make this an especially relevant decade for readers specifically. Simple steps, consistent movement, reducing ultra-processed and sugary foods, and a yearly blood sugar check, are disproportionately valuable started now rather than in the 50s.
 
 ## What changes in your 50s that deserves new attention?
 

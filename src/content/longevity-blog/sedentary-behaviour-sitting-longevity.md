@@ -21,7 +21,7 @@ Can one hour of exercise really undo ten hours of sitting? Increasingly, researc
 <li>Long unbroken sitting periods are an independent risk factor, separate from total exercise</li>
 <li>Muscle activity, even light activity, helps regulate blood sugar and circulation continuously</li>
 <li>A short movement break every 30 to 60 minutes measurably improves metabolic markers</li>
-<li>Desk-based Indian white-collar work has made this a genuinely new risk for many people</li>
+<li>Desk-based white-collar work has made this a genuinely new risk for many people</li>
 <li>Standing alone is not the fix, movement is what matters, not simply being upright</li>
 </ul>
 </div>
@@ -32,9 +32,9 @@ Can one hour of exercise really undo ten hours of sitting? Increasingly, researc
 
 This is why researchers now describe the pattern as "active couch potato" syndrome, someone who exercises for an hour and is sedentary for the other fifteen waking hours can still carry meaningful cardiovascular and metabolic risk from the sitting alone. Large studies following people over years have found that those who sit the longest have measurably higher rates of heart disease, type 2 diabetes, and early death, even after accounting for how much they exercise.
 
-### Is this a bigger issue for Indian urban professionals specifically?
+### Is this a bigger issue for urban professionals specifically?
 
-Desk-based, screen-heavy white-collar work has expanded rapidly across Indian cities in the last two decades, combined with long commute times that add hours of sitting in a car, auto, or train on either side of the workday. **This is a genuinely newer risk profile for many Indian adults** compared to a generation ago, when daily life, work, and travel involved far more incidental movement by default. The shift has been fast enough that habits and workplace norms have not fully caught up.
+Desk-based, screen-heavy white-collar work has expanded rapidly across cities in the last two decades, combined with long commute times that add hours of sitting in a car, auto, or train on either side of the workday. **This is a genuinely newer risk profile for many adults in India** compared to a generation ago, when daily life, work, and travel involved far more incidental movement by default. The shift has been fast enough that habits and workplace norms have not fully caught up.
 
 ## Does standing at a desk actually fix this?
 

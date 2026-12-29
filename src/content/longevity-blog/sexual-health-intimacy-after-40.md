@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=67
 imageAlt: "An older couple sitting close together and talking on a sofa at home"
 ---
 
-It is one of the least talked-about parts of getting older in Indian households, even between couples who are otherwise comfortable discussing everything else. Desire, frequency, and physical ease around sex commonly shift after 40, for both men and women, for reasons that are largely biological rather than a sign that something has gone wrong in the relationship. This article looks at what actually changes, why, and what tends to genuinely help.
+It is one of the least talked-about parts of getting older in households, even between couples who are otherwise comfortable discussing everything else. Desire, frequency, and physical ease around sex commonly shift after 40, for both men and women, for reasons that are largely biological rather than a sign that something has gone wrong in the relationship. This article looks at what actually changes, why, and what tends to genuinely help.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -51,7 +51,7 @@ Chronic stress, poor sleep, and simple exhaustion from running a household or ca
 
 ## Why does talking about it feel so hard, even for comfortable couples?
 
-**Many Indian couples were never given language for this growing up**, and the discomfort can outlast the marriage itself, persisting decades in. But research on long-term relationships consistently finds that couples who can talk openly about changes in intimacy, rather than avoiding the topic or quietly assuming the worst about what their partner's reduced interest means, report more satisfaction overall, even when the frequency of sex itself has changed.
+**Many couples were never given language for this growing up**, and the discomfort can outlast the marriage itself, persisting decades in. But research on long-term relationships consistently finds that couples who can talk openly about changes in intimacy, rather than avoiding the topic or quietly assuming the worst about what their partner's reduced interest means, report more satisfaction overall, even when the frequency of sex itself has changed.
 
 <div class="ig">
 <div class="ig-head">STARTING THE CONVERSATION WITH A PARTNER</div>

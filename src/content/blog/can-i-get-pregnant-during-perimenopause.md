@@ -5,14 +5,14 @@ pubDate: 2025-05-26
 updatedDate: 2026-10-30
 author: "Sunita Reddy"
 image: "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman in a thoughtful pose considering her reproductive health"
+imageAlt: "Woman in a thoughtful pose considering her reproductive health"
 tags: ["perimenopause", "pregnancy", "fertility", "contraception", "family planning"]
 readTime: "9 min read"
 ---
 
 Yes, you can get pregnant during perimenopause. Until 12 full months have passed since your last menstrual period, you have not yet reached menopause, and pregnancy remains biologically possible. This is one of the most important (and most misunderstood) facts about this stage of life.
 
-Many Indian women assume that irregular periods mean the ovaries have stopped working. They stop using contraception, then face an unintended pregnancy in their mid-40s. This is a dangerous and completely preventable situation. Understanding your fertility status during perimenopause is not just useful, it is essential.
+Many women assume that irregular periods mean the ovaries have stopped working. They stop using contraception, then face an unintended pregnancy in their mid-40s. This is a dangerous and completely preventable situation. Understanding your fertility status during perimenopause is not just useful, it is essential.
 
 ## Can I Get Pregnant During Perimenopause?
 
@@ -24,7 +24,7 @@ The medical definition of menopause is exactly 12 consecutive months without a m
 
 ## Why Irregular Periods Do NOT Mean Infertility
 
-One of the most widespread myths in Indian households is that once periods become irregular (skipping a month, arriving early, coming with different flow) the body is "done" with reproduction. This is medically incorrect.
+One of the most widespread myths in households is that once periods become irregular (skipping a month, arriving early, coming with different flow) the body is "done" with reproduction. This is medically incorrect.
 
 Irregular periods during perimenopause reflect fluctuating hormone levels, not a complete halt to ovulation. In fact, some cycles during perimenopause involve a normal egg release despite the surrounding hormonal chaos. An egg released unexpectedly (even after several missed periods) can still result in pregnancy if unprotected intercourse occurs around that time.
 
@@ -67,7 +67,7 @@ Options that exist for perimenopausal women trying to conceive include:
 - **IVF (in vitro fertilisation)**, with your own eggs or, if ovarian reserve is very low, with donor eggs
 - **Donor egg IVF**, uses eggs from a younger donor, which significantly improves success rates when the woman's own eggs are no longer viable
 
-Fertility clinics across major Indian cities (including Mumbai, Delhi, Bengaluru, Chennai, and Hyderabad) offer these services. The cost and success rates vary; a specialist consultation is the place to start.
+Fertility clinics across major cities (including Mumbai, Delhi, Bengaluru, Chennai, and Hyderabad) offer these services. The cost and success rates vary; a specialist consultation is the place to start.
 
 ## If You Are NOT Trying to Conceive: Contraception During Perimenopause
 
@@ -87,9 +87,9 @@ There is no single "best" contraceptive for perimenopause. The right choice depe
 
 What is **not** recommended: relying on the "natural family planning" or rhythm method during perimenopause. With irregular cycles, predicting ovulation is too unreliable for this method to be effective.
 
-## A Note for Indian Women Specifically
+## A Note for Women Specifically
 
-There is a cultural tendency in many Indian families to treat discussions of sex and contraception as unnecessary or embarrassing once a woman is in her 40s. The assumption is that fertility is finished. This is incorrect, and it has real consequences.
+There is a cultural tendency in many families to treat discussions of sex and contraception as unnecessary or embarrassing once a woman is in her 40s. The assumption is that fertility is finished. This is incorrect, and it has real consequences.
 
 Unintended pregnancies in the mid-40s are more complex medically and may be emotionally difficult in ways that feel isolating, particularly when a woman did not expect or want a pregnancy at this stage, and when there may be cultural pressure around the decision.
 

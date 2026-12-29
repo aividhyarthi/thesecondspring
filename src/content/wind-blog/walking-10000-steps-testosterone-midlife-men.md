@@ -1,6 +1,6 @@
 ---
 title: "Walking and Testosterone: Does Hitting 10,000 Steps a Day Actually Move the Needle"
-description: "Step-count goals are everywhere, from phone apps to smartwatches. Here's what the evidence actually shows about walking and testosterone for midlife Indian men, and where it falls short of strength training."
+description: "Step-count goals are everywhere, from phone apps to smartwatches. Here's what the evidence actually shows about walking and testosterone for midlife men, and where it falls short of strength training."
 pubDate: 2026-10-10T10:18:00Z
 author: "Rajesh Kumar"
 tags: ["walking", "exercise", "fitness", "testosterone", "midlife health"]
@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=67
 imageAlt: "A middle-aged man walking briskly outdoors as part of his daily fitness routine"
 ---
 
-Somewhere around the time smartphones started counting steps for us, 10,000 became the number every fitness app, smartwatch, and well-meaning relative seemed to agree on. For a lot of midlife Indian men, walking is also simply the most realistic form of exercise: no gym membership, no equipment, and no risk of the joint strain that can come with high-impact training after 40.
+Somewhere around the time smartphones started counting steps for us, 10,000 became the number every fitness app, smartwatch, and well-meaning relative seemed to agree on. For a lot of midlife men in India, walking is also simply the most realistic form of exercise: no gym membership, no equipment, and no risk of the joint strain that can come with high-impact training after 40.
 
 The question worth asking is whether walking alone, at any step count, actually does anything meaningful for testosterone, or whether it's mostly useful for other things while testosterone needs a different kind of effort entirely.
 

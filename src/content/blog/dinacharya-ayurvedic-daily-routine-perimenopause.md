@@ -6,7 +6,7 @@ author: "Lakshmi Subramaniam"
 tags: ["natural remedies", "ayurveda", "lifestyle", "sleep"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman doing yoga outdoors in the morning light, representing an Ayurvedic daily routine during perimenopause"
+imageAlt: "Woman doing yoga outdoors in the morning light, representing an Ayurvedic daily routine during perimenopause"
 ---
 
 If you have spent any time around an Ayurvedic practitioner, an older relative, or even a wellness account on your phone, you have probably heard the word dinacharya. It translates loosely to "daily conduct" or "daily regimen", a set sequence of habits, from waking time to meals to sleep, meant to keep the body in rhythm. For perimenopause, where sleep, mood, and energy can feel like they have lost all rhythm at once, the appeal is obvious. But does following a centuries-old routine actually help with a modern hormonal transition, or is it more structure than science?
@@ -59,7 +59,7 @@ If you have spent any time around an Ayurvedic practitioner, an older relative, 
 
 **For many women, a version of it genuinely helps, but it is the consistency that helps, not the specific rituals.** If tongue scraping and oil massage feel meaningful to you, they are a low-risk, low-cost addition to your morning. If they feel like one more thing on an already full plate, a consistent wake time and morning light alone capture most of the circadian benefit.
 
-**In the Indian context**, dinacharya sits differently than it might elsewhere, since many households already run on some version of early waking, a fixed puja or prayer time, and set meal hours, particularly in joint families. For some women, the "Ayurvedic routine" is really just formalising what already happens around them. For others, especially working women managing school runs, commutes, and unpredictable office hours, the traditional pre-sunrise version is simply not realistic, and a scaled-down routine, three or four consistent anchors rather than the full sequence, is a more honest goal.
+**In everyday life**, dinacharya sits differently than it might elsewhere, since many households already run on some version of early waking, a fixed puja or prayer time, and set meal hours, particularly in joint families. For some women, the "Ayurvedic routine" is really just formalising what already happens around them. For others, especially working women managing school runs, commutes, and unpredictable office hours, the traditional pre-sunrise version is simply not realistic, and a scaled-down routine, three or four consistent anchors rather than the full sequence, is a more honest goal.
 
 | Dinacharya element | Traditional rationale | Overlap with modern evidence |
 |---|---|---|

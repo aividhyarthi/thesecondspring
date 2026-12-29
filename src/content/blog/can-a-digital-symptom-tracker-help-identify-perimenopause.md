@@ -1,6 +1,6 @@
 ---
 title: "Can a Digital Symptom Tracker Help You Understand Perimenopause?"
-description: "A November 2026 study evaluated a digital symptom scale in 1,255 US women. What the tool measures, what it cannot diagnose and why Indian validation matters."
+description: "A November 2026 study evaluated a digital symptom scale in 1,255 US women. What the tool measures, what it cannot diagnose and why validation matters."
 pubDate: 2026-11-26T04:30:00Z
 author: "Editorial Desk"
 tags: ["perimenopause", "menopause", "digital health", "symptoms", "India"]
@@ -52,13 +52,13 @@ There are important limits.
 
 **It was not a diagnostic accuracy study.** The study evaluated the measurement properties of a symptom scale. It did not establish that the questionnaire can independently diagnose perimenopause or distinguish it reliably from every other condition.
 
-**The participants were in the United States.** The study does not establish that the scale performs in the same way among Indian women, whose languages, health experiences and symptom descriptions may differ.
+**The participants were in the United States.** The study does not establish that the scale performs in the same way among women in India, whose languages, health experiences and symptom descriptions may differ.
 
 **Some participants were recruited through an online research platform.** The sample should not be treated as representative of all women in the United States, let alone India.
 
 **The study has industry connections.** Several authors were employees of Flo Health and held equity interests in the company. One author was a consultant to Flo Health. This does not automatically invalidate the findings, but readers should be able to see the disclosed relationships and interpret the study accordingly.
 
-## Could Indian women use a symptom diary?
+## Could women use a symptom diary?
 
 A simple diary can be useful even without a specialised app. A woman may choose to note:
 
@@ -80,7 +80,7 @@ A questionnaire developed and evaluated in one country may not automatically wor
 
 For India, validation would ideally include women from different regions, language groups, rural and urban settings, and income levels. Researchers should also explain how participants' reproductive stages were determined.
 
-The November study is a useful starting point for digital symptom measurement. It is not evidence that this particular scale is ready for clinical use among Indian women.
+The November study is a useful starting point for digital symptom measurement. It is not evidence that this particular scale is ready for clinical use among women.
 
 ## How to prepare for a medical appointment
 
@@ -92,7 +92,7 @@ Do not delay medical assessment for very heavy bleeding, bleeding after sex, per
 
 ## The takeaway
 
-Digital tools may help women record symptoms and communicate patterns. The 2026 Peri-SS study found encouraging measurement results in a US sample, but it did not establish that an app can diagnose perimenopause or that the scale is validated for Indian women.
+Digital tools may help women record symptoms and communicate patterns. The 2026 Peri-SS study found encouraging measurement results in a US sample, but it did not establish that an app can diagnose perimenopause or that the scale is validated for women in India.
 
 Use a diary as a conversation aid, not as a diagnosis. The next research step is to test symptom measures across different populations, languages and healthcare settings.
 
@@ -106,9 +106,9 @@ An app can help record symptoms and menstrual patterns. It cannot independently 
 
 There is no single required duration for every woman. Recording symptoms and menstrual changes over several weeks may help you describe patterns at an appointment. Seek care sooner if symptoms are concerning.
 
-### Is the Peri-SS validated for Indian women?
+### Is the Peri-SS validated for women?
 
-The November 2026 study evaluated the scale among US women. The study does not establish validation in Indian populations.
+The November 2026 study evaluated the scale among US women. The study does not establish validation in populations in India.
 
 ### Should I share menstrual data with a health app?
 

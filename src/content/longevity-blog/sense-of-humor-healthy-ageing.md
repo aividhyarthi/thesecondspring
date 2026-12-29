@@ -21,7 +21,7 @@ Humor isn't a cure for anything, and it's certainly not a substitute for dealing
 <li>Coping humor, finding something genuinely funny in a difficult situation, is linked to lower measured stress responses</li>
 <li>Laughter triggers short-term physical effects on blood vessels and immune markers that researchers continue to study</li>
 <li>Humor fades less because of age and more because of shrinking social circles and growing responsibilities</li>
-<li>Laughter yoga groups, common in Indian parks, are a genuinely evidence-informed, low-cost way to build this back</li>
+<li>Laughter yoga groups, common in parks, are a genuinely evidence-informed, low-cost way to build this back</li>
 <li>Humor used to deflect or avoid real problems is different from humor used to cope with them, and the distinction matters</li>
 </ul>
 </div>
@@ -40,7 +40,7 @@ Humor isn't a cure for anything, and it's certainly not a substitute for dealing
 
 ## Can you actually rebuild a sense of humor on purpose?
 
-**To a meaningful extent, yes, and this is where the evidence gets genuinely practical.** Laughter yoga groups, which combine simple breathing exercises with deliberately prompted group laughter, are common in Indian parks and have been studied with some encouraging, if preliminary, findings on mood and stress reduction. The format works partly because it removes the pressure of needing an actual joke, laughter here is treated as something closer to light physical exercise, done in a group setting that also provides social contact.
+**To a meaningful extent, yes, and this is where the evidence gets genuinely practical.** Laughter yoga groups, which combine simple breathing exercises with deliberately prompted group laughter, are common in parks and have been studied with some encouraging, if preliminary, findings on mood and stress reduction. The format works partly because it removes the pressure of needing an actual joke, laughter here is treated as something closer to light physical exercise, done in a group setting that also provides social contact.
 
 **Spending time with people who are naturally playful helps more than most people expect.** Humor is contagious in a very literal sense, groups laugh more easily than individuals, and seeking out at least one relationship where lightness comes naturally is a genuinely protective habit, not a frivolous one.
 
@@ -48,7 +48,7 @@ Humor isn't a cure for anything, and it's certainly not a substitute for dealing
 <div class="ig-head">WAYS TO KEEP YOUR SENSE OF HUMOR ACTIVE</div>
 <div class="ig-body">
 <div class="ig-row"><span class="ig-fill-green">Spend time with playful people</span><span>Humor is contagious; seek out at least one relationship where lightness comes easily</span></div>
-<div class="ig-row"><span class="ig-fill-peach">Try a laughter yoga group</span><span>Common in Indian parks, combining simple breathing with group laughter, with encouraging early evidence on mood</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Try a laughter yoga group</span><span>Common in parks, combining simple breathing with group laughter, with encouraging early evidence on mood</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Revisit old comedy you genuinely enjoyed</span><span>Familiar humor lowers the effort needed to actually laugh, unlike unfamiliar material that takes mental work to process</span></div>
 </div>
 </div>
@@ -75,7 +75,7 @@ Not inherently. What often changes is the opportunity to use it, as social circl
 Some studies show short-term reductions in stress hormone levels and temporary improvements in blood vessel function following genuine laughter, though researchers are still working out how large and lasting these effects are. It's a reasonable, low-cost habit to build regardless of exactly how it works.
 
 **What is laughter yoga, and is it actually backed by evidence?**
-Laughter yoga combines simple breathing exercises with deliberately prompted group laughter, often practised in parks across Indian cities. Early research is encouraging for mood and stress, though it remains a developing area of study rather than a settled, heavily proven treatment.
+Laughter yoga combines simple breathing exercises with deliberately prompted group laughter, often practised in parks across cities. Early research is encouraging for mood and stress, though it remains a developing area of study rather than a settled, heavily proven treatment.
 
 **Can too much joking around be a problem?**
 Yes, when it consistently substitutes for dealing with a real issue rather than helping you cope with it. Using humor alongside honest conversation about a problem tends to work better than using it to avoid the conversation altogether.

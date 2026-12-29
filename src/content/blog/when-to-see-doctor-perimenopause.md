@@ -4,7 +4,7 @@ description: "At 29, 35, or 42, when do perimenopausal symptoms warrant a gynaec
 pubDate: 2026-05-27
 author: "Priya Nair"
 image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman speaking with a female doctor in a clinic"
+imageAlt: "Woman speaking with a female doctor in a clinic"
 tags: ["perimenopause", "doctor", "gynaecologist", "symptoms", "diagnosis"]
 readTime: "9 min read"
 ---
@@ -50,7 +50,7 @@ At 30–35, the more likely scenarios to investigate first: thyroid panel, serum
 
 ### If You Are 35–39
 
-This is the age range where early perimenopausal hormonal changes genuinely begin for many Indian women, yet it is also the age range where the symptoms are most consistently dismissed or attributed to stress.
+This is the age range where early perimenopausal hormonal changes genuinely begin for many women, yet it is also the age range where the symptoms are most consistently dismissed or attributed to stress.
 
 See a gynaecologist if you are 35–39 and experiencing any of the following for more than two to three cycles:
 - Progressively heavier periods, with or without clots
@@ -126,22 +126,22 @@ When you see a gynaecologist about possible perimenopausal symptoms, ask specifi
 - **TSH, free T3, T4**: Thyroid dysfunction is common and mimics perimenopause exactly, fatigue, mood changes, cycle changes, weight changes
 - **Serum ferritin**: Iron stores. Heavy periods cause iron depletion; ferritin below 30 µg/L causes significant fatigue even when haemoglobin looks normal
 - **Full blood count**: Check haemoglobin for anaemia
-- **Vitamin D**: Deficient in the majority of urban Indian women; causes fatigue, mood changes, musculoskeletal pain
-- **Vitamin B12**: Deficient in many Indian women, particularly vegetarians; causes fatigue, brain fog, mood symptoms
+- **Vitamin D**: Deficient in the majority of urban women in India; causes fatigue, mood changes, musculoskeletal pain
+- **Vitamin B12**: Deficient in many women in India, particularly vegetarians; causes fatigue, brain fog, mood symptoms
 
 [Full guide to perimenopause testing →](/blog/how-to-test-for-perimenopause)
 
 ## Why Are Perimenopausal Symptoms So Often Dismissed in India?
 
-Indian women report being told they are "too young for perimenopause" with alarming frequency, including by gynaecologists. Several things contribute to this:
+Women report being told they are "too young for perimenopause" with alarming frequency, including by gynaecologists. Several things contribute to this:
 
-**The wrong reference age**: The global average menopause age of 51 is widely known. The Indian average of 46–47 is not, which means the perimenopausal transition begins at 37–43, not 41–47. A 40-year-old Indian woman is not "too young."
+**The wrong reference age**: The global average menopause age of 51 is widely known. The average of 46–47 is not, which means the perimenopausal transition begins at 37–43, not 41–47. A 40-year-old woman in India is not "too young."
 
-**Symptoms attributed to stress**: Heavy workload, family pressure, and the demands of managing both domestic and professional responsibilities are used as universal explanations for sleep disruption, anxiety, and fatigue in Indian women in their 40s. Hormones are not considered.
+**Symptoms attributed to stress**: Heavy workload, family pressure, and the demands of managing both domestic and professional responsibilities are used as universal explanations for sleep disruption, anxiety, and fatigue in women in India in their 40s. Hormones are not considered.
 
-**Tests not ordered**: FSH, oestradiol, and Day 21 progesterone are not part of routine care for perimenopausal symptoms in most Indian clinics. Thyroid and haemoglobin are checked; hormones are not.
+**Tests not ordered**: FSH, oestradiol, and Day 21 progesterone are not part of routine care for perimenopausal symptoms in most clinics. Thyroid and haemoglobin are checked; hormones are not.
 
-**Hot flashes as the only recognised symptom**: Indian gynaecology recognises perimenopause when hot flashes are present. The earlier, subtler symptoms (heavy periods, sleep disruption, PMS changes, mood changes) are not framed as perimenopausal even when they clearly are.
+**Hot flashes as the only recognised symptom**: Gynaecology recognises perimenopause when hot flashes are present. The earlier, subtler symptoms (heavy periods, sleep disruption, PMS changes, mood changes) are not framed as perimenopausal even when they clearly are.
 
 If a gynaecologist tells you you're "too young," it is entirely appropriate to ask: "My cycles are 28 days apart and regular, but my periods are significantly heavier than two years ago, and I'm waking at 3am three times a week. Can we investigate that?" You are not being unreasonable. You are asking for appropriate care.
 

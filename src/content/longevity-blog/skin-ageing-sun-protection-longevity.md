@@ -34,7 +34,7 @@ Fine lines, uneven tone, and looser skin are usually blamed on age itself, but a
 
 **This is one of the more persistent misconceptions in India, and it is worth addressing directly.** Melanin does offer some natural protection against ultraviolet damage, and skin cancer rates are generally lower in people with darker skin tones. But lower risk is not no risk, darker skin can still experience photoageing, pigmentation changes, and skin cancer, and when skin cancer does occur in darker-skinned individuals, it is often diagnosed later and at a more advanced stage, partly because of exactly this assumption that protection is unnecessary.
 
-**India's geography adds another layer to this.** Most of the country sits at latitudes with strong, near year-round ultraviolet exposure, and UV intensity is higher at higher altitudes and closer to the equator, both relevant across different Indian regions. Sun protection is not a seasonal habit here the way it might be in a temperate climate, it is a year-round one.
+**India's geography adds another layer to this.** Most of the country sits at latitudes with strong, near year-round ultraviolet exposure, and UV intensity is higher at higher altitudes and closer to the equator, both relevant across different regions. Sun protection is not a seasonal habit here the way it might be in a temperate climate, it is a year-round one.
 
 ## What sun protection habits actually make a measurable difference?
 
@@ -55,7 +55,7 @@ Fine lines, uneven tone, and looser skin are usually blamed on age itself, but a
 
 **Sleep and hydration have a real, if smaller, role.** Chronic poor sleep is associated with slower skin repair and a more tired appearance over time, and adequate hydration supports skin's overall function, though drinking extra water beyond normal needs will not undo sun damage on its own. Smoking accelerates skin ageing measurably by damaging collagen and reducing blood flow to the skin, making it one of the more impactful habits to address if it applies to you.
 
-**Air pollution is a growing area of research relevant to Indian cities specifically.** Fine particulate matter and other pollutants are increasingly linked to oxidative stress in skin, adding to the sun-driven damage many people already accumulate. Gentle cleansing at the end of the day to remove pollutants and sweat, alongside a basic moisturiser suited to your skin type, is a reasonable, low-cost part of a daily routine without needing an elaborate product regimen.
+**Air pollution is a growing area of research relevant to cities specifically.** Fine particulate matter and other pollutants are increasingly linked to oxidative stress in skin, adding to the sun-driven damage many people already accumulate. Gentle cleansing at the end of the day to remove pollutants and sweat, alongside a basic moisturiser suited to your skin type, is a reasonable, low-cost part of a daily routine without needing an elaborate product regimen.
 
 | Factor | Effect on skin ageing | Practical step |
 |---|---|---|

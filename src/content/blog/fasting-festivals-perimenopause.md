@@ -1,15 +1,15 @@
 ---
 title: "Managing Perimenopause Through Navratri, Karva Chauth, and Other Fasting Festivals"
-description: "Religious and festival fasting is a meaningful part of life for many Indian women, but perimenopause changes how your body copes with it. Here is how to observe your fasts safely and comfortably during this transition."
+description: "Religious and festival fasting is a meaningful part of life for many women, but perimenopause changes how your body copes with it. Here is how to observe your fasts safely and comfortably during this transition."
 pubDate: 2026-07-13
 author: "Priya Nair"
 image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman managing perimenopause symptoms while observing a religious fast"
+imageAlt: "Woman managing perimenopause symptoms while observing a religious fast"
 tags: ["life", "fasting", "festivals", "lifestyle", "blood sugar"]
 category: "Life with Perimenopause"
 ---
 
-For many Indian women, fasting during Navratri, Karva Chauth, Ekadashi, Ramzan, or other religious observances is a deeply meaningful part of life, not something to be given up lightly. But perimenopause genuinely changes how your body copes with fasting, blood sugar swings hit harder, hot flashes can worsen, and dehydration is felt more intensely. None of this means you cannot observe your fasts. It means a little extra planning helps you do so comfortably and safely.
+For many women, fasting during Navratri, Karva Chauth, Ekadashi, Ramzan, or other religious observances is a deeply meaningful part of life, not something to be given up lightly. But perimenopause genuinely changes how your body copes with fasting, blood sugar swings hit harder, hot flashes can worsen, and dehydration is felt more intensely. None of this means you cannot observe your fasts. It means a little extra planning helps you do so comfortably and safely.
 
 ## Why Fasting Feels Different in Perimenopause
 

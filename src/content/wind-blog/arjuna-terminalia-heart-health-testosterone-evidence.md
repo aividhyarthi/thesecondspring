@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=67
 imageAlt: "Dried Terminalia arjuna bark and Ayurvedic preparation ingredients"
 ---
 
-Arjuna, the bark of the Terminalia arjuna tree, has a longer and more consistent history of use in Ayurveda for heart health than almost any other herb on this list, referenced in classical texts specifically for cardiac complaints, long before "heart health" was a wellness-industry phrase. For midlife Indian men, many of whom are managing both rising cardiovascular risk and the early effects of declining testosterone, that specific, heart-focused reputation makes arjuna worth examining carefully, and separately from the newer, more speculative testosterone claims that sometimes get attached to it online.
+Arjuna, the bark of the Terminalia arjuna tree, has a longer and more consistent history of use in Ayurveda for heart health than almost any other herb on this list, referenced in classical texts specifically for cardiac complaints, long before "heart health" was a wellness-industry phrase. For midlife men in India, many of whom are managing both rising cardiovascular risk and the early effects of declining testosterone, that specific, heart-focused reputation makes arjuna worth examining carefully, and separately from the newer, more speculative testosterone claims that sometimes get attached to it online.
 
 This article covers what arjuna's evidence base actually supports, how heart health and testosterone connect in midlife men, and what to know before considering it alongside any existing medication.
 

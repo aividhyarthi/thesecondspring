@@ -62,9 +62,9 @@ For most healthy adults, CoQ10 is generally well tolerated, with mild digestive 
 | Skin ageing/anti-wrinkle | Mostly marketing-driven, some lab-level antioxidant data | Treat as unproven for this specific use |
 | Migraine frequency | Some preliminary positive trials | Discuss with a doctor if migraines are frequent |
 
-## In the Indian context: what to check before buying CoQ10
+## In everyday life: what to check before buying CoQ10
 
-CoQ10 supplements are widely available in Indian pharmacies and online, typically priced anywhere from roughly ₹400 to over ₹1,200 for a month's supply depending on the dose and formulation (ubiquinone versus the more expensive ubiquinol form). **Because India's supplement market is loosely regulated**, actual CoQ10 content can vary meaningfully from what's printed on the label, and absorption also depends on formulation quality, since CoQ10 is fat-soluble and poorly absorbed in some preparations. If cost is a factor, and for many Indian households it genuinely is, it's worth asking whether the money might be better spent on confirming and treating an actual underlying cause of fatigue through blood tests, rather than a supplement with uncertain individual benefit.
+CoQ10 supplements are widely available in pharmacies and online, typically priced anywhere from roughly ₹400 to over ₹1,200 for a month's supply depending on the dose and formulation (ubiquinone versus the more expensive ubiquinol form). **Because India's supplement market is loosely regulated**, actual CoQ10 content can vary meaningfully from what's printed on the label, and absorption also depends on formulation quality, since CoQ10 is fat-soluble and poorly absorbed in some preparations. If cost is a factor, and for many households it genuinely is, it's worth asking whether the money might be better spent on confirming and treating an actual underlying cause of fatigue through blood tests, rather than a supplement with uncertain individual benefit.
 
 As with any supplement during perimenopause, tell your doctor before starting CoQ10, particularly if you're on blood thinners, blood pressure medication, or hormone therapy, so they can flag any relevant interaction before you begin rather than after.
 

@@ -7,7 +7,7 @@ tags: ["home renovation", "DIY", "physical strain", "injury recovery", "muscle l
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man taking a break mid-renovation, rubbing his lower back near paint cans and tools"
+imageAlt: "A midlife man in India taking a break mid-renovation, rubbing his lower back near paint cans and tools"
 ---
 
 Rakesh, 46, spent a Saturday putting up shelves and repainting a spare room, the kind of project he'd have finished without a second thought at 30. By Sunday evening his lower back had seized up, his shoulder ached from holding a drill overhead, and he was still tired on Monday. He hadn't done anything reckless, he'd simply done ordinary DIY work his body used to shrug off. If home renovation projects now cost you days of recovery instead of hours, the reason isn't that you've become careless, it's that your body's tolerance for sustained physical strain has genuinely changed.

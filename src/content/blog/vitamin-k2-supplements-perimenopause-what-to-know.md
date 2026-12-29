@@ -13,9 +13,9 @@ If you've already started a vitamin D or calcium supplement for perimenopausal b
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Vitamin K2 (menaquinone) is a distinct form of vitamin K from the K1 found abundantly in Indian leafy greens, and it plays a specific role in directing calcium toward bone rather than soft tissue and artery walls. Early research is promising for bone density and arterial health, but it remains less established than vitamin D and calcium, and it carries a serious interaction with blood-thinning medication that makes medical disclosure essential before starting it.</p>
+<p>Vitamin K2 (menaquinone) is a distinct form of vitamin K from the K1 found abundantly in leafy greens, and it plays a specific role in directing calcium toward bone rather than soft tissue and artery walls. Early research is promising for bone density and arterial health, but it remains less established than vitamin D and calcium, and it carries a serious interaction with blood-thinning medication that makes medical disclosure essential before starting it.</p>
 <ul>
-<li>K2 (menaquinone) differs from the K1 in leafy greens, and is found mainly in fermented foods not typically eaten in Indian diets</li>
+<li>K2 (menaquinone) differs from the K1 in leafy greens, and is found mainly in fermented foods not typically eaten in diets</li>
 <li>Thought to help direct calcium into bone rather than arteries and soft tissue</li>
 <li>Evidence for bone density benefit is promising but still preliminary compared to established nutrients like vitamin D and calcium</li>
 <li>Can seriously interact with blood-thinning medication such as warfarin; disclosure to your doctor is essential, not optional</li>
@@ -29,11 +29,11 @@ If you've already started a vitamin D or calcium supplement for perimenopausal b
 <div class="ig-cols">
 <div class="ig-col">
 <p class="ig-col-title green">Vitamin K1 (phylloquinone)</p>
-<p>Abundant in leafy greens like methi, palak, and coriander, already part of most Indian diets, primarily involved in blood clotting.</p>
+<p>Abundant in leafy greens like methi, palak, and coriander, already part of most diets, primarily involved in blood clotting.</p>
 </div>
 <div class="ig-col">
 <p class="ig-col-title peach">Vitamin K2 (menaquinone)</p>
-<p>Found mainly in fermented foods (natto, some fermented cheeses) rarely eaten in typical Indian meals, with a more specific proposed role in bone and arterial calcium metabolism.</p>
+<p>Found mainly in fermented foods (natto, some fermented cheeses) rarely eaten in typical meals, with a more specific proposed role in bone and arterial calcium metabolism.</p>
 </div>
 </div>
 </div>
@@ -57,11 +57,11 @@ If you've already started a vitamin D or calcium supplement for perimenopausal b
 
 ## Should You Get It From Food or a Supplement?
 
-**Natural dietary sources of K2 are genuinely limited in a typical Indian diet.** Natto, the fermented soybean dish most strongly associated with high K2 content, is a Japanese staple, not an Indian one, and the fermented cheeses that contain meaningful K2 are similarly uncommon here. Curd and fermented foods common in Indian kitchens contain some vitamin K, but generally far less K2 specifically than natto or aged cheese. This is part of why K2, more than vitamin D or calcium, is a nutrient where supplementation genuinely fills a dietary gap for many Indian women, rather than simply topping up what food already provides in reasonable amounts.
+**Natural dietary sources of K2 are genuinely limited in a typical diet.** Natto, the fermented soybean dish most strongly associated with high K2 content, is a Japanese staple, not an one, and the fermented cheeses that contain meaningful K2 are similarly uncommon here. Curd and fermented foods common in kitchens contain some vitamin K, but generally far less K2 specifically than natto or aged cheese. This is part of why K2, more than vitamin D or calcium, is a nutrient where supplementation genuinely fills a dietary gap for many women in India, rather than simply topping up what food already provides in reasonable amounts.
 
-## In the Indian Context
+## In everyday life
 
-**Vitamin K2 supplements are increasingly available in Indian pharmacies and online, often combined with vitamin D in a single capsule**, marketed specifically on the bone-and-heart-health angle discussed here. As with other supplements, India's market is loosely regulated, meaning labelled content and actual potency can vary by brand, so buying from an established pharmacy chain and discussing the specific product with your doctor is the more reliable approach than choosing based on marketing alone.
+**Vitamin K2 supplements are increasingly available in pharmacies and online, often combined with vitamin D in a single capsule**, marketed specifically on the bone-and-heart-health angle discussed here. As with other supplements, India's market is loosely regulated, meaning labelled content and actual potency can vary by brand, so buying from an established pharmacy chain and discussing the specific product with your doctor is the more reliable approach than choosing based on marketing alone.
 
 **If a bone density scan has already flagged low bone density, or you have strong risk factors for osteoporosis (early menopause, long-term steroid use, a family history of fractures)**, this is a conversation worth having directly with your doctor about a comprehensive bone health plan, of which any supplement, including K2, is only one part alongside weight-bearing exercise, adequate protein, and, where appropriate, hormone therapy.
 
@@ -69,7 +69,7 @@ If you've already started a vitamin D or calcium supplement for perimenopausal b
 |---|---|---|
 | Vitamin D | Helps the body absorb calcium | Sunlight, fortified foods, supplements |
 | Calcium | Builds and maintains bone density | Dairy, ragi, sesame, leafy greens |
-| Vitamin K2 | May help direct calcium to bone over soft tissue | Fermented foods (limited in Indian diets), supplements |
+| Vitamin K2 | May help direct calcium to bone over soft tissue | Fermented foods (limited in diets), supplements |
 
 ## Frequently Asked Questions
 
@@ -77,7 +77,7 @@ If you've already started a vitamin D or calcium supplement for perimenopausal b
 No, not yet. The research is promising but still considered preliminary compared to the much larger evidence base supporting vitamin D and calcium, which remain the better-established first choices.
 
 **Can I just eat more leafy greens instead of taking a K2 supplement?**
-Leafy greens are rich in vitamin K1, not K2, so they do not substitute for K2 specifically. If you want more dietary K2, fermented foods like natto or certain aged cheeses are the richest sources, though these are uncommon in most Indian diets.
+Leafy greens are rich in vitamin K1, not K2, so they do not substitute for K2 specifically. If you want more dietary K2, fermented foods like natto or certain aged cheeses are the richest sources, though these are uncommon in most diets.
 
 **I'm on blood thinners. Can I still take vitamin K2?**
 This requires a direct conversation with your doctor before starting. Vitamin K2 can meaningfully affect how well blood-thinning medication works, and your doctor may need to adjust monitoring or dosing if you do take it.

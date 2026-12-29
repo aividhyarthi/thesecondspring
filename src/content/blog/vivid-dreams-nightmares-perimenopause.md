@@ -56,9 +56,9 @@ You already know perimenopause can wreck your sleep, the 3am wake-ups and the ni
 </div>
 </div>
 
-## In the Indian Context
+## In everyday life
 
-**Dream disturbance is rarely something Indian women bring up with their doctor directly, it tends to get mentioned only in passing, if at all, buried under the more "obvious" complaints like hot flashes or heavy periods.** Part of this is cultural, dreams are often framed as something to interpret spiritually or simply move past, rather than a symptom worth discussing medically. It is worth naming it specifically at your next appointment if it is affecting your sleep quality or daytime functioning, since your gynaecologist can factor it into the bigger picture of how your sleep and hormones are interacting, rather than treating it as unrelated or unimportant. If joint-family living means your sleep is already compromised by shared rooms or caregiving responsibilities through the night, mentioning both factors together gives your doctor a more complete picture than either alone.
+**Dream disturbance is rarely something women in India bring up with their doctor directly, it tends to get mentioned only in passing, if at all, buried under the more "obvious" complaints like hot flashes or heavy periods.** Part of this is cultural, dreams are often framed as something to interpret spiritually or simply move past, rather than a symptom worth discussing medically. It is worth naming it specifically at your next appointment if it is affecting your sleep quality or daytime functioning, since your gynaecologist can factor it into the bigger picture of how your sleep and hormones are interacting, rather than treating it as unrelated or unimportant. If joint-family living means your sleep is already compromised by shared rooms or caregiving responsibilities through the night, mentioning both factors together gives your doctor a more complete picture than either alone.
 
 ## Table: What Might Be Shaping Your Dreams
 

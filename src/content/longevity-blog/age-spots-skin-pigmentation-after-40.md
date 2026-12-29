@@ -10,16 +10,16 @@ image: "https://images.unsplash.com/photo-1748159998082-075b29862fb2?w=1200&h=67
 imageAlt: "Close-up of a hand with visible skin texture resting on a light-coloured fabric"
 ---
 
-Somewhere in their 40s, many people notice flat brown or dark patches appearing on their face, the backs of their hands, or their forearms, areas that spend the most time in daylight over a lifetime. These are often called age spots, sun spots, or liver spots, even though they have nothing to do with the liver. For Indian skin tones specifically, pigmentation changes can also show up as broader patchy darkening, particularly around the cheeks and upper lip, a pattern often called melasma.
+Somewhere in their 40s, many people notice flat brown or dark patches appearing on their face, the backs of their hands, or their forearms, areas that spend the most time in daylight over a lifetime. These are often called age spots, sun spots, or liver spots, even though they have nothing to do with the liver. For skin tones specifically, pigmentation changes can also show up as broader patchy darkening, particularly around the cheeks and upper lip, a pattern often called melasma.
 
 This article covers why pigmentation changes happen with age, how to tell ordinary age spots apart from something that needs a dermatologist's attention, and what genuinely helps, as opposed to what gets marketed heavily with little evidence behind it.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Age spots and patchy pigmentation after 40 are mostly caused by cumulative sun exposure interacting with pigment-producing skin cells over decades, and in Indian skin, hormonal factors and friction or inflammation can add to this, as in melasma. Most pigmentation of this kind is harmless and cosmetic, though any new, changing, or irregular-looking spot should be checked by a doctor to rule out something more concerning. Daily sunscreen is the single most effective and evidence-backed step, both for prevention and for keeping existing spots from darkening further.</p>
+<p>Age spots and patchy pigmentation after 40 are mostly caused by cumulative sun exposure interacting with pigment-producing skin cells over decades, and in skin, hormonal factors and friction or inflammation can add to this, as in melasma. Most pigmentation of this kind is harmless and cosmetic, though any new, changing, or irregular-looking spot should be checked by a doctor to rule out something more concerning. Daily sunscreen is the single most effective and evidence-backed step, both for prevention and for keeping existing spots from darkening further.</p>
 <ul>
 <li>Cumulative sun exposure is the main driver of age spots (solar lentigines)</li>
-<li>Melasma, common in Indian skin, often has a hormonal component and tends to worsen with sun exposure</li>
+<li>Melasma, common in skin, often has a hormonal component and tends to worsen with sun exposure</li>
 <li>Daily broad-spectrum sunscreen is the most evidence-backed step you can take</li>
 <li>Unregulated skin-lightening creams sold in India can contain banned ingredients and cause harm</li>
 <li>Any new, irregular, or changing spot should be examined by a doctor, not self-diagnosed</li>
@@ -30,13 +30,13 @@ This article covers why pigmentation changes happen with age, how to tell ordina
 
 **Skin pigment comes from melanin, produced by cells called melanocytes, and over decades of sun exposure these cells can cluster or become locally overactive in certain spots, producing the flat brown patches known as solar lentigines, commonly called age spots.** This is a direct, cumulative effect of ultraviolet exposure over a lifetime rather than a sudden event, which is why age spots typically appear on areas that have had the most sun: the face, the backs of the hands, the forearms, and the upper chest.
 
-### Melasma: a different, more Indian-specific pattern
+### Melasma: a different, more specific pattern
 
-**Melasma shows up as broader, often symmetrical patches of darker pigmentation, most commonly across the cheeks, forehead, nose, and upper lip, and it is especially common in Indian and other darker-skinned populations.** Unlike simple age spots, melasma has a stronger hormonal link, often appearing or worsening during pregnancy, with hormonal contraceptive use, or around perimenopause, and it is made notably worse by sun exposure and sometimes by heat. It tends to be more stubborn to treat than ordinary age spots and often needs a dermatologist's guidance for a realistic treatment plan.
+**Melasma shows up as broader, often symmetrical patches of darker pigmentation, most commonly across the cheeks, forehead, nose, and upper lip, and it is especially common in and other darker-skinned populations.** Unlike simple age spots, melasma has a stronger hormonal link, often appearing or worsening during pregnancy, with hormonal contraceptive use, or around perimenopause, and it is made notably worse by sun exposure and sometimes by heat. It tends to be more stubborn to treat than ordinary age spots and often needs a dermatologist's guidance for a realistic treatment plan.
 
 ### Post-inflammatory pigmentation
 
-A third common pattern in Indian skin is darkening left behind after acne, an insect bite, a cut, a burn, or any skin inflammation, called post-inflammatory hyperpigmentation. This becomes more noticeable with age partly because skin takes longer to turn over and clear pigment as the decades pass, and partly because the cumulative number of minor skin injuries over a lifetime simply adds up.
+A third common pattern in skin is darkening left behind after acne, an insect bite, a cut, a burn, or any skin inflammation, called post-inflammatory hyperpigmentation. This becomes more noticeable with age partly because skin takes longer to turn over and clear pigment as the decades pass, and partly because the cumulative number of minor skin injuries over a lifetime simply adds up.
 
 | Type of pigmentation | Typical pattern | Main driver |
 |---|---|---|
@@ -57,7 +57,7 @@ A third common pattern in Indian skin is darkening left behind after acne, an in
 </div>
 </div>
 
-**Beyond sunscreen, a dermatologist can offer a range of evidence-based options depending on the type and depth of pigmentation, including certain topical prescriptions, chemical peels, or laser-based treatments.** These work best when matched to the specific type of pigmentation and skin tone involved, which is exactly why a proper in-person assessment tends to produce better, safer results than trying a sequence of over-the-counter creams based on marketing claims alone. A dermatologist consultation in most Indian cities typically costs somewhere in the range of ₹500 to ₹1,500, which is a reasonable investment before committing to any ongoing treatment.
+**Beyond sunscreen, a dermatologist can offer a range of evidence-based options depending on the type and depth of pigmentation, including certain topical prescriptions, chemical peels, or laser-based treatments.** These work best when matched to the specific type of pigmentation and skin tone involved, which is exactly why a proper in-person assessment tends to produce better, safer results than trying a sequence of over-the-counter creams based on marketing claims alone. A dermatologist consultation in most cities typically costs somewhere in the range of ₹500 to ₹1,500, which is a reasonable investment before committing to any ongoing treatment.
 
 ## A genuine safety warning: unregulated skin-lightening creams
 

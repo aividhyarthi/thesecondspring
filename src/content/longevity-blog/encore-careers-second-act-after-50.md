@@ -1,6 +1,6 @@
 ---
 title: "Encore Careers: Why Starting Something New After 50 Might Add Years to Your Life"
-description: "A growing number of Indians are launching a second career, consultancy, or business well after 50, and the longevity case for it is stronger than the financial one alone. Here is why continued meaningful work matters, and how to plan an encore career sensibly."
+description: "A growing number of people in India are launching a second career, consultancy, or business well after 50, and the longevity case for it is stronger than the financial one alone. Here is why continued meaningful work matters, and how to plan an encore career sensibly."
 pubDate: 2026-09-13T10:18:07Z
 author: "Sanjay Verma"
 tags: ["purpose", "healthy ageing", "mental health", "longevity", "midlife health"]
@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1758272422634-e8ed8e252a14?w=1200&h=67
 imageAlt: "A middle-aged professional working confidently at a desk"
 ---
 
-Retirement used to mean a fairly clean stop, a defined end date after which work ended and leisure began. That model is shifting, and not only for financial reasons. A growing number of Indians in their 50s and 60s are choosing to start something new after their primary career winds down, a consultancy, a small business, a teaching role, a return to a long-set-aside interest turned into paid work.
+Retirement used to mean a fairly clean stop, a defined end date after which work ended and leisure began. That model is shifting, and not only for financial reasons. A growing number of people in India in their 50s and 60s are choosing to start something new after their primary career winds down, a consultancy, a small business, a teaching role, a return to a long-set-aside interest turned into paid work.
 
 The financial case for this is obvious enough in a country where formal pensions cover a minority of workers. What is less discussed is the longevity case, and it turns out to be substantial on its own, independent of whether the money is strictly necessary.
 

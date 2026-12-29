@@ -17,7 +17,7 @@ Somewhere between managing the house, a job, ageing parents, and a body that fee
 <ul>
 <li>Creative and hands-on activities measurably lower cortisol, the body's main stress hormone</li>
 <li>Absorption (losing track of time) matters more than skill level or outcome</li>
-<li>Guilt about "wasting time" is one of the biggest barriers for Indian women specifically</li>
+<li>Guilt about "wasting time" is one of the biggest barriers for women specifically</li>
 <li>Group hobbies add a social benefit on top of the stress-relief benefit</li>
 <li>Starting small and scheduled beats waiting for free time to appear on its own</li>
 </ul>
@@ -41,7 +41,7 @@ Somewhere between managing the house, a job, ageing parents, and a body that fee
 
 **It counters the isolation many women describe in perimenopause.** Friendships often thin out during this stage, partly from sheer exhaustion and partly from feeling less like yourself socially. A class, a group activity, or even an online community around a hobby rebuilds some of that connection without requiring the emotional labour a deep friendship conversation can take when you are already depleted.
 
-**It is one of the few areas of life not tied to output or caregiving.** For many Indian women, almost every hour of the day is allocated to someone else's needs, work, children, ageing parents, household management. A hobby, done for no reason other than that you enjoy it, is a genuinely rare category of time, and that rarity is part of why it matters so much psychologically.
+**It is one of the few areas of life not tied to output or caregiving.** For many women, almost every hour of the day is allocated to someone else's needs, work, children, ageing parents, household management. A hobby, done for no reason other than that you enjoy it, is a genuinely rare category of time, and that rarity is part of why it matters so much psychologically.
 
 ## What Kind of Hobby Actually Works?
 
@@ -55,7 +55,7 @@ Somewhere between managing the house, a job, ageing parents, and a body that fee
 
 ## Overcoming the Guilt: "I Don't Have Time for This"
 
-**Name the guilt honestly, because it is usually the real barrier, not time itself.** Many Indian women, especially those managing a household alongside a job, have internalised the idea that time spent purely on personal enjoyment is indulgent or selfish, particularly once there are children or ageing parents to look after. This belief is common, understandable given how most of us were raised, and worth actively challenging rather than accepting as fact.
+**Name the guilt honestly, because it is usually the real barrier, not time itself.** Many women, especially those managing a household alongside a job, have internalised the idea that time spent purely on personal enjoyment is indulgent or selfish, particularly once there are children or ageing parents to look after. This belief is common, understandable given how most of us were raised, and worth actively challenging rather than accepting as fact.
 
 **Reframe it as maintenance, not luxury.** A body and mind under chronic stress function worse across every domain, including as a parent, an employee, and a caregiver. Twenty minutes of genuine stress relief a few times a week is not time taken away from your responsibilities; it is what keeps you able to meet them without burning out.
 
@@ -72,9 +72,9 @@ Somewhere between managing the house, a job, ageing parents, and a body that fee
 | Group class (art, dance, choir) | Social connection plus stress relief together | One weekly session |
 | Journaling or creative writing | Processing emotions, especially anger or grief that has no other outlet | 10-15 minutes, as needed |
 
-## In the Indian Context
+## In everyday life
 
-Many Indian women gave up a hobby somewhere around marriage or the arrival of children, not through a single decision but through years of small deprioritisations, and by perimenopause it can feel like too much of a stretch, both in time and in confidence, to pick it back up. It is worth knowing this is an extremely common pattern, not a personal failing, and that community centres, local cultural associations, and even WhatsApp-organised neighbourhood groups across Indian cities and towns increasingly run affordable classes (painting, classical or folk music, yoga, cooking, gardening clubs) specifically aimed at women returning to something they once loved. If guilt or low mood is what is really standing between you and this, rather than time itself, [our community](/community) has other women's honest accounts of navigating exactly this, and our [free symptom check](/quiz) can help you see whether low mood or fatigue is playing a bigger role than you realise.
+Many women gave up a hobby somewhere around marriage or the arrival of children, not through a single decision but through years of small deprioritisations, and by perimenopause it can feel like too much of a stretch, both in time and in confidence, to pick it back up. It is worth knowing this is an extremely common pattern, not a personal failing, and that community centres, local cultural associations, and even WhatsApp-organised neighbourhood groups across cities and towns increasingly run affordable classes (painting, classical or folk music, yoga, cooking, gardening clubs) specifically aimed at women returning to something they once loved. If guilt or low mood is what is really standing between you and this, rather than time itself, [our community](/community) has other women's honest accounts of navigating exactly this, and our [free symptom check](/quiz) can help you see whether low mood or fatigue is playing a bigger role than you realise.
 
 ## Frequently Asked Questions
 

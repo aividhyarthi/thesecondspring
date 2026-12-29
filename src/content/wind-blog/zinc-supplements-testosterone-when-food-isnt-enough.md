@@ -56,7 +56,7 @@ A man reads that zinc matters for testosterone, checks his diet, decides it's pr
 </div>
 </div>
 
-## What should an Indian man check before buying a zinc supplement?
+## What should a man check before buying a zinc supplement?
 
 **India's supplement market is loosely regulated compared to pharmaceuticals, which means labelled dosage and actual content can vary meaningfully between brands, and quality control isn't guaranteed just because a product is sold widely.** Look for products from established, traceable manufacturers, be wary of "testosterone booster" blends that bundle zinc with a long list of other unproven ingredients at unclear doses, and remember that a higher price or bigger claim on the label is not evidence of a better or purer product.
 

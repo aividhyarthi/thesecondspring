@@ -16,7 +16,7 @@ This is not a fear-based topic. It is a practical one, especially after 40, when
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Water quality varies significantly across India by region and source, with concerns ranging from microbial contamination in some municipal supplies to excess fluoride, nitrates, or heavy metals like arsenic in certain groundwater areas. For most urban Indians, a properly maintained household filter suited to your local water source, along with periodic water testing where affordable, is the practical way to reduce long-term exposure, and this becomes more relevant, not less, as you get older.</p>
+<p>Water quality varies significantly across India by region and source, with concerns ranging from microbial contamination in some municipal supplies to excess fluoride, nitrates, or heavy metals like arsenic in certain groundwater areas. For most urban people in India, a properly maintained household filter suited to your local water source, along with periodic water testing where affordable, is the practical way to reduce long-term exposure, and this becomes more relevant, not less, as you get older.</p>
 <ul>
 <li>India's water quality problems vary a great deal by region and source, not uniform nationwide</li>
 <li>Microbial contamination, excess fluoride, and groundwater arsenic are the most documented concerns</li>
@@ -70,7 +70,7 @@ The key phrase is "well-maintained." A reverse osmosis or carbon filter with an 
 
 ## What can I actually do about this practically?
 
-Start by finding out, as specifically as you can, where your household water actually comes from, municipal supply, a housing society borewell, or a mix, since this determines which contaminants are realistically relevant to you. If you are on groundwater or a borewell, get a basic water test done, many municipal labs and private services in Indian cities offer this at reasonable cost, rather than guessing. Choose or upgrade filtration based on what the test or your regional water profile actually shows, not on marketing claims about "purity" in the abstract. Maintain the filter on schedule, since an unmaintained filter can do more harm than good. If you live in an area with known fluoride or arsenic concerns, this is worth discussing with your doctor, particularly if you have existing kidney or thyroid concerns, since some of these exposures interact with those conditions.
+Start by finding out, as specifically as you can, where your household water actually comes from, municipal supply, a housing society borewell, or a mix, since this determines which contaminants are realistically relevant to you. If you are on groundwater or a borewell, get a basic water test done, many municipal labs and private services in cities offer this at reasonable cost, rather than guessing. Choose or upgrade filtration based on what the test or your regional water profile actually shows, not on marketing claims about "purity" in the abstract. Maintain the filter on schedule, since an unmaintained filter can do more harm than good. If you live in an area with known fluoride or arsenic concerns, this is worth discussing with your doctor, particularly if you have existing kidney or thyroid concerns, since some of these exposures interact with those conditions.
 
 ## Frequently Asked Questions
 

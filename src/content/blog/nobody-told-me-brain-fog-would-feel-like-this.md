@@ -65,9 +65,9 @@ Oestrogen does more than regulate the menstrual cycle. It plays a direct role in
 
 If your pattern looks more like the second column, particularly if a family member has raised concerns you have not noticed yourself, it is worth a direct conversation with a doctor about further evaluation, separate from a general perimenopause discussion.
 
-## In the Indian Context
+## In everyday life
 
-Brain fog is rarely discussed openly in Indian workplaces or families, where cognitive slips are more likely to be quietly worried over than mentioned aloud, and where women managing a household, ageing parents, and a job at once often assume any forgetfulness is simply the cost of doing too much. It rarely occurs to anyone, including many doctors, to ask about hormones in this context. If brain fog is affecting your work, it is worth knowing this is a recognised, real symptom, not a personal or professional failing, and worth raising directly with a gynaecologist rather than absorbing quietly as "just how things are now."
+Brain fog is rarely discussed openly in workplaces or families, where cognitive slips are more likely to be quietly worried over than mentioned aloud, and where women managing a household, ageing parents, and a job at once often assume any forgetfulness is simply the cost of doing too much. It rarely occurs to anyone, including many doctors, to ask about hormones in this context. If brain fog is affecting your work, it is worth knowing this is a recognised, real symptom, not a personal or professional failing, and worth raising directly with a gynaecologist rather than absorbing quietly as "just how things are now."
 
 ## Frequently Asked Questions
 

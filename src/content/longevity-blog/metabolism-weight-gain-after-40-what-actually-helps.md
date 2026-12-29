@@ -40,7 +40,7 @@ This article separates what genuinely changes in metabolism after 40 from what i
 
 **Strength training is the single most evidence-backed countermeasure to age-related muscle loss**, and by extension, to the metabolic slowdown that comes with it. Building or even just preserving muscle mass through resistance exercise, two to three sessions a week, raises resting energy expenditure and improves the body's ability to manage blood sugar, which matters for long-term weight and metabolic health together.
 
-**Adequate protein intake matters more after 40, not less.** Many Indian diets, especially vegetarian ones, run on the lower side for protein relative to what ageing muscle needs to maintain itself. Spreading protein-rich foods such as dal, paneer, eggs, curd, and sprouts across meals, rather than concentrating it all at dinner, supports muscle maintenance better than one large protein-heavy meal.
+**Adequate protein intake matters more after 40, not less.** Many diets, especially vegetarian ones, run on the lower side for protein relative to what ageing muscle needs to maintain itself. Spreading protein-rich foods such as dal, paneer, eggs, curd, and sprouts across meals, rather than concentrating it all at dinner, supports muscle maintenance better than one large protein-heavy meal.
 
 <div class="ig">
 <div class="ig-head">WHAT ACTUALLY MOVES THE NEEDLE AFTER 40</div>

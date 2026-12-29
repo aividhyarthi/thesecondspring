@@ -7,7 +7,7 @@ tags: ["career change", "side business", "identity", "confidence", "testosterone
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man working at a laptop at a home desk in the evening, notebook and papers beside him"
+imageAlt: "A middle-aged man working at a laptop at a home desk in the evening, notebook and papers beside him"
 ---
 
 Sandeep is 47, works a steady but flat corporate job, and has been quietly building a consulting side practice on weekends for the past eight months. Some nights he comes home from the day job, eats dinner in ten minutes, and sits down to work on the second thing until midnight. Other nights he can barely keep his eyes open by 9 pm and the laptop stays shut. He assumed this was just how starting something new feels. What he hadn't connected is that his testosterone, tested a few months earlier at his wife's insistence, was in the low-normal range, and that the erratic energy wasn't a discipline problem. It was partly hormonal.
@@ -38,7 +38,7 @@ A second career or side business in your 40s and 50s is one of the more common m
 
 ## Should you get tested before you commit to something big?
 
-**If the fatigue feels out of proportion to your workload, yes, it's worth a conversation with your doctor.** A simple morning blood test for total testosterone can tell you whether andropause or late-onset hypogonadism (LOH) is part of the picture, or whether the tiredness is coming from sleep, stress, undiagnosed diabetes, or thyroid issues, all of which are common in Indian men in this age group and easy to miss when everything gets blamed on "just being busy."
+**If the fatigue feels out of proportion to your workload, yes, it's worth a conversation with your doctor.** A simple morning blood test for total testosterone can tell you whether andropause or late-onset hypogonadism (LOH) is part of the picture, or whether the tiredness is coming from sleep, stress, undiagnosed diabetes, or thyroid issues, all of which are common in men in this age group and easy to miss when everything gets blamed on "just being busy."
 
 **This isn't about waiting for a lab report before you're allowed to start.** Most men who start a second career in midlife do so successfully without ever testing testosterone. The point is that if you're already struggling to sustain basic energy for your existing job, adding a demanding new venture on top without understanding why you're tired is setting yourself up to abandon it within a few months, which is worse for confidence than not starting at all.
 
@@ -66,7 +66,7 @@ A second career or side business in your 40s and 50s is one of the more common m
 
 ## What does family and financial pressure add to this picture?
 
-**In many Indian households, a second career or side business in midlife is not a purely personal choice, it's negotiated against a joint family's expectations and a household budget with school fees, ageing parents, and a home loan already accounted for.** That pressure is its own source of cortisol, and chronic stress hormones work against testosterone over time, which is part of why the fatigue can feel self-reinforcing: stress about the venture's financial stakes adds to the hormonal dip that's already making the venture harder to sustain.
+**In many households, a second career or side business in midlife is not a purely personal choice, it's negotiated against a joint family's expectations and a household budget with school fees, ageing parents, and a home loan already accounted for.** That pressure is its own source of cortisol, and chronic stress hormones work against testosterone over time, which is part of why the fatigue can feel self-reinforcing: stress about the venture's financial stakes adds to the hormonal dip that's already making the venture harder to sustain.
 
 **Being upfront with a spouse or family about the realistic timeline helps more than most men expect.** A second income stream that takes eighteen months to become meaningful, openly stated, causes far less household tension than an unspoken assumption that it should be profitable within three.
 
@@ -84,7 +84,7 @@ That's a personal call, but being honest about your realistic weekly bandwidth, 
 **Does testosterone replacement therapy help with motivation for a new venture?**
 For men clinically diagnosed with low testosterone or LOH, TRT prescribed and monitored by a doctor can improve energy, mood, and motivation for some. It is not a shortcut to entrepreneurial drive on its own and is never appropriate to start without proper diagnosis and supervision.
 
-A second career or side business in midlife is genuinely achievable, and plenty of Indian men build real success stories this way. What changes after 40 is the energy budget you're working with, and respecting that budget, rather than fighting it, is often what makes the difference between a venture that survives its first hard year and one that quietly gets abandoned.
+A second career or side business in midlife is genuinely achievable, and plenty of men build real success stories this way. What changes after 40 is the energy budget you're working with, and respecting that budget, rather than fighting it, is often what makes the difference between a venture that survives its first hard year and one that quietly gets abandoned.
 
 ---
 

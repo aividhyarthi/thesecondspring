@@ -63,9 +63,9 @@ It is common to feel a flash of guilt for being upset about aging, as though car
 
 Most women describe this acute, overwhelming version of the feeling as concentrated in the earlier, most volatile stretch of perimenopause, when hormone swings are sharpest and the most symptoms are new and unfamiliar at once. As individual symptoms get identified and treated, whether through hormone therapy, sleep support, or simply time and adjustment, and as the transition becomes familiar rather than alarming, the sense of sudden aging tends to soften into something closer to ordinary adjustment. It does not mean the physical changes reverse; it means the emotional intensity around them typically eases.
 
-## In the Indian Context
+## In everyday life
 
-Aging carries specific weight in many Indian households, where a woman's role often shifts visibly around this life stage, sometimes toward caring for aging parents-in-law while her own body is changing, sometimes toward pressure to "settle down" into a quieter, less visible version of herself. Conversations about a woman's own aging are rarely centred in joint-family life the way conversations about children's or elders' needs are, which can leave this particular grief feeling like it has no obvious place to be spoken aloud. It is worth deliberately making space for it anyway, whether with a doctor, a counsellor, or a community of women going through the same stage, rather than folding it quietly into everything else you are already managing.
+Aging carries specific weight in many households, where a woman's role often shifts visibly around this life stage, sometimes toward caring for aging parents-in-law while her own body is changing, sometimes toward pressure to "settle down" into a quieter, less visible version of herself. Conversations about a woman's own aging are rarely centred in joint-family life the way conversations about children's or elders' needs are, which can leave this particular grief feeling like it has no obvious place to be spoken aloud. It is worth deliberately making space for it anyway, whether with a doctor, a counsellor, or a community of women going through the same stage, rather than folding it quietly into everything else you are already managing.
 
 ## Frequently Asked Questions
 

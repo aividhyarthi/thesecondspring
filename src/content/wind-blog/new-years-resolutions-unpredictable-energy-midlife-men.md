@@ -7,7 +7,7 @@ tags: ["New Year's resolutions", "goal-setting", "energy", "planning", "testoste
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man writing in a planner at his desk, reflecting on the year ahead"
+imageAlt: "A middle-aged man writing in a planner at his desk, reflecting on the year ahead"
 ---
 
 Every December, the same ritual plays out: pick a big goal, commit hard on January 1st, and by February the resolution has quietly died. For many men in their 40s and 50s, the problem isn't a lack of willpower. It's that the resolution assumed a version of daily energy that no longer matches reality: some days you're sharp and motivated, others you're running on fumes for reasons that have nothing to do with discipline.

@@ -67,9 +67,9 @@ Not quite, and the distinction matters for how you respond to it. Disliking your
 | Improving sleep | Interoceptive accuracy (your ability to read your own signals) | 2-6 weeks |
 | Talking to a doctor about symptom management | Underlying hormonal contributors | Varies, often 4-8 weeks after starting treatment |
 
-## In the Indian Context
+## In everyday life
 
-Many Indian women are raised to relate to their bodies functionally, in terms of duty and service to family, rather than as something to feel present in or attuned to for its own sake, which can make this particular kind of disconnection even harder to name or take seriously as a real experience worth addressing. There is often little space or language for saying "my body doesn't feel like mine" without it sounding vague or self-indulgent. It isn't. If this resonates, a good starting point can be as simple as five quiet minutes a day with no task attached, just noticing physical sensation, before raising it with a doctor if it persists or feels distressing. The `/community` space can also be a useful place to see that this experience is far more common and far less strange than it feels in the moment.
+Many women in India are raised to relate to their bodies functionally, in terms of duty and service to family, rather than as something to feel present in or attuned to for its own sake, which can make this particular kind of disconnection even harder to name or take seriously as a real experience worth addressing. There is often little space or language for saying "my body doesn't feel like mine" without it sounding vague or self-indulgent. It isn't. If this resonates, a good starting point can be as simple as five quiet minutes a day with no task attached, just noticing physical sensation, before raising it with a doctor if it persists or feels distressing. The `/community` space can also be a useful place to see that this experience is far more common and far less strange than it feels in the moment.
 
 ## Frequently Asked Questions
 

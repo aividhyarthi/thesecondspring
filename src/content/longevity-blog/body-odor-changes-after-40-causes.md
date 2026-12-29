@@ -67,7 +67,7 @@ It is rarely talked about openly, but many people in their 40s and beyond notice
 
 ## India's climate makes this genuinely harder, not a personal failing
 
-**For much of the year, large parts of India deal with heat and humidity that increase sweating and make any body odor more noticeable**, regardless of age. It is worth naming this plainly: managing body odor in an Indian climate after 40 is a genuinely harder task than doing so in a cooler, drier climate, and reaching for breathable fabrics, more frequent washing during peak humidity months, and patience with the adjustment is a reasonable response, not something to feel embarrassed about.
+**For much of the year, large parts of India deal with heat and humidity that increase sweating and make any body odor more noticeable**, regardless of age. It is worth naming this plainly: managing body odor in a climate after 40 is a genuinely harder task than doing so in a cooler, drier climate, and reaching for breathable fabrics, more frequent washing during peak humidity months, and patience with the adjustment is a reasonable response, not something to feel embarrassed about.
 
 ## Frequently Asked Questions
 

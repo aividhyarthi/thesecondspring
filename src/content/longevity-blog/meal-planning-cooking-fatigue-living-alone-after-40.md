@@ -54,7 +54,7 @@ Protein (dal, eggs, paneer, fish, chicken) and fresh vegetables are usually the 
 
 ## Is help from outside the kitchen a reasonable option?
 
-**Yes, and this is worth saying plainly: a tiffin service, a part-time cook a few days a week, or an informal cooking exchange with a neighbour or sibling is a completely reasonable solution**, not a sign of having given up on cooking. Many urban Indian tiffin services now cater specifically to single older adults with lower-oil, home-style meals. The goal is consistent, balanced eating, not personally performing every step of the process out of a sense of obligation.
+**Yes, and this is worth saying plainly: a tiffin service, a part-time cook a few days a week, or an informal cooking exchange with a neighbour or sibling is a completely reasonable solution**, not a sign of having given up on cooking. Many urban tiffin services now cater specifically to single older adults with lower-oil, home-style meals. The goal is consistent, balanced eating, not personally performing every step of the process out of a sense of obligation.
 
 ### Comparing common approaches
 

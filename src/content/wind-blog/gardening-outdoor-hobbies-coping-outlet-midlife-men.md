@@ -49,9 +49,9 @@ Gardening and other outdoor hobbies aren't a cure for andropause symptoms, but a
 
 ## How do you actually start, especially in a small urban home?
 
-**You don't need land, a balcony or terrace is enough.** Container gardening with pots on a balcony, window ledge, or terrace works well in Indian apartment living. Hardy, forgiving plants like tulsi, curry leaf, chilli, mint, and marigold are a good starting point for someone with no prior experience, since they tolerate mistakes and give quick visible feedback.
+**You don't need land, a balcony or terrace is enough.** Container gardening with pots on a balcony, window ledge, or terrace works well in apartment living. Hardy, forgiving plants like tulsi, curry leaf, chilli, mint, and marigold are a good starting point for someone with no prior experience, since they tolerate mistakes and give quick visible feedback.
 
-**Community and terrace gardening groups are growing in many Indian cities.** Housing societies increasingly have shared terrace or ground-floor garden spaces, and joining one adds a social element on top of the individual benefits, which is useful given how much social isolation itself affects midlife men's mood and hormonal health.
+**Community and terrace gardening groups are growing in many cities.** Housing societies increasingly have shared terrace or ground-floor garden spaces, and joining one adds a social element on top of the individual benefits, which is useful given how much social isolation itself affects midlife men's mood and hormonal health.
 
 **Consistency matters more than scale.** Ten minutes a day tending a few pots delivers more of the cortisol and sunlight benefit than an ambitious garden project abandoned after two weeks. Treat it like any other habit you're building: start small enough that you'll actually keep doing it.
 

@@ -118,11 +118,11 @@ If you are having three or more UTIs per year, please see a gynaecologist rather
 
 ---
 
-## The Indian Context
+## Everyday life
 
 Urinary leakage is one of the most stigmatised symptoms in India. Many women manage it silently for years, wearing pads, avoiding certain clothes, quietly mapping every bathroom in every location they visit. The cultural silence around anything to do with "down there" means that a treatable, hormonal symptom becomes a private burden carried alone for decades.
 
-Many Indian women also assume urinary changes are a consequence of childbirth and ageing, permanent, expected, something to manage rather than address. This is incorrect. While childbirth does affect pelvic floor function, the specific pattern of symptoms that emerges in perimenopause is hormonal and is directly addressable.
+Many women in India also assume urinary changes are a consequence of childbirth and ageing, permanent, expected, something to manage rather than address. This is incorrect. While childbirth does affect pelvic floor function, the specific pattern of symptoms that emerges in perimenopause is hormonal and is directly addressable.
 
 Discussing urinary symptoms with a gynaecologist is not something to be embarrassed about. It is a clinical symptom with a clinical cause and clinical solutions. Gynaecologists in India increasingly recognise GSM and pelvic floor issues, finding one who takes perimenopause seriously is worthwhile.
 

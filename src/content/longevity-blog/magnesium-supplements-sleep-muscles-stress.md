@@ -75,7 +75,7 @@ Magnesium has quietly become one of the most recommended supplements for midlife
 **How would I know if I am actually magnesium deficient?**
 A blood test can check magnesium levels, though blood levels do not always perfectly reflect the body's total magnesium stores. Symptoms like muscle cramps, fatigue, and poor sleep are nonspecific and can have many other causes, so it is worth discussing testing with your doctor rather than self-diagnosing from symptoms alone.
 
-**Can I get enough magnesium from an Indian diet without supplementing?**
+**Can I get enough magnesium from a diet without supplementing?**
 Yes, for many people. Whole grains, leafy greens, nuts, seeds, and legumes like rajma and chana are all reasonable magnesium sources, and a varied traditional diet can cover needs for many adults without a supplement being necessary.
 
 **Is magnesium safe to take every day long term?**

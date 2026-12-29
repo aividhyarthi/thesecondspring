@@ -1,6 +1,6 @@
 ---
 title: "Attending Multi-Day Weddings and Family Celebrations After 50: How to Enjoy Every Function Without Burning Out"
-description: "Sangeet, mehendi, haldi, the wedding, and the reception across three cities in five days can wear out even healthy older guests. Here is how to actually pace yourself through a multi-day Indian wedding without missing the joy of it."
+description: "Sangeet, mehendi, haldi, the wedding, and the reception across three cities in five days can wear out even healthy older guests. Here is how to actually pace yourself through a multi-day wedding without missing the joy of it."
 pubDate: 2026-09-23T10:17:42Z
 author: "Sunita Reddy"
 tags: ["travel health", "fatigue", "family health", "healthy ageing", "longevity"]
@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=67
 imageAlt: "A person resting quietly during a break in a long day of wedding festivities"
 ---
 
-An Indian wedding is rarely one event. It is a haldi, a mehendi, a sangeet with dancing until late, the wedding ceremony itself, and a reception, sometimes stretched across several days and more than one city, with travel, rich food, late nights, and constant socialising in between. For a guest in their 50s or 60s who genuinely wants to be part of every function, this can be a wonderful few days or a genuinely exhausting one, and the difference usually comes down to pacing rather than fitness.
+A wedding is rarely one event. It is a haldi, a mehendi, a sangeet with dancing until late, the wedding ceremony itself, and a reception, sometimes stretched across several days and more than one city, with travel, rich food, late nights, and constant socialising in between. For a guest in their 50s or 60s who genuinely wants to be part of every function, this can be a wonderful few days or a genuinely exhausting one, and the difference usually comes down to pacing rather than fitness.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>

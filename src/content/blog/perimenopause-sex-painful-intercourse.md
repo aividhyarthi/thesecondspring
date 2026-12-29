@@ -113,11 +113,11 @@ This is not about forcing yourself. It is about creating conditions where your b
 
 ---
 
-## The Indian Context
+## Everyday life
 
 In India, the sexual dimension of perimenopause is almost entirely absent from the conversation, in clinics, in families, and between women. Women who have painful sex do not bring it to their gynaecologist, partly out of embarrassment, partly because they assume it is "just ageing," and partly because they have learned that their bodies' needs in this department are not considered a priority.
 
-Many Indian doctors do not ask. The woman does not volunteer. The condition goes untreated.
+Many doctors do not ask. The woman does not volunteer. The condition goes untreated.
 
 GSM (including painful sex) is chronic and progressive, it gets worse over time without treatment, not better. This is the opposite of most perimenopause symptoms, which eventually stabilise. Which means that managing this proactively, in the perimenopause years, prevents a much more difficult-to-treat situation later.
 

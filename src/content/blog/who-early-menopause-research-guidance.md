@@ -39,7 +39,7 @@ The right care depends on the diagnosis and the person's circumstances. The WHO 
 
 ## What does this mean for India?
 
-The interview has a direct point of connection with India because Satalkar-Götz recalls her first hot flash while returning from a work trip to the country. But one personal experience cannot tell us how common early menopause or POI is among Indian women.
+The interview has a direct point of connection with India because Satalkar-Götz recalls her first hot flash while returning from a work trip to the country. But one personal experience cannot tell us how common early menopause or POI is among women.
 
 India needs more research into recognition, diagnosis, treatment access and the experiences of women who enter menopause earlier than expected. Awareness also needs to reach women outside major cities and those who may not have easy access to specialist reproductive healthcare.
 

@@ -31,7 +31,7 @@ These patterns are not built around one miracle ingredient. They emphasise an ov
 
 The authors also point to established cardiovascular risk factors such as blood pressure, apolipoprotein B-containing lipoproteins and excess adiposity. Managing these factors has a stronger evidence base than trying to change an experimental biological-age score.
 
-For Indian readers, the practical lesson is not that everyone must follow a Mediterranean menu. Dietary patterns need to work with local food habits, affordability, culture, medical needs and access. Indian meals can include vegetables, pulses, whole grains, nuts and other nutritious foods. Portion sizes, cooking methods, salt intake and the person's overall health also matter.
+For readers, the practical lesson is not that everyone must follow a Mediterranean menu. Dietary patterns need to work with local food habits, affordability, culture, medical needs and access. Meals can include vegetables, pulses, whole grains, nuts and other nutritious foods. Portion sizes, cooking methods, salt intake and the person's overall health also matter.
 
 ## Does intermittent fasting slow ageing?
 

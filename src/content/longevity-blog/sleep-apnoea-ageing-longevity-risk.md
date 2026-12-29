@@ -66,9 +66,9 @@ Treatment options range from weight management and positional therapy (avoiding 
 </div>
 </div>
 
-## Does Indian lifestyle and climate play any role?
+## Does lifestyle and climate play any role?
 
-Warmer, humid climates in parts of India can worsen nasal congestion and allergic rhinitis, both of which can narrow the airway further and contribute to snoring and apnoea severity. Air pollution, a significant issue in many Indian cities, similarly irritates the airway and has been linked in research to worse sleep quality generally. Addressing indoor air quality, managing allergies, and maintaining a healthy weight through Indian dietary patterns rich in vegetables, whole grains, and lean protein all support better sleep architecture as a side benefit alongside their other longevity value.
+Warmer, humid climates in parts of India can worsen nasal congestion and allergic rhinitis, both of which can narrow the airway further and contribute to snoring and apnoea severity. Air pollution, a significant issue in many cities, similarly irritates the airway and has been linked in research to worse sleep quality generally. Addressing indoor air quality, managing allergies, and maintaining a healthy weight through dietary patterns rich in vegetables, whole grains, and lean protein all support better sleep architecture as a side benefit alongside their other longevity value.
 
 ## Frequently Asked Questions
 

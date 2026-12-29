@@ -1,13 +1,13 @@
 ---
 title: "When Your Doctor Says It's Just Stress: What to Do Next"
-description: "Fatigue, low mood, and low libido keep getting written off as stress alone. Here's why that happens to midlife Indian men so often, and how to push for a proper evaluation without an argument."
+description: "Fatigue, low mood, and low libido keep getting written off as stress alone. Here's why that happens to midlife men so often, and how to push for a proper evaluation without an argument."
 pubDate: 2026-09-16T08:15:48Z
 author: "Rajesh Kumar"
 tags: ["health advocacy", "doctor visit", "stress", "andropause", "testosterone", "midlife health"]
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man sitting across from a doctor, looking unconvinced by the explanation he's just received"
+imageAlt: "A midlife man sitting across from a doctor, looking unconvinced by the explanation he's just received"
 ---
 
 Deepak, 49, went to his doctor three times in eight months for fatigue, low mood, and a libido that had quietly disappeared. Each time, the answer was some version of "you're under a lot of stress, try to relax more." He wasn't wrong to be stressed, but he also wasn't wrong that something felt physically off, and it took a fourth visit, with a specific request for a blood test, before anyone actually checked his testosterone. If a doctor has told you your symptoms are "just stress" and it didn't sit right with you, you're far from the only one.
@@ -17,7 +17,7 @@ Deepak, 49, went to his doctor three times in eight months for fatigue, low mood
 <p>Stress is a real and common explanation for many midlife symptoms, but it's also an easy default answer that can mean a doctor skips a fuller workup, especially for symptoms like fatigue, low libido, and mood changes that overlap heavily with both stress and low testosterone. You can ask directly for specific tests rather than accepting a verbal explanation alone.</p>
 <ul>
 <li>Stress and low testosterone cause overlapping symptoms, which makes "it's just stress" a plausible-sounding but sometimes incomplete answer</li>
-<li>Short consultation times in many Indian clinical settings make it easier to default to the quickest explanation</li>
+<li>Short consultation times in many clinical settings make it easier to default to the quickest explanation</li>
 <li>You have the right to ask specifically for blood work rather than accepting a diagnosis based on conversation alone</li>
 <li>Bringing a written symptom list changes how seriously a rushed consultation tends to go</li>
 <li>If one doctor won't investigate further, a second opinion is a reasonable and normal next step</li>
@@ -34,7 +34,7 @@ Chronic stress raises cortisol, and elevated cortisol over time can itself suppr
 
 ### The consultation-time problem
 
-In many Indian clinical settings, especially busy government hospitals and high-volume private clinics, **a routine consultation may run just a few minutes, leaving little room for a doctor to explore a multi-symptom picture in depth.** Under that time pressure, "manage your stress better" is a faster response to give than ordering blood work and scheduling a follow-up. This isn't necessarily a reflection of the doctor's competence, it's often a structural issue with how consultations are run, but it still leaves the patient without answers.
+In many clinical settings, especially busy government hospitals and high-volume private clinics, **a routine consultation may run just a few minutes, leaving little room for a doctor to explore a multi-symptom picture in depth.** Under that time pressure, "manage your stress better" is a faster response to give than ordering blood work and scheduling a follow-up. This isn't necessarily a reflection of the doctor's competence, it's often a structural issue with how consultations are run, but it still leaves the patient without answers.
 
 ## How do you tell the difference between stress and something more?
 

@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["relationships", "life", "india", "stress"]
 readTime: "9 min read"
 image: "https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=1200&h=675&fit=crop&q=80"
-imageAlt: "An older Indian couple sitting together at home during the day, representing a husband's retirement years"
+imageAlt: "An older couple sitting together at home during the day, representing a husband's retirement years"
 ---
 
 For decades, your home had a rhythm built around his working hours: mornings when he left, the quiet stretch of the day that was yours, evenings when he returned. Then he retires, often around the same years your own body starts changing in ways nobody fully prepared you for, and suddenly he is home all day, every day, right as you are managing hot flashes, mood swings, and a brain that does not always cooperate. Two major life transitions, landing in the same house, in the same years, is a genuinely common and genuinely under-discussed collision.
@@ -27,10 +27,10 @@ For decades, your home had a rhythm built around his working hours: mornings whe
 <div class="ig-head">Why This Collision Catches So Many Couples Off Guard</div>
 <div class="ig-body">
 <div class="ig-steps">
-<div class="ig-step"><div class="ig-step-num">1</div><div class="ig-step-text"><strong>The timing is not a coincidence.</strong> Many Indian men retire in their late 50s or early 60s, right in the window when their wives, often a few years younger, are deep in perimenopause themselves.</div></div>
+<div class="ig-step"><div class="ig-step-num">1</div><div class="ig-step-text"><strong>The timing is not a coincidence.</strong> Many men in India retire in their late 50s or early 60s, right in the window when their wives, often a few years younger, are deep in perimenopause themselves.</div></div>
 <div class="ig-step"><div class="ig-step-num">2</div><div class="ig-step-text"><strong>You each lose a different kind of structure at once.</strong> He loses the external structure of a workday, you lose the predictable solo stretches of your day, and neither of you necessarily planned for the other's adjustment on top of your own.</div></div>
 <div class="ig-step"><div class="ig-step-num">3</div><div class="ig-step-text"><strong>Old roles stop fitting without anyone deciding to change them.</strong> He may start "helping" in the kitchen or offering opinions on household routines you have run independently for years, which can feel supportive or intrusive depending on how it unfolds.</div></div>
-<div class="ig-step"><div class="ig-step-num">4</div><div class="ig-step-text"><strong>Neither transition gets talked about as openly as it should.</strong> Retirement is often framed as purely positive, "finally, rest," and perimenopause is still under-discussed in most Indian households, so both changes tend to go unnamed even as they visibly reshape daily life.</div></div>
+<div class="ig-step"><div class="ig-step-num">4</div><div class="ig-step-text"><strong>Neither transition gets talked about as openly as it should.</strong> Retirement is often framed as purely positive, "finally, rest," and perimenopause is still under-discussed in most households, so both changes tend to go unnamed even as they visibly reshape daily life.</div></div>
 </div>
 </div>
 </div>
@@ -43,7 +43,7 @@ For decades, your home had a rhythm built around his working hours: mornings whe
 
 ## How Does His Retirement Affect Him in Ways That Also Affect You?
 
-**Retirement, especially for men whose identity and daily structure were closely tied to their career, can bring a genuine loss of purpose, routine, and social contact that shows up as low mood, restlessness, or a kind of aimless hovering around the house.** This is not unique to Indian men, but joint family and social patterns here can make it more pronounced, since many men's social lives were built almost entirely around colleagues and work, with fewer independent friendships or hobbies to fall back on.
+**Retirement, especially for men whose identity and daily structure were closely tied to their career, can bring a genuine loss of purpose, routine, and social contact that shows up as low mood, restlessness, or a kind of aimless hovering around the house.** This is not unique to men, but joint family and social patterns here can make it more pronounced, since many men's social lives were built almost entirely around colleagues and work, with fewer independent friendships or hobbies to fall back on.
 
 **His adjustment difficulty often shows up as him seeking more of your attention, company, or involvement in his newly empty days, right when you have less emotional and cognitive bandwidth than usual to provide it.** Recognising this as his own transition, rather than simply an imposition on yours, can shift the conversation from blame toward a joint problem both of you are solving together.
 
@@ -64,7 +64,7 @@ For decades, your home had a rhythm built around his working hours: mornings whe
 | Old kitchen or household routines feel disrupted by his involvement | Agree clearly on what he takes on and how, rather than leaving it vague |
 | Both of you are irritable and short with each other | Name both transitions openly as simultaneous, not just your own |
 
-## In the Indian Context
+## In everyday life
 
 **Joint family dynamics can add another layer here, since a retired father or father-in-law at home may also shift the household's daily rhythm for other family members, not just the couple directly affected.** If elderly in-laws are also in the house, retirement can mean two generations of men now present during the day, which is worth acknowledging as its own additional adjustment rather than something you are expected to absorb silently.
 

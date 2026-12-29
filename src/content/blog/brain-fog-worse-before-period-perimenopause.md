@@ -63,9 +63,9 @@ Some weeks your mind feels reasonably clear. Then, like clockwork, a handful of 
 
 **Talk to your doctor if the pattern is severe or worsening.** For some women, hormone therapy that stabilises the cyclical drop, or in specific cases a low-dose SSRI used just during the luteal phase, can meaningfully reduce both the mood and cognitive symptoms of this window. This is a conversation worth having if the pattern is significantly affecting your work or daily life, not something you need to simply endure.
 
-## In the Indian Context
+## In everyday life
 
-Many Indian workplaces still have little flexibility for acknowledging cyclical symptoms, and naming a "bad brain fog week" tied to your cycle can feel harder to raise than a general, less specific complaint. Where possible, simply requesting flexibility around a demanding task in a particular week, without needing to explain the exact reason, is a reasonable and private way to work around this pattern. If period-related symptoms including cognitive ones are significantly disrupting your work or home life, it is worth a dedicated conversation with a gynaecologist rather than assuming this is simply something to push through, since effective options do exist.
+Many workplaces still have little flexibility for acknowledging cyclical symptoms, and naming a "bad brain fog week" tied to your cycle can feel harder to raise than a general, less specific complaint. Where possible, simply requesting flexibility around a demanding task in a particular week, without needing to explain the exact reason, is a reasonable and private way to work around this pattern. If period-related symptoms including cognitive ones are significantly disrupting your work or home life, it is worth a dedicated conversation with a gynaecologist rather than assuming this is simply something to push through, since effective options do exist.
 
 | Cycle phase | Typical oestrogen level | Typical cognitive experience |
 |---|---|---|

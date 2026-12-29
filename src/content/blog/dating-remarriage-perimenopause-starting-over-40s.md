@@ -9,7 +9,7 @@ image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=67
 imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
-Divorce, widowhood, or simply being newly single in your forties is hard enough on its own. Doing it while your body is also going through perimenopause, with its mood swings, hot flashes, low libido, and general sense of not quite recognising yourself, adds a layer almost nobody prepares you for. Add in Indian family and social expectations around remarriage at this age, often intense and often contradictory, and dating in your forties while perimenopausal becomes a genuinely unique experience that deserves its own honest conversation, not a footnote in either the divorce advice or the perimenopause advice.
+Divorce, widowhood, or simply being newly single in your forties is hard enough on its own. Doing it while your body is also going through perimenopause, with its mood swings, hot flashes, low libido, and general sense of not quite recognising yourself, adds a layer almost nobody prepares you for. Add in family and social expectations around remarriage at this age, often intense and often contradictory, and dating in your forties while perimenopausal becomes a genuinely unique experience that deserves its own honest conversation, not a footnote in either the divorce advice or the perimenopause advice.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -67,7 +67,7 @@ Divorce, widowhood, or simply being newly single in your forties is hard enough 
 | Family pressure around timing | Separate their urgency from any real biological urgency of your own |
 | Uncertainty about wanting a relationship at all | Both wanting one and not wanting one are valid outcomes at this stage |
 
-**In the Indian context**, remarriage after divorce or widowhood in your forties still carries real social weight in many communities, sometimes framed as a woman's last chance at stability, sometimes as something to be quietly discouraged depending on family attitudes, and rarely framed as simply your personal choice to make on your own timeline. Matchmaking conversations at this age, whether through family networks or matrimonial platforms, often do not account for perimenopause at all, leaving women to navigate these disclosures without much precedent to draw on. It can help to connect with other women who have been through this specific combination of midlife dating and hormonal change, through the /community space, since so much of this particular experience goes unspoken in ordinary family conversation.
+**In everyday life**, remarriage after divorce or widowhood in your forties still carries real social weight in many communities, sometimes framed as a woman's last chance at stability, sometimes as something to be quietly discouraged depending on family attitudes, and rarely framed as simply your personal choice to make on your own timeline. Matchmaking conversations at this age, whether through family networks or matrimonial platforms, often do not account for perimenopause at all, leaving women to navigate these disclosures without much precedent to draw on. It can help to connect with other women who have been through this specific combination of midlife dating and hormonal change, through the /community space, since so much of this particular experience goes unspoken in ordinary family conversation.
 
 ## Frequently Asked Questions
 

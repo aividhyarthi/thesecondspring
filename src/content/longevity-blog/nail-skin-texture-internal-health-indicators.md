@@ -40,7 +40,7 @@ Most of us glance at our nails only when they need trimming or a coat of polish,
 
 **Skin that has become noticeably thinner, more fragile, or slower to heal from small cuts and bruises than it used to is a common but genuinely useful signal of ageing skin, and sometimes of reduced circulation or blood sugar issues that are worth ruling out with a doctor**, particularly if it is a new change rather than a gradual one you have watched happen over years. **Persistent dryness that does not respond to regular moisturising can reflect thyroid problems**, since an underactive thyroid classically causes dry, coarse skin alongside fatigue and weight changes, both common and frequently underdiagnosed concerns after 40.
 
-**Dark, velvety patches of skin, especially around the neck, armpits, or groin, are worth mentioning to a doctor, since this pattern, known as acanthosis nigricans, is associated with insulin resistance and elevated blood sugar.** It is not a diagnosis on its own, but combined with other risk factors it is a reasonable prompt to get blood sugar checked, particularly for Indians, who carry a higher genetic predisposition to insulin resistance than many other populations.
+**Dark, velvety patches of skin, especially around the neck, armpits, or groin, are worth mentioning to a doctor, since this pattern, known as acanthosis nigricans, is associated with insulin resistance and elevated blood sugar.** It is not a diagnosis on its own, but combined with other risk factors it is a reasonable prompt to get blood sugar checked, particularly for people in India, who carry a higher genetic predisposition to insulin resistance than many other populations.
 
 | Sign | What it might reflect | Worth a doctor's visit? |
 |---|---|---|

@@ -1,13 +1,13 @@
 ---
 title: "Maca Root and Testosterone: What the Research Actually Shows"
-description: "Maca root is sold across Indian pharmacies and online stores as a libido and energy booster for men. Here is what the actual research says about its effect on testosterone, and what it may genuinely help with instead."
+description: "Maca root is sold across pharmacies and online stores as a libido and energy booster for men. Here is what the actual research says about its effect on testosterone, and what it may genuinely help with instead."
 pubDate: 2026-10-07T02:20:00Z
 author: "Arjun Mehta"
 tags: ["maca root", "supplements", "testosterone", "andropause", "libido", "midlife health"]
 readTime: "9 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man looking thoughtfully at a bottle of supplement powder"
+imageAlt: "A middle-aged man looking thoughtfully at a bottle of supplement powder"
 ---
 
 A man in his late 40s is scrolling through an online pharmacy app looking for something, anything, that might help his flagging energy and libido, when he comes across maca root capsules with a product description promising "natural testosterone support." He has heard the name before, usually attached to big claims, and he is not sure whether this is one more thing being sold to tired men or something with real science behind it. It is a fair question, and the honest answer sits somewhere in the middle.
@@ -18,7 +18,7 @@ A man in his late 40s is scrolling through an online pharmacy app looking for so
 <ul>
 <li>Human trials consistently show maca can improve libido, independent of any hormone change</li>
 <li>Most studies find no significant rise in testosterone, estrogen, or other sex hormones with maca use</li>
-<li>Quality and dose vary widely across Indian brands, since supplements are loosely regulated here</li>
+<li>Quality and dose vary widely across brands, since supplements are loosely regulated here</li>
 <li>Always tell your doctor before starting it, especially if you are on testosterone replacement therapy (TRT) or other medication</li>
 </ul>
 </div>

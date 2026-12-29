@@ -46,12 +46,12 @@ This is different from, say, vitamin D or omega-3, where decades of larger trial
 |---|---|---|
 | Senescent cells contribute to ageing biology | Reasonably well supported in lab and animal research | Exact role and how much it matters in healthy human ageing |
 | Quercetin and fisetin can act as senolytics in cell and animal studies | Shown in several animal and lab studies | Whether oral supplement doses achieve similar effects in humans |
-| Safety at supplement doses, short term | Appears generally well tolerated in small trials | Long-term safety and interaction data in Indian populations is thin |
+| Safety at supplement doses, short term | Appears generally well tolerated in small trials | Long-term safety and interaction data in populations in India is thin |
 | Meaningful anti-ageing benefit in healthy adults | Not established | This is the central open question |
 
 ## Natural food sources versus supplement doses
 
-**Quercetin is already part of a normal Indian diet** through onions, apples, berries when available, and certain leafy greens, typically in amounts far smaller than the doses used in research trials or sold in supplement form. This gap matters: eating quercetin-containing foods is a reasonable, low-risk dietary habit with other nutritional benefits, but it is a different proposition entirely from taking a concentrated supplement chasing a senolytic effect that remains unproven in humans.
+**Quercetin is already part of a normal diet** through onions, apples, berries when available, and certain leafy greens, typically in amounts far smaller than the doses used in research trials or sold in supplement form. This gap matters: eating quercetin-containing foods is a reasonable, low-risk dietary habit with other nutritional benefits, but it is a different proposition entirely from taking a concentrated supplement chasing a senolytic effect that remains unproven in humans.
 
 Fisetin's dietary sources are more limited (mainly strawberries, in modest amounts), which is part of why supplement versions concentrate it well beyond what diet alone provides.
 
@@ -78,7 +78,7 @@ Fisetin's dietary sources are more limited (mainly strawberries, in modest amoun
 No credible evidence supports a "reverse ageing" claim in humans. The underlying research on senescent cells is genuinely promising, but it has not yet translated into proven anti-ageing benefits from oral supplements in people.
 
 **Are quercetin and fisetin safe to take together?**
-Small trials combining the two have generally reported them as tolerable short term, but comprehensive long-term safety data, especially for Indian adults with varying health conditions, is limited. This is exactly the kind of decision to make with your doctor, not alone.
+Small trials combining the two have generally reported them as tolerable short term, but comprehensive long-term safety data, especially for adults in India with varying health conditions, is limited. This is exactly the kind of decision to make with your doctor, not alone.
 
 **Is it better to just eat quercetin-rich foods instead of taking a supplement?**
 For most people, yes, in the sense that eating onions, apples, and berries regularly is a well-established, low-risk dietary habit with its own nutritional value, whereas the concentrated supplement doses used in senolytic research have not been shown to be necessary or clearly beneficial for a healthy adult.

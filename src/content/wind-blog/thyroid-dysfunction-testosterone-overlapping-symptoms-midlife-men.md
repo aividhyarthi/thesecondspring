@@ -55,7 +55,7 @@ No single symptom on this list proves anything on its own. The pattern, combined
 <div class="ig">
 <div class="ig-head">GETTING THE RIGHT TESTS</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-green">Start with TSH</span><span>A thyroid-stimulating hormone test is the standard first screen, inexpensive and widely available across Indian labs.</span></div>
+<div class="ig-row"><span class="ig-fill-green">Start with TSH</span><span>A thyroid-stimulating hormone test is the standard first screen, inexpensive and widely available across labs.</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Add free T4 if needed</span><span>If TSH is abnormal, free T4 helps confirm whether the thyroid is under or overactive.</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Test testosterone separately</span><span>A morning blood draw, since testosterone follows a daily rhythm and is highest earlier in the day.</span></div>
 </div>

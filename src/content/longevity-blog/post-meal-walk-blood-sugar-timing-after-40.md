@@ -12,7 +12,7 @@ imageAlt: "A person walking along a quiet tree-lined path in the evening"
 
 Most advice about walking for health treats it as a single daily total to hit, a step count or a number of minutes, regardless of when it happens. A newer body of research suggests that timing matters too, specifically that a short walk taken soon after a meal appears to blunt the blood sugar spike that follows eating more effectively than the same walk taken at some other point in the day.
 
-This article explains why post-meal timing seems to matter, what the actual research shows, and how to build a realistic post-meal walking habit into an Indian household's daily rhythm.
+This article explains why post-meal timing seems to matter, what the actual research shows, and how to build a realistic post-meal walking habit into a household's daily rhythm.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -47,9 +47,9 @@ Several controlled studies, including ones specifically looking at post-meal wal
 
 ## Which meal of the day should you prioritise walking after?
 
-For most Indian households, **dinner is often the largest and most carbohydrate-heavy meal**, frequently eaten later in the evening and followed by sitting or lying down to watch television or scroll a phone. This combination, a large late meal followed by inactivity, is exactly the pattern most likely to produce a pronounced blood sugar spike, which is why a short walk after dinner specifically tends to be highlighted in this research, though the same logic applies after any sizeable meal.
+For most households, **dinner is often the largest and most carbohydrate-heavy meal**, frequently eaten later in the evening and followed by sitting or lying down to watch television or scroll a phone. This combination, a large late meal followed by inactivity, is exactly the pattern most likely to produce a pronounced blood sugar spike, which is why a short walk after dinner specifically tends to be highlighted in this research, though the same logic applies after any sizeable meal.
 
-| Meal | Common Indian pattern | Why a short walk after helps |
+| Meal | Common pattern | Why a short walk after helps |
 |---|---|---|
 | Breakfast | Often lighter, earlier in the day | Still helpful, lower priority if meal is light |
 | Lunch | Can be the main meal for some households | Worth a short walk if lunch is large or rice-heavy |

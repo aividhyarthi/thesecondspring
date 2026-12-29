@@ -7,7 +7,7 @@ tags: ["water retention", "weight gain", "body composition", "testosterone", "an
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man trying to remove a tight wedding ring from his finger"
+imageAlt: "A midlife man trying to remove a tight wedding ring from his finger"
 ---
 
 Rajeev, 46, hadn't taken his wedding ring off in nineteen years, not for travel, not for the gym, not even for his wife's surgery when he barely left the hospital. Last month he couldn't get it past his knuckle. He assumed it was swelling from a long flight until it stayed tight for a week, then two. His watch strap needed an extra notch around the same time. Nothing about his daily routine had changed, except his body had, quietly, over several years, and the ring was simply the first thing to notice.

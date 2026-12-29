@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=67
 imageAlt: "An older adult sitting near an open window with a fan, adjusting to indoor temperature"
 ---
 
-If you have noticed that you feel the cold from the office air conditioner more than your younger colleagues, or that a hot, humid Indian afternoon wipes you out faster than it used to, you are not imagining it. Somewhere in your 40s, the body's internal thermostat starts working a little differently, and it shows up in small daily frustrations long before it shows up as a diagnosis.
+If you have noticed that you feel the cold from the office air conditioner more than your younger colleagues, or that a hot, humid afternoon wipes you out faster than it used to, you are not imagining it. Somewhere in your 40s, the body's internal thermostat starts working a little differently, and it shows up in small daily frustrations long before it shows up as a diagnosis.
 
 This is not just about comfort. How well your body handles heat and cold is tied to your cardiovascular system, your skin, your hydration status, and even your medications, so understanding what is actually changing can help you manage it better rather than just complaining about the AC settings.
 
@@ -28,7 +28,7 @@ This is not just about comfort. How well your body handles heat and cold is tied
 
 ## Why does temperature suddenly feel harder to manage?
 
-**The thermostat itself changes.** Your body regulates temperature through a mix of sweating, shivering, and adjusting blood flow near the skin's surface. All three of these mechanisms slow down with age. Sweat glands produce less sweat and respond more slowly to rising heat, which means your body takes longer to cool itself during a hot Indian summer or a crowded train ride. At the same time, the blood vessels that dilate to release heat or constrict to conserve it become less responsive, so your internal temperature swings more before your body corrects it.
+**The thermostat itself changes.** Your body regulates temperature through a mix of sweating, shivering, and adjusting blood flow near the skin's surface. All three of these mechanisms slow down with age. Sweat glands produce less sweat and respond more slowly to rising heat, which means your body takes longer to cool itself during a hot summer or a crowded train ride. At the same time, the blood vessels that dilate to release heat or constrict to conserve it become less responsive, so your internal temperature swings more before your body corrects it.
 
 **Skin plays a bigger role than most people realise.** As skin thins and loses some of its fat layer with age, it becomes a less effective insulator. This is part of why older adults often feel cold in air-conditioned rooms that others find comfortable, and why extra layers (a shawl, socks, a light jacket) make more practical sense after 40 than they used to.
 
@@ -65,11 +65,11 @@ Mild discomfort is common and manageable, but the underlying changes do raise ge
 </div>
 </div>
 
-## Are there Indian-specific factors worth knowing?
+## Are there specific factors worth knowing?
 
 India's climate diversity makes this especially relevant. Someone in Delhi dealing with a 45-degree summer faces a very different temperature-regulation challenge than someone in Bengaluru's milder climate or someone in Shimla's winters. **If you travel between very different climates within India**, such as a Char Dham pilgrimage, a hill-station holiday, or moving between a coastal city and North India for family visits, give your body extra time to adjust, and be more deliberate about layering and hydration than you might have needed to be in your 30s.
 
-Traditional Indian practices, like drinking room-temperature rather than iced water in summer, avoiding sudden hot-to-cold transitions (stepping straight from a hot kitchen into strong AC), and dressing according to season rather than fashion, align reasonably well with what is now understood about supporting the body's temperature regulation as it ages. This is not a substitute for medical advice on heat or cold-related symptoms, but it is a sensible everyday habit worth keeping.
+Traditional practices, like drinking room-temperature rather than iced water in summer, avoiding sudden hot-to-cold transitions (stepping straight from a hot kitchen into strong AC), and dressing according to season rather than fashion, align reasonably well with what is now understood about supporting the body's temperature regulation as it ages. This is not a substitute for medical advice on heat or cold-related symptoms, but it is a sensible everyday habit worth keeping.
 
 ## What can you actually do about it day to day?
 

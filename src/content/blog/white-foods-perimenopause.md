@@ -1,6 +1,6 @@
 ---
 title: "White and Aromatic Foods You Should Eat During Perimenopause"
-description: "Garlic, onion, ginger, cauliflower, mushroom — the humble white and aromatic staples of an Indian kitchen carry real, specific benefits for perimenopause, from immunity to inflammation. Here is why they belong on your plate."
+description: "Garlic, onion, ginger, cauliflower, mushroom — the humble white and aromatic staples of a kitchen carry real, specific benefits for perimenopause, from immunity to inflammation. Here is why they belong on your plate."
 pubDate: 2026-07-15
 author: "Meera Pillai"
 image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1200&h=675&fit=crop&q=80"
@@ -9,7 +9,7 @@ tags: ["natural remedies", "diet", "white vegetables", "gut health", "nutrition"
 category: "Natural Remedies"
 ---
 
-Garlic, onion, ginger, cauliflower, mushroom, these are the aromatics and everyday staples that begin most Indian meals, so ordinary they rarely get a second thought. But this white and pale-toned group of foods carries its own distinct set of plant compounds, ones worth understanding specifically for perimenopause. This is the second in our short series on eating by colour through this transition, following our guide to green leafy foods.
+Garlic, onion, ginger, cauliflower, mushroom, these are the aromatics and everyday staples that begin most meals, so ordinary they rarely get a second thought. But this white and pale-toned group of foods carries its own distinct set of plant compounds, ones worth understanding specifically for perimenopause. This is the second in our short series on eating by colour through this transition, following our guide to green leafy foods.
 
 ## Why White and Aromatic Foods Matter Now
 
@@ -30,14 +30,14 @@ Garlic, onion, ginger, cauliflower, mushroom, these are the aromatics and everyd
 <div class="ig-body">
 <div class="ig-row"><span class="ig-fill-muted">Garlic and onion</span><span>Allicin and quercetin support immunity and ease inflammation-related aches</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Ginger</span><span>Eases nausea, supports digestion, and has anti-inflammatory properties</span></div>
-<div class="ig-row"><span class="ig-fill-green">Mushroom</span><span>One of the few plant sources of vitamin D, commonly low in Indian women</span></div>
+<div class="ig-row"><span class="ig-fill-green">Mushroom</span><span>One of the few plant sources of vitamin D, commonly low in women</span></div>
 <div class="ig-row"><span class="ig-fill-green">Cauliflower</span><span>Cruciferous fibre and compounds supporting healthy oestrogen metabolism</span></div>
 </div>
 </div>
 
 ## The Staples Worth Prioritising
 
-**Garlic (lehsun)** — used daily in most Indian cooking already; the habit worth building is simply not skipping it, and adding a little extra where the dish allows.
+**Garlic (lehsun)** — used daily in most cooking already; the habit worth building is simply not skipping it, and adding a little extra where the dish allows.
 
 **Onion (pyaz)** — similarly already central to most meals; red onions in particular carry higher levels of beneficial plant compounds than white onions, worth choosing when convenient.
 
@@ -47,11 +47,11 @@ Garlic, onion, ginger, cauliflower, mushroom, these are the aromatics and everyd
 
 **Mushroom** — increasingly available and versatile, mushroom sabzi or added to a mixed vegetable dish is a simple way to include a genuinely useful, less common nutrient source.
 
-**Radish and white pumpkin** — other pale, commonly used vegetables in Indian cooking that round out this group with fibre and hydration.
+**Radish and white pumpkin** — other pale, commonly used vegetables in cooking that round out this group with fibre and hydration.
 
 ## How to Eat More Without It Feeling Like a Project
 
-**Do not skip the tadka.** The garlic, ginger, and onion used to start a dal or sabzi are not just flavour, they are a meaningful, daily nutritional habit already built into how most Indian food is cooked. Simply being a little more generous with them is a low-effort win.
+**Do not skip the tadka.** The garlic, ginger, and onion used to start a dal or sabzi are not just flavour, they are a meaningful, daily nutritional habit already built into how most food is cooked. Simply being a little more generous with them is a low-effort win.
 
 **Keep ginger tea as a tool, not just a habit.** A cup of ginger tea specifically when nausea, bloating, or joint discomfort flare can be a genuinely useful, immediate comfort measure, beyond its place in a daily routine.
 
@@ -69,7 +69,7 @@ As with the greens covered in our earlier guide, choosing fresh, seasonal versio
 
 **Also worth checking** your vitamin D levels directly with a blood test, since food sources like mushroom support but are unlikely to fully correct an existing significant deficiency on their own.
 
-Garlic, onion, ginger, cauliflower, and mushroom are already woven into how most Indian food is cooked, which makes them some of the easiest, lowest-effort additions to lean into more deliberately during perimenopause. Small, consistent habits here add up meaningfully over time.
+Garlic, onion, ginger, cauliflower, and mushroom are already woven into how most food is cooked, which makes them some of the easiest, lowest-effort additions to lean into more deliberately during perimenopause. Small, consistent habits here add up meaningfully over time.
 
 ---
 

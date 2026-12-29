@@ -1,5 +1,5 @@
 ---
-title: "Melatonin Supplements and Testosterone: What Indian Men Taking Them for Sleep Should Know"
+title: "Melatonin Supplements and Testosterone: What Men Taking Them for Sleep Should Know"
 description: "More midlife men are reaching for melatonin to fix disrupted sleep. Here is what the evidence says about melatonin's effect on testosterone, and what to check before buying."
 pubDate: 2026-10-13T07:00:00Z
 author: "Arjun Mehta"
@@ -7,10 +7,10 @@ tags: ["supplements", "melatonin", "sleep", "testosterone", "andropause", "midli
 readTime: "9 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "An Indian man in his fifties looking thoughtfully out a window"
+imageAlt: "A man in his fifties looking thoughtfully out a window"
 ---
 
-Somewhere in the last few years, melatonin went from an obscure jet-lag remedy to a bottle on the bedside table of a lot of midlife Indian men, bought online or picked up at a pharmacy after one too many nights of staring at the ceiling at 2 a.m. Sleep and testosterone are genuinely linked, so it is a reasonable question to ask: does taking melatonin for sleep also do anything to testosterone, good or bad? This article looks at the actual evidence.
+Somewhere in the last few years, melatonin went from an obscure jet-lag remedy to a bottle on the bedside table of a lot of midlife men in India, bought online or picked up at a pharmacy after one too many nights of staring at the ceiling at 2 a.m. Sleep and testosterone are genuinely linked, so it is a reasonable question to ask: does taking melatonin for sleep also do anything to testosterone, good or bad? This article looks at the actual evidence.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>

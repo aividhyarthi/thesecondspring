@@ -26,7 +26,7 @@ Hair thinning, brittle nails, and changes in skin texture are among the more vis
 <div class="ig">
 <div class="ig-steps">
 <div class="ig-step"><div class="ig-step-num">1</div><div class="ig-step-text"><strong>Check for an actual cause first.</strong> A doctor can test ferritin, thyroid function, and sometimes biotin levels directly, rather than assuming hair or nail changes are simply biotin deficiency.</div></div>
-<div class="ig-step"><div class="ig-step-num">2</div><div class="ig-step-text"><strong>Consider diet before supplements.</strong> Eggs, nuts, seeds, and whole grains, already common in many Indian diets, provide biotin naturally, and dietary intake is usually adequate for people without a specific deficiency or malabsorption issue.</div></div>
+<div class="ig-step"><div class="ig-step-num">2</div><div class="ig-step-text"><strong>Consider diet before supplements.</strong> Eggs, nuts, seeds, and whole grains, already common in many diets, provide biotin naturally, and dietary intake is usually adequate for people without a specific deficiency or malabsorption issue.</div></div>
 <div class="ig-step"><div class="ig-step-num">3</div><div class="ig-step-text"><strong>If you do supplement, mention it before blood tests.</strong> High-dose biotin is well documented to interfere with certain lab assays, including some thyroid and hormone tests, and can produce misleadingly abnormal results.</div></div>
 <div class="ig-step"><div class="ig-step-num">4</div><div class="ig-step-text"><strong>Give it a fair, limited trial if you try it.</strong> Hair growth cycles take months, so a short trial is unlikely to show anything either way, and ongoing thinning deserves its own medical evaluation regardless.</div></div>
 </div>
@@ -46,7 +46,7 @@ Hair thinning, brittle nails, and changes in skin texture are among the more vis
 
 ## How Much Biotin Do You Actually Need, and Is More Better?
 
-**The body's actual daily requirement for biotin is small, typically met through a normal, varied diet that includes eggs, nuts, seeds, and whole grains**, several of which are already common in Indian households. Hair, skin, and nail supplements, by contrast, often contain doses hundreds or even thousands of times higher than this requirement, a marketing-driven dosing pattern rather than one based on any established need for that amount.
+**The body's actual daily requirement for biotin is small, typically met through a normal, varied diet that includes eggs, nuts, seeds, and whole grains**, several of which are already common in households. Hair, skin, and nail supplements, by contrast, often contain doses hundreds or even thousands of times higher than this requirement, a marketing-driven dosing pattern rather than one based on any established need for that amount.
 
 **Taking more than your body needs does not translate into proportionally better hair or nail growth, since biotin works as a cofactor in specific metabolic reactions, not as something where more input produces more output once your baseline level is adequate.** It is generally considered low risk at these higher doses for most healthy adults, but "low risk" is different from "clearly beneficial," and the blood test interference issue above is a real, documented downside worth weighing.
 
@@ -57,9 +57,9 @@ Hair thinning, brittle nails, and changes in skin texture are among the more vis
 | Already taking high-dose biotin and due for thyroid testing | Tell your doctor and ask if you should pause it beforehand |
 | Hair thinning alongside heavy periods or fatigue | Iron deficiency is a likely contributor worth testing for directly |
 
-## In the Indian Context
+## In everyday life
 
-**Hair and nail supplements are heavily marketed and widely available across Indian pharmacies and online platforms, often at a wide range of prices for products with similar biotin content**, since India's supplement market remains loosely regulated for standardisation and label accuracy. A higher price does not reliably indicate a better or purer product, so checking actual label content rather than marketing claims is a reasonable habit regardless of which brand you consider.
+**Hair and nail supplements are heavily marketed and widely available across pharmacies and online platforms, often at a wide range of prices for products with similar biotin content**, since India's supplement market remains loosely regulated for standardisation and label accuracy. A higher price does not reliably indicate a better or purer product, so checking actual label content rather than marketing claims is a reasonable habit regardless of which brand you consider.
 
 **If hair thinning has become distressing enough to affect your confidence or how you show up at work or social occasions, that distress is worth naming to your doctor directly, not just managing quietly with supplements.** A proper evaluation of iron, thyroid, and hormone levels gives you a far better chance of identifying something genuinely treatable than cycling through supplements on your own. [Our free symptom check](/quiz) can help you organise which of your symptoms to raise at your next appointment, and [our guide](/guide) covers hair changes during perimenopause in more depth.
 

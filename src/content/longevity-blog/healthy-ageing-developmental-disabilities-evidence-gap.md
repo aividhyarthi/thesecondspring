@@ -56,9 +56,9 @@ The review found that these approaches were not consistently included in the tri
 
 ## Why this matters for India
 
-The review is international and does not provide an estimate of the situation in India. It should not be used to claim that Indian services have the same gaps or that the trial findings directly represent Indian adults.
+The review is international and does not provide an estimate of the situation in India. It should not be used to claim that services have the same gaps or that the trial findings directly represent adults.
 
-However, the questions are relevant to Indian public health and disability inclusion. Healthy ageing services need to consider accessibility, continuity of care, family and caregiver support, community participation and communication that works for people with different needs.
+However, the questions are relevant to public health and disability inclusion. Healthy ageing services need to consider accessibility, continuity of care, family and caregiver support, community participation and communication that works for people with different needs.
 
 India's ageing and disability policies, health systems and community programmes can benefit from asking whether adults with developmental disabilities are included in planning and evaluation. The review provides a framework for asking better questions, not a ready-made local solution.
 
@@ -94,9 +94,9 @@ No. It was a scoping review that mapped trials and assessed how they incorporate
 
 It focuses on a person's abilities, preferences, relationships and resources, rather than defining them only by limitations or support needs.
 
-**Does this research include Indian participants?**
+**Does this research include participants?**
 
-The review does not provide an India-specific estimate. Its findings can inform questions for Indian policy and research, but local studies are needed.
+The review does not provide an India-specific estimate. Its findings can inform questions for policy and research, but local studies are needed.
 
 ## Sources
 

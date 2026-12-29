@@ -64,11 +64,11 @@ Yes, and this catches a lot of women off guard because they associate hot flashe
 | Frequent infections | Immune system under hormonal strain, damp environment | Dry footwear, hand hygiene, prompt treatment of minor infections |
 | Skin and scalp issues | Humidity plus perimenopausal skin changes | Lightweight, non-comedogenic products, thorough drying after rain exposure |
 
-## In the Indian Context
+## In everyday life
 
 Monsoon in most of India is not a light drizzle, it is weeks of sustained humidity, waterlogging, power cuts that knock out fans and AC, and a genuine disruption to daily routines, especially for women managing a household, commuting, or caring for children whose school and activity schedules get cancelled unpredictably. If you live in a coastal or high-humidity region (Mumbai, Kolkata, Chennai, Kerala), the humidity effect on hot flashes and sleep is often more pronounced than in drier northern cities during monsoon, where the relief from summer heat can partly offset it.
 
-**Vitamin D deficiency is already extremely common among Indian women even outside monsoon**, given clothing norms, indoor lifestyles, and limited sun exposure in many cities. Monsoon compounds this further by cutting available sunlight even more. If fatigue and low mood are a recurring monsoon pattern for you, ask your doctor for a vitamin D test rather than assuming it is "just the weather" or "just perimenopause" without checking.
+**Vitamin D deficiency is already extremely common among women in India even outside monsoon**, given clothing norms, indoor lifestyles, and limited sun exposure in many cities. Monsoon compounds this further by cutting available sunlight even more. If fatigue and low mood are a recurring monsoon pattern for you, ask your doctor for a vitamin D test rather than assuming it is "just the weather" or "just perimenopause" without checking.
 
 **Monsoon illnesses (dengue, viral fevers, waterborne infections) are also worth flagging honestly**: a body already managing hormonal fluctuation has less reserve to fight these off comfortably, and fevers or infections can temporarily worsen hot flashes, fatigue, and brain fog on top of the illness itself. Basic monsoon precautions (avoiding stagnant water exposure, drinking boiled or filtered water, prompt medical attention for persistent fever) matter more, not less, during this life stage.
 
@@ -101,7 +101,7 @@ If low mood through monsoon feels heavier than a seasonal dip, a free symptom ch
 There is genuine evidence that barometric pressure changes affect joint tissue and nerve sensitivity, though the effect size varies between people. In perimenopause, joints are already more reactive due to falling oestrogen, so many women notice the pattern more clearly during this life stage than they did in their 20s or 30s.
 
 **Should I take vitamin D supplements every monsoon as a precaution?**
-It is better to get a blood test first rather than supplementing blindly, since both deficiency and excess vitamin D cause problems, and your doctor can recommend an appropriate dose based on your actual levels. Many Indian women do turn out to be deficient, so it is a reasonable thing to check, especially if fatigue and mood dip noticeably every rainy season.
+It is better to get a blood test first rather than supplementing blindly, since both deficiency and excess vitamin D cause problems, and your doctor can recommend an appropriate dose based on your actual levels. Many women in India do turn out to be deficient, so it is a reasonable thing to check, especially if fatigue and mood dip noticeably every rainy season.
 
 **Can monsoon humidity make perimenopausal skin issues worse?**
 Yes, the combination of hormonal skin changes and high humidity can worsen oiliness, breakouts, or fungal skin issues in body folds, while paradoxically some women also experience dryness from AC use indoors. Lightweight, breathable fabrics and keeping skin thoroughly dry after rain exposure both help.

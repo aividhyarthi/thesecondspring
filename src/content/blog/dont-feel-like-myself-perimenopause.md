@@ -35,14 +35,14 @@ This is not depression in the clinical sense, though the two can overlap and are
 
 Physical symptoms, even uncomfortable ones, are at least concrete: a hot flash has a start and an end, a missed period is a fact you can point to. Feeling like a different version of yourself is harder to describe, harder to justify taking seriously, and easy to dismiss as vague or self-indulgent, even to yourself.
 
-**In the Indian context**: Women are often the emotional load-bearers of the household, expected to hold everyone else steady. Admitting "I don't feel like myself" can feel like an indulgence when there's a family depending on you to keep functioning as usual. This makes the symptom even less likely to be voiced, let alone taken to a doctor.
+**In everyday life**: Women are often the emotional load-bearers of the household, expected to hold everyone else steady. Admitting "I don't feel like myself" can feel like an indulgence when there's a family depending on you to keep functioning as usual. This makes the symptom even less likely to be voiced, let alone taken to a doctor.
 
 ## What Helps
 
 - **Name it as hormonal, not personal.** Understanding that this feeling has a physiological basis, not a character failing, tends to reduce the shame that keeps women from talking about it.
 - **Separate the symptoms from the story you're telling yourself about them.** Brain fog is a symptom. "I'm losing my edge permanently" is a story your brain builds around that symptom, and it's usually not true. Perimenopausal cognitive and emotional symptoms typically ease after menopause, once hormones settle.
 - **Protect your sleep first.** Since sleep disruption worsens nearly every other symptom on this list, including mood and cognitive clarity, improving sleep is often the single highest-leverage change available.
-- **Talk to someone who has been through it, or is going through it now.** Hearing "yes, exactly that" from another woman does more to restore a sense of self than almost anything else. [Our community](/community) exists for exactly this, real questions and experiences from other Indian women navigating the same stage.
+- **Talk to someone who has been through it, or is going through it now.** Hearing "yes, exactly that" from another woman does more to restore a sense of self than almost anything else. [Our community](/community) exists for exactly this, real questions and experiences from other women in India navigating the same stage.
 - **Ask your doctor directly about mood and cognitive symptoms, not just physical ones.** Many gynaecologists won't raise this unless you do. Bringing a specific description (using words like these, not just "I feel off") helps them take it seriously and consider options including HRT, which for many women meaningfully improves both mood and cognitive symptoms.
 
 ## You Are Not Disappearing

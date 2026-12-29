@@ -51,7 +51,7 @@ The markets fill up weeks before Diwali and Navratri, narrow lanes packed should
 
 **Completely, and a lot of women do exactly this now for at least part of their festival list.** Splitting the list, ordering easily standardised items online (like diyas, decorations, or gifts you don't need to physically inspect) and reserving in-person trips for things that genuinely benefit from trying on or seeing in person, like clothing, is a practical middle ground that a lot of women land on once the old all-day market trip stops feeling worth it.
 
-## In the Indian Context
+## In everyday life
 
 **Festival shopping in India often carries a strong social and family expectation, buying for children, in-laws, and extended relatives, not just yourself**, which can make it harder to simply opt out or scale back without feeling like you're letting the family down. **It's worth having an honest, low-drama conversation with your household about scaling back the shopping list or splitting the trips across more days rather than one exhausting marathon**, most families are more flexible about this than the pressure in your own head suggests. **If you shop with your mother, mother-in-law, or a group of relatives, agreeing on a rough time limit or meeting point in advance** means you're not stuck matching someone else's pace on a day your body is already working harder than usual. If hot flashes, fatigue, or sensory overload are severe enough that you're avoiding festival shopping altogether, that's worth discussing with your doctor as part of your broader symptom picture, effective treatment can make ordinary outings like this considerably easier again.
 

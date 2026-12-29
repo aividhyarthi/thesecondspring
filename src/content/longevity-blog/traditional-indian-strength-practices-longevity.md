@@ -22,7 +22,7 @@ These are not museum pieces. All three are still actively practised today, and i
 <li>Mallakhamb's rope and pole work strengthens grip and core in ways few gym exercises replicate</li>
 <li>Gada swinging builds rotational strength and shoulder stability using asymmetric loading</li>
 <li>Kalaripayattu's low stances and floor movements double as functional mobility training</li>
-<li>Beginner and adapted classes exist in most major Indian cities for people starting later in life</li>
+<li>Beginner and adapted classes exist in most major cities for people starting later in life</li>
 </ul>
 </div>
 
@@ -34,7 +34,7 @@ None of this is guesswork dressed up as tradition. **Grip strength, hip mobility
 
 ## Is there research on these specific practices, or just plausibility?
 
-This is worth being honest about. **Formal clinical research on kalaripayattu, mallakhamb, or gada swinging specifically is limited compared to the deep evidence base for general resistance training or yoga.** What exists tends to be smaller observational or biomechanical studies, often out of Indian sports science and physiotherapy departments, generally showing favourable results for flexibility, balance, and functional strength among practitioners.
+This is worth being honest about. **Formal clinical research on kalaripayattu, mallakhamb, or gada swinging specifically is limited compared to the deep evidence base for general resistance training or yoga.** What exists tends to be smaller observational or biomechanical studies, often out of sports science and physiotherapy departments, generally showing favourable results for flexibility, balance, and functional strength among practitioners.
 
 What is well established is the underlying physiology each practice trains, and that physiology has strong independent evidence behind it. The honest framing is that these are traditional practices whose core physical demands align well with what longevity science already values, not proven-in-a-randomised-trial interventions in their own right. That is a meaningfully different claim, and a fair one.
 

@@ -49,7 +49,7 @@ The first few steps out of bed each morning are supposed to be routine, not some
 
 ### Does footwear really make that much difference?
 
-Yes, more than most men expect. Flat, unsupportive sandals and worn-out formal shoes, both common daily wear for Indian men, especially in warmer months or at home, offer little arch support and let the fascia absorb more direct stress. A supportive shoe with adequate arch support and cushioning, even a simple change for daily wear, meaningfully reduces strain on the fascia and is one of the first things doctors and physiotherapists typically recommend.
+Yes, more than most men expect. Flat, unsupportive sandals and worn-out formal shoes, both common daily wear for men, especially in warmer months or at home, offer little arch support and let the fascia absorb more direct stress. A supportive shoe with adequate arch support and cushioning, even a simple change for daily wear, meaningfully reduces strain on the fascia and is one of the first things doctors and physiotherapists typically recommend.
 
 ## What actually helps, and when should you see a doctor?
 

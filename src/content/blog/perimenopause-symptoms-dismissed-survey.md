@@ -1,6 +1,6 @@
 ---
 title: "Too Young or Just Stressed? Survey Highlights How Often Women Face Pushback Over Perimenopause"
-description: "A survey of 1,000 US women found 72% faced pushback over perimenopause symptoms. Understand the findings and what Indian women can take from them."
+description: "A survey of 1,000 US women found 72% faced pushback over perimenopause symptoms. Understand the findings and what women can take from them."
 pubDate: 2026-11-21T04:00:00Z
 author: "Priya Nair"
 tags: ["perimenopause", "women's health", "symptom awareness", "healthcare access", "survey"]
@@ -59,15 +59,15 @@ A woman can ask whether perimenopause is a possible explanation, what other caus
 
 The survey was conducted in the United States. India needs its own research to understand how women experience perimenopause, how often symptoms are recognised, what happens during consultations and whether access to menopause-informed care differs by geography, income or type of healthcare provider.
 
-There is also a need for better public information in Indian languages. Women should be able to recognise common symptoms without assuming that every change is hormonal or that they must manage it alone.
+There is also a need for better public information in languages. Women should be able to recognise common symptoms without assuming that every change is hormonal or that they must manage it alone.
 
 ## The bottom line
 
-The survey suggests that many women in the United States struggle to have perimenopause taken seriously when they raise it. It is not proof that the same percentages apply in India, but it raises an important question for Indian healthcare: are women being given enough information and time to discuss the changes they are experiencing?
+The survey suggests that many women in the United States struggle to have perimenopause taken seriously when they raise it. It is not proof that the same percentages apply in India, but it raises an important question for healthcare: are women being given enough information and time to discuss the changes they are experiencing?
 
 Not sure what your own symptoms mean? [Take the free symptom check](/quiz) to see which patterns fit.
 
-*Editorial note: Survey findings are not clinical evidence and are not representative of Indian women.*
+*Editorial note: Survey findings are not clinical evidence and are not representative of women in India.*
 
 ## Frequently Asked Questions
 

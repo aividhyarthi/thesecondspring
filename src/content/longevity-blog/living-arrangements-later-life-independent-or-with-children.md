@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=67
 imageAlt: "An older couple sitting together in a home with family photographs on the wall"
 ---
 
-For most of Indian history, the question of where you would live in old age barely came up, you lived with your children, usually your sons, in a joint household, and that was simply how it worked. That assumption is loosening considerably. Adult children move cities or countries for work, nuclear families have become the norm in urban India, and a growing number of older adults are actively choosing to live independently for longer, sometimes by preference and sometimes by circumstance. None of these paths is automatically better for health, and the honest answer depends on specifics most families never sit down to discuss clearly.
+For most of history, the question of where you would live in old age barely came up, you lived with your children, usually your sons, in a joint household, and that was simply how it worked. That assumption is loosening considerably. Adult children move cities or countries for work, nuclear families have become the norm in urban India, and a growing number of older adults are actively choosing to live independently for longer, sometimes by preference and sometimes by circumstance. None of these paths is automatically better for health, and the honest answer depends on specifics most families never sit down to discuss clearly.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>

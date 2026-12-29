@@ -8,7 +8,7 @@ tags: ["weight gain", "belly fat", "metabolism", "diet", "exercise"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1499195333224-3ce974eecb47?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman focused on health and wellbeing during midlife transition"
+imageAlt: "Woman focused on health and wellbeing during midlife transition"
 ---
 
 You've been eating the same way for years. Your exercise routine hasn't changed. But somewhere in your 40s, your body started changing anyway, and the weight is now gathering in a place it never used to: your belly.

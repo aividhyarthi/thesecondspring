@@ -1,13 +1,13 @@
 ---
 title: "Why You Can't Handle Humidity Like You Used To: Heat Tolerance After 40"
-description: "It's not just the monsoon. Many midlife Indian men find humid weather draining all year round, from summer heat to a muggy October, and testosterone decline is one real reason why."
+description: "It's not just the monsoon. Many midlife men find humid weather draining all year round, from summer heat to a muggy October, and testosterone decline is one real reason why."
 pubDate: 2026-09-28T06:17:43Z
 author: "Arjun Mehta"
 tags: ["heat intolerance", "humidity", "temperature regulation", "sweating", "testosterone", "andropause", "midlife health"]
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man wiping sweat from his forehead on a humid day outdoors"
+imageAlt: "A midlife man wiping sweat from his forehead on a humid day outdoors"
 ---
 
 You used to walk to the market in peak summer without thinking twice about it. Now, a muggy afternoon in March, a humid October evening, even a slightly warm room at a family function leaves you sweating through your shirt, short-tempered, and reaching for the air conditioning remote before anyone else in the room feels the need for it. This isn't limited to monsoon season, it shows up year-round, in any humid stretch of weather, and it's a genuinely common complaint among midlife men that rarely gets connected to hormones.

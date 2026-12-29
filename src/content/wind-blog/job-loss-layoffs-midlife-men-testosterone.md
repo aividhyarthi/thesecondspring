@@ -29,7 +29,7 @@ A round of layoffs sweeps through a company, and a man who has spent fifteen yea
 
 **There is also an identity cost that is easy to underestimate.** A senior designation, a team that reported to you, a seat at the table in client meetings, these things quietly become part of how a man sees himself. Losing them is not just a loss of income; it is a loss of a role, and in a joint-family setting where you may be expected to still look and act like "the provider" in front of relatives, that loss can feel impossible to admit out loud.
 
-**Ageism in hiring makes the practical path back harder, too.** Many Indian employers, openly or quietly, favour younger and cheaper candidates for mid-level roles, which means job searches for men over 45 often take longer and involve more rejection than earlier in their careers, adding months of uncertainty on top of the initial shock.
+**Ageism in hiring makes the practical path back harder, too.** Many employers, openly or quietly, favour younger and cheaper candidates for mid-level roles, which means job searches for men over 45 often take longer and involve more rejection than earlier in their careers, adding months of uncertainty on top of the initial shock.
 
 ## The cortisol-testosterone seesaw: what job loss does to your hormones
 

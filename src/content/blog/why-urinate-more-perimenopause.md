@@ -23,7 +23,7 @@ When oestrogen declines and fluctuates in perimenopause, several things happen a
 
 **The urethra weakens.** The tissue of the urethra thins and loses some of its seal. This makes it easier for urine to leak under pressure — when you cough, laugh, sneeze, lift, or exercise. This is called stress incontinence.
 
-**The pelvic floor muscles lose support.** Oestrogen helps maintain the strength of the pelvic floor, the sling of muscles that supports the bladder and controls the flow of urine. As it falls — often on top of changes from previous pregnancies and childbirth, very relevant for many Indian women — that support weakens, contributing to both leaking and urgency.
+**The pelvic floor muscles lose support.** Oestrogen helps maintain the strength of the pelvic floor, the sling of muscles that supports the bladder and controls the flow of urine. As it falls — often on top of changes from previous pregnancies and childbirth, very relevant for many women — that support weakens, contributing to both leaking and urgency.
 
 **Night-time waking increases.** Hormonal shifts, a more sensitive bladder, and disrupted sleep combine so that many women wake one or more times a night needing to urinate.
 

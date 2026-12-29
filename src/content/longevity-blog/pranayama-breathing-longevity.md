@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1775433205046-86e060feff06?w=1200&h=67
 imageAlt: "A person practicing seated breathing exercises in a calm outdoor setting"
 ---
 
-Long before "breathwork" became a wellness trend abroad, pranayama, the systematic study and practice of breath control, was a well developed part of the yogic tradition in India, described in texts centuries old. What makes it interesting today is not that it is ancient, but that a meaningful slice of modern physiological research now supports specific mechanisms behind why slow, controlled breathing genuinely affects the nervous system, blood pressure, and stress response. It is a rare case where a traditional Indian practice and a modern research literature are looking at the same thing from different directions.
+Long before "breathwork" became a wellness trend abroad, pranayama, the systematic study and practice of breath control, was a well developed part of the yogic tradition in India, described in texts centuries old. What makes it interesting today is not that it is ancient, but that a meaningful slice of modern physiological research now supports specific mechanisms behind why slow, controlled breathing genuinely affects the nervous system, blood pressure, and stress response. It is a rare case where a traditional practice and a modern research literature are looking at the same thing from different directions.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -76,7 +76,7 @@ Simple techniques like extended-exhale breathing are reasonably safe to learn in
 **Is there a best time of day to practice pranayama?**
 Traditional practice often favours early morning on an empty stomach, and many people do find this a practical, distraction-free time. That said, the research does not point to one specific time as necessary for benefit, so choosing a time you can realistically sustain daily matters more than matching a traditional ideal exactly.
 
-Pranayama offers something increasingly rare, a traditional Indian practice with a genuinely supportive body of modern research behind several of its core techniques. It will not substitute for exercise, sleep, or medical care, but as a low-cost, accessible addition to a longevity routine, a few minutes of controlled breathing each day is a reasonable habit with real physiological grounding behind it.
+Pranayama offers something increasingly rare, a traditional practice with a genuinely supportive body of modern research behind several of its core techniques. It will not substitute for exercise, sleep, or medical care, but as a low-cost, accessible addition to a longevity routine, a few minutes of controlled breathing each day is a reasonable habit with real physiological grounding behind it.
 
 ---
 

@@ -19,7 +19,7 @@ Ask most people what nutrient protects bones after 40, and calcium is the first,
 <li>Magnesium helps convert vitamin D into its active form, meaning a magnesium gap can undermine vitamin D's bone benefits even if intake looks sufficient</li>
 <li>Roughly half the body's magnesium is stored in bone tissue itself, not just soft tissue, making it directly relevant to bone strength</li>
 <li>Zinc has genuine, well-established evidence for supporting immune function and wound healing, particularly in people who are deficient</li>
-<li>Indian diets can fall short on both minerals for identifiable reasons, including soil depletion and highly refined grains</li>
+<li>diets can fall short on both minerals for identifiable reasons, including soil depletion and highly refined grains</li>
 <li>Neither mineral should be self-prescribed at a specific dose, since both interact with common medications and excess intake carries real risks</li>
 </ul>
 </div>
@@ -58,9 +58,9 @@ Ask most people what nutrient protects bones after 40, and calcium is the first,
 </div>
 </div>
 
-## Can Indian diets actually fall short on these minerals?
+## Can diets actually fall short on these minerals?
 
-**Yes, for identifiable reasons.** Whole grains, legumes, nuts, seeds, and leafy greens are genuinely good sources of both magnesium and zinc, and a traditional, varied Indian diet can cover requirements reasonably well for many people. **However, several common patterns can create real gaps**: heavily refined grains (polished rice, refined flour) retain far less magnesium and zinc than their whole-grain counterparts, soil depletion in some agricultural regions has modestly reduced mineral content in produce over recent decades, and diets low in legumes, nuts, and seeds, whether from cost, preference, or a heavily rice- or wheat-centred pattern, can fall short on zinc specifically, since plant-based zinc is also less efficiently absorbed than zinc from animal sources. **Good everyday sources include whole grains, rajma, chana, moong, sesame and pumpkin seeds, nuts, and leafy greens for magnesium, and legumes, nuts, seeds, and dairy for zinc.**
+**Yes, for identifiable reasons.** Whole grains, legumes, nuts, seeds, and leafy greens are genuinely good sources of both magnesium and zinc, and a traditional, varied diet can cover requirements reasonably well for many people. **However, several common patterns can create real gaps**: heavily refined grains (polished rice, refined flour) retain far less magnesium and zinc than their whole-grain counterparts, soil depletion in some agricultural regions has modestly reduced mineral content in produce over recent decades, and diets low in legumes, nuts, and seeds, whether from cost, preference, or a heavily rice- or wheat-centred pattern, can fall short on zinc specifically, since plant-based zinc is also less efficiently absorbed than zinc from animal sources. **Good everyday sources include whole grains, rajma, chana, moong, sesame and pumpkin seeds, nuts, and leafy greens for magnesium, and legumes, nuts, seeds, and dairy for zinc.**
 
 ## What should you actually check before considering a supplement?
 
@@ -80,7 +80,7 @@ Yes. Excess zinc over time can interfere with copper absorption and, counterintu
 **Does this mean calcium and vitamin D are less important than people think?**
 No, calcium and vitamin D remain genuinely foundational for bone health, and nothing here changes that. The point is that magnesium and zinc play real supporting roles that deserve some attention too, not that they should replace the established focus on calcium and vitamin D.
 
-Bone and immune health are built from more than one mineral, even though calcium understandably dominates the conversation. Magnesium and zinc deserve a place in how you think about both, ideally through a varied, whole-food Indian diet first, and through your doctor's guidance, not guesswork, if a genuine gap is suspected.
+Bone and immune health are built from more than one mineral, even though calcium understandably dominates the conversation. Magnesium and zinc deserve a place in how you think about both, ideally through a varied, whole-food diet first, and through your doctor's guidance, not guesswork, if a genuine gap is suspected.
 
 ---
 

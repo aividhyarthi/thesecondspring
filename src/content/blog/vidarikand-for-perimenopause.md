@@ -41,7 +41,7 @@ If you have spent any time in an Ayurvedic pharmacy or spoken to a vaidya about 
 
 ## What Is Vidarikand, and Why Is It Grouped with Women's Health Herbs?
 
-**Vidarikand is the Sanskrit and Ayurvedic name for the tuberous root of Pueraria tuberosa**, a climbing vine found across parts of India, sometimes called Indian Kudzu because it belongs to the same broader plant genus as the Pueraria species studied in East Asia for their phytoestrogen content. **In classical Ayurvedic texts, vidarikand is classified as a rasayana**, a broad category of herbs believed to support general rejuvenation, strength, and resilience, rather than a herb aimed at one specific symptom or organ system.
+**Vidarikand is the Sanskrit and Ayurvedic name for the tuberous root of Pueraria tuberosa**, a climbing vine found across parts of India, sometimes called Kudzu because it belongs to the same broader plant genus as the Pueraria species studied in East Asia for their phytoestrogen content. **In classical Ayurvedic texts, vidarikand is classified as a rasayana**, a broad category of herbs believed to support general rejuvenation, strength, and resilience, rather than a herb aimed at one specific symptom or organ system.
 
 Its traditional reputation for women's health comes mainly from its historical use to support lactation in nursing mothers and as a general reproductive tonic believed to nourish tissue and support strength during recovery from illness or childbirth. This is a somewhat different traditional role from, say, shatavari, which is more specifically tied to menstrual and reproductive health across the lifespan, including perimenopause. Vidarikand's traditional use case is broader and less specifically targeted at the hormonal transition itself.
 
@@ -63,9 +63,9 @@ Its traditional reputation for women's health comes mainly from its historical u
 | Ashwagandha | Stress, vitality, adaptogenic support | Reasonable evidence for stress and sleep |
 | Vidarikand | General rasayana, lactation support, vitality | Minimal, mostly non-human studies |
 
-## In the Indian Context
+## In everyday life
 
-**Vidarikand is widely available in Indian Ayurvedic pharmacies, usually at a modest price compared to some of the more heavily marketed herbal supplements**, often sold as a plain powder rather than a branded capsule. This can be an advantage in terms of cost, but it also means quality and actual tuber content can vary considerably between suppliers, since India's herbal and supplement market remains loosely regulated for standardisation and purity testing.
+**Vidarikand is widely available in Ayurvedic pharmacies, usually at a modest price compared to some of the more heavily marketed herbal supplements**, often sold as a plain powder rather than a branded capsule. This can be an advantage in terms of cost, but it also means quality and actual tuber content can vary considerably between suppliers, since India's herbal and supplement market remains loosely regulated for standardisation and purity testing.
 
 **If a family member or an Ayurvedic practitioner has suggested vidarikand as part of a broader plan for perimenopausal symptoms, it is reasonable to try it as a complementary measure while continuing to track your symptoms and keep your gynaecologist informed**, particularly if you are also considering or already using hormone therapy. Never let a herbal tonic, however traditional and well-regarded, delay a proper medical evaluation of symptoms like irregular bleeding, significant mood changes, or hot flashes that are substantially affecting your quality of life. If you are unsure where to start that conversation, [our free symptom check](/quiz) can help you organise what to raise with your doctor.
 

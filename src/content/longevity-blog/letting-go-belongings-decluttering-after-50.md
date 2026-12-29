@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=67
 imageAlt: "Boxes and old belongings being sorted in a home, representing decluttering in later life"
 ---
 
-Somewhere around 50, many people notice that the sarees, letters, furniture, old wedding trunks, and keepsakes accumulated over decades in a typical Indian household have quietly become a problem they did not sign up for. A child suggests downsizing before a move. A spare room is needed for a grandchild's visits. Or there is simply a growing, nagging sense that someone else, usually an adult child, will eventually have to deal with all of this, often in the limited days around a monsoon-season house clean, and it would be kinder to start now. What should feel like straightforward tidying often turns out to be one of the harder emotional tasks of this decade.
+Somewhere around 50, many people notice that the sarees, letters, furniture, old wedding trunks, and keepsakes accumulated over decades in a typical household have quietly become a problem they did not sign up for. A child suggests downsizing before a move. A spare room is needed for a grandchild's visits. Or there is simply a growing, nagging sense that someone else, usually an adult child, will eventually have to deal with all of this, often in the limited days around a monsoon-season house clean, and it would be kinder to start now. What should feel like straightforward tidying often turns out to be one of the harder emotional tasks of this decade.
 
 This article looks at why letting go of possessions tends to get harder rather than easier with age, what is actually happening psychologically, and a practical way to approach it that does not require doing it all in one exhausting weekend.
 

@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["relationships", "identity", "life", "community"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian grandmother spending time with her grandchild while managing her own perimenopause symptoms"
+imageAlt: "Grandmother spending time with her grandchild while managing her own perimenopause symptoms"
 ---
 
 Somewhere between managing your own hot flashes and trying to remember where you put your phone, your child calls to say you are going to be a grandmother. It is wonderful news, and it also arrives at a strange moment: your own body is mid-transition, your sleep is already unreliable, your patience is thinner than it used to be, and now there is an expectation, spoken or unspoken, that you will step into an active caregiving role for a newborn while you are still working out how to manage your own symptoms. Nobody quite prepares you for the version of grandmotherhood that overlaps with your own perimenopause, and it deserves its own honest conversation.
@@ -64,9 +64,9 @@ Somewhere between managing your own hot flashes and trying to remember where you
 | Own medical appointments clashing with family caregiving asks | Treat your own care as non-negotiable, the same as any other fixed commitment |
 | Feeling both joyful and depleted at once | Both feelings can be true simultaneously; neither cancels out the other |
 
-## In the Indian Context
+## In everyday life
 
-In many Indian families, grandmothers are expected to play an active, sometimes near-daily caregiving role, particularly in joint or extended family setups where a new mother may return to work relatively soon after childbirth and lean heavily on her own mother or mother-in-law for support. This expectation, while rooted in genuine love and family closeness, rarely accounts for a grandmother's own perimenopausal symptoms, and there is often very little language within families for a woman to say "I want to help, but I need this to look different than it might have for my mother's generation." Naming this honestly, ideally before patterns are set rather than after resentment builds, tends to serve the whole family better over time. If fatigue or mood symptoms are making even a role you love feel unsustainable, [our free symptom check](/quiz) can help clarify what is hormonal versus what is simply too much to take on, and [our community](/community) includes other women navigating this exact overlap.
+In many families, grandmothers are expected to play an active, sometimes near-daily caregiving role, particularly in joint or extended family setups where a new mother may return to work relatively soon after childbirth and lean heavily on her own mother or mother-in-law for support. This expectation, while rooted in genuine love and family closeness, rarely accounts for a grandmother's own perimenopausal symptoms, and there is often very little language within families for a woman to say "I want to help, but I need this to look different than it might have for my mother's generation." Naming this honestly, ideally before patterns are set rather than after resentment builds, tends to serve the whole family better over time. If fatigue or mood symptoms are making even a role you love feel unsustainable, [our free symptom check](/quiz) can help clarify what is hormonal versus what is simply too much to take on, and [our community](/community) includes other women navigating this exact overlap.
 
 ## Frequently Asked Questions
 

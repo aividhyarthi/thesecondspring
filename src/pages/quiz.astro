@@ -27,78 +27,8 @@ import Layout from '../layouts/Layout.astro';
       <p class="intro-lock"> Anonymous · No login · Not medical advice</p>
       <div class="intro-trust">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        Based on a scale doctors use, reviewed with guidance from gynaecologists who specialise in menopause
+        A self-check for information only. It is not a diagnosis and has not been medically validated.
       </div>
-    </div>
-  </div>
-
-  <!-- ── PRIVACY ── -->
-  <div class="q-screen" id="s-privacy">
-    <div class="q-wrap">
-      <button class="btn-back" id="btn-privacy-back">← Back</button>
-      <div class="prv-top">
-        <div class="prv-icon"></div>
-        <h2 class="prv-h2">Your data, your control</h2>
-        <p class="prv-sub">This quiz is completely private. Here is exactly what we do (and do not) do with any information you share.</p>
-      </div>
-      <div class="prv-cards">
-        <div class="prv-card">
-          <span class="prv-card-icon"></span>
-          <div class="prv-card-body">
-            <p class="prv-card-title">What you choose to share</p>
-            <p class="prv-card-text">If you enter your phone or email, we use it only to send you your personalised result. Nothing else, ever.</p>
-          </div>
-        </div>
-        <div class="prv-card">
-          <span class="prv-card-icon"></span>
-          <div class="prv-card-body">
-            <p class="prv-card-title">What we never collect</p>
-            <p class="prv-card-text">Your quiz answers are never stored or linked to your identity. We cannot see which options you chose.</p>
-          </div>
-        </div>
-        <div class="prv-card">
-          <span class="prv-card-icon"></span>
-          <div class="prv-card-body">
-            <p class="prv-card-title">We never sell your data</p>
-            <p class="prv-card-text">Your information is never sold, rented, or shared with third parties. You can unsubscribe from any message instantly.</p>
-          </div>
-        </div>
-        <div class="prv-card">
-          <span class="prv-card-icon"></span>
-          <div class="prv-card-body">
-            <p class="prv-card-title">Questions about your data?</p>
-            <p class="prv-card-text">Write to us at <strong>thesecondspringofficial@gmail.com</strong> and we will respond within 48 hours.</p>
-          </div>
-        </div>
-      </div>
-      <button class="btn-main" id="btn-privacy-ok">I understand, continue →</button>
-      <button class="btn-ghost" id="btn-privacy-anon">Skip, take quiz without sharing data</button>
-    </div>
-  </div>
-
-  <!-- ── LEAD CAPTURE ── -->
-  <div class="q-screen" id="s-lead">
-    <div class="q-wrap">
-      <button class="btn-back" id="btn-lead-back">← Back</button>
-      <div class="lead-top">
-        <div class="lead-icon"></div>
-        <h2 class="lead-h2">Where should we send your result?</h2>
-        <p class="lead-sub">Get your personalised report on WhatsApp or email, matched to your symptoms.</p>
-      </div>
-      <form id="lead-form" novalidate>
-        <div class="field">
-          <label class="field-label" for="f-phone">WhatsApp / Mobile <span class="field-opt">India +91</span></label>
-          <input class="field-input" type="tel" id="f-phone" placeholder="9876543210" inputmode="numeric" maxlength="10" />
-        </div>
-        <div class="field">
-          <label class="field-label" for="f-email">Email address</label>
-          <input class="field-input" type="email" id="f-email" placeholder="you@example.com" />
-        </div>
-        <p class="lead-err" id="lead-err" style="display:none">Please enter at least your phone or email.</p>
-        <p class="field-note"> We never sell or share your details. Unsubscribe any time.</p>
-        <button type="submit" class="btn-main">Continue to quiz →</button>
-      </form>
-      <button class="btn-ghost" id="btn-skip">Skip, take quiz anonymously</button>
     </div>
   </div>
 
@@ -123,7 +53,7 @@ import Layout from '../layouts/Layout.astro';
           <span class="meter-emoji" id="meter-emoji"></span>
         </div>
       </div>
-      <p class="q-foot"> Nothing is saved unless you choose to share your contact</p>
+      <p class="q-foot">Your answers stay on your device</p>
     </div>
   </div>
 
@@ -152,6 +82,20 @@ import Layout from '../layouts/Layout.astro';
           <p class="res-steps-label">Your personalised next steps</p>
         </div>
 
+                <div class="res-warn">
+          <strong>See a gynaecologist soon, whatever your result, if you have:</strong>
+          <ul><li>Any bleeding after 12 months with no period</li><li>Very heavy bleeding (soaking a pad or tampon every hour), or bleeding between periods or after sex</li><li>Chest pain, or a racing heart with fainting or breathlessness</li><li>Feeling hopeless, or having thoughts of harming yourself (get help immediately)</li></ul>
+        </div>
+
+        <form class="res-save" id="save-form" novalidate>
+          <strong>Want updates from us? (optional)</strong>
+          <label for="s-contact">Email or phone number (with country code)</label>
+          <input class="field-input" id="s-contact" type="text" autocomplete="email" />
+          <label class="res-consent"><input type="checkbox" id="s-ok" /> <span>Save my contact, age group and result so The Second Spring can contact me. <a href="/privacy">Privacy</a></span></label>
+          <button type="submit" class="btn-main">Save</button>
+          <p id="save-msg" role="status"></p>
+        </form>
+
         <a class="btn-main res-cta" id="res-cta" href="/guide">Explore the Guide →</a>
         <p class="res-lock"> Private · Confidential · No login needed</p>
 
@@ -171,12 +115,12 @@ import Layout from '../layouts/Layout.astro';
   <div class="container">
     <div class="seo-intro">
       <h2>What Is This Perimenopause Quiz?</h2>
-      <p>This free perimenopause symptom quiz helps Indian women in their late 30s and 40s understand whether the changes they are experiencing could be signs of perimenopause. The quiz takes 2 minutes, asks 12 questions, and gives an instant personalised result.</p>
+      <p>This free perimenopause symptom quiz helps women in India in their late 30s and 40s understand whether the changes they are experiencing could be signs of perimenopause. The quiz takes 2 minutes, asks 12 questions, and gives an instant personalised result.</p>
     </div>
     <div class="seo-cards">
-      <div class="seo-card"><div class="seo-icon"></div><h3>For Women</h3><p>Indian women reach menopause 2–3 years earlier than Western averages. This quiz accounts for the Indian context including age of onset, symptoms, and cultural factors.</p></div>
-      <div class="seo-card"><div class="seo-icon"></div><h3>Clinically Informed</h3><p>Questions are informed by the Greene Climacteric Scale, developed with guidance from menopause-aware gynaecologists.</p></div>
-      <div class="seo-card"><div class="seo-icon"></div><h3>Completely Private</h3><p>Nothing is saved or shared. No account needed. Answers disappear when you close the tab.</p></div>
+      <div class="seo-card"><div class="seo-icon"></div><h3>For Women</h3><p>women in India reach menopause 2–3 years earlier than Western averages. This quiz accounts for everyday life including age of onset, symptoms, and cultural factors.</p></div>
+      <div class="seo-card"><div class="seo-icon"></div><h3>A guide, not a diagnosis</h3><p>It adds up how strong your symptoms are. It has not been medically validated and cannot rule anything in or out.</p></div>
+      <div class="seo-card"><div class="seo-icon"></div><h3>Private</h3><p>No account needed. Your answers are not saved. Your result is saved only if you choose to leave your contact details.</p></div>
     </div>
     <div class="seo-faqs">
       <h2>Common Questions</h2>
@@ -229,67 +173,43 @@ function updateMeter() {
 const RESULTS = [
   { max:15, emoji:'🌱', level:'Low likelihood right now', meterPct:15, heroGrad:'linear-gradient(135deg,#F5F5F5,#DDDDDD)', badgeColor:'#555555', title:'Your symptoms are mild right now', desc:'Your answers suggest a low likelihood of perimenopause at this stage, but symptoms can evolve, and some changes may still relate to hormonal shifts, thyroid function, or stress. It\'s worth staying aware.', steps:[{i:'📖',t:'Read our guide on early signs to watch for'},{i:'🩺',t:'Mention any new changes to your doctor at your next visit'},{i:'👥',t:'See how other women are navigating similar changes'}], cta:'Explore the Guide', href:'/guide' },
   { max:33, emoji:'🌸', level:'Possible early perimenopause', meterPct:50, heroGrad:'linear-gradient(135deg,#FFFFFF,#DDDDDD)', badgeColor:'#111111', title:'You may be in early perimenopause', desc:'Your symptoms align with early perimenopause, the transition that typically begins 4 to 10 years before menopause. In India, this often starts between ages 38 and 44. This is completely normal, but it deserves proper understanding and support.', steps:[{i:'📖',t:'Explore our Symptom Library to understand each symptom in detail'},{i:'🩺',t:'Speak to a gynaecologist who understands perimenopause'},{i:'👥',t:'Join the community to see how others are navigating this'}], cta:'Join the Community', href:'/community' },
-  { max:Infinity, emoji:'🌺', level:'Likely perimenopause', meterPct:90, heroGrad:'linear-gradient(135deg,#FFFFFF,#DDDDDD)', badgeColor:'#111111', title:'Your symptoms strongly suggest perimenopause', desc:'Based on your answers, you are likely in perimenopause or approaching menopause. The good news: this is well understood and very manageable with the right support. Women who seek help early do significantly better.', steps:[{i:'🩺',t:'Consult a menopause-aware gynaecologist as soon as possible'},{i:'🩸',t:'Ask your doctor for a hormone panel: FSH, oestradiol, and thyroid'},{i:'📖',t:'Read our guide on how to prepare for that appointment'}], cta:'Prepare for Your Appointment', href:'/guide/talk-to-doctor' },
+  { max:Infinity, emoji:'🌺', level:'Likely perimenopause', meterPct:90, heroGrad:'linear-gradient(135deg,#FFFFFF,#DDDDDD)', badgeColor:'#111111', title:'Your symptoms fit a perimenopause pattern', desc:'Based on your answers, you are likely in perimenopause or approaching menopause. The good news: this is well understood and very manageable with the right support. Women who seek help early do significantly better.', steps:[{i:'🩺',t:'Consult a menopause-aware gynaecologist as soon as possible'},{i:'🩸',t:'Ask your doctor for a hormone panel: FSH, oestradiol, and thyroid'},{i:'📖',t:'Read our guide on how to prepare for that appointment'}], cta:'Prepare for Your Appointment', href:'/guide/talk-to-doctor' },
 ];
 
 let answers: number[] = [];
 let cur = 0;
 let ageAnswer = '';
+let periodAnswer = 0;
+let lastResult = { age: '', score: '', level: '' };
+
+document.getElementById('save-form')!.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const value = (document.getElementById('s-contact') as HTMLInputElement).value.trim();
+  const ok = (document.getElementById('s-ok') as HTMLInputElement).checked;
+  const msg = document.getElementById('save-msg')!;
+  const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+  const isPhone = /^\+?[\d\s()-]{8,20}$/.test(value);
+  if (!isEmail && !isPhone) { msg.textContent = 'Please enter a valid email or phone number.'; return; }
+  if (!ok) { msg.textContent = 'Please tick the box first.'; return; }
+  msg.textContent = 'Saving…';
+  const res = await fetch('/api/collect-lead', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ type: 'updates', section: 'her', email: isEmail ? value : '', phone: isEmail ? '' : value, ...lastResult }) })
+    .then((x) => x.json()).catch(() => ({ ok: false }));
+  msg.textContent = res.ok ? 'Saved. Thank you.' : 'That did not save. Please try again.';
+});
 
 const sIntro    = document.getElementById('s-intro')!;
-const sPrivacy  = document.getElementById('s-privacy')!;
-const sLead     = document.getElementById('s-lead')!;
 const sQuestion = document.getElementById('s-question')!;
 const sResult   = document.getElementById('s-result')!;
 
 function show(el: HTMLElement) {
-  [sIntro, sPrivacy, sLead, sQuestion, sResult].forEach(s => s.classList.remove('active'));
+  [sIntro, sQuestion, sResult].forEach(s => s.classList.remove('active'));
   el.classList.add('active');
   window.scrollTo({top:0,behavior:'smooth'});
 }
 
-// Intro → Privacy
-document.getElementById('btn-start')!.onclick = () => show(sPrivacy);
-
-// Privacy → Intro (back)
-document.getElementById('btn-privacy-back')!.onclick = () => show(sIntro);
-
-// Privacy → Lead (skip if we already have their details from the site popup)
-document.getElementById('btn-privacy-ok')!.onclick = () => {
-  try {
-    const existing = JSON.parse(sessionStorage.getItem('tss_lead') || '{}');
-    if (existing && (existing.phone || existing.email)) {
-      fetch('/api/collect-lead', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({phone: existing.phone || '', email: existing.email || '', stage:'quiz_start_prefilled'}) }).catch(()=>{});
-      startQuiz();
-      return;
-    }
-  } catch(_) {}
-  show(sLead);
-};
-
-// Privacy → Quiz (anonymous, skip lead)
-document.getElementById('btn-privacy-anon')!.onclick = () => startQuiz();
-
-// Lead → Privacy (back)
-document.getElementById('btn-lead-back')!.onclick = () => show(sPrivacy);
-
-// Lead form submit
-document.getElementById('lead-form')!.addEventListener('submit', e => {
-  e.preventDefault();
-  const phone = (document.getElementById('f-phone') as HTMLInputElement).value.trim();
-  const email = (document.getElementById('f-email') as HTMLInputElement).value.trim();
-  const err = document.getElementById('lead-err')!;
-  if (!phone && !email) { err.style.display = 'block'; return; }
-  err.style.display = 'none';
-  try {
-    sessionStorage.setItem('tss_lead', JSON.stringify({phone, email}));
-    fetch('/api/collect-lead', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({phone,email,stage:'quiz_start'}) }).catch(()=>{});
-  } catch(_) {}
-  startQuiz();
-});
-
-// Skip → start anonymously
-document.getElementById('btn-skip')!.onclick = () => startQuiz();
+// Intro → first question
+document.getElementById('btn-start')!.onclick = () => startQuiz();
 
 function startQuiz() {
   cur = 0; answers = [];
@@ -300,7 +220,7 @@ function startQuiz() {
 // Back in question screen
 document.getElementById('btn-back')!.onclick = () => {
   if (cur > 0) { cur--; answers = answers.slice(0, cur); renderQ(); }
-  else { show(sLead); }
+  else { show(sIntro); }
 };
 
 function renderQ() {
@@ -331,6 +251,7 @@ function renderQ() {
       b.classList.add('sel');
       if (cur === 0) ageAnswer = opt.t;
       answers[cur] = opt.s;
+      if (cur === 1) periodAnswer = q.opts.indexOf(opt);
       cur++;
       setTimeout(() => cur < Q.length ? renderQ() : showResult(), 420);
     };
@@ -340,7 +261,10 @@ function renderQ() {
 
 function showResult() {
   const score = answers.reduce((a,b) => a+b, 0);
-  const r = RESULTS.find(x => score < x.max)!;
+  // Age under 35, or a year without periods, needs different wording.
+  let r = RESULTS.find(x => score < x.max)!;
+  if (periodAnswer === 3) r = { ...RESULTS[2], level: 'Possibly past menopause', title: 'A year without periods usually means menopause', desc: 'Twelve months or more with no period is how menopause is defined. Other causes are possible, so confirm it with a gynaecologist. Any bleeding after this point should be checked promptly.' };
+  else if (ageAnswer === 'Under 35' && score >= 15) r = { ...RESULTS[0], level: 'Worth checking with a doctor', title: 'At your age, other causes are more likely', desc: 'Perimenopause is uncommon under 35. Thyroid problems, low iron, pregnancy, stress and other conditions can cause similar symptoms, so please see a doctor.' };
 
   (document.getElementById('res-emoji') as HTMLElement).textContent = r.emoji;
   const badge = document.getElementById('res-badge')!;
@@ -369,11 +293,8 @@ function showResult() {
     show(sIntro);
   };
 
-  try {
-    const lead = JSON.parse(sessionStorage.getItem('tss_lead') || '{}');
-    if (lead.email || lead.phone) fetch('/api/collect-lead', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({email:lead.email||'',phone:lead.phone||'',age:ageAnswer,score,level:r.level}) }).catch(()=>{});
-    sessionStorage.removeItem('tss_lead');
-  } catch(_) {}
+  lastResult = { age: ageAnswer, score: String(score), level: r.level };
+  (document.getElementById('save-msg') as HTMLElement).textContent = '';
 
   show(sResult);
 }
@@ -381,6 +302,10 @@ function showResult() {
 
 <style is:global>
   /* ── SHELL ── */
+  .res-warn { border: 1.5px solid #B42318; border-radius: 12px; padding: 14px 16px; margin: 0 0 16px; font-size: .92rem; }
+  .res-warn ul { margin: 8px 0 0; padding-left: 18px; }
+  .res-save { display: grid; gap: 10px; background: var(--tint); border-radius: 14px; padding: 18px; margin-bottom: 16px; }
+  .res-consent { display: flex; gap: 10px; align-items: flex-start; font-size: .85rem; }
   .quiz-shell {
     background: var(--cream);
     min-height: calc(100vh - var(--nav-h, 64px));

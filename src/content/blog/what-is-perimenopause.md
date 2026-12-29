@@ -1,14 +1,14 @@
 ---
-title: "What Is Perimenopause? Everything Indian Women Need to Know"
-description: "Perimenopause can start years before your last period, and most Indian women have never heard of it. Here's what's actually happening in your body."
+title: "What Is Perimenopause? Everything Women Need to Know"
+description: "Perimenopause can start years before your last period, and most women have never heard of it. Here's what's actually happening in your body."
 pubDate: 2025-05-01
 updatedDate: 2026-10-27
 author: "Meera Pillai"
-tags: ["perimenopause", "basics", "hormones", "Indian women"]
+tags: ["perimenopause", "basics", "hormones", "Women"]
 readTime: "6 min read"
 featured: true
 image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman in thoughtful reflection representing the perimenopause journey"
+imageAlt: "Woman in thoughtful reflection representing the perimenopause journey"
 ---
 
 You're 38, 42, maybe 46. Your periods are changing. You're not sleeping the way you used to. You snap at your family over nothing and then feel terrible about it. You're gaining weight around your belly even though nothing in your diet has changed.
@@ -27,9 +27,9 @@ Menopause itself is a single moment: 12 consecutive months without a period. Eve
 
 This transition can begin as early as your **mid-30s**, though it most commonly starts between 40 and 44. By the time most women realise what's happening, they've already been in perimenopause for years.
 
-## Why Indian Women Are Often the Last to Know
+## Why Women Are Often the Last to Know
 
-In India, perimenopause is almost entirely invisible. There is barely a word for it in most Indian languages. Women are expected to simply endure whatever they experience (the sleeplessness, the mood changes, the body shifts) in silence.
+In India, perimenopause is almost entirely invisible. There is barely a word for it in most languages. Women are expected to simply endure whatever they experience (the sleeplessness, the mood changes, the body shifts) in silence.
 
 Doctors, including gynaecologists, frequently dismiss these symptoms. "It's just stress." "You're too young for menopause." "Try yoga."
 

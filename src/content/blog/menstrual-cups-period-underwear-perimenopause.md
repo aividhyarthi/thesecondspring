@@ -59,9 +59,9 @@ Periods in perimenopause rarely behave the way they used to. Some months are lig
 | Super-absorbency pads | Very heavy days, post-cup backup | Can feel bulky, needs frequent checking on the heaviest days |
 | Combination approach | Genuinely unpredictable perimenopausal cycles | Requires carrying more than one product type |
 
-## In the Indian Context
+## In everyday life
 
-**Menstrual cups and period underwear are still newer, less familiar products for many Indian women, especially compared to how established pads are**, and there can be real hesitation rooted in unfamiliarity, concerns about hygiene in shared or limited-privacy bathroom setups, or simply never having tried anything other than pads. This hesitation is understandable, not a failing, and it is worth knowing that increasing numbers of Indian brands now make cups and period underwear specifically, often with guidance material in regional languages and sizing suited to a range of bodies.
+**Menstrual cups and period underwear are still newer, less familiar products for many women in India, especially compared to how established pads are**, and there can be real hesitation rooted in unfamiliarity, concerns about hygiene in shared or limited-privacy bathroom setups, or simply never having tried anything other than pads. This hesitation is understandable, not a failing, and it is worth knowing that increasing numbers of brands now make cups and period underwear specifically, often with guidance material in regional languages and sizing suited to a range of bodies.
 
 **Access to clean water and private washing facilities affects which product genuinely works day to day**, particularly at work, while travelling, or in households with limited bathroom privacy. A cup that needs rinsing between uses is harder to manage in some settings than period underwear or pads that simply get changed and disposed of or stored to wash later at home. This is a practical, not a personal, consideration, and it is reasonable to choose the product that fits your actual daily environment over the one that sounds ideal in theory.
 

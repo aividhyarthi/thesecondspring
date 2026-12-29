@@ -6,7 +6,7 @@ author: "Priya Nair"
 tags: ["nutrition", "natural remedies", "india", "bone health"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A selection of Indian millet grains including ragi, jowar, and bajra in bowls"
+imageAlt: "A selection of millet grains including ragi, jowar, and bajra in bowls"
 ---
 
 There is something almost funny about millets becoming a nutrition trend in urban India. For most of the country, ragi mudde, jowar bhakri, and bajra roti were never exotic health foods, they were simply what grandmothers cooked before rice and wheat took over daily plates. Now that perimenopause has brought blood sugar swings, bone density worry, and digestive changes into focus, millets are quietly worth a second, more deliberate look, not as a fad but as grains with a genuinely useful nutritional profile for this exact life stage.
@@ -51,13 +51,13 @@ There is something almost funny about millets becoming a nutrition trend in urba
 
 ## A realistic way to bring millets back into your kitchen
 
-**You do not need to replace rice and wheat entirely**, which is neither necessary nor, for most Indian households, practical. A realistic approach is rotating millets in a few times a week, ragi dosa for breakfast, a jowar or bajra roti alongside dinner once or twice, or millet khichdi as a lighter meal option, rather than treating it as an all-or-nothing dietary overhaul.
+**You do not need to replace rice and wheat entirely**, which is neither necessary nor, for most households, practical. A realistic approach is rotating millets in a few times a week, ragi dosa for breakfast, a jowar or bajra roti alongside dinner once or twice, or millet khichdi as a lighter meal option, rather than treating it as an all-or-nothing dietary overhaul.
 
-**If you are new to cooking with them**, millet flours behave differently from wheat, they can be slightly more crumbly and benefit from resting the dough and using a bit more water than you would for wheat atta. Pre-mixed multi-millet flours are widely available now in Indian grocery stores and can be an easier starting point than sourcing and grinding individual grains yourself.
+**If you are new to cooking with them**, millet flours behave differently from wheat, they can be slightly more crumbly and benefit from resting the dough and using a bit more water than you would for wheat atta. Pre-mixed multi-millet flours are widely available now in grocery stores and can be an easier starting point than sourcing and grinding individual grains yourself.
 
-## In the Indian context
+## In everyday life
 
-**Millets have the advantage of already being deeply embedded in regional Indian cooking**, which makes this one of the easier evidence-aligned dietary changes to make, since you are not importing an unfamiliar "superfood" but reviving something your own grandmother likely cooked regularly. Many Indian states have also been actively promoting millet cultivation and availability in recent years, so good quality ragi, jowar, and bajra flour is more accessible and often more reasonably priced (commonly ₹60 to ₹120 per kilogram depending on the grain and brand) than many imported "health food" alternatives marketed for similar benefits.
+**Millets have the advantage of already being deeply embedded in regional cooking**, which makes this one of the easier evidence-aligned dietary changes to make, since you are not importing an unfamiliar "superfood" but reviving something your own grandmother likely cooked regularly. Many states have also been actively promoting millet cultivation and availability in recent years, so good quality ragi, jowar, and bajra flour is more accessible and often more reasonably priced (commonly ₹60 to ₹120 per kilogram depending on the grain and brand) than many imported "health food" alternatives marketed for similar benefits.
 
 **If you have thyroid concerns**, which become more common around perimenopause, it is worth knowing that bajra and some other millets contain goitrogenic compounds that can mildly interfere with thyroid hormone production in very large quantities, though this is generally not a concern at normal dietary intake, especially if your iodine intake is adequate. If you have a diagnosed thyroid condition, mention your millet intake to your doctor rather than assuming it is irrelevant.
 

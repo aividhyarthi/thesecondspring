@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["identity", "mental health", "mood", "emotional wellbeing", "hormones"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Group of Indian women laughing together, representing shifts in humour and emotional expression during perimenopause"
+imageAlt: "Group of women laughing together, representing shifts in humour and emotional expression during perimenopause"
 ---
 
 Your family's favourite forwarded joke lands with a shrug instead of a laugh. The sitcom that always made you cackle now just feels flat. Meanwhile, you find yourself tearing up at a random advertisement, or laughing so hard at something small that it startles you. If your sense of humour, and your emotional responses more broadly, have started feeling unfamiliar, narrower on some days and unpredictably wide on others, this is a real and rarely discussed perimenopause experience, not a personality change you need to worry about.
@@ -71,9 +71,9 @@ Women describe not laughing at things that used to be reliably funny, a slight d
 | Flatness plus low mood, low interest, poor sleep for 2+ weeks | Possible depression, hormonal or otherwise | See a doctor for proper evaluation |
 | Laughing much harder than usual, feeling "too much" | Heightened emotional intensity, common in hormone swings | Usually not concerning on its own |
 
-## In the Indian Context
+## In everyday life
 
-In many Indian households, humour is often a shared, communal thing, family WhatsApp forwards, running jokes at gatherings, the specific teasing rhythm of a joint family. When you stop responding to it the way you used to, it can be misread as being distant, humourless, or "not like herself," especially by older relatives less familiar with perimenopause as a concept. A brief, matter-of-fact explanation, even just "my hormones are doing something odd right now," can go further than you'd expect in preventing hurt feelings on both sides. If emotional changes are affecting your relationships or daily life significantly, [our free symptom check](/quiz) can help map the wider picture, and [our community](/community) is a space where other women describe this exact, rarely-named shift.
+In many households, humour is often a shared, communal thing, family WhatsApp forwards, running jokes at gatherings, the specific teasing rhythm of a joint family. When you stop responding to it the way you used to, it can be misread as being distant, humourless, or "not like herself," especially by older relatives less familiar with perimenopause as a concept. A brief, matter-of-fact explanation, even just "my hormones are doing something odd right now," can go further than you'd expect in preventing hurt feelings on both sides. If emotional changes are affecting your relationships or daily life significantly, [our free symptom check](/quiz) can help map the wider picture, and [our community](/community) is a space where other women describe this exact, rarely-named shift.
 
 ## Frequently Asked Questions
 

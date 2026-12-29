@@ -36,9 +36,9 @@ Retirement is usually framed as a reward, decades of work finally giving way to 
 
 **This is not universal, and plenty of people transition into retirement smoothly, particularly when they have planned for it deliberately.** Research on retirement and wellbeing generally finds that outcomes vary enormously based on how much structure, social connection, and purpose a person builds into the new phase, rather than retirement itself being inherently good or bad for health.
 
-## What does purpose actually look like in an Indian context?
+## What does purpose actually look like?
 
-**Purpose does not require a dramatic new mission, and the Indian family and community structure offers some genuinely useful built-in sources of it.** Mentoring younger family members, involvement in grandchildren's lives, participation in community or religious institutions, and continued engagement in extended family responsibilities are all meaningful sources of purpose that many Indian retirees already have some access to, though they still benefit from being approached deliberately rather than assumed to happen automatically.
+**Purpose does not require a dramatic new mission, and the family and community structure offers some genuinely useful built-in sources of it.** Mentoring younger family members, involvement in grandchildren's lives, participation in community or religious institutions, and continued engagement in extended family responsibilities are all meaningful sources of purpose that many retirees already have some access to, though they still benefit from being approached deliberately rather than assumed to happen automatically.
 
 **Contribution beyond the family matters too.** Volunteering, informal mentoring in a former profession, teaching a skill, or community and religious organisation involvement are widely available and low-cost ways to build structured purpose. The concept of seva, selfless service, already carries strong cultural weight in India and can be a genuine, culturally resonant framework for this kind of post-retirement engagement, without needing to import a foreign wellness concept to describe it.
 

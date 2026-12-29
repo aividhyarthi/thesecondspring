@@ -7,7 +7,7 @@ tags: ["public speaking", "confidence", "cortisol", "testosterone", "andropause"
 readTime: "9 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man in formal wear reviewing notes before a meeting"
+imageAlt: "A middle-aged man in formal wear reviewing notes before a meeting"
 ---
 
 He has given hundreds of presentations over a twenty-year career, yet lately, standing up in front of a boardroom leaves his hands clammy and his mind unexpectedly blank for the first few seconds. He tells himself this makes no sense, since he used to do this without a second thought. Many midlife men quietly experience exactly this: a rising discomfort with public speaking that wasn't there in their 30s, and almost no one talks about why.

@@ -40,7 +40,7 @@ A T-score of -1.0 or above is considered normal. A score between -1.0 and -2.5 i
 
 ## Who should actually consider getting tested?
 
-**Current international guidance generally points to screening women from around the time of menopause, especially with additional risk factors, and men from around 65 to 70, or earlier for either sex if specific risk factors are present.** In the Indian context, there is an added wrinkle worth knowing: vitamin D deficiency is widespread across the country despite abundant sunshine, largely due to limited sun exposure from clothing and indoor lifestyles, and this can compound age-related bone density decline in ways that make earlier awareness genuinely useful, even if routine testing age recommendations stay similar to global guidance.
+**Current international guidance generally points to screening women from around the time of menopause, especially with additional risk factors, and men from around 65 to 70, or earlier for either sex if specific risk factors are present.** In everyday life, there is an added wrinkle worth knowing: vitamin D deficiency is widespread across the country despite abundant sunshine, largely due to limited sun exposure from clothing and indoor lifestyles, and this can compound age-related bone density decline in ways that make earlier awareness genuinely useful, even if routine testing age recommendations stay similar to global guidance.
 
 | Risk factor | Why it matters | Who it applies to |
 |---|---|---|

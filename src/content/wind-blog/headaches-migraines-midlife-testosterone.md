@@ -7,7 +7,7 @@ tags: ["headaches", "migraines", "testosterone", "andropause", "stress", "midlif
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man pressing his fingers to his temples at his desk with a headache"
+imageAlt: "A midlife man pressing his fingers to his temples at his desk with a headache"
 ---
 
 You've always had the occasional headache, the kind that comes after a long day or too little sleep. Somewhere after 40, they started showing up more often, sometimes without an obvious trigger, and over-the-counter painkillers that used to work quickly now barely take the edge off. Most men reach for the usual explanations, screen time, stress, dehydration, and stop there. Those are real factors, but for some men, declining testosterone is a genuine, rarely discussed piece of the picture too.

@@ -4,7 +4,7 @@ description: "Weight gain during perimenopause is caused by changes in metabolis
 pubDate: 2026-05-29
 author: "Priya Nair"
 image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Healthy Indian food spread with vegetables, legumes, and whole grains representing nutritional approaches to perimenopausal weight"
+imageAlt: "Healthy food spread with vegetables, legumes, and whole grains representing nutritional approaches to perimenopausal weight"
 tags: ["natural remedies", "weight gain", "metabolism", "diet", "exercise", "lifestyle", "symptoms", "India"]
 readTime: "9 min read"
 ---
@@ -86,7 +86,7 @@ In perimenopause, dietary protein has two specific roles: it is the building mat
 
 Research in midlife women suggests protein needs increase from the standard 0.8g per kg body weight to approximately **1.2–1.6g per kg** during perimenopause and beyond, partly because protein is used less efficiently with age and partly because of active muscle maintenance needs.
 
-Indian protein sources: dal (all varieties), rajma, chana, moong, paneer, curd, eggs, fish, chicken, soya. Consuming protein with every meal — not just dinner — distributes synthesis signals throughout the day more effectively than concentrating protein at one meal.
+Protein sources: dal (all varieties), rajma, chana, moong, paneer, curd, eggs, fish, chicken, soya. Consuming protein with every meal — not just dinner — distributes synthesis signals throughout the day more effectively than concentrating protein at one meal.
 
 ---
 

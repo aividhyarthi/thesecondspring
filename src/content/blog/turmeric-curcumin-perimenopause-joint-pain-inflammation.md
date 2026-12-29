@@ -9,7 +9,7 @@ image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1200&h=675&f
 imageAlt: "Fresh turmeric root and golden turmeric powder on a wooden board"
 ---
 
-Somewhere around 43, your knees started making a sound they never used to make, and your mother (or your mother-in-law) appeared with a glass of haldi doodh and the quiet confidence of someone who has seen this before. Turmeric is probably the single most-recommended home remedy in Indian households for exactly this moment: joints that ache for no obvious reason, mornings that feel stiffer than they should, a general sense that your body has started creaking. The question worth asking is not whether turmeric is a nice warm drink before bed. It is whether curcumin, the compound that gives turmeric its colour and most of its reputation, actually does anything measurable for the joint pain and low-grade inflammation that shows up as oestrogen levels start to swing in perimenopause.
+Somewhere around 43, your knees started making a sound they never used to make, and your mother (or your mother-in-law) appeared with a glass of haldi doodh and the quiet confidence of someone who has seen this before. Turmeric is probably the single most-recommended home remedy in households for exactly this moment: joints that ache for no obvious reason, mornings that feel stiffer than they should, a general sense that your body has started creaking. The question worth asking is not whether turmeric is a nice warm drink before bed. It is whether curcumin, the compound that gives turmeric its colour and most of its reputation, actually does anything measurable for the joint pain and low-grade inflammation that shows up as oestrogen levels start to swing in perimenopause.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -76,9 +76,9 @@ Somewhere around 43, your knees started making a sound they never used to make, 
 
 **This is exactly the conversation to have with your doctor before starting, not after.** Curcumin can increase the effect of blood-thinning medication, which matters if you are on anticoagulants or even regular low-dose aspirin. It is generally considered to have a good safety profile alongside hormone therapy, but "generally considered" is not the same as "cleared for you specifically," especially if you have gallstones, a history of kidney stones, or liver disease, where high-dose curcumin supplements are usually advised against.
 
-## In the Indian context: haldi doodh, kitchen turmeric, and a crowded supplement shelf
+## In everyday life: haldi doodh, kitchen turmeric, and a crowded supplement shelf
 
-Turmeric sits in a slightly unusual place in Indian households: it is both an everyday spice and, increasingly, a bottled supplement sold alongside vitamins and protein powders. The haldi doodh your family has made for generations is almost certainly safe and may offer a small, general anti-inflammatory benefit as part of an overall healthy diet, but it should not be mistaken for a therapeutic dose. If you do want to try a concentrated extract, India's supplement market is loosely regulated, and curcumin content, absorption-enhancing additives, and purity vary considerably between brands, so it is worth choosing one from a manufacturer that publishes third-party testing rather than the cheapest jar on the shelf, and worth telling your doctor you are taking it, particularly if you are also on hormone therapy, blood thinners, or being investigated for gallstones, which are already more common once women cross into their 40s.
+Turmeric sits in a slightly unusual place in households: it is both an everyday spice and, increasingly, a bottled supplement sold alongside vitamins and protein powders. The haldi doodh your family has made for generations is almost certainly safe and may offer a small, general anti-inflammatory benefit as part of an overall healthy diet, but it should not be mistaken for a therapeutic dose. If you do want to try a concentrated extract, India's supplement market is loosely regulated, and curcumin content, absorption-enhancing additives, and purity vary considerably between brands, so it is worth choosing one from a manufacturer that publishes third-party testing rather than the cheapest jar on the shelf, and worth telling your doctor you are taking it, particularly if you are also on hormone therapy, blood thinners, or being investigated for gallstones, which are already more common once women cross into their 40s.
 
 ## When to see a doctor instead of relying on turmeric
 
@@ -96,7 +96,7 @@ Most trials that found a benefit measured it after 4 to 12 weeks of consistent u
 You can, and it is a reasonable part of a generally anti-inflammatory diet, but you are very unlikely to reach the concentrated doses used in clinical trials through food alone.
 
 **Is turmeric supplementation safe during perimenopause if I am not on any medication?**
-For most healthy women it is considered reasonably safe at standard supplement doses, but "safe in general" does not account for your personal history, so a quick check with your doctor before starting is still worth it, especially given how variable Indian supplement products can be.
+For most healthy women it is considered reasonably safe at standard supplement doses, but "safe in general" does not account for your personal history, so a quick check with your doctor before starting is still worth it, especially given how variable supplement products can be.
 
 **Will turmeric help with hot flashes as well as joint pain?**
 Possibly to a small degree, but the evidence is much stronger for joint pain and inflammation than for hot flashes specifically, so it should not be your main strategy if hot flashes are the bigger concern.

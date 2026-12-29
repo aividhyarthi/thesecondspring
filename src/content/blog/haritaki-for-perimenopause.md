@@ -63,9 +63,9 @@ Most people encounter haritaki for the first time as one ingredient inside triph
 | Triphala (haritaki, amla, bibhitaki together) | General daily digestive tonic, gentler long-term use | Milder, more balanced for everyday use |
 | Combined with other herbs in classical formulations | Varies by formulation and practitioner's assessment | Difficult to know exact haritaki dose within a blend |
 
-## In the Indian Context
+## In everyday life
 
-**Haritaki is widely available and inexpensive across Indian Ayurvedic pharmacies, usually sold as a plain powder rather than a branded capsule, which keeps cost accessible but also means purity and potency vary by supplier**, since India's herbal supplement market remains loosely regulated for standardisation. Buying from an established pharmacy or one recommended by a practitioner is a reasonable way to reduce this uncertainty, though it does not eliminate it entirely.
+**Haritaki is widely available and inexpensive across Ayurvedic pharmacies, usually sold as a plain powder rather than a branded capsule, which keeps cost accessible but also means purity and potency vary by supplier**, since India's herbal supplement market remains loosely regulated for standardisation. Buying from an established pharmacy or one recommended by a practitioner is a reasonable way to reduce this uncertainty, though it does not eliminate it entirely.
 
 **If bloating, constipation, or a general change in your digestion has been bothering you for weeks rather than days, it is worth raising with your doctor before assuming it is simply "perimenopause" or reaching for a herbal fix alone.** Persistent digestive changes occasionally point to thyroid issues, which become more common at this life stage, or to something else that needs its own evaluation. If you are not sure which of your symptoms are worth flagging, [our free symptom check](/quiz) can help you organise the conversation for your next appointment, and [our community](/community) is a place where many women compare notes on what has genuinely helped with digestive changes during this transition.
 

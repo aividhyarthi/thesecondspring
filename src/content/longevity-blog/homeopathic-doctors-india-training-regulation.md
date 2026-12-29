@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1748159998082-075b29862fb2?w=1200&h=67
 imageAlt: "A consultation room with medical books, representing formal healthcare training"
 ---
 
-India is home to the largest number of registered homeopathic practitioners anywhere in the world, with several hundred thousand doctors holding formal homeopathic qualifications. For many Indian families, a homeopathic doctor, addressed with the same "Dr." title as a physician trained in modern medicine, is a familiar and trusted part of healthcare, often consulted for chronic, minor, or ageing-related concerns. But what does that formal training actually involve, how is the field regulated, and what should you know before choosing a practitioner? This is worth understanding clearly, separate from any judgement on homeopathy's effectiveness, which we have covered elsewhere.
+India is home to the largest number of registered homeopathic practitioners anywhere in the world, with several hundred thousand doctors holding formal homeopathic qualifications. For many families, a homeopathic doctor, addressed with the same "Dr." title as a physician trained in modern medicine, is a familiar and trusted part of healthcare, often consulted for chronic, minor, or ageing-related concerns. But what does that formal training actually involve, how is the field regulated, and what should you know before choosing a practitioner? This is worth understanding clearly, separate from any judgement on homeopathy's effectiveness, which we have covered elsewhere.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -47,7 +47,7 @@ This is a genuinely separate regulatory structure from the National Medical Comm
 
 ## What can a qualified homeopathic doctor's scope of practice actually cover?
 
-**This is a genuinely contested and evolving area, and it varies somewhat by state.** In principle, BHMS training includes enough modern medical science that some Indian states have, controversially, permitted qualified homeopathic doctors to prescribe a limited list of modern allopathic medicines after additional bridge courses, a policy that has drawn criticism from modern medical bodies who argue the training is insufficient for that scope. This remains a genuinely unresolved and debated policy question in Indian healthcare, not a settled matter.
+**This is a genuinely contested and evolving area, and it varies somewhat by state.** In principle, BHMS training includes enough modern medical science that some states have, controversially, permitted qualified homeopathic doctors to prescribe a limited list of modern allopathic medicines after additional bridge courses, a policy that has drawn criticism from modern medical bodies who argue the training is insufficient for that scope. This remains a genuinely unresolved and debated policy question in healthcare, not a settled matter.
 
 What is much less contested is that homeopathic doctors are trained specifically in homeopathic diagnosis and remedy selection, and that for diagnosing new or serious symptoms, managing chronic diseases like diabetes or heart disease, prescribing medication for such conditions, or handling any medical emergency, an MBBS-trained doctor with the appropriate specialisation is essential. Most homeopathic doctors themselves would agree with this distinction, and responsible practice on both sides involves recognising when to refer a patient onward.
 

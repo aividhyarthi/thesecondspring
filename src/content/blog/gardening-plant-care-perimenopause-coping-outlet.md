@@ -6,7 +6,7 @@ author: "Priya Nair"
 tags: ["lifestyle", "mental health", "stress", "self-care"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman walking outdoors in sunlight, representing gardening and plant care as a coping outlet during perimenopause"
+imageAlt: "Woman walking outdoors in sunlight, representing gardening and plant care as a coping outlet during perimenopause"
 ---
 
 Somewhere between the mood swings and the sleepless nights, a lot of women find themselves buying a small pot of tulsi, or suddenly fixated on whether their money plant needs repotting. It sounds like a small thing, and it often gets dismissed as one, but there is real substance behind why gardening and plant care tend to show up as an unexpected coping mechanism precisely during perimenopause, a stage where so much else feels genuinely out of your control.
@@ -49,13 +49,13 @@ Somewhere between the mood swings and the sleepless nights, a lot of women find 
 
 ## You Don't Need a Garden to Get the Benefit
 
-**Most Indian homes, even in dense urban apartments, have some access to a balcony, a windowsill, or a small terrace, and that is genuinely enough to start.** A few pots of tulsi, curry leaf, mint, or money plant require minimal space and minimal expertise, and the psychological benefit appears to come more from the regular act of tending something than from the scale of what you are growing. A single well-tended balcony pot can offer the same daily ritual and sense of care as a larger garden.
+**Most homes, even in dense urban apartments, have some access to a balcony, a windowsill, or a small terrace, and that is genuinely enough to start.** A few pots of tulsi, curry leaf, mint, or money plant require minimal space and minimal expertise, and the psychological benefit appears to come more from the regular act of tending something than from the scale of what you are growing. A single well-tended balcony pot can offer the same daily ritual and sense of care as a larger garden.
 
-**If you are new to this, starting with hardy, forgiving plants matters more than starting with anything elaborate.** Tulsi, money plant, aloe vera, and curry leaf are commonly recommended in Indian households for beginners precisely because they tolerate some neglect, which reduces the discouragement of an early plant dying and removes pressure from what should be a low-stakes, enjoyable activity.
+**If you are new to this, starting with hardy, forgiving plants matters more than starting with anything elaborate.** Tulsi, money plant, aloe vera, and curry leaf are commonly recommended in households for beginners precisely because they tolerate some neglect, which reduces the discouragement of an early plant dying and removes pressure from what should be a low-stakes, enjoyable activity.
 
-## In the Indian Context
+## In everyday life
 
-**Plant care already has deep roots in many Indian households, the tulsi plant in a courtyard or balcony, holding both practical and spiritual significance in many families, is a familiar daily ritual for many women long before perimenopause begins.** For women who already have this habit, leaning into it more deliberately during perimenopause, adding a few more pots, spending a bit more unhurried time with the daily watering routine, can be a natural, low-friction way to build in more of this benefit without starting something entirely new.
+**Plant care already has deep roots in many households, the tulsi plant in a courtyard or balcony, holding both practical and spiritual significance in many families, is a familiar daily ritual for many women long before perimenopause begins.** For women who already have this habit, leaning into it more deliberately during perimenopause, adding a few more pots, spending a bit more unhurried time with the daily watering routine, can be a natural, low-friction way to build in more of this benefit without starting something entirely new.
 
 **For women in smaller urban flats without outdoor space, a well-lit windowsill or a small grow light setup can substitute reasonably well, and community or building terrace gardens, where available, are worth exploring as both a plant-care and a social outlet, addressing two perimenopausal needs, stress relief and connection, at once.**
 

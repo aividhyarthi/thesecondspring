@@ -5,7 +5,7 @@ pubDate: 2026-09-04T17:00:00Z
 author: "Vikram Iyer"
 tags: ["Ayurveda", "longevity", "traditional medicine", "wellness"]
 image: "https://images.unsplash.com/photo-1775433205046-86e060feff06?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Vendor selling colorful traditional spices at an Indian market"
+imageAlt: "Vendor selling colorful traditional spices at a market"
 readTime: "7 min read"
 featured: false
 ---

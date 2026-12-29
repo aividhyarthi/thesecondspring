@@ -60,7 +60,7 @@ If you have walked into a pharmacy in India asking about something for memory or
 | Bleeding risk | Real and well-documented, significant with blood thinners or before surgery |
 | India market consideration | Standardisation and actual extract concentration vary considerably by brand |
 
-## In the Indian Context
+## In everyday life
 
 **Ginkgo biloba supplements are easily available in India, both as standalone capsules and within combination "memory support" or "brain health" blends, often alongside other ingredients like brahmi or omega-3s without clear labelling of each component's actual dose.** As with most supplements sold here, India's loosely regulated market means that the standardised extract used in most clinical trials may not match what is actually in a given commercial product, so a brand making strong cognitive claims is not automatically using the studied formulation or dose.
 

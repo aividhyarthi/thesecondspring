@@ -43,7 +43,7 @@ The distinction matters because women deserve accurate information, not fear. Br
 
 Menopause research has often focused on menstrual changes and hot flashes. Studies examining the brain, blood proteins and other biological systems broaden the questions researchers can ask about women's health.
 
-For Indian women, the findings are a reason to take cognitive concerns seriously while avoiding unproven claims. A conversation with a clinician can include sleep quality, mood, menstrual changes, medicines, thyroid health, anaemia, blood pressure, blood sugar and other factors relevant to the individual.
+For women, the findings are a reason to take cognitive concerns seriously while avoiding unproven claims. A conversation with a clinician can include sleep quality, mood, menstrual changes, medicines, thyroid health, anaemia, blood pressure, blood sugar and other factors relevant to the individual.
 
 There is no evidence from this study that women should undergo commercial proteomic testing or take a particular supplement to prevent brain ageing.
 

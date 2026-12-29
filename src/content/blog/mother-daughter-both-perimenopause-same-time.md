@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["relationships", "india", "mental health", "identity"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1509927083803-4bd519298ac4?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Middle-aged Indian woman sitting with her elderly mother, both in conversation"
+imageAlt: "Middle-aged woman sitting with her elderly mother, both in conversation"
 ---
 
 It sounds like it should not happen often, but it does more than you would expect: a woman in her early-to-mid 40s going through perimenopause while her own mother, now in her late 60s or 70s, is still working through the later, lingering effects of her own menopause, or in some cases going through a delayed or later-than-typical menopause herself. If you are the one caught in the middle, managing your own hormonal unpredictability while also fielding your mother's, it can feel strangely lonely even though you are, technically, going through something similar.
@@ -36,7 +36,7 @@ It sounds like it should not happen often, but it does more than you would expec
 
 ## Why Does This Feel So Disorienting?
 
-**Because you are usually the one who is supposed to be steady.** Many women, especially in Indian families, are used to being the daughter who manages her mother's doctor's appointments, remembers her medication schedule, and absorbs her moods during a hard patch, while quietly assuming her own body is the reliable one in the equation. When your own hormones start misbehaving at the same time as hers, that assumed stability disappears, and it can feel like there is no adult left standing in the family's emotional structure.
+**Because you are usually the one who is supposed to be steady.** Many women, especially in families, are used to being the daughter who manages her mother's doctor's appointments, remembers her medication schedule, and absorbs her moods during a hard patch, while quietly assuming her own body is the reliable one in the equation. When your own hormones start misbehaving at the same time as hers, that assumed stability disappears, and it can feel like there is no adult left standing in the family's emotional structure.
 
 **There is also a strange kind of role confusion.** You might find yourself short-tempered with your mother over something that would not normally bother you, only to realise afterward that you are both irritable for the same underlying reason and neither of you named it. Recognising "we are both hormonally volatile right now" can defuse a surprising amount of friction that otherwise gets read as a personality clash or a relationship problem.
 
@@ -60,11 +60,11 @@ It sounds like it should not happen often, but it does more than you would expec
 | Common friction point | Both dismissing the other's mood swings as unrelated to hormones | Both assuming the other's transition is "over" or "hasn't started" |
 | What helps | Naming the overlap out loud, keeping care logistics separate | Same |
 
-## In the Indian Context
+## In everyday life
 
 **Joint-family and close-family living arrangements make this overlap more visible and more intense than it might be in a nuclear, distant-family setup.** If you live with or near your mother, share a kitchen, manage her appointments, or are simply in daily contact, her mood and symptoms are not background noise, they are part of your daily emotional load, on top of your own. This is worth acknowledging honestly rather than treating your own struggle as less legitimate because "at least I don't have it as bad as her generation did."
 
-**Talking about menopause across generations is still relatively new in many Indian families.** Your mother's generation largely did not have language for perimenopause, may not have seen a gynaecologist specifically for it, and may have been told very little by her own mother in turn. If you are the one introducing terms like "perimenopause," "hormone therapy," or "vitamin D deficiency" into the family conversation for the first time, that is a real contribution, even if it feels like an uphill effort with an older relative who is sceptical of "new" medical language for something she was taught to just live through.
+**Talking about menopause across generations is still relatively new in many families.** Your mother's generation largely did not have language for perimenopause, may not have seen a gynaecologist specifically for it, and may have been told very little by her own mother in turn. If you are the one introducing terms like "perimenopause," "hormone therapy," or "vitamin D deficiency" into the family conversation for the first time, that is a real contribution, even if it feels like an uphill effort with an older relative who is sceptical of "new" medical language for something she was taught to just live through.
 
 **If cost is a factor in getting your mother proper care at this stage, `/guide` has practical information on navigating menopause care in India that can help you advocate for her**, alongside using `/quiz` to check your own symptoms so that your care does not quietly become an afterthought while you organise hers.
 

@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["family", "relationships", "life", "india", "community"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman having a conversation with family members at home, representing a change in living arrangement with adult children during perimenopause"
+imageAlt: "Woman having a conversation with family members at home, representing a change in living arrangement with adult children during perimenopause"
 ---
 
 Your living situation can change in several directions in midlife, and all of them seem to arrive right as perimenopause does. Maybe an adult child has moved back into your home after a job loss or a relationship ending. Maybe you've moved in with a son or daughter after your husband's retirement, or after being widowed. Maybe, for the first time in your life, you've moved into a place of your own after decades in a joint family. Whichever direction it runs, a change in who you share a roof with is one of the biggest adjustments a household can go through, and doing it while your hormones are also in upheaval makes it harder than either change would be alone.
@@ -58,7 +58,7 @@ Your living situation can change in several directions in midlife, and all of th
 | Decision-making | Whose house rules apply, how disagreements get raised | Especially important when roles have reversed (parent now living by an adult child's rules, or vice versa) |
 | Check-ins | A standing time, even monthly, to revisit how the arrangement is working | Prevents small frustrations from accumulating into a larger conflict |
 
-**In the Indian context**, multigenerational living is common enough that the practical logistics are usually well understood by everyone involved, but the emotional layer is often left completely unspoken. A mother moving in with her married son may face particular pressure to seem grateful and undemanding at all times, even as she privately grieves her independence; an adult child moving back into a parent's home may feel like a personal failure even when the decision made complete financial sense. Naming these feelings out loud, ideally to someone outside the immediate situation (a friend, a sibling, a counsellor), tends to relieve pressure that otherwise has nowhere to go.
+**In everyday life**, multigenerational living is common enough that the practical logistics are usually well understood by everyone involved, but the emotional layer is often left completely unspoken. A mother moving in with her married son may face particular pressure to seem grateful and undemanding at all times, even as she privately grieves her independence; an adult child moving back into a parent's home may feel like a personal failure even when the decision made complete financial sense. Naming these feelings out loud, ideally to someone outside the immediate situation (a friend, a sibling, a counsellor), tends to relieve pressure that otherwise has nowhere to go.
 
 **If you're the one whose adult child has moved back home**, it's worth distinguishing this clearly from the empty-nest experience: you already went through saying goodbye to the daily routine of parenting, and now you're renegotiating it from a different starting point, as two adults sharing a space rather than parent and dependent child. Explicitly agreeing on this shift, rather than falling back into old parent-child patterns by default, tends to go much better for everyone, even if it takes a few honest conversations to get there.
 

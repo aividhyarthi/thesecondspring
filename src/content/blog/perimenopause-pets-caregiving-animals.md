@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["life", "relationships", "stress", "lifestyle"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman sitting at home, representing changing energy and patience for pet and animal caregiving during perimenopause"
+imageAlt: "Woman sitting at home, representing changing energy and patience for pet and animal caregiving during perimenopause"
 ---
 
 If you have snapped at your dog for barking at the doorbell in a way that surprised even you, skipped the evening walk three days running because you simply could not face it, or felt a flicker of resentment toward a pet you genuinely love, you are not a bad pet parent. Perimenopause changes your tolerance for noise, mess, and demands on your time and body, and a pet, however beloved, is noise, mess, and demands on your time and body. Naming that honestly is the first step to managing it without guilt eating you alive.
@@ -43,7 +43,7 @@ If you have snapped at your dog for barking at the doorbell in a way that surpri
 
 **Feeling irritated with an animal that depends entirely on you tends to generate outsized guilt.** Pets cannot understand why you are less playful, cannot advocate for a change in routine, and their obvious, uncomplicated love can make your own impatience feel like a personal failing rather than a hormonal one. Most women describing this pattern are still feeding, walking, and caring for their pets adequately, the gap is between the energy they wish they had and the energy they actually have, not between adequate care and neglect.
 
-**In the Indian context**, pet care often sits on top of an already full household load, cooking, managing domestic help, children's schedules, and frequently ageing in-laws, with little cultural framing for "I need help with the dog" as a legitimate request the way "I need help with the children" might be. Naming pet-care fatigue out loud to family, rather than quietly absorbing it, is often the actual fix.
+**In everyday life**, pet care often sits on top of an already full household load, cooking, managing domestic help, children's schedules, and frequently ageing in-laws, with little cultural framing for "I need help with the dog" as a legitimate request the way "I need help with the children" might be. Naming pet-care fatigue out loud to family, rather than quietly absorbing it, is often the actual fix.
 
 ## Practical Ways to Keep Caring for Your Pet Without Burning Out
 

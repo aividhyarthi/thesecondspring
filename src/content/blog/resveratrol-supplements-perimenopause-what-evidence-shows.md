@@ -63,7 +63,7 @@ Resveratrol has one of the most recognisable backstories of any supplement on th
 
 **There is no well-established dangerous interaction with hormone therapy**, but as with many supplements in this space, that reflects limited research rather than a confirmed safety finding, which is exactly why your doctor should know if you're taking both.
 
-## In the Indian Context
+## In everyday life
 
 Resveratrol supplements are increasingly available in India, both through pharmacies and, more commonly, through online wellness retailers, often marketed in combination with other "anti-ageing" or "hormone balance" ingredients in blended formulations.
 

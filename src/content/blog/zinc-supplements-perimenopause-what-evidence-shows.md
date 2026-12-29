@@ -56,9 +56,9 @@ Zinc shows up on a lot of supplement shelves promising help with everything from
 
 **Zinc can also interact with certain antibiotics and reduce their absorption if taken too close together**, which is a practical, easily avoided interaction worth knowing if you're prescribed antibiotics while also taking a zinc supplement.
 
-## In the Indian Context
+## In everyday life
 
-**Zinc-rich foods are already part of many Indian diets: pumpkin seeds, chickpeas, lentils, nuts, and dairy all contribute meaningfully, which is one reason outright deficiency is less common than supplement marketing sometimes implies for a generally well-nourished person.** Vegetarian diets can have somewhat lower zinc bioavailability than diets including meat and seafood, since plant-based zinc is less easily absorbed, so vegetarian women, a large share of the population, may have a modestly higher reason to check levels if hair loss or slow healing is a genuine concern.
+**Zinc-rich foods are already part of many diets: pumpkin seeds, chickpeas, lentils, nuts, and dairy all contribute meaningfully, which is one reason outright deficiency is less common than supplement marketing sometimes implies for a generally well-nourished person.** Vegetarian diets can have somewhat lower zinc bioavailability than diets including meat and seafood, since plant-based zinc is less easily absorbed, so vegetarian women, a large share of the population, may have a modestly higher reason to check levels if hair loss or slow healing is a genuine concern.
 
 **Zinc supplements are inexpensive and easy to find in India, often costing well under ₹500 for a month's supply, but like other supplements here, brands vary in actual zinc content versus what's labelled, since the market is loosely regulated for quality control.** Buying from an established pharmacy and telling your doctor before starting, especially if you're also on hormone therapy, thyroid medication, or antibiotics, is the more reliable approach than picking a product off a shelf because of its hair-growth packaging claims.
 

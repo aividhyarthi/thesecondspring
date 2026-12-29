@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["symptoms", "hormones", "lifestyle", "weight", "India"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Spread of Indian foods, representing unpredictable appetite changes during perimenopause"
+imageAlt: "Spread of foods, representing unpredictable appetite changes during perimenopause"
 ---
 
 Some days, you are genuinely hungry within an hour of breakfast, thinking about your next meal before the last one has fully settled. Other days, you realise at 4pm that you haven't eaten anything since morning and don't feel particularly bothered by it. Your relationship with food, once fairly predictable, now feels like it has a mind of its own, and it can leave you second-guessing whether something is wrong, either with your body or your willpower. Neither is likely true; this is a genuine, hormone-driven shift many women experience in perimenopause.
@@ -71,9 +71,9 @@ Women describe being ravenous by mid-morning on some days and genuinely forgetti
 | Hungrier than usual after poor sleep | Sleep-linked hunger hormone shifts | Prioritise sleep where possible; eat consistently |
 | Appetite that tracks with your remaining cycle | Oestrogen and progesterone fluctuation | Note the pattern; plan easier meals around low-appetite days |
 
-## In the Indian Context
+## In everyday life
 
-Indian meal culture often runs on set times and a strong social expectation to eat what's served, at a family meal, at a relative's house, at work. An unpredictable appetite can create quiet friction, being pressed to eat more on a low-hunger day, or feeling judged for a second helping on a genuinely hungry one. It's reasonable to gently push back on both, eating a smaller portion without over-explaining on a low-appetite day, or simply eating what your body needs on a hungrier one without apologising for it. If appetite swings are affecting your weight, energy, or overall wellbeing significantly, [our free symptom check](/quiz) can help map the wider hormonal picture, and [our guide](/guide) has more on eating well through perimenopause without rigid rules that don't account for how much your body's signals are actually changing.
+Meal culture often runs on set times and a strong social expectation to eat what's served, at a family meal, at a relative's house, at work. An unpredictable appetite can create quiet friction, being pressed to eat more on a low-hunger day, or feeling judged for a second helping on a genuinely hungry one. It's reasonable to gently push back on both, eating a smaller portion without over-explaining on a low-appetite day, or simply eating what your body needs on a hungrier one without apologising for it. If appetite swings are affecting your weight, energy, or overall wellbeing significantly, [our free symptom check](/quiz) can help map the wider hormonal picture, and [our guide](/guide) has more on eating well through perimenopause without rigid rules that don't account for how much your body's signals are actually changing.
 
 ## Frequently Asked Questions
 

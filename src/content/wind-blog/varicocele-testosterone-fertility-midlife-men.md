@@ -7,7 +7,7 @@ tags: ["testicular health", "fertility", "testosterone", "men's health"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Middle-aged Indian man sitting across from a doctor during a health consultation"
+imageAlt: "Middle-aged man sitting across from a doctor during a health consultation"
 ---
 
 If you've ever felt a soft, slightly uncomfortable swelling above one testicle, usually the left one, after a long day of standing or lifting, and then dismissed it because it wasn't painful enough to mention to anyone, you're not alone. A varicocele, essentially a varicose vein in the scrotum, is one of the more common and most quietly ignored conditions in men, and it's worth understanding, particularly because of its links to fertility and, in some cases, testosterone.

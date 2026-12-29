@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=67
 imageAlt: "A pair of dumbbells with a measuring tape wrapped around them"
 ---
 
-A man diagnosed with type 2 diabetes in his 40s is often given diet sheets, glucose monitors, and medication schedules, but rarely asked whether he has also had his testosterone checked. Yet the two conditions are linked closely enough that a man with one has a meaningfully higher chance of having the other, and India's high rate of diabetes makes this connection especially relevant for Indian men in midlife.
+A man diagnosed with type 2 diabetes in his 40s is often given diet sheets, glucose monitors, and medication schedules, but rarely asked whether he has also had his testosterone checked. Yet the two conditions are linked closely enough that a man with one has a meaningfully higher chance of having the other, and India's high rate of diabetes makes this connection especially relevant for men in India in midlife.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -31,7 +31,7 @@ The connection runs through a shared underlying process rather than one conditio
 
 ## How common is this overlap really?
 
-**Estimates vary. International reviews suggest at least a third of men with type 2 diabetes have low testosterone, while Indian studies have found closer to 1 in 5.** A review of 37 studies also found lower testosterone in men with diabetes than in men without it, even after allowing for age and body weight. This overlap is large enough that it is worth raising with your doctor as part of managing diabetes.
+**Estimates vary. International reviews suggest at least a third of men with type 2 diabetes have low testosterone, while studies from India have found closer to 1 in 5.** A review of 37 studies also found lower testosterone in men with diabetes than in men without it, even after allowing for age and body weight. This overlap is large enough that it is worth raising with your doctor as part of managing diabetes.
 
 | Condition present | Approximate likelihood of the other condition | What this means practically |
 |---|---|---|
@@ -41,7 +41,7 @@ The connection runs through a shared underlying process rather than one conditio
 
 ## What role does waist size specifically play?
 
-**Waist circumference is one of the more practical, low-cost signals available, often more informative day to day than weight alone.** A waist circumference above 90 centimetres in Indian men is generally considered a marker of increased metabolic risk, lower than the threshold used in some Western guidelines, reflecting research showing Indian and South Asian populations tend to develop metabolic complications at a lower body mass index and waist size than other populations. Tracking waist circumference over months, rather than relying on the bathroom scale alone, can be a more useful early signal of the abdominal fat pattern that drives both low testosterone and insulin resistance.
+**Waist circumference is one of the more practical, low-cost signals available, often more informative day to day than weight alone.** A waist circumference above 90 centimetres in men in India is generally considered a marker of increased metabolic risk, lower than the threshold used in some Western guidelines, reflecting research showing and South Asian populations tend to develop metabolic complications at a lower body mass index and waist size than other populations. Tracking waist circumference over months, rather than relying on the bathroom scale alone, can be a more useful early signal of the abdominal fat pattern that drives both low testosterone and insulin resistance.
 
 <div class="ig">
 <div class="ig-head">THE SHARED CYCLE BEHIND BOTH CONDITIONS</div>

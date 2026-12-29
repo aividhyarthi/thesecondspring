@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=67
 imageAlt: "Elderly pilgrims walking a mountain path toward a Himalayan temple"
 ---
 
-Every pilgrimage season, news reports from Uttarakhand carry a familiar and sobering pattern: dozens, sometimes hundreds, of deaths among Char Dham pilgrims, a large proportion of them older adults with pre-existing heart or lung conditions who did not realise how much strain the journey would place on their bodies. Amarnath, Kailash Mansarovar, and other high-altitude routes see similar patterns. This is not meant to discourage pilgrimage, which remains deeply meaningful for millions of Indian families, but to make the preparation genuinely match the physical demands involved.
+Every pilgrimage season, news reports from Uttarakhand carry a familiar and sobering pattern: dozens, sometimes hundreds, of deaths among Char Dham pilgrims, a large proportion of them older adults with pre-existing heart or lung conditions who did not realise how much strain the journey would place on their bodies. Amarnath, Kailash Mansarovar, and other high-altitude routes see similar patterns. This is not meant to discourage pilgrimage, which remains deeply meaningful for millions of families, but to make the preparation genuinely match the physical demands involved.
 
 The core issue is straightforward: pilgrimages like Char Dham combine high altitude, cold temperatures, physical exertion, and often rushed itineraries, exactly the combination that puts the most strain on an ageing cardiovascular system.
 
@@ -81,7 +81,7 @@ This depends on the specific route and your health history, and is worth discuss
 **Are helicopter services a safer option for older pilgrims at Kedarnath or similar routes?**
 Helicopter services reduce the physical exertion of trekking, which can lower risk for some older travellers, though the altitude and reduced oxygen itself are still present at the destination. This is worth discussing with a doctor as part of pre-travel planning, particularly for anyone with existing heart or lung conditions.
 
-Pilgrimage travel carries deep personal and spiritual meaning for many older Indians, and that meaning is worth protecting with genuine preparation, not avoided out of caution alone. A realistic itinerary, a proper medical checkup beforehand, and knowing when to stop and seek help are what actually make the difference between a meaningful journey and a preventable tragedy.
+Pilgrimage travel carries deep personal and spiritual meaning for many older people in India, and that meaning is worth protecting with genuine preparation, not avoided out of caution alone. A realistic itinerary, a proper medical checkup beforehand, and knowing when to stop and seek help are what actually make the difference between a meaningful journey and a preventable tragedy.
 
 ---
 

@@ -7,10 +7,10 @@ tags: ["single men", "divorce", "andropause", "testosterone", "loneliness", "mid
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A single midlife Indian man sitting alone at his kitchen table"
+imageAlt: "A single midlife man sitting alone at his kitchen table"
 ---
 
-Deepak, 47, divorced three years ago and lives alone in a rented flat in Pune, seeing his teenage kids on alternate weekends. He's noticed he's more tired than he used to be, his motivation to cook properly has dropped, and some weeks he barely leaves the house outside of work. In a joint family or a marriage, someone might have noticed these changes and nudged him toward a doctor. Living alone, he's the only one tracking any of it, and most days he doesn't track it at all. Almost everything written about midlife hormonal change assumes a partner in the picture. For the growing number of single, divorced, and widowed Indian men navigating this stage alone, that gap matters.
+Deepak, 47, divorced three years ago and lives alone in a rented flat in Pune, seeing his teenage kids on alternate weekends. He's noticed he's more tired than he used to be, his motivation to cook properly has dropped, and some weeks he barely leaves the house outside of work. In a joint family or a marriage, someone might have noticed these changes and nudged him toward a doctor. Living alone, he's the only one tracking any of it, and most days he doesn't track it at all. Almost everything written about midlife hormonal change assumes a partner in the picture. For the growing number of single, divorced, and widowed men navigating this stage alone, that gap matters.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -79,7 +79,7 @@ It doesn't need to. Doctors evaluate libido and sexual function as a general hea
 **Should I worry that living alone is itself bad for my testosterone?**
 Living alone isn't inherently harmful, but the isolation and irregular routines that can come with it are worth being deliberate about. Maintaining social connection, consistent sleep and meal patterns, and regular checkups largely offsets any risk associated with living alone specifically.
 
-Andropause doesn't wait for a man to have a partner around to notice it, and the growing number of single, divorced, and widowed Indian men in midlife deserve guidance that doesn't quietly assume someone else is watching out for them. The gaps are real, but every one of them can be deliberately closed.
+Andropause doesn't wait for a man to have a partner around to notice it, and the growing number of single, divorced, and widowed men in midlife deserve guidance that doesn't quietly assume someone else is watching out for them. The gaps are real, but every one of them can be deliberately closed.
 
 ---
 

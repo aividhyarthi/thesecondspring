@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=67
 imageAlt: "A middle-aged man sitting quietly at his office desk, looking away from his screen"
 ---
 
-A man in his late 40s finds out over a routine team email that a colleague ten years younger has been made his new reporting manager. He congratulates her, goes back to his desk, and says nothing to anyone about how it landed. That night he's unusually short with his family, sleeps badly, and tells himself he's simply tired from a long week. For a lot of Indian men in midlife, a career plateau or being passed over doesn't announce itself as grief or humiliation, it shows up as irritability, withdrawal, and a fatigue that doesn't quite match the workload, and it can arrive at exactly the age testosterone is already quietly declining.
+A man in his late 40s finds out over a routine team email that a colleague ten years younger has been made his new reporting manager. He congratulates her, goes back to his desk, and says nothing to anyone about how it landed. That night he's unusually short with his family, sleeps badly, and tells himself he's simply tired from a long week. For a lot of men in midlife, a career plateau or being passed over doesn't announce itself as grief or humiliation, it shows up as irritability, withdrawal, and a fatigue that doesn't quite match the workload, and it can arrive at exactly the age testosterone is already quietly declining.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -25,9 +25,9 @@ A man in his late 40s finds out over a routine team email that a colleague ten y
 
 ## Why does being passed over hurt more in your 40s and 50s than it did earlier?
 
-**Career setbacks land differently once a man has fewer working years left to course-correct.** Being passed over at 28 feels like a setback with time to fix it. Being passed over at 48 can feel like a verdict, because the runway to a different outcome looks shorter, promotions in Indian corporate structures often slow considerably after a certain seniority band, and a man can reasonably wonder if this is simply where his career stops climbing. That sense of a closing window adds weight that a younger colleague in the same situation wouldn't feel the same way.
+**Career setbacks land differently once a man has fewer working years left to course-correct.** Being passed over at 28 feels like a setback with time to fix it. Being passed over at 48 can feel like a verdict, because the runway to a different outcome looks shorter, promotions in corporate structures often slow considerably after a certain seniority band, and a man can reasonably wonder if this is simply where his career stops climbing. That sense of a closing window adds weight that a younger colleague in the same situation wouldn't feel the same way.
 
-**For many Indian men, career progress is quietly tied to being the provider, not just personal ambition.** A plateaued career can feel like a threat to a role many men were raised to see as central to their worth, provider, protector, the one whose income anchors the household. When that role feels stalled or diminished, it's rarely processed as "I'm disappointed in my job," it's processed as something closer to "I'm falling behind as a man," which is a much heavier and more private feeling to carry.
+**For many men, career progress is quietly tied to being the provider, not just personal ambition.** A plateaued career can feel like a threat to a role many men were raised to see as central to their worth, provider, protector, the one whose income anchors the household. When that role feels stalled or diminished, it's rarely processed as "I'm disappointed in my job," it's processed as something closer to "I'm falling behind as a man," which is a much heavier and more private feeling to carry.
 
 ### Signs a career setback is affecting more than just your mood at work
 
@@ -62,7 +62,7 @@ A man in his late 40s finds out over a routine team email that a colleague ten y
 
 ## What actually helps when you're in the middle of this?
 
-**Talking about it plainly, even briefly, tends to help more than men expect.** Most Indian men don't discuss career disappointment openly, not with colleagues, and often not even with a spouse, because it can feel like admitting failure. But naming the setback out loud, even in one honest conversation, tends to reduce how much space it occupies silently. It doesn't need to become a long processing session, just an acknowledgement that it mattered.
+**Talking about it plainly, even briefly, tends to help more than men expect.** Most men in India don't discuss career disappointment openly, not with colleagues, and often not even with a spouse, because it can feel like admitting failure. But naming the setback out loud, even in one honest conversation, tends to reduce how much space it occupies silently. It doesn't need to become a long processing session, just an acknowledgement that it mattered.
 
 **Redefining what "success" looks like for this stage of your career is a genuine strategy, not a consolation prize.** For some men, this means finding meaning in mentoring juniors, deepening expertise rather than chasing titles, or exploring a lateral move that offers more day-to-day satisfaction even without a promotion attached. It doesn't erase the disappointment, but it gives the next few years a direction that isn't solely defined by the setback.
 

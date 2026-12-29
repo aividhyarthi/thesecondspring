@@ -7,7 +7,7 @@ tags: ["pilgrimage", "travel", "testosterone", "andropause", "fatigue", "stamina
 readTime: "9 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian businessman resting in an airport lounge chair"
+imageAlt: "A middle-aged businessman resting in an airport lounge chair"
 ---
 
 A man in his early 50s finally books the Char Dham yatra he has wanted to do for years, picturing it much the way he remembers doing it with his father decades ago. Partway through the trek to Kedarnath, his legs are shaking, his breath is short at altitude, and he realizes his body has quietly changed more than he accounted for. Pilgrimage travel across India, whether Char Dham, Kumbh Mela, Vaishno Devi, or a long temple circuit, asks a lot of the body, and midlife men benefit from planning for that honestly rather than relying on memory of how it felt twenty years ago.

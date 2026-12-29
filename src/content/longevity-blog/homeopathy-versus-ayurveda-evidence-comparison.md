@@ -16,7 +16,7 @@ If you or someone in your family uses one, the other, or both, it is worth under
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Ayurveda is an ancient Indian medical system built around diet, lifestyle, herbs, and body constitution, while homeopathy is a much newer German system based on diluted substances and the principle of "like cures like". Ayurveda has more research behind specific herbs and practices, though quality varies, while homeopathy's core mechanism remains scientifically unsupported. Neither should replace a doctor for diagnosing or treating a specific medical condition.</p>
+<p>Ayurveda is an ancient medical system built around diet, lifestyle, herbs, and body constitution, while homeopathy is a much newer German system based on diluted substances and the principle of "like cures like". Ayurveda has more research behind specific herbs and practices, though quality varies, while homeopathy's core mechanism remains scientifically unsupported. Neither should replace a doctor for diagnosing or treating a specific medical condition.</p>
 <ul>
 <li>Ayurveda originated in India over 2,000 years ago; homeopathy originated in Germany around 200 years ago</li>
 <li>Ayurveda uses herbs, diet, and lifestyle measures; homeopathy uses substances diluted to trace or negligible amounts</li>
@@ -28,9 +28,9 @@ If you or someone in your family uses one, the other, or both, it is worth under
 
 ## Where did each system actually come from?
 
-**Ayurveda is one of the oldest continuously practised medical traditions in the world, with roots in Indian texts dating back well over two thousand years.** It developed as a comprehensive system covering diagnosis, diet, herbal treatment, detoxification-style procedures, surgery, and daily and seasonal routines, built around the idea of three core constitutional types or doshas (vata, pitta, kapha) that shape an individual's physical and mental tendencies.
+**Ayurveda is one of the oldest continuously practised medical traditions in the world, with roots in texts dating back well over two thousand years.** It developed as a comprehensive system covering diagnosis, diet, herbal treatment, detoxification-style procedures, surgery, and daily and seasonal routines, built around the idea of three core constitutional types or doshas (vata, pitta, kapha) that shape an individual's physical and mental tendencies.
 
-**Homeopathy, by contrast, is a relatively recent system, developed by the German physician Samuel Hahnemann in the late 1700s.** It rests on two central ideas: "like cures like", meaning a substance that causes symptoms in a healthy person can treat similar symptoms in a sick person when given in extremely diluted form, and that diluting and vigorously shaking a substance (a process called "succussion") increases its potency rather than reducing it. Homeopathy arrived in India during the colonial period and has since grown into one of the country's most widely used systems of medicine, though it remains a Western import rather than an indigenous Indian tradition.
+**Homeopathy, by contrast, is a relatively recent system, developed by the German physician Samuel Hahnemann in the late 1700s.** It rests on two central ideas: "like cures like", meaning a substance that causes symptoms in a healthy person can treat similar symptoms in a sick person when given in extremely diluted form, and that diluting and vigorously shaking a substance (a process called "succussion") increases its potency rather than reducing it. Homeopathy arrived in India during the colonial period and has since grown into one of the country's most widely used systems of medicine, though it remains a Western import rather than an indigenous tradition.
 
 **Both are officially recognised in India under the AYUSH ministry, alongside Yoga, Unani, and Siddha, with their own regulatory councils, colleges, and licensing.** That shared regulatory status is often where the "they're basically the same" impression comes from, even though the two systems have almost nothing in common beyond that administrative grouping.
 
@@ -45,7 +45,7 @@ This is where the two systems diverge most sharply, and it matters for how you s
 <div class="ig">
 <div class="ig-head">TWO DIFFERENT SYSTEMS, SIDE BY SIDE</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-green">Ayurveda</span><span>Indigenous Indian system, over 2,000 years old, uses herbs with measurable active compounds plus diet and lifestyle</span></div>
+<div class="ig-row"><span class="ig-fill-green">Ayurveda</span><span>Indigenous system, over 2,000 years old, uses herbs with measurable active compounds plus diet and lifestyle</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Homeopathy</span><span>German system, around 200 years old, uses substances diluted to trace or negligible concentration</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Shared ground</span><span>Both are AYUSH-regulated in India and both require a qualified practitioner for personalised guidance</span></div>
 </div>

@@ -12,7 +12,7 @@ You snapped at your partner over something small and then cried in the car on th
 
 If you are between 38 and 52 and this sounds familiar, you are not losing your mind. What you are experiencing is one of the most under-discussed parts of perimenopause: the emotional transition.
 
-This article explains why your emotions shift during perimenopause, what actually helps, and how to build a support structure that works for real life — especially in the Indian context.
+This article explains why your emotions shift during perimenopause, what actually helps, and how to build a support structure that works for real life — especially in everyday life.
 
 ---
 
@@ -61,7 +61,7 @@ This is not you becoming an angry person. It is your nervous system operating wi
 
 For women who never struggled with anxiety before, perimenopause can bring a first encounter. For those who managed anxiety for years, perimenopause can intensify it significantly. The anxiety often has a physical quality — heart racing, shallow breathing, a tightness in the chest that wakes you at 3 a.m.
 
-Indian women navigating demanding careers, caregiving responsibilities for both children and ageing parents, and the pressures of social expectations face a compounded load. The perimenopausal nervous system is already stretched. Adding those external demands creates a recipe for anxiety that can feel unmanageable.
+Women navigating demanding careers, caregiving responsibilities for both children and ageing parents, and the pressures of social expectations face a compounded load. The perimenopausal nervous system is already stretched. Adding those external demands creates a recipe for anxiety that can feel unmanageable.
 
 ### Low Mood and Sadness
 
@@ -112,7 +112,7 @@ What helps:
 
 Exercise is one of the most evidence-backed interventions for perimenopausal mood. It boosts serotonin, reduces cortisol, improves sleep architecture, and provides a sense of agency. But the key is regularity, not intensity.
 
-Walking for 30 minutes daily is more effective for mood than a punishing gym session twice a week followed by guilt about missing other days. Yoga, swimming, and dancing all show particular benefit for perimenopausal emotional wellbeing in Indian studies. Find movement you genuinely enjoy, and let it be consistent.
+Walking for 30 minutes daily is more effective for mood than a punishing gym session twice a week followed by guilt about missing other days. Yoga, swimming, and dancing all show particular benefit for perimenopausal emotional wellbeing in studies from India. Find movement you genuinely enjoy, and let it be consistent.
 
 ### 4. Reduce Caffeine and Alcohol
 
@@ -133,7 +133,7 @@ You do not need to be in crisis to seek therapy. Perimenopause is a major life t
 
 ### 6. Community and Honest Conversation
 
-One of the most damaging forces in perimenopausal emotional health is isolation. In Indian families and social circles, menopause is rarely discussed openly — and perimenopause even less so. Many women suffer silently, believing their experiences are abnormal or shameful.
+One of the most damaging forces in perimenopausal emotional health is isolation. In families and social circles, menopause is rarely discussed openly — and perimenopause even less so. Many women suffer silently, believing their experiences are abnormal or shameful.
 
 Finding even one or two women who understand what you are going through — whether in person or through online communities — can have a profound effect. The validation that your experience is real, common, and survivable is itself therapeutic.
 
@@ -152,11 +152,11 @@ Finding even one or two women who understand what you are going through — whet
 
 ---
 
-## Navigating Emotional Changes in the Indian Context
+## Navigating Emotional Changes in everyday life
 
 The emotional experience of perimenopause in India carries specific cultural dimensions that are worth naming directly.
 
-**The sandwiched generation:** Many Indian women in their 40s and early 50s are simultaneously caring for young adult children (and their pressures), ageing in-laws or parents, maintaining a career, and managing a household. The perimenopausal nervous system is doing all of this without its usual hormonal stabilisers. The emotional load is genuinely immense.
+**The sandwiched generation:** Many women in India in their 40s and early 50s are simultaneously caring for young adult children (and their pressures), ageing in-laws or parents, maintaining a career, and managing a household. The perimenopausal nervous system is doing all of this without its usual hormonal stabilisers. The emotional load is genuinely immense.
 
 **The silence around menopause:** In many families, menopause is still not spoken about. Women are expected to manage "quietly" — which leads to unacknowledged suffering, missed diagnoses, and a complete absence of support. Breaking this silence, even in small ways, is an act of self-care and social service.
 

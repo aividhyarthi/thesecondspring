@@ -43,7 +43,7 @@ Many women notice perimenopausal nausea clusters at particular times: around the
 
 **Keep blood sugar steady.** Do not go long without eating. Regular small meals with some protein prevent the blood-sugar dips that worsen nausea. Many women find eating something plain, like a biscuit or toast, eases queasiness, much as in early pregnancy.
 
-**Ginger.** Ginger is a well-established, gentle remedy for nausea. Ginger tea, or a little fresh ginger, can genuinely settle the stomach and is easy to include in an Indian kitchen.
+**Ginger.** Ginger is a well-established, gentle remedy for nausea. Ginger tea, or a little fresh ginger, can genuinely settle the stomach and is easy to include in a kitchen.
 
 **Stay hydrated.** Sip water through the day. Sometimes sipping slowly rather than drinking a lot at once is gentler on a queasy stomach.
 

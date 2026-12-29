@@ -8,14 +8,14 @@ tags: ["heavy periods", "menorrhagia", "perimenopause", "treatment", "urgent car
 readTime: "9 min read"
 featured: true
 image: "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman speaking with a gynaecologist in a clinic setting"
+imageAlt: "Woman speaking with a gynaecologist in a clinic setting"
 ---
 
 You've started carrying extra pads in your bag everywhere you go. You've learned which chairs are safe to sit in. You plan your calendar around your period, avoiding long meetings, travel, anything that requires you to be away from a bathroom for more than an hour.
 
 This is not normal. This is not something you have to accept.
 
-Heavy periods during perimenopause are one of the most common (and most undertreated) symptoms of hormonal transition. Many Indian women are told "you're not anaemic yet, so don't worry." That is not good enough.
+Heavy periods during perimenopause are one of the most common (and most undertreated) symptoms of hormonal transition. Many women are told "you're not anaemic yet, so don't worry." That is not good enough.
 
 Here is what is actually happening, what treatments exist, and when heavy bleeding becomes a medical emergency.
 
@@ -30,7 +30,7 @@ When your period finally arrives, there is more lining to shed. The result: heav
 This is called **oestrogen dominance**, not necessarily excess oestrogen, but oestrogen without adequate progesterone to balance it.
 
 Other contributing factors:
-- **Fibroids**, non-cancerous growths in the uterus that are very common in Indian women over 35, and which oestrogen stimulates to grow
+- **Fibroids**, non-cancerous growths in the uterus that are very common in women in India over 35, and which oestrogen stimulates to grow
 - **Adenomyosis**, when endometrial tissue grows into the uterine muscle wall, causing heavy, painful periods
 - **Polyps**, small growths on the uterine lining that can cause irregular heavy bleeding
 - **Thyroid dysfunction**, both hypothyroidism and hyperthyroidism can worsen period irregularity and heaviness
@@ -118,7 +118,7 @@ A camera inserted into the uterus to remove polyps or submucosal fibroids. Day p
 The uterine lining is destroyed using heat or other energy. Periods significantly reduce or stop entirely. Not suitable if future pregnancy is wanted (rare in this age group but important to confirm). Results are very good, most women achieve 80–90% reduction in bleeding. Not available everywhere in India but offered at major urban hospitals and gynaecology centres.
 
 **Hysterectomy (removal of the uterus)**
-A definitive solution, and one that many Indian gynaecologists recommend too quickly. This is major surgery with a full recovery period (4–6 weeks) and should only be considered when other options have failed, when fibroids are very large, or when the woman herself has decided she does not want to manage this long-term. It ends periods permanently.
+A definitive solution, and one that many gynaecologists recommend too quickly. This is major surgery with a full recovery period (4–6 weeks) and should only be considered when other options have failed, when fibroids are very large, or when the woman herself has decided she does not want to manage this long-term. It ends periods permanently.
 
 **Important:** A recommendation of hysterectomy should always be questioned. Ask whether you have tried tranexamic acid, the levonorgestrel IUD (LNG-IUS), or ablation first. Hysterectomy is appropriate in some situations, but not as a first-line treatment.
 
@@ -147,7 +147,7 @@ Most heavy perimenopausal bleeding is manageable with the options above. But som
 
 ## Talking to Your Gynaecologist in India
 
-Many Indian women report being dismissed or told to "wait and see." Here is how to have a more productive conversation:
+Many women report being dismissed or told to "wait and see." Here is how to have a more productive conversation:
 
 **Describe your bleeding in concrete terms.** "Heavy" means different things to different people. Say: "I am soaking through X pads in X hours on my heaviest days. I am passing clots of Y size." Numbers and specifics make dismissal harder.
 

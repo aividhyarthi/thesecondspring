@@ -10,21 +10,21 @@ imageAlt: "A woman doctor in a white coat"
 
 You are forty-three. You are exhausted in a way that sleep does not fix. Your hair is coming out in alarming amounts. You have gained weight without changing how you eat. Your periods have become irregular. Your mood is unpredictable. You went to the doctor and she said, "This could be your thyroid, or it could be perimenopause", or, worse, she only checked one and dismissed the other.
 
-This is an extraordinarily common situation for Indian women in their 40s, and it is one with a genuinely confusing clinical picture. Thyroid disease and perimenopause share so many symptoms that even doctors who are careful about history-taking can miss one when they find the other.
+This is an extraordinarily common situation for women in India in their 40s, and it is one with a genuinely confusing clinical picture. Thyroid disease and perimenopause share so many symptoms that even doctors who are careful about history-taking can miss one when they find the other.
 
 This article is about understanding both conditions, recognising which symptoms point where, and knowing what tests to ask for.
 
 ---
 
-## Why Indian Women Are at High Risk for Both Simultaneously
+## Why women in India Are at High Risk for Both Simultaneously
 
-Indian women face elevated rates of both thyroid disease and perimenopause-related hormonal changes in their 40s:
+Women in India face elevated rates of both thyroid disease and perimenopause-related hormonal changes in their 40s:
 
-- **Thyroid disease**: Hypothyroidism (underactive thyroid) affects approximately 11% of Indian women, significantly higher than global averages. The reasons are multifactorial: iodine status in some regions, genetic predisposition, high rates of autoimmune thyroid disease (Hashimoto's thyroiditis), and post-pregnancy thyroiditis that goes undetected.
+- **Thyroid disease**: Hypothyroidism (underactive thyroid) affects approximately 11% of women in India, significantly higher than global averages. The reasons are multifactorial: iodine status in some regions, genetic predisposition, high rates of autoimmune thyroid disease (Hashimoto's thyroiditis), and post-pregnancy thyroiditis that goes undetected.
 
-- **Perimenopause onset**: Indian women reach menopause at an average age of 46–47, meaning perimenopause (the transition) often begins in the early-to-mid 40s, right around the age when thyroid disease most commonly presents in women.
+- **Perimenopause onset**: women in India reach menopause at an average age of 46–47, meaning perimenopause (the transition) often begins in the early-to-mid 40s, right around the age when thyroid disease most commonly presents in women.
 
-The result: a substantial number of Indian women in their 40s are experiencing both conditions simultaneously without being evaluated or treated for either one properly.
+The result: a substantial number of women in India in their 40s are experiencing both conditions simultaneously without being evaluated or treated for either one properly.
 
 ---
 
@@ -117,11 +117,11 @@ If your TSH is in the "normal" range but you still feel significantly symptomati
 
 ---
 
-## The Indian Context
+## Everyday life
 
-India has a significant problem with thyroid disease detection. An estimated 60 million Indians have some form of thyroid disease, and a substantial proportion are undiagnosed. Iodine deficiency (a major thyroid disruptor) remains a concern in certain regions despite iodised salt programmes. Autoimmune thyroid disease (Hashimoto's) is rising, possibly linked to increases in other autoimmune conditions.
+India has a significant problem with thyroid disease detection. An estimated 60 million people in India have some form of thyroid disease, and a substantial proportion are undiagnosed. Iodine deficiency (a major thyroid disruptor) remains a concern in certain regions despite iodised salt programmes. Autoimmune thyroid disease (Hashimoto's) is rising, possibly linked to increases in other autoimmune conditions.
 
-Indian women specifically are screened inadequately for thyroid disease. A doctor who sees a 44-year-old woman with fatigue, hair loss, and mood changes and concludes "perimenopause" without checking TSH is missing a significant diagnostic possibility.
+Women specifically are screened inadequately for thyroid disease. A doctor who sees a 44-year-old woman with fatigue, hair loss, and mood changes and concludes "perimenopause" without checking TSH is missing a significant diagnostic possibility.
 
 In India, thyroid testing (TSH) costs between ₹200–600 at most diagnostic centres and can be ordered without a prescription in most places. If you are having symptoms and have never had your thyroid checked, it is one of the most useful and inexpensive tests you can do.
 
@@ -132,7 +132,7 @@ In India, thyroid testing (TSH) costs between ₹200–600 at most diagnostic ce
 Go in prepared. Ask for:
 > "I would like to check my thyroid, TSH, and free T3 and T4 if TSH is abnormal. And I would like to check my FSH and oestradiol on Day 2 or 3 of my next period, along with AMH. I want to rule out both thyroid disease and perimenopause."
 
-If your doctor resists testing both: "These conditions share symptoms and in Indian women both are common. I would like to investigate both rather than assume."
+If your doctor resists testing both: "These conditions share symptoms and in women both are common. I would like to investigate both rather than assume."
 
 You are the person living in your body. You are entitled to a complete picture, not a best guess.
 

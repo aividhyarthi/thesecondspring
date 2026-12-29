@@ -9,7 +9,7 @@ tags: ["life", "working women", "workplace", "when to see doctor"]
 category: "Life with Perimenopause"
 ---
 
-If perimenopause symptoms are affecting your work, brain fog in meetings, exhaustion from broken sleep, hot flashes at your desk, anxiety before presentations, you may be quietly wondering whether to say anything at work. It is a real dilemma. Indian workplaces vary enormously in how openly this is discussed, and there is no single right answer. This guide is here to help you think it through and, if you choose to, have the conversation well.
+If perimenopause symptoms are affecting your work, brain fog in meetings, exhaustion from broken sleep, hot flashes at your desk, anxiety before presentations, you may be quietly wondering whether to say anything at work. It is a real dilemma. Workplaces vary enormously in how openly this is discussed, and there is no single right answer. This guide is here to help you think it through and, if you choose to, have the conversation well.
 
 ## You Are Not Obliged to Disclose Anything
 

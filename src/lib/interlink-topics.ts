@@ -190,7 +190,7 @@ export const LONGEVITY_TOPICS: TopicGroup[] = [
     matchTags: ['food', 'diet', 'nutrition'],
     links: [
       { kw: 'longevity diet India', url: '/longevity/blog/indian-food-longevity' },
-      { kw: 'traditional Indian breakfast and metabolism', url: '/longevity/blog/traditional-indian-breakfast-metabolic-health' },
+      { kw: 'traditional breakfast and metabolism', url: '/longevity/blog/traditional-indian-breakfast-metabolic-health' },
       { kw: 'cooking oil choices and heart health', url: '/longevity/blog/cooking-oil-choices-heart-health' },
       { kw: 'gut health and longevity', url: '/longevity/blog/gut-health-longevity' },
       { kw: 'intermittent fasting and longevity', url: '/longevity/blog/intermittent-fasting-longevity' },
@@ -227,7 +227,7 @@ export const LONGEVITY_TOPICS: TopicGroup[] = [
     links: [
       { kw: 'exercise for longevity', url: '/longevity/guide/movement' },
       { kw: 'grip strength longevity marker', url: '/longevity/blog/grip-strength-longevity-marker' },
-      { kw: 'traditional Indian dance forms as exercise', url: '/longevity/blog/traditional-indian-dance-forms-exercise-ageing' },
+      { kw: 'traditional dance forms as exercise', url: '/longevity/blog/traditional-indian-dance-forms-exercise-ageing' },
       { kw: 'road safety and reaction time', url: '/longevity/blog/road-safety-reaction-time-longevity' },
       { kw: 'sedentary behaviour and sitting', url: '/longevity/blog/sedentary-behaviour-sitting-longevity' },
       { kw: 'balance and fall prevention', url: '/longevity/blog/balance-fall-prevention-longevity-habit' },

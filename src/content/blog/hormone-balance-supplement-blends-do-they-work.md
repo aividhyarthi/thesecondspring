@@ -61,7 +61,7 @@ imageAlt: "Woman looking at a pill organiser, wondering why her usual routine no
 
 **Be skeptical of any product claiming to address many unrelated symptoms at once** (hot flashes, weight, mood, sleep, skin, energy, all from one supplement). Real physiological symptoms, even when they share a hormonal root cause, don't typically respond uniformly well to one blended product, and a claim covering everything is a marketing pattern worth noticing.
 
-**Check for an FSSAI licence number, manufacturer transparency, and reasonable, measured language rather than dramatic promises**, the same basic quality checks that apply to any supplement purchase in India, since "hormone balance" products are marketed particularly aggressively and are not exempt from the general quality and regulation concerns that affect the wider Indian supplement market.
+**Check for an FSSAI licence number, manufacturer transparency, and reasonable, measured language rather than dramatic promises**, the same basic quality checks that apply to any supplement purchase in India, since "hormone balance" products are marketed particularly aggressively and are not exempt from the general quality and regulation concerns that affect the wider supplement market.
 
 | Label claim | What it actually tells you |
 |---|---|
@@ -77,11 +77,11 @@ imageAlt: "Woman looking at a pill organiser, wondering why her usual routine no
 
 **A more useful approach, if you want to explore a specific ingredient, is to consider it individually rather than as part of a blend**, where the dose is clearer and you can more directly connect it to whatever standalone evidence exists for that one ingredient. This also makes it easier to tell, if you do notice a change, what might actually be responsible for it.
 
-## In the Indian Context
+## In everyday life
 
 **"Hormone balance" and "menopause support" blends are heavily marketed in India, often through social media, WhatsApp forwards, and pharmacy counter recommendations, sometimes combining Ayurvedic herbs with vitamins in a single modern-styled capsule that blurs the line between traditional and pharmaceutical framing.** This combination of cultural trust in traditional herbs and modern supplement marketing language can make these products feel more credible than the underlying evidence actually supports.
 
-**As with any supplement category, quality and labelling transparency vary considerably between Indian brands**, and the general regulation and quality checks that apply to supplements broadly (FSSAI licensing, ingredient transparency, buying from established sellers) apply just as much, arguably more, to this specific, heavily marketed category.
+**As with any supplement category, quality and labelling transparency vary considerably between brands**, and the general regulation and quality checks that apply to supplements broadly (FSSAI licensing, ingredient transparency, buying from established sellers) apply just as much, arguably more, to this specific, heavily marketed category.
 
 **If irregular periods, disruptive hot flashes, mood changes, or other symptoms are significantly affecting your life, that is worth bringing to a gynaecologist directly, rather than trialling a hormone balance blend first and waiting to see if symptoms improve.** A supplement, even a well-evidenced individual ingredient, is not a substitute for a proper hormonal evaluation when symptoms are significant.
 

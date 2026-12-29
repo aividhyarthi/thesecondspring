@@ -85,11 +85,11 @@ This is important information, not to alarm, but to ensure you have the full pic
 
 ---
 
-## The Indian Context
+## Everyday life
 
 In India, late pregnancies in the 40s are sometimes delayed first pregnancies (social, career, or medical reasons), second pregnancies after a long gap, or pregnancies after previous losses. In any of these scenarios, the woman may be in perimenopause (having irregular cycles, experiencing some hormonal symptoms) and may not fully recognise that the two situations overlap.
 
-Indian women also reach menopause earlier on average (46–47) than women in Western countries. This means the window between the beginning of perimenopause and menopause (and therefore the window for natural conception) is narrower. Fertility-related decisions in the early 40s carry more time pressure for Indian women than the general advice "you have until 45" might suggest.
+Women in India also reach menopause earlier on average (46–47) than women in Western countries. This means the window between the beginning of perimenopause and menopause (and therefore the window for natural conception) is narrower. Fertility-related decisions in the early 40s carry more time pressure for women in India than the general advice "you have until 45" might suggest.
 
 If you are in your early 40s, have been trying to conceive for more than six months without success, and are experiencing any perimenopause symptoms, please see a reproductive endocrinologist, not a general physician. Time matters in this situation and the right specialist can assess your specific ovarian reserve and hormone levels accurately.
 
@@ -101,10 +101,10 @@ If you are pregnant in perimenopause, seek care with an obstetrician who manages
 
 - **More frequent early monitoring**, blood hCG and progesterone in the first trimester
 - **Progesterone supplementation** if luteal phase progesterone is low, typically 200–400mg vaginal progesterone pessary daily until 12 weeks
-- **Detailed chromosomal screening**, NIPT from week 10 is widely available in Indian metros at multiple diagnostic centres
+- **Detailed chromosomal screening**, NIPT from week 10 is widely available in metros at multiple diagnostic centres
 - **Glucose tolerance test** earlier than usual, many obstetricians recommend testing at 16 weeks rather than waiting until 24 weeks for older mothers
 - **Regular blood pressure monitoring**
-- **Iron and nutrition support**, anaemia in pregnancy is extremely common in Indian women and is more consequential in later pregnancies
+- **Iron and nutrition support**, anaemia in pregnancy is extremely common in women in India and is more consequential in later pregnancies
 
 ---
 

@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1748159998082-075b29862fb2?w=1200&h=67
 imageAlt: "Small glass vials and dropper bottles arranged on a shelf"
 ---
 
-Walk into most Indian homes over 40 and there is a decent chance a small box of white pellets or a dropper bottle sits in a drawer somewhere, kept for coughs, colds, or a child's fever. Yet very few people who reach for these remedies, including many who use them regularly, can actually explain how they are made. The process, known as potentisation, is more unusual than most people realise, and understanding it is genuinely useful for deciding how much weight to give the remedy and why scientists remain so divided on the subject.
+Walk into most homes over 40 and there is a decent chance a small box of white pellets or a dropper bottle sits in a drawer somewhere, kept for coughs, colds, or a child's fever. Yet very few people who reach for these remedies, including many who use them regularly, can actually explain how they are made. The process, known as potentisation, is more unusual than most people realise, and understanding it is genuinely useful for deciding how much weight to give the remedy and why scientists remain so divided on the subject.
 
 This piece walks through what dilution and potency actually mean in homeopathy, why the numbers involved are so large, and what that implies for how these remedies might, or might not, work.
 

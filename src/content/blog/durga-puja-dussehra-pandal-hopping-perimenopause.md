@@ -60,9 +60,9 @@ Durga Puja and Dussehra used to mean five or ten nights of genuinely looking for
 | Feeling overwhelmed by noise and lights | Sensory sensitivity | Choose quieter pandals or visit earlier in the evening |
 | Exhaustion by day three or four | Cumulative sleep debt across multiple late nights | Space out big nights, protect at least one rest night |
 
-## In the Indian Context
+## In everyday life
 
-Durga Puja in particular carries deep community and emotional significance, especially for Bengali households where the five main days are effectively the calendar's emotional centre, which makes "doing less" feel like a bigger concession than it would for a more optional outing. It helps to reframe this clearly: choosing which nights and which pandals to prioritise is not skipping the festival, it is making sure you are actually present and enjoying the ones you do attend, rather than physically there but running on fumes. If festival fatigue is part of a wider pattern of low energy that concerns you, our free symptom check at [/quiz](/quiz) can help you see whether it fits a broader perimenopause picture worth discussing with your gynaecologist, and our [community](/community) has other Indian women comparing notes on exactly this kind of seasonal exhaustion.
+Durga Puja in particular carries deep community and emotional significance, especially for Bengali households where the five main days are effectively the calendar's emotional centre, which makes "doing less" feel like a bigger concession than it would for a more optional outing. It helps to reframe this clearly: choosing which nights and which pandals to prioritise is not skipping the festival, it is making sure you are actually present and enjoying the ones you do attend, rather than physically there but running on fumes. If festival fatigue is part of a wider pattern of low energy that concerns you, our free symptom check at [/quiz](/quiz) can help you see whether it fits a broader perimenopause picture worth discussing with your gynaecologist, and our [community](/community) has other women in India comparing notes on exactly this kind of seasonal exhaustion.
 
 ## Frequently Asked Questions
 

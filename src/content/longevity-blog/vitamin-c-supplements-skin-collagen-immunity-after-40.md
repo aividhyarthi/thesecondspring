@@ -14,7 +14,7 @@ Vitamin C has one of the oldest, most solid reputations in nutrition, and also o
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Vitamin C is genuinely essential for your body's own collagen production and plays a real role in skin and immune health, but most Indian adults get enough from diet alone, and high-dose supplements have not been shown to outperform adequate dietary intake for skin ageing. It matters most when your diet is actually falling short, not as a blanket anti-ageing fix.</p>
+<p>Vitamin C is genuinely essential for your body's own collagen production and plays a real role in skin and immune health, but most adults get enough from diet alone, and high-dose supplements have not been shown to outperform adequate dietary intake for skin ageing. It matters most when your diet is actually falling short, not as a blanket anti-ageing fix.</p>
 <ul>
 <li>Vitamin C is a required cofactor for your body's own collagen synthesis, not optional</li>
 <li>Most people eating regular fruits and vegetables already get adequate amounts</li>
@@ -32,7 +32,7 @@ Vitamin C has one of the oldest, most solid reputations in nutrition, and also o
 
 **The confusion starts because a genuinely essential nutrient gets marketed as though extra amounts produce extra benefit, which is not how it works.** Once your body's needs are met, through diet or a modest supplement, additional vitamin C is largely excreted rather than stored or put to further use. This is a common pattern across many vitamins: adequacy matters enormously, but exceeding it does not translate into a proportional improvement in skin firmness or wrinkle reduction.
 
-## Do most Indian adults over 40 actually need a vitamin C supplement?
+## Do most adults in India over 40 actually need a vitamin C supplement?
 
 **For most people eating a reasonably varied diet, the answer is no.** India has genuinely excellent dietary sources of vitamin C: amla, guava, citrus fruits, bell peppers, and many green leafy vegetables all provide meaningful amounts, often exceeding what a basic supplement would add. People who may genuinely fall short include those with very restricted diets, heavy smokers, whose bodies use up vitamin C faster, people recovering from surgery or significant wounds, and those with malabsorption conditions. For everyone else, a supplement is unlikely to add visible benefit beyond what a varied diet already provides.
 
@@ -61,7 +61,7 @@ Oral vitamin C supplementation studies for skin ageing specifically are limited 
 
 ## What should you actually check before taking a vitamin C supplement?
 
-**If your doctor confirms a genuine gap, a basic supplement is a reasonable, low-risk option, but the Indian supplement market is loosely regulated, and quality, purity, and even the actual stated content can vary meaningfully between brands.** Look for products that disclose their manufacturing standards and third-party testing where available, avoid unusually high-dose formulations marketed with dramatic anti-ageing claims, and always mention any supplement you take to your doctor, particularly if you are on blood thinners or have a history of kidney stones, since very high vitamin C intake has been linked to increased stone risk in susceptible individuals.
+**If your doctor confirms a genuine gap, a basic supplement is a reasonable, low-risk option, but the supplement market is loosely regulated, and quality, purity, and even the actual stated content can vary meaningfully between brands.** Look for products that disclose their manufacturing standards and third-party testing where available, avoid unusually high-dose formulations marketed with dramatic anti-ageing claims, and always mention any supplement you take to your doctor, particularly if you are on blood thinners or have a history of kidney stones, since very high vitamin C intake has been linked to increased stone risk in susceptible individuals.
 
 ## Frequently Asked Questions
 

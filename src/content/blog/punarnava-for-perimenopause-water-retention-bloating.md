@@ -52,7 +52,7 @@ If you've mentioned bloating or puffiness to an older relative, or spent any tim
 
 **Ordinary, gradual, cyclical bloating that comes and goes with your hormonal pattern is a different, much lower-concern situation,** and this is the context where trying a traditional remedy like punarnava, under proper guidance, is a more reasonable option to discuss.
 
-## In the Indian Context
+## In everyday life
 
 **Punarnava is widely available in India, sold as churna (powder), tablets, or as an ingredient in combination formulations at Ayurvedic pharmacies, and it's generally inexpensive, often costing a few hundred rupees for a month's supply depending on the brand and form.** As with other herbal products, India's supplement and Ayurvedic product market is loosely regulated when it comes to standardisation and quality control across brands, so purity and actual herb content can vary. Buying from an established, licensed Ayurvedic pharmacy, and ideally seeing a registered Ayurvedic practitioner (BAMS) for a personalised formulation rather than self-selecting a product online, gives you a more reliable starting point.
 

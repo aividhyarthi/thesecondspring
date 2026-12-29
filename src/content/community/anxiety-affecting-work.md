@@ -22,7 +22,7 @@ date: 2026-05-01
 image: "https://images.unsplash.com/photo-1541199249251-f713e6145474?w=1200&h=675&fit=crop&q=80"
 ---
 
-Work-impacting anxiety in perimenopause is more common than most women realise — and the vast majority suffer in silence, because there is no language for it in Indian workplaces and no established way to explain to a manager or HR department that your hormones are affecting your ability to function professionally.
+Work-impacting anxiety in perimenopause is more common than most women realise — and the vast majority suffer in silence, because there is no language for it in workplaces and no established way to explain to a manager or HR department that your hormones are affecting your ability to function professionally.
 
 What you are experiencing is real and it is medical. Oestrogen withdrawal lowers the anxiety threshold significantly, making ordinary professional situations — meetings, presentations, difficult conversations — feel physiologically overwhelming. The physical symptoms are real too: racing heart, difficulty breathing, a sense of dread that arrives in the morning before you've even had time to think about what the day holds.
 

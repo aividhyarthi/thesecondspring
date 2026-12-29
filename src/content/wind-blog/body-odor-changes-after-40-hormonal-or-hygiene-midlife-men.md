@@ -39,7 +39,7 @@ Lower testosterone has been linked in some research to altered sweat gland activ
 
 ### Diet, medication, and health conditions
 
-**Diet is an underrated factor: red meat, certain spices, alcohol, and garlic-heavy meals, all common in Indian diets, can genuinely alter body odor through compounds released in sweat.** Certain medications, including some blood pressure drugs and antidepressants, list changed body odor or sweating as a side effect. Separately, a handful of medical conditions, including poorly controlled diabetes, and liver or kidney dysfunction, produce distinctive, more unusual odors that are worth flagging to a doctor rather than managing with deodorant.
+**Diet is an underrated factor: red meat, certain spices, alcohol, and garlic-heavy meals, all common in diets, can genuinely alter body odor through compounds released in sweat.** Certain medications, including some blood pressure drugs and antidepressants, list changed body odor or sweating as a side effect. Separately, a handful of medical conditions, including poorly controlled diabetes, and liver or kidney dysfunction, produce distinctive, more unusual odors that are worth flagging to a doctor rather than managing with deodorant.
 
 <div class="ig">
 <div class="ig-head">BODY ODOR: SORTING THE CAUSES</div>

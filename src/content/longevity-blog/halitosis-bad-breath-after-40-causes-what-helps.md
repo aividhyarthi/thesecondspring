@@ -34,7 +34,7 @@ This article looks at why bad breath becomes more common with age, what is genui
 
 ### The tongue is usually the real culprit
 
-**If you only remember one new habit from this article, make it tongue cleaning.** The back of the tongue has a rough surface that traps bacteria, food debris, and dead cells, and this coating is responsible for a large share of everyday bad breath, more than most people expect. A tongue scraper or the back of a toothbrush, used gently once or twice a day, removes far more of this film than brushing teeth alone. Many Indian households already lean on fennel seeds (saunf) or cardamom after meals as a breath freshener, and that habit genuinely helps in a small, temporary way; it is worth knowing that some paan and gutkha mixes sold at the same shops contain tobacco or areca nut, which are linked to oral cancer and gum disease, the opposite of what you are trying to achieve.
+**If you only remember one new habit from this article, make it tongue cleaning.** The back of the tongue has a rough surface that traps bacteria, food debris, and dead cells, and this coating is responsible for a large share of everyday bad breath, more than most people expect. A tongue scraper or the back of a toothbrush, used gently once or twice a day, removes far more of this film than brushing teeth alone. Many households already lean on fennel seeds (saunf) or cardamom after meals as a breath freshener, and that habit genuinely helps in a small, temporary way; it is worth knowing that some paan and gutkha mixes sold at the same shops contain tobacco or areca nut, which are linked to oral cancer and gum disease, the opposite of what you are trying to achieve.
 
 ## Could it be something other than your mouth?
 

@@ -7,10 +7,10 @@ tags: ["Ayurveda", "stress", "testosterone", "sleep", "self-care"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man relaxing calmly at home in soft morning light"
+imageAlt: "A midlife man relaxing calmly at home in soft morning light"
 ---
 
-If you grew up in an Indian household, there's a good chance someone, a grandmother, a mother, an aunt, once rubbed warm mustard or coconut oil into your limbs before a bath, usually complaining the whole time that you'd stopped letting them do it. That ritual has a name in Ayurveda: abhyanga, a self or partner-administered oil massage that's considered part of dinacharya, the Ayurvedic daily routine.
+If you grew up in a household, there's a good chance someone, a grandmother, a mother, an aunt, once rubbed warm mustard or coconut oil into your limbs before a bath, usually complaining the whole time that you'd stopped letting them do it. That ritual has a name in Ayurveda: abhyanga, a self or partner-administered oil massage that's considered part of dinacharya, the Ayurvedic daily routine.
 
 For a midlife man dealing with poor sleep, aching joints, and the low background hum of cortisol-driven stress that often accompanies falling testosterone, abhyanga is sometimes recommended as a daily practice worth picking back up. This piece looks at what abhyanga actually involves, what the evidence can and can't tell us about its effect on stress and testosterone, and who should approach it carefully.
 
@@ -57,7 +57,7 @@ Honestly, not much, and what exists is thin. There are no large randomised contr
 </div>
 </div>
 
-## How is abhyanga practiced in a typical Indian home?
+## How is abhyanga practiced in a typical home?
 
 A basic version takes fifteen to twenty minutes and needs nothing more than oil and a towel.
 

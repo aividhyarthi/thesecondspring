@@ -21,7 +21,7 @@ This article looks at what separates healthy solitude from harmful loneliness, w
 <li>Solitude that is chosen tends to be neutral or beneficial; loneliness that is unwanted and persistent is the health concern</li>
 <li>Chronic loneliness has been linked in research to cardiovascular risk and cognitive decline comparable to other major risk factors</li>
 <li>You can be lonely in a crowded household, and content living alone</li>
-<li>Loneliness among older Indians is rising as joint family structures shift and adult children move for work</li>
+<li>Loneliness among older people in India is rising as joint family structures shift and adult children move for work</li>
 <li>Quality of connection matters more than quantity of contact</li>
 </ul>
 </div>
@@ -40,7 +40,7 @@ Part of the mechanism seems to be stress biology: feeling chronically disconnect
 
 ## Can you live alone and still not be lonely?
 
-**Absolutely, and this is one of the most important things to understand, especially as Indian family structures shift.** A generation ago, most older Indians lived within large joint households. Today, with adult children moving to other cities or abroad for work, and life expectancy meaning more years spent as a widow or widower, living alone in later life is becoming far more common. This shift understandably worries families, but living alone and being lonely are not the same outcome.
+**Absolutely, and this is one of the most important things to understand, especially as family structures shift.** A generation ago, most older people in India lived within large joint households. Today, with adult children moving to other cities or abroad for work, and life expectancy meaning more years spent as a widow or widower, living alone in later life is becoming far more common. This shift understandably worries families, but living alone and being lonely are not the same outcome.
 
 What seems to matter far more than household composition is whether a person has meaningful regular contact, whether that's a weekly phone call with a sibling, a walking group in the neighbourhood, involvement in a religious or community organisation, or close friendships maintained over video calls. Conversely, someone living in a full household can still feel isolated if conversations stay superficial or if they feel like a burden rather than a valued presence.
 

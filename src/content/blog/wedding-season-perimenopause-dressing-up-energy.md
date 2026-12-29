@@ -1,12 +1,12 @@
 ---
 title: "Wedding Season and Perimenopause: Dressing Up, Standing All Day, and Getting Through the Functions"
-description: "Heavy silk, blouses that no longer fit the way they used to, hot flashes under stage lights, and three days of functions back to back. Here is how to get through Indian wedding season while perimenopausal."
+description: "Heavy silk, blouses that no longer fit the way they used to, hot flashes under stage lights, and three days of functions back to back. Here is how to get through wedding season while perimenopausal."
 pubDate: 2026-09-17T04:17:48Z
 author: "Lakshmi Subramaniam"
 tags: ["life", "lifestyle", "hot flashes", "community"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman dressed up for a wedding function while managing perimenopause symptoms like hot flashes and fatigue"
+imageAlt: "Woman dressed up for a wedding function while managing perimenopause symptoms like hot flashes and fatigue"
 ---
 
 The invitation says "sangeet, mehendi, and reception," which in practice means three days of heavy clothes, full makeup, standing for hours, and being photographed under bright lights, on top of whatever perimenopause is already doing to your body that week. Wedding season used to mean excitement about the outfit and the dancing. Now it can also mean a quiet dread: will a hot flash hit mid-photograph, will the blouse that fit at the last fitting still fit today, will you have the energy to make it through the reception without needing to sit down every twenty minutes. None of this makes you less excited for the wedding. It makes you a woman managing a real physical transition while also being expected to look effortlessly festive.
@@ -64,7 +64,7 @@ The invitation says "sangeet, mehendi, and reception," which in practice means t
 | Multiple back-to-back function days | Prioritise the ceremonies that matter most, rest deliberately between them |
 | Feeling self-conscious in photographs | Long-wear makeup, and remembering that everyone else is also tired by day three |
 
-## In the Indian Context
+## In everyday life
 
 Wedding season in India is rarely a single event; it often means a sequence of functions across several days, sometimes in a different city, with family expectations around attendance and participation that can be hard to scale back even when your body is asking you to. It is worth remembering that a blouse fitting from even six months ago may no longer reflect your current shape, and getting a fresh fitting rather than forcing an older outfit to work is not vanity, it is basic comfort during hours you will be on your feet. If hot flashes, heavy sweating, or sudden fatigue during events like this are becoming a regular pattern rather than an occasional inconvenience, [our free symptom check](/quiz) can help you understand what is actually going on hormonally, and [our community](/community) has plenty of practical, India-specific wedding-season advice from women who have been through exactly this.
 

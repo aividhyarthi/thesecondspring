@@ -13,7 +13,7 @@ A sudden spinning sensation when you stand up, a wobbly feeling in a crowded mar
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Many Indian women explore homeopathic remedies for perimenopausal dizziness and vertigo, often recommended by a homeopathic practitioner based on individual symptom patterns. High-quality scientific evidence specifically supporting homeopathy for dizziness is limited and contested, and homeopathy should never be used as a substitute for ruling out other causes of dizziness, some of which need prompt medical attention. A qualified doctor remains essential for evaluating this symptom, whether or not you also choose to explore homeopathy alongside that care.</p>
+<p>Many women explore homeopathic remedies for perimenopausal dizziness and vertigo, often recommended by a homeopathic practitioner based on individual symptom patterns. High-quality scientific evidence specifically supporting homeopathy for dizziness is limited and contested, and homeopathy should never be used as a substitute for ruling out other causes of dizziness, some of which need prompt medical attention. A qualified doctor remains essential for evaluating this symptom, whether or not you also choose to explore homeopathy alongside that care.</p>
 <ul>
 <li>Dizziness and vertigo are genuinely common in perimenopause, linked to hormonal fluctuation's effect on blood pressure regulation and the inner ear's fluid balance</li>
 <li>Homeopathic approaches are individualised, so there is no single standard remedy, a practitioner selects based on your specific symptom pattern</li>
@@ -63,9 +63,9 @@ A sudden spinning sensation when you stand up, a wobbly feeling in a crowded mar
 
 **Certain features mean you should seek care urgently**, including dizziness with chest pain, slurred speech, one-sided weakness, severe headache, or fainting, since these combinations can indicate a cardiac or neurological emergency rather than a routine hormonal symptom. In an emergency, call 112.
 
-## In the Indian Context
+## In everyday life
 
-Homeopathy has a long-standing and widely trusted presence in Indian healthcare, with registered homeopathic practitioners (BHMS) available in most towns and cities, often consulted alongside or before allopathic care for a range of symptoms, dizziness among them.
+Homeopathy has a long-standing and widely trusted presence in healthcare, with registered homeopathic practitioners (BHMS) available in most towns and cities, often consulted alongside or before allopathic care for a range of symptoms, dizziness among them.
 
 **Tell your gynaecologist or physician if you're also seeing a homeopath for this symptom.** This isn't about disapproval, it's about making sure nothing gets missed. A doctor evaluating dizziness needs your full picture, including anything you're taking or trying, to interpret your symptoms accurately and avoid misattributing a serious cause to "it's just the remedy working through it."
 

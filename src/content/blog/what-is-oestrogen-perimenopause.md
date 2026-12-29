@@ -1,6 +1,6 @@
 ---
 title: "What Is Oestrogen, And What Happens To It During Perimenopause?"
-description: "Oestrogen does far more than control your periods. When it starts to shift during perimenopause, it affects your brain, bones, heart, skin, and sleep. Here's what every Indian woman should understand."
+description: "Oestrogen does far more than control your periods. When it starts to shift during perimenopause, it affects your brain, bones, heart, skin, and sleep. Here's what every woman should understand."
 pubDate: 2025-05-19
 updatedDate: 2026-10-28
 author: "Lakshmi Subramaniam"
@@ -8,14 +8,14 @@ tags: ["oestrogen", "hormones", "perimenopause", "science"]
 readTime: "8 min read"
 featured: true
 image: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman in a thoughtful moment representing hormonal understanding and self-awareness"
+imageAlt: "Woman in a thoughtful moment representing hormonal understanding and self-awareness"
 ---
 
 You've heard the word oestrogen your whole life. Probably in the context of periods, pregnancy, or contraception. But most of us were never told what oestrogen actually *does*, or what happens when it starts to change.
 
 And during perimenopause, it changes in ways that touch almost every part of your body.
 
-Understanding oestrogen is not a medical luxury. For Indian women navigating confusing symptoms with limited information and often dismissive doctors, it is power.
+Understanding oestrogen is not a medical luxury. For women navigating confusing symptoms with limited information and often dismissive doctors, it is power.
 
 ## What Is Oestrogen, Actually?
 
@@ -25,7 +25,7 @@ Oestrogen is a group of hormones, not one single chemical. The three main types 
 - **Oestrone (E1)**, produced partly by fat tissue. After menopause, this becomes the primary form of oestrogen in the body.
 - **Oestriol (E3)**, the weakest form, produced mainly during pregnancy.
 
-When doctors test your "oestrogen levels," they are almost always measuring oestradiol. When Indian lab reports say *serum estradiol*, this is what they mean.
+When doctors test your "oestrogen levels," they are almost always measuring oestradiol. When lab reports say *serum estradiol*, this is what they mean.
 
 ## What Oestrogen Does in Your Body
 
@@ -33,9 +33,9 @@ This is where most women are surprised. Oestrogen is not just a reproductive hor
 
 **Your brain** (Oestrogen regulates serotonin, dopamine, and norepinephrine) the chemicals that control mood, memory, focus, and emotional resilience. It also supports the hippocampus, the part of the brain involved in memory.
 
-**Your heart**, Oestrogen helps maintain flexible, healthy blood vessels and keeps LDL ("bad") cholesterol in check. Before menopause, Indian women have lower rates of heart disease than men. After menopause, that protection diminishes.
+**Your heart**, Oestrogen helps maintain flexible, healthy blood vessels and keeps LDL ("bad") cholesterol in check. Before menopause, women in India have lower rates of heart disease than men. After menopause, that protection diminishes.
 
-**Your bones**, Oestrogen suppresses the cells (osteoclasts) that break down bone tissue. Without adequate oestrogen, bone loss accelerates, this is why osteoporosis rates rise sharply after menopause, and why Indian women, who often have lower baseline bone density and widespread vitamin D deficiency, are at particular risk.
+**Your bones**, Oestrogen suppresses the cells (osteoclasts) that break down bone tissue. Without adequate oestrogen, bone loss accelerates, this is why osteoporosis rates rise sharply after menopause, and why women in India, who often have lower baseline bone density and widespread vitamin D deficiency, are at particular risk.
 
 **Your skin and hair**, Oestrogen stimulates collagen production and keeps skin hydrated. It also influences hair growth cycles. The dryness, thinning skin, and hair changes many women notice in their 40s are partly oestrogen-related.
 
@@ -50,7 +50,7 @@ This is where most women are surprised. Oestrogen is not just a reproductive hor
 
 Oestrogen levels fluctuate throughout every menstrual cycle, rising before ovulation, peaking at the LH surge, dropping before your period. There is no single "normal" number.
 
-Typical oestradiol ranges on a standard Indian blood test:
+Typical oestradiol ranges on a standard blood test:
 
 | Phase | Range (pg/mL) |
 |---|---|
@@ -104,7 +104,7 @@ However, testing can be useful if:
 - Your symptoms are atypical and other causes need ruling out (thyroid, anaemia, etc.)
 - You want to understand your hormone landscape before a specialist appointment
 
-When you do test, request it on Day 2–5 of your cycle if your periods are still regular. Ask for: **FSH, LH, oestradiol, thyroid function (TSH, T3, T4), full blood count, vitamin D, and B12**. Vitamin D and B12 deficiency are extremely common in Indian women and can significantly worsen perimenopausal symptoms.
+When you do test, request it on Day 2–5 of your cycle if your periods are still regular. Ask for: **FSH, LH, oestradiol, thyroid function (TSH, T3, T4), full blood count, vitamin D, and B12**. Vitamin D and B12 deficiency are extremely common in women in India and can significantly worsen perimenopausal symptoms.
 
 ## What This Means for You
 

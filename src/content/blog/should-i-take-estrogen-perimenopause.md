@@ -21,7 +21,7 @@ If your symptoms are disrupting your daily life, the answer is almost certainly 
 
 [Perimenopause](/perimenopause-explained) is the transitional phase before your final menstrual period, typically lasting 4–10 years. During this time, oestrogen and progesterone levels fluctuate erratically before declining. These hormonal swings are directly responsible for the symptoms that make this phase so disruptive.
 
-Indian women reach menopause at a median age of **46–47 years**, two to three years earlier than the global average. This means perimenopause can begin in the early 40s, and symptoms can be severe well before a woman has stopped menstruating.
+Women in India reach menopause at a median age of **46–47 years**, two to three years earlier than the global average. This means perimenopause can begin in the early 40s, and symptoms can be severe well before a woman has stopped menstruating.
 
 Oestrogen therapy works by stabilising the hormone levels your body is no longer producing reliably. It does not delay menopause. It reduces the physiological impact of the transition.
 

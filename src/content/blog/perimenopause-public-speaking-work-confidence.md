@@ -6,7 +6,7 @@ author: "Divya Krishnan"
 tags: ["brain fog", "working women", "mental health", "confidence"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian professional woman preparing to speak in a work meeting during perimenopause"
+imageAlt: "Professional woman preparing to speak in a work meeting during perimenopause"
 ---
 
 You used to be the one who could walk into a client meeting or a team presentation without a second thought. Now the same task makes your heart race for hours beforehand, and halfway through you lose the thread of your own sentence in front of the exact people you most wanted to look competent for. If public speaking, a boardroom pitch, a school PTA address, even speaking up in a family function, has started to feel like a genuine threat rather than something you used to do easily, you are not imagining the shift, and you are far from the only one going through it.
@@ -72,9 +72,9 @@ Common experiences described by women in this stage include losing the thread mi
 | Improving sleep consistency | Underlying cognitive reliability | Medium to high |
 | Discussing hormone therapy with a doctor | Underlying hormonal cause | Requires a medical consultation |
 
-## In the Indian Context
+## In everyday life
 
-For many Indian women in mid-career or leadership roles, public speaking is not optional, client pitches, board updates, being the designated spokesperson for a family function or a community event are all expected performances, and stepping back from them can feel like stepping back from your professional identity entirely, something many women are simply not willing to do quietly. There is also a real cultural layer here: women who have spent years being praised for their composure and articulateness can feel a particular kind of shame when that skill wavers, on top of the usual reluctance in many Indian workplaces to name hormonal symptoms directly to colleagues or managers at all. If brain fog is affecting your confidence at work more broadly, not just in speaking situations, [our free symptom check](/quiz) can help you understand what is driving it, and [our community](/community) has other working women's honest experiences of managing exactly this.
+For many women in mid-career or leadership roles, public speaking is not optional, client pitches, board updates, being the designated spokesperson for a family function or a community event are all expected performances, and stepping back from them can feel like stepping back from your professional identity entirely, something many women are simply not willing to do quietly. There is also a real cultural layer here: women who have spent years being praised for their composure and articulateness can feel a particular kind of shame when that skill wavers, on top of the usual reluctance in many workplaces to name hormonal symptoms directly to colleagues or managers at all. If brain fog is affecting your confidence at work more broadly, not just in speaking situations, [our free symptom check](/quiz) can help you understand what is driving it, and [our community](/community) has other working women's honest experiences of managing exactly this.
 
 ## Frequently Asked Questions
 

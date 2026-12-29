@@ -1,6 +1,6 @@
 ---
 title: "Brown and Whole Foods You Should Eat During Perimenopause"
-description: "Ragi, bajra, dals, til, nuts — the whole grains, legumes, and seeds of a traditional Indian kitchen offer fibre, protein, and phytoestrogens that genuinely support a perimenopausal body. Here is why brown belongs on your plate."
+description: "Ragi, bajra, dals, til, nuts — the whole grains, legumes, and seeds of a traditional kitchen offer fibre, protein, and phytoestrogens that genuinely support a perimenopausal body. Here is why brown belongs on your plate."
 pubDate: 2026-07-15
 author: "Priya Nair"
 image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&h=675&fit=crop&q=80"
@@ -9,11 +9,11 @@ tags: ["natural remedies", "diet", "whole grains", "protein", "phytoestrogens", 
 category: "Natural Remedies"
 ---
 
-Ragi, bajra, dals, chana, til, almonds, walnuts, the earthy, brown-toned staples of a traditional Indian kitchen carry some of the most concentrated nutritional value on your plate: fibre, protein, and, in several cases, gentle plant oestrogens. This is the final piece in our short series on eating by colour through perimenopause, following our guides to green leafy foods and white and aromatic foods, and in many ways the most foundational group of the three.
+Ragi, bajra, dals, chana, til, almonds, walnuts, the earthy, brown-toned staples of a traditional kitchen carry some of the most concentrated nutritional value on your plate: fibre, protein, and, in several cases, gentle plant oestrogens. This is the final piece in our short series on eating by colour through perimenopause, following our guides to green leafy foods and white and aromatic foods, and in many ways the most foundational group of the three.
 
 ## Why Brown and Whole Foods Matter Now
 
-**Protein for muscle and metabolism.** As covered in our guides to weight and exercise in perimenopause, protein is essential for preserving muscle, which is lost more easily as oestrogen falls. Dals, chana, rajma, and other legumes are among the most accessible plant protein sources in an Indian kitchen.
+**Protein for muscle and metabolism.** As covered in our guides to weight and exercise in perimenopause, protein is essential for preserving muscle, which is lost more easily as oestrogen falls. Dals, chana, rajma, and other legumes are among the most accessible plant protein sources in a kitchen.
 
 **Fibre for blood sugar and gut health.** Whole grains like ragi and bajra, and legumes generally, are rich in fibre, which steadies blood sugar (relevant to the cravings and energy crashes covered in our sugar cravings guide) and supports the gut microbiome, tying into the gut-hormone connection covered in our estrobolome guide.
 
@@ -71,7 +71,7 @@ Choosing whole grains over heavily refined ones (whole wheat over refined maida,
 
 **Also worth checking** your iron and vitamin D levels, since legumes and whole grains support but do not fully replace addressing an existing deficiency, which is best identified with a simple blood test and treated directly if needed.
 
-Ragi, dals, til, and nuts are some of the most quietly powerful foods already present in a traditional Indian kitchen. Building daily habits around this group, protein, fibre, calcium, and gentle phytoestrogens together, is one of the most genuinely useful, food-based things you can do to support your body through perimenopause.
+Ragi, dals, til, and nuts are some of the most quietly powerful foods already present in a traditional kitchen. Building daily habits around this group, protein, fibre, calcium, and gentle phytoestrogens together, is one of the most genuinely useful, food-based things you can do to support your body through perimenopause.
 
 ---
 

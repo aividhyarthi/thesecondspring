@@ -49,7 +49,7 @@ What warrants medical evaluation:
 
 Perimenopause is the most common explanation for clotty, heavy periods in the 40s, but other conditions can cause or worsen the bleeding, and a gynaecologist should evaluate for these:
 
-**Fibroids (uterine myomas)**: Benign muscle growths in the uterus are very common in Indian women in their 40s and are a major cause of heavy bleeding. Submucosal fibroids (those inside the uterine cavity) cause the most significant bleeding. A pelvic ultrasound will detect them.
+**Fibroids (uterine myomas)**: Benign muscle growths in the uterus are very common in women in India in their 40s and are a major cause of heavy bleeding. Submucosal fibroids (those inside the uterine cavity) cause the most significant bleeding. A pelvic ultrasound will detect them.
 
 **Adenomyosis**: When the uterine lining tissue grows into the muscle of the uterus. Causes very heavy, painful, clotty periods. Often under-diagnosed, and frequently co-exists with fibroids and perimenopause.
 
@@ -120,7 +120,7 @@ Yes, clots are very common in perimenopause and are directly caused by anovulato
 See a gynaecologist if you are soaking a full pad or tampon every hour for two or more consecutive hours, passing clots consistently larger than a 2-rupee coin, bleeding for more than seven days regularly, or experiencing symptoms of anaemia (severe fatigue, breathlessness, palpitations, pallor).
 
 **Can fibroids cause blood clots during periods in perimenopause?**
-Yes. Fibroids (particularly those inside the uterine cavity) are a significant cause of heavy, clotty periods, and they are very common in Indian women in their 40s. Perimenopause and fibroids frequently co-exist and compound each other. A pelvic ultrasound will identify fibroids.
+Yes. Fibroids (particularly those inside the uterine cavity) are a significant cause of heavy, clotty periods, and they are very common in women in India in their 40s. Perimenopause and fibroids frequently co-exist and compound each other. A pelvic ultrasound will identify fibroids.
 
 **How can I tell if my heavy periods have caused anaemia?**
 Ask your doctor for a serum ferritin test (not just haemoglobin). Symptoms of iron deficiency include: fatigue disproportionate to activity, breathlessness on mild exertion, racing heart, difficulty concentrating, hair shedding, and pallor inside the lower eyelids. Ferritin below 30 µg/L causes significant symptoms even when haemoglobin appears normal.

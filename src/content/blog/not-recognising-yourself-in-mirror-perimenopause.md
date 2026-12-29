@@ -63,11 +63,11 @@ There is a specific, unsettling moment many women describe: catching sight of yo
 | Separating "unfamiliar" from "bad" | Treating every visible change as something to fix |
 | Talking to a doctor if distress is significant or persistent | Assuming it will simply pass without addressing it |
 
-## In the Indian Context
+## In everyday life
 
-**Indian women often face compounding pressure around visible ageing**, from extended family commentary at gatherings ("you look tired," "have you put on weight") to a wedding and festival culture where appearance is frequently and openly discussed, sometimes affectionately, sometimes not. This external commentary can sharpen an already uncomfortable relationship with your own reflection, making it harder to separate your own perception from other people's unsolicited observations.
+**Women often face compounding pressure around visible ageing**, from extended family commentary at gatherings ("you look tired," "have you put on weight") to a wedding and festival culture where appearance is frequently and openly discussed, sometimes affectionately, sometimes not. This external commentary can sharpen an already uncomfortable relationship with your own reflection, making it harder to separate your own perception from other people's unsolicited observations.
 
-**Skin tone and pigmentation changes, particularly melasma, are especially common and especially visible in Indian skin during perimenopause**, and can be a significant part of why a reflection feels unfamiliar. This is a genuine hormonal and dermatological change, not something within your control to simply prevent, and it is worth discussing with a dermatologist if it is a major source of distress, both for practical management options and simply to have it acknowledged as real.
+**Skin tone and pigmentation changes, particularly melasma, are especially common and especially visible in skin during perimenopause**, and can be a significant part of why a reflection feels unfamiliar. This is a genuine hormonal and dermatological change, not something within your control to simply prevent, and it is worth discussing with a dermatologist if it is a major source of distress, both for practical management options and simply to have it acknowledged as real.
 
 **If body image distress is affecting your daily functioning, avoiding social events, significant anxiety before video calls, persistent low mood tied to appearance, this crosses from an ordinary adjustment into something worth raising with a doctor directly**, since it can overlap with broader perimenopausal mood changes that respond to treatment. `/quiz` can help you get a clearer picture of whether what you are experiencing fits a wider symptom pattern, and `/community` is a space where many women find it genuinely relieving to hear they are not the only one who has had this exact moment in front of a mirror.
 

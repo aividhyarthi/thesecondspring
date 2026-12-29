@@ -22,7 +22,7 @@ Is sugar actually ageing you from the inside, or is this just another wellness s
 <li>Glycation, sugar molecules binding to proteins, stiffens skin, blood vessels, and connective tissue</li>
 <li>Occasional sweets are not the problem, a consistently high daily sugar load is</li>
 <li>Fibre, protein, and fat eaten alongside sugar blunt the blood sugar spike significantly</li>
-<li>Traditional Indian meal patterns already contain useful tools for this, when not crowded out by packaged snacks</li>
+<li>Traditional meal patterns already contain useful tools for this, when not crowded out by packaged snacks</li>
 </ul>
 </div>
 
@@ -48,7 +48,7 @@ This is where a lot of people focus on the wrong target. A cup of tea with sugar
 |---|---|
 | Sweetened tea or coffee, once or twice daily | Moderate, manageable in an otherwise balanced diet |
 | Packaged fruit juice or soft drinks | High, delivers a fast sugar spike with little fibre to slow it |
-| Traditional Indian sweets, occasional | Low overall impact if genuinely occasional, not daily |
+| Traditional sweets, occasional | Low overall impact if genuinely occasional, not daily |
 | Packaged biscuits, namkeen, and snack foods | Often high, and easy to underestimate due to savoury taste |
 | Breakfast cereals marketed as healthy | Frequently high in added sugar despite health-focused packaging |
 
@@ -66,7 +66,7 @@ You do not need to eliminate sugar to reduce its inflammatory load, you need to 
 </div>
 </div>
 
-**Traditional Indian eating patterns already contain useful tools here.** Meals built around dal, vegetables, and whole grains come with fibre that slows sugar absorption naturally, and a small amount of jaggery or a traditional sweet eaten after a full meal behaves differently in the body than a sugary drink on an empty stomach. The bigger shift for most people is not fighting culture or tradition, it is reducing the newer additions of packaged snacks and sweetened beverages that have crowded into daily eating in recent decades.
+**Traditional eating patterns already contain useful tools here.** Meals built around dal, vegetables, and whole grains come with fibre that slows sugar absorption naturally, and a small amount of jaggery or a traditional sweet eaten after a full meal behaves differently in the body than a sugary drink on an empty stomach. The bigger shift for most people is not fighting culture or tradition, it is reducing the newer additions of packaged snacks and sweetened beverages that have crowded into daily eating in recent decades.
 
 ## Frequently Asked Questions
 

@@ -7,7 +7,7 @@ tags: ["snacking habits", "desk job", "nutrition", "testosterone", "andropause",
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man at his office desk with tea and snacks during a long work day"
+imageAlt: "A midlife man at his office desk with tea and snacks during a long work day"
 ---
 
 Vikram, 45, doesn't think of himself as someone with bad eating habits. He skips breakfast most days, has two biscuits with each of his four office chais, orders in something fried around 4pm when the afternoon slump hits, and eats a heavy dinner at 9:30pm after a long commute home. Nothing about his day feels extreme, yet the pattern itself, built entirely around a desk and a chair, is doing more to his hormones than any single "bad" meal ever could.
@@ -28,11 +28,11 @@ Vikram, 45, doesn't think of himself as someone with bad eating habits. He skips
 
 It's not that office food is uniquely unhealthy, it's the combination of constant availability and complete inactivity that makes desk-job eating different from other eating patterns.
 
-**Every cup of chai at most Indian offices comes with an unspoken snack alongside it.** Biscuits, mathri, samosas, or something from the pantry. Four or five chai breaks a day easily becomes four or five small carbohydrate hits, each one triggering an insulin response, on top of your actual meals. On its own, this wouldn't matter much for a physically active person. But for a man sitting at a desk for eight to ten hours, those repeated insulin spikes have nowhere productive to go. The glucose isn't being used by working muscles, so more of it gets stored as fat, disproportionately around the abdomen.
+**Every cup of chai at most offices comes with an unspoken snack alongside it.** Biscuits, mathri, samosas, or something from the pantry. Four or five chai breaks a day easily becomes four or five small carbohydrate hits, each one triggering an insulin response, on top of your actual meals. On its own, this wouldn't matter much for a physically active person. But for a man sitting at a desk for eight to ten hours, those repeated insulin spikes have nowhere productive to go. The glucose isn't being used by working muscles, so more of it gets stored as fat, disproportionately around the abdomen.
 
 ### The skip-breakfast, binge-at-night pattern
 
-A lot of men, especially those managing a long commute, skip breakfast entirely or grab something minimal on the way out. By the time the 4pm slump hits, hunger and low energy combine into a strong pull toward fried, sugary, or ultra-processed snacks, precisely the foods most likely to spike blood sugar sharply. Then dinner, often the day's first proper meal, arrives late and large. This pattern, common across Indian metros with long commute times, is strongly associated with poorer metabolic markers than eating the same total calories spread more evenly.
+A lot of men, especially those managing a long commute, skip breakfast entirely or grab something minimal on the way out. By the time the 4pm slump hits, hunger and low energy combine into a strong pull toward fried, sugary, or ultra-processed snacks, precisely the foods most likely to spike blood sugar sharply. Then dinner, often the day's first proper meal, arrives late and large. This pattern, common across metros with long commute times, is strongly associated with poorer metabolic markers than eating the same total calories spread more evenly.
 
 ## How does this actually connect to testosterone?
 
@@ -79,7 +79,7 @@ Yes. The changes that matter most, meal timing, snack composition, and short mov
 **How long before changes like this show up in blood work?**
 Improvements in blood sugar and insulin sensitivity markers can show up within a few months of consistent changes. Testosterone itself often takes longer to reflect metabolic improvement, so patience and consistency matter more than quick results.
 
-Your desk job isn't going away, and neither is the culture of chai and biscuits that comes with most Indian workplaces. But recognising the pattern for what it is, a series of small, repeated hormonal nudges rather than one bad habit, is the first real step toward doing something about it.
+Your desk job isn't going away, and neither is the culture of chai and biscuits that comes with most workplaces. But recognising the pattern for what it is, a series of small, repeated hormonal nudges rather than one bad habit, is the first real step toward doing something about it.
 
 ---
 

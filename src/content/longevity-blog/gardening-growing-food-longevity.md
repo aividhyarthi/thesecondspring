@@ -12,7 +12,7 @@ imageAlt: "Hands tending to a small terrace vegetable garden with pots of herbs 
 
 Ask a longevity researcher to design the ideal daily habit for someone in their 50s or 60s, and they'd probably ask for something that involves regular low-impact movement, time outdoors, some sun exposure, a reason to be patient and consistent, a mild stress-relief effect, and ideally, fresh vegetables at the end of it. That, roughly, is gardening. It rarely gets the attention that walking or strength training receive in longevity conversations, but the research on it, and the sheer number of long-lived communities where gardening is a lifelong habit, makes a genuinely strong case for it.
 
-This article looks at what gardening actually does for the body and mind as you age, what the research says, and how it can work realistically for Indian readers living in apartments without a backyard.
+This article looks at what gardening actually does for the body and mind as you age, what the research says, and how it can work realistically for readers living in apartments without a backyard.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -38,9 +38,9 @@ There's a sunlight benefit too. Regular time outdoors, particularly in the morni
 
 Gardening also shows up in research on cognitive health in older adults, likely through a combination of physical activity, stress reduction, and the mental engagement of planning, problem-solving, and learning that ongoing gardening requires (noticing pests, adjusting watering, learning what grows well in a given season). It's not a guaranteed protective measure against cognitive decline on its own, but it fits the broader pattern of activities that combine physical, mental, and social engagement, which research consistently associates with better cognitive ageing.
 
-## Do you need a big garden, or can a balcony work in an Indian apartment?
+## Do you need a big garden, or can a balcony work in an apartment?
 
-**A full garden helps, but it's genuinely not necessary.** A large share of Indian urban dwellers live in apartments without direct access to soil, and container gardening on a balcony or terrace captures most of the same physical and psychological benefits. Herbs like coriander, mint, curry leaves, and tulsi, along with vegetables like tomatoes, chillies, and leafy greens, grow reasonably well in pots with a few hours of sunlight a day. Community garden spaces, increasingly available in some housing societies and urban initiatives, add a social dimension for those without balcony space at all.
+**A full garden helps, but it's genuinely not necessary.** A large share of urban dwellers live in apartments without direct access to soil, and container gardening on a balcony or terrace captures most of the same physical and psychological benefits. Herbs like coriander, mint, curry leaves, and tulsi, along with vegetables like tomatoes, chillies, and leafy greens, grow reasonably well in pots with a few hours of sunlight a day. Community garden spaces, increasingly available in some housing societies and urban initiatives, add a social dimension for those without balcony space at all.
 
 The scale matters less than the consistency. A few pots that are tended to regularly, watered, checked, occasionally repotted, deliver more benefit over a year than an ambitious plot that gets neglected after the first few enthusiastic weeks.
 
@@ -71,7 +71,7 @@ A few sensible precautions make gardening safer as a long-term habit rather than
 It's generally light to moderate activity, comparable to a brisk walk in overall energy expenditure when done actively (digging, carrying, weeding), though it varies with intensity. It shouldn't replace dedicated strength training or cardiovascular exercise entirely, but it's a genuinely valuable addition, particularly because it's enjoyable enough that people tend to actually keep doing it.
 
 **What if I have no experience gardening at all?**
-Start small and forgiving. Herbs like mint, curry leaves, and tulsi are hard to kill and give quick, encouraging results. Local nurseries and gardening groups on social media (including many active Indian gardening communities) are generous with beginner advice, and a few early failures are a normal part of learning.
+Start small and forgiving. Herbs like mint, curry leaves, and tulsi are hard to kill and give quick, encouraging results. Local nurseries and gardening groups on social media (including many active gardening communities) are generous with beginner advice, and a few early failures are a normal part of learning.
 
 **Can gardening help with stress and anxiety, or is that overstated?**
 Multiple studies support a genuine stress-reduction effect from regular gardening, linked to time outdoors, physical activity, and the focused, repetitive nature of the tasks involved, similar to other calming, absorbing activities. It's a reasonable complementary practice for stress management, though it shouldn't replace professional support for diagnosed anxiety or depression.

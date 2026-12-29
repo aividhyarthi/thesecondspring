@@ -7,10 +7,10 @@ tags: ["nutrition", "cholesterol", "testosterone", "diet", "andropause", "heart 
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A simple home-cooked Indian breakfast plate with eggs and toast on a dining table"
+imageAlt: "A simple home-cooked breakfast plate with eggs and toast on a dining table"
 ---
 
-Ravi, 49, started ordering egg-white omelettes at breakfast meetings a few years ago, quietly dropping the yolks after his annual checkup flagged slightly raised cholesterol. His trainer at the gym told him testosterone production actually needs cholesterol to work, and now he isn't sure whether he's protecting his heart or sabotaging his hormones. It's a confusing crossroads a lot of midlife Indian men find themselves at, and the honest answer sits somewhere between both extremes.
+Ravi, 49, started ordering egg-white omelettes at breakfast meetings a few years ago, quietly dropping the yolks after his annual checkup flagged slightly raised cholesterol. His trainer at the gym told him testosterone production actually needs cholesterol to work, and now he isn't sure whether he's protecting his heart or sabotaging his hormones. It's a confusing crossroads a lot of midlife men find themselves at, and the honest answer sits somewhere between both extremes.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>

@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1742281257707-0c7f7e5ca9c6?w=1200&h=67
 imageAlt: "Close-up of supplement capsules being poured into a hand"
 ---
 
-Walk into almost any pharmacy or wellness store in an Indian city and you will find coenzyme Q10, usually branded as a heart health or "cellular energy" supplement, sitting next to omega-3 and multivitamins. It is marketed heavily to people in their 40s and beyond, often alongside claims about slowing ageing and boosting stamina. Some of that interest has a real biological basis. Some of it is marketing getting ahead of the evidence.
+Walk into almost any pharmacy or wellness store in a city and you will find coenzyme Q10, usually branded as a heart health or "cellular energy" supplement, sitting next to omega-3 and multivitamins. It is marketed heavily to people in their 40s and beyond, often alongside claims about slowing ageing and boosting stamina. Some of that interest has a real biological basis. Some of it is marketing getting ahead of the evidence.
 
 This article looks at what CoQ10 actually does in the body, where the research is genuinely encouraging, where it falls short of the marketing, and what questions are worth raising with your doctor before you consider taking it.
 

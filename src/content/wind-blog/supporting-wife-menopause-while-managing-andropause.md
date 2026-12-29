@@ -7,7 +7,7 @@ tags: ["relationships", "menopause", "andropause", "testosterone", "mood", "midl
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian couple sitting together at home, having a quiet conversation"
+imageAlt: "A midlife couple sitting together at home, having a quiet conversation"
 ---
 
 Rajan, 51, noticed his wife's mood had become unpredictable, her sleep was broken most nights, and she'd started snapping at things that never used to bother her. He assumed it was menopause and tried to be supportive, right up until he realised he'd been short-tempered and exhausted himself for months and hadn't said a word about it to anyone, including her. Two people in the same house, both going through significant hormonal change, and neither one talking about their own side of it. If this sounds familiar, you're dealing with something genuinely common and rarely discussed: andropause and menopause overlapping in the same marriage, at the same time.
@@ -26,7 +26,7 @@ Rajan, 51, noticed his wife's mood had become unpredictable, her sleep was broke
 
 ## Why does this happen to so many couples at once?
 
-**Menopause typically occurs between the late 40s and early 50s, and andropause-related testosterone decline is gradual but often becomes symptomatically noticeable in the same age window.** Because most Indian couples are close in age or within a few years of each other, this means a genuinely large number of marriages go through two overlapping hormonal transitions at nearly the same time, even though almost all the public conversation, medical and otherwise, focuses on the wife's experience alone.
+**Menopause typically occurs between the late 40s and early 50s, and andropause-related testosterone decline is gradual but often becomes symptomatically noticeable in the same age window.** Because most couples are close in age or within a few years of each other, this means a genuinely large number of marriages go through two overlapping hormonal transitions at nearly the same time, even though almost all the public conversation, medical and otherwise, focuses on the wife's experience alone.
 
 ### Why the imbalance in attention happens
 

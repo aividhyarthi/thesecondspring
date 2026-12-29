@@ -84,7 +84,7 @@ export const CATEGORIES: BlogCategory[] = [
     slug: 'life',
     label: 'Life with Perimenopause',
     icon: '💼',
-    desc: 'Relationships, work, pregnancy questions, and navigating Indian life during perimenopause.',
+    desc: 'Relationships, work, pregnancy questions, and navigating life during perimenopause.',
     tags: [
       'working women', 'relationships', 'pregnancy', 'when to see doctor', 'community',
       'sexual health', 'intimacy',

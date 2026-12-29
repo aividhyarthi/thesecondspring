@@ -7,7 +7,7 @@ tags: ["fasting", "nutrition", "andropause", "testosterone", "midlife health"]
 readTime: "6 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man at a festive family meal table with fasting foods"
+imageAlt: "A midlife man at a festive family meal table with fasting foods"
 ---
 
 A man observing a full nine-day Navratri fast, eating only once after sunset, finds himself unusually irritable and low on energy by day six, and wonders if it is just hunger or something more. Another man keeping roza through a long Ramzan in the peak of summer notices his gym performance drops sharply and his libido disappears for the month. A third skips food most of the day for a weekly Ekadashi or Somvar vrat and later mentions to his doctor that he simply feels "off" every time he fasts, more than he remembers feeling in his thirties.

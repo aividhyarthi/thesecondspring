@@ -6,7 +6,7 @@ author: "Ananya Rao"
 tags: ["working women", "life", "brain fog", "confidence"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1512314889357-e157c22f938d?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman preparing for a job interview after a career break, navigating perimenopause symptoms"
+imageAlt: "Woman preparing for a job interview after a career break, navigating perimenopause symptoms"
 ---
 
 You took a break to raise children, care for ageing parents, or simply because life demanded it, and now you are ready to go back to work, updating a resume with an eight-year gap, preparing for interviews, relearning tools and systems that have changed while you were away. That would be demanding at any age. Doing it in your 40s, while also managing brain fog that makes remembering names harder, hot flashes that hit mid-interview, and a confidence dip that has nothing to do with your actual competence, is a specific and under-discussed version of the return-to-work challenge that most career-restart programmes were not designed around.
@@ -50,7 +50,7 @@ You took a break to raise children, care for ageing parents, or simply because l
 
 **Prepare your career-gap explanation once, and reuse it confidently.** "I took time away for family caregiving and I'm now ready to return with renewed focus" is a complete, professional answer. You do not owe an interviewer a detailed account of the years in between, and a shorter, more confident answer usually reads better than a longer, apologetic one.
 
-**Consider whether disclosure to a potential employer makes sense for you, and know it is entirely optional.** Some women find that mentioning perimenopause briefly, particularly around flexible hours or occasional symptom flares, helps set realistic expectations early. Others prefer to keep it private and manage symptoms independently. Neither approach is wrong, and Indian employers vary enormously in how well they would receive either.
+**Consider whether disclosure to a potential employer makes sense for you, and know it is entirely optional.** Some women find that mentioning perimenopause briefly, particularly around flexible hours or occasional symptom flares, helps set realistic expectations early. Others prefer to keep it private and manage symptoms independently. Neither approach is wrong, and employers vary enormously in how well they would receive either.
 
 **Choose your first role back with your actual current capacity in mind, not your pre-break capacity.** A slightly less demanding first role that lets you rebuild confidence and stamina steadily often leads to a stronger long-term outcome than an ambitious first choice that leaves you depleted within months.
 
@@ -62,9 +62,9 @@ You took a break to raise children, care for ageing parents, or simply because l
 | Deciding whether to disclose perimenopause at work | Entirely optional; base it on your comfort and what you know of the workplace culture |
 | Choosing role intensity for the first year back | Slightly conservative first choice, with room to take on more once you have found your footing |
 
-## In the Indian Context
+## In everyday life
 
-Career breaks for caregiving, whether for children, in-laws, or ageing parents, remain far more common among Indian women than men, and returning to formal employment after such a break in your 40s still carries some stigma in certain industries, alongside genuine and growing support in others. Several Indian companies and platforms now run dedicated returnship programmes aimed specifically at women re-entering the workforce after a multi-year gap, and these are worth actively seeking out rather than only applying through general job listings, since they are typically built around a realistic ramp-up rather than expecting immediate full performance. If brain fog or low mood during this transition feels like more than ordinary nerves, [our free symptom check](/quiz) can help clarify whether perimenopause is playing a larger role than you have accounted for, and [our community](/community) includes other women navigating exactly this combination of career restart and hormonal change.
+Career breaks for caregiving, whether for children, in-laws, or ageing parents, remain far more common among women in India than men, and returning to formal employment after such a break in your 40s still carries some stigma in certain industries, alongside genuine and growing support in others. Several companies and platforms now run dedicated returnship programmes aimed specifically at women re-entering the workforce after a multi-year gap, and these are worth actively seeking out rather than only applying through general job listings, since they are typically built around a realistic ramp-up rather than expecting immediate full performance. If brain fog or low mood during this transition feels like more than ordinary nerves, [our free symptom check](/quiz) can help clarify whether perimenopause is playing a larger role than you have accounted for, and [our community](/community) includes other women navigating exactly this combination of career restart and hormonal change.
 
 ## Frequently Asked Questions
 

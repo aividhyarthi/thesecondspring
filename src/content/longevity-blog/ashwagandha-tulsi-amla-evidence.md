@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1775433205046-86e060feff06?w=1200&h=67
 imageAlt: "Fresh tulsi leaves, amla fruit, and ashwagandha root on a wooden surface"
 ---
 
-Turmeric tends to get all the attention when the conversation turns to Indian herbs with scientific backing, and for good reason, but it is far from the only one. Ashwagandha, tulsi, and amla have each been used in Indian households and Ayurvedic practice for centuries, and unlike many traditional remedies, all three have accumulated a genuine, if still developing, body of modern research. Here is an honest look at what that research actually supports, and where the evidence runs thinner than the marketing.
+Turmeric tends to get all the attention when the conversation turns to herbs with scientific backing, and for good reason, but it is far from the only one. Ashwagandha, tulsi, and amla have each been used in households and Ayurvedic practice for centuries, and unlike many traditional remedies, all three have accumulated a genuine, if still developing, body of modern research. Here is an honest look at what that research actually supports, and where the evidence runs thinner than the marketing.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -32,13 +32,13 @@ Turmeric tends to get all the attention when the conversation turns to Indian he
 
 ## What about tulsi (holy basil)?
 
-**Tulsi holds a particularly significant place in Indian households, often grown in a small courtyard pot and used in everything from tea to home remedies for cough and cold.** Modern research on tulsi is earlier-stage than ashwagandha's but includes some promising signals, particularly around blood sugar regulation, with a few small trials suggesting it may modestly help fasting blood sugar and post-meal blood sugar levels in people with mild elevations. **There is also research suggesting immune-modulating and anti-inflammatory properties**, consistent with its long traditional use for respiratory and seasonal complaints, though most of this work remains in smaller studies or laboratory and animal research rather than large human trials.
+**Tulsi holds a particularly significant place in households, often grown in a small courtyard pot and used in everything from tea to home remedies for cough and cold.** Modern research on tulsi is earlier-stage than ashwagandha's but includes some promising signals, particularly around blood sugar regulation, with a few small trials suggesting it may modestly help fasting blood sugar and post-meal blood sugar levels in people with mild elevations. **There is also research suggesting immune-modulating and anti-inflammatory properties**, consistent with its long traditional use for respiratory and seasonal complaints, though most of this work remains in smaller studies or laboratory and animal research rather than large human trials.
 
 **None of this means tulsi tea should replace diabetes medication or a doctor's care for blood sugar management.** The realistic takeaway is that a daily cup of tulsi tea is a low-risk, plausibly beneficial habit for most healthy adults, one worth continuing if you already enjoy it, but it is not yet backed by the kind of large-scale trial evidence that would support recommending it as a treatment for any specific condition.
 
 ## And amla, the Indian gooseberry?
 
-**Amla has the most straightforwardly solid evidence of the three, largely because its benefit is more nutritional than pharmacological.** Amla is exceptionally rich in vitamin C, among the highest concentrations found in any commonly eaten fruit, along with polyphenols and other antioxidant compounds. **Adequate vitamin C intake supports immune function, collagen production for skin and joint health, and iron absorption from plant-based foods**, all genuinely relevant benefits for people over 40, when skin elasticity, joint health, and, for many Indians eating largely vegetarian diets, iron absorption become more pressing concerns.
+**Amla has the most straightforwardly solid evidence of the three, largely because its benefit is more nutritional than pharmacological.** Amla is exceptionally rich in vitamin C, among the highest concentrations found in any commonly eaten fruit, along with polyphenols and other antioxidant compounds. **Adequate vitamin C intake supports immune function, collagen production for skin and joint health, and iron absorption from plant-based foods**, all genuinely relevant benefits for people over 40, when skin elasticity, joint health, and, for many people in India eating largely vegetarian diets, iron absorption become more pressing concerns.
 
 **Some smaller studies have also looked at amla's effects on cholesterol and blood sugar, with modestly encouraging results, though again the trial evidence is not yet at the scale of larger nutrition studies.** Eating amla in its whole form, whether fresh, as a pickle, or dried, is a reasonable way to work a genuinely nutrient-dense traditional food into a regular diet, without needing to rely on a concentrated supplement.
 
@@ -78,7 +78,7 @@ For amla and tulsi particularly, whole-food forms are generally a reasonable and
 **Are these herbs safe for someone with high blood pressure or heart disease?**
 Generally yes in food-based amounts, but anyone with a diagnosed cardiovascular condition should check with their doctor before starting ashwagandha or any concentrated herbal supplement, since some of these herbs can interact with blood pressure or heart medications. This caution applies to any herb, not because these specific ones are known to be dangerous, but because personalised medical input matters more than general guidelines once other conditions are involved.
 
-Ashwagandha, tulsi, and amla each carry a genuine, if still evolving, body of evidence behind their traditional reputations, and none of them require an expensive supplement stack to benefit from. Used sensibly, ideally in their whole-food or traditional forms and with a qualified practitioner's guidance for anything more concentrated, they are a reasonable and evidence-aware way to bring a bit of Indian tradition into a modern longevity routine.
+Ashwagandha, tulsi, and amla each carry a genuine, if still evolving, body of evidence behind their traditional reputations, and none of them require an expensive supplement stack to benefit from. Used sensibly, ideally in their whole-food or traditional forms and with a qualified practitioner's guidance for anything more concentrated, they are a reasonable and evidence-aware way to bring a bit of tradition into a modern longevity routine.
 
 ---
 

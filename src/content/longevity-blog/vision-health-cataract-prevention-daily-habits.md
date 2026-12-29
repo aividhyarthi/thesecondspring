@@ -57,9 +57,9 @@ This is one more reason, alongside heart and kidney health, that steady blood su
 
 ## Does diet actually make a difference?
 
-**Antioxidant-rich foods appear to slow lens ageing**, though no single food or supplement reverses damage already done. The nutrients most consistently linked to eye health, lutein, zeaxanthin, and vitamin C, are found in familiar Indian vegetables: spinach, methi, bottle gourd, capsicum, amla, and citrus fruits.
+**Antioxidant-rich foods appear to slow lens ageing**, though no single food or supplement reverses damage already done. The nutrients most consistently linked to eye health, lutein, zeaxanthin, and vitamin C, are found in familiar vegetables: spinach, methi, bottle gourd, capsicum, amla, and citrus fruits.
 
-Eating a variety of these regularly, rather than relying on a single "superfood," is the more evidence-backed approach. There is no need for expensive imported produce or supplement capsules, most of what helps is already common in Indian kitchens.
+Eating a variety of these regularly, rather than relying on a single "superfood," is the more evidence-backed approach. There is no need for expensive imported produce or supplement capsules, most of what helps is already common in kitchens.
 
 ### A simple weekly checklist
 

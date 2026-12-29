@@ -1,6 +1,6 @@
 ---
 title: "Triphala for Perimenopause: What It's Traditionally Used For, and What the Evidence Shows"
-description: "Triphala is one of the most common Ayurvedic formulations in Indian households, often reached for when perimenopause brings new digestive trouble. Here is what it actually is, what it's traditionally used for, and what the research supports."
+description: "Triphala is one of the most common Ayurvedic formulations in households, often reached for when perimenopause brings new digestive trouble. Here is what it actually is, what it's traditionally used for, and what the research supports."
 pubDate: 2026-10-07T02:18:50Z
 author: "Lakshmi Subramaniam"
 tags: ["natural remedies", "ayurveda", "gut", "india"]
@@ -9,7 +9,7 @@ image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&h=67
 imageAlt: "Dried herbal fruit and powder on a wooden surface, representing the Ayurvedic formulation triphala"
 ---
 
-If there is one Ayurvedic formulation most Indian households already have some familiarity with, it is probably triphala. It sits in the kitchen cabinet of grandmothers, gets recommended by the family vaidya for "cleaning out the system," and tends to resurface in perimenopause when digestion, which may have been reliable for decades, suddenly stops cooperating. Bloating, constipation, and a general sluggishness are common enough perimenopausal complaints that reaching for something familiar makes sense. What is less often explained clearly is what triphala actually is, what it has genuine traditional and scientific backing for, and where that backing runs out.
+If there is one Ayurvedic formulation most households already have some familiarity with, it is probably triphala. It sits in the kitchen cabinet of grandmothers, gets recommended by the family vaidya for "cleaning out the system," and tends to resurface in perimenopause when digestion, which may have been reliable for decades, suddenly stops cooperating. Bloating, constipation, and a general sluggishness are common enough perimenopausal complaints that reaching for something familiar makes sense. What is less often explained clearly is what triphala actually is, what it has genuine traditional and scientific backing for, and where that backing runs out.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -53,7 +53,7 @@ If there is one Ayurvedic formulation most Indian households already have some f
 
 **It can also interact with how your body absorbs certain medications if taken too close together**, which is one of several reasons it is worth mentioning to your doctor, particularly if you are on regular prescription medication of any kind, including hormone therapy.
 
-## In the Indian Context
+## In everyday life
 
 **Triphala is inexpensive, typically costing somewhere in the range of ₹100 to ₹300 for a month's supply of powder or tablets, and is sold in almost every pharmacy and many general stores, often without any guidance on appropriate dosage.** This easy, cheap availability is exactly why it is worth a moment of caution: just because something is traditional, inexpensive, and freely available does not mean every form, brand, or dose is equally appropriate for you, and quality control across brands in India's loosely regulated herbal supplement market varies considerably.
 

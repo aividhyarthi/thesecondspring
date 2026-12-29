@@ -1,5 +1,5 @@
 ---
-title: "Night Sweats and Your Mattress: Practical Bedroom Fixes for Indian Homes"
+title: "Night Sweats and Your Mattress: Practical Bedroom Fixes for Homes"
 description: "Waking up drenched at 2am is more than a symptom to manage, it is a mattress, a mattress protector, and a set of bedsheets to deal with too. Here are practical, India-specific fixes for the physical mess night sweats leave behind."
 pubDate: 2026-10-08T08:17:14Z
 author: "Priya Nair"
@@ -52,9 +52,9 @@ Most articles about night sweats talk about hormones and triggers. Fewer talk ab
 
 **Mattress protectors in India typically range from around ₹800 to ₹2,500 depending on size and quality, and are widely available online and in most home goods stores.** This is a relatively small cost against the alternative of a mattress that develops a persistent odour or visible staining over a year or two of untreated night sweats.
 
-## In the Indian Context
+## In everyday life
 
-**Many Indian bedrooms already lean toward cotton bedding and lighter fabrics simply due to climate, which is a genuine advantage here**, but it is worth checking whether what is actually on the bed matches that instinct, since decorative or gifted bedsheet sets are sometimes synthetic blends chosen for appearance rather than breathability. A joint-family household where bedding and laundry decisions are sometimes made collectively can also make it harder to simply switch to what works best for you individually; it is a reasonable, practical request to make, not an indulgent one, and can be framed simply as needing cooler bedding for better sleep.
+**Many bedrooms already lean toward cotton bedding and lighter fabrics simply due to climate, which is a genuine advantage here**, but it is worth checking whether what is actually on the bed matches that instinct, since decorative or gifted bedsheet sets are sometimes synthetic blends chosen for appearance rather than breathability. A joint-family household where bedding and laundry decisions are sometimes made collectively can also make it harder to simply switch to what works best for you individually; it is a reasonable, practical request to make, not an indulgent one, and can be framed simply as needing cooler bedding for better sleep.
 
 **If a ceiling fan or air conditioning is available, positioning it to create gentle airflow across the bed, rather than directly blasting one spot, tends to help more with night sweats than intense cold air in short bursts**, which can feel jarring when you are already in the middle of a temperature swing.
 

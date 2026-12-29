@@ -58,7 +58,7 @@ Maca root has had a steady run of attention over the past decade, usually descri
 | Soy isoflavones (food) | Phytoestrogen | Modest, fairly consistent across diet studies | Rapid, significant symptom relief |
 | Hormone therapy | Direct hormone replacement | Hot flashes, night sweats, several other symptoms | N/A, well established |
 
-## In the Indian context
+## In everyday life
 
 **Maca is imported rather than grown in India, so it tends to sit at a higher price point than Ayurvedic herbs like shatavari or ashwagandha, commonly ₹600 to ₹1,500 for a month's supply depending on the brand and form (powder versus capsules).** As with most supplements in this category, India's loosely regulated market means the labelled dose does not always match what is actually inside, and independent testing of imported supplement powders is uncommon, so sticking to a well-established, transparent brand is a reasonable, if imperfect, precaution.
 

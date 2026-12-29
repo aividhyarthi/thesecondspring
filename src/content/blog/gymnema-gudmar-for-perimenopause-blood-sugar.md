@@ -18,7 +18,7 @@ If you've mentioned blood sugar swings, sudden sugar cravings, or a new reluctan
 <li>Traditional use: blood sugar and "sweet cravings" support, used in classical Ayurvedic formulations for madhumeha (a condition overlapping with diabetes)</li>
 <li>Strongest modern evidence: type 2 diabetes trials showing modest blood sugar lowering effects, not perimenopause-specific studies</li>
 <li>Can genuinely lower blood sugar, which means a real hypoglycaemia risk if combined with diabetes medication or insulin without medical supervision</li>
-<li>No standard dose exists in the Indian market; leaf, powder, and extract forms vary widely in strength</li>
+<li>No standard dose exists in the market; leaf, powder, and extract forms vary widely in strength</li>
 <li>Always tell your doctor before starting it, particularly if you take any blood sugar medication or have been told you're pre-diabetic</li>
 </ul>
 </div>
@@ -59,7 +59,7 @@ This is the part that matters most if you're already managing blood sugar in any
 
 **There is no established interaction with hormone therapy specifically**, but as with many herbs in this space, "not established" reflects a lack of study rather than a confirmed safety finding. The honest position is that the combination simply hasn't been properly researched.
 
-## In the Indian Context: Quality and Access
+## In everyday life: Quality and Access
 
 Gymnema is widely available across India, sold as dried leaves, powder, and capsules at Ayurvedic pharmacies, and increasingly as part of "blood sugar support" or "sugar craving" supplement blends online.
 
@@ -85,7 +85,7 @@ Gymnema is widely available across India, sold as dried leaves, powder, and caps
 |---|---|---|
 | Gymnema for blood sugar | Reasonable diabetes-trial evidence; no perimenopause-specific research | Promising but unproven for this life stage specifically |
 | Cinnamon (dalchini) for blood sugar | Modest evidence, generally weaker than gymnema's | Food-based, lower risk, still needs medical awareness if on medication |
-| Fenugreek (methi) for blood sugar | Reasonable evidence, often used alongside diet changes | Food-based, commonly already part of Indian diets |
+| Fenugreek (methi) for blood sugar | Reasonable evidence, often used alongside diet changes | Food-based, commonly already part of diets |
 | Metformin or other prescribed diabetes medication | Strong, extensive clinical trial evidence | Strongest evidence-based option once insulin resistance is confirmed |
 
 A doctor can help you understand where an herb like gymnema realistically sits, as a possible complement to, not a replacement for, a confirmed blood sugar management plan.

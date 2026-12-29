@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["relationships", "perimenopause", "mental health", "India", "stress"]
 readTime: "9 min read"
 image: "https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian couple sitting together with a quiet distance between them, representing a husband's disbelief about perimenopause"
+imageAlt: "Couple sitting together with a quiet distance between them, representing a husband's disbelief about perimenopause"
 ---
 
 There is a particular kind of exhaustion that comes from not just being misunderstood, but disbelieved. You describe the rage that arrives out of nowhere, the nights you barely sleep, the fog that makes you lose your train of thought mid-sentence, and instead of concern, you get a raised eyebrow, a comment about how you "seem fine at work" or "weren't like this before," or a flat "I think you're overthinking it." This is a different problem than a husband who simply does not know much about perimenopause. This is a husband who has decided, actively or by default, that what you are describing is not real.
@@ -29,7 +29,7 @@ There is a particular kind of exhaustion that comes from not just being misunder
 <div class="ig-steps">
 <div class="ig-step"><div class="ig-step-num">1</div><div class="ig-step-text"><strong>Symptoms are invisible.</strong> There is no visible injury or test result he can see with his own eyes, which makes it easier, even unconsciously, to underweight what he cannot observe directly.</div></div>
 <div class="ig-step"><div class="ig-step-num">2</div><div class="ig-step-text"><strong>Symptoms are inconsistent.</strong> A good day can look completely different from a bad one, and "but you seemed fine yesterday" is a common, if unfair, conclusion for someone without the full picture.</div></div>
-<div class="ig-step"><div class="ig-step-num">3</div><div class="ig-step-text"><strong>He has no reference point.</strong> Most Indian men in their 40s and 50s were never taught anything about perimenopause, not from their own mothers, not from school, not from popular culture.</div></div>
+<div class="ig-step"><div class="ig-step-num">3</div><div class="ig-step-text"><strong>He has no reference point.</strong> Most men in India in their 40s and 50s were never taught anything about perimenopause, not from their own mothers, not from school, not from popular culture.</div></div>
 <div class="ig-step"><div class="ig-step-num">4</div><div class="ig-step-text"><strong>Believing you means accepting his own helplessness.</strong> Some men resist acknowledging a problem they do not know how to fix, and disbelief can be, uncomfortably, easier than admitting he does not have a solution.</div></div>
 </div>
 </div>
@@ -64,7 +64,7 @@ There is a particular kind of exhaustion that comes from not just being misunder
 
 **Persistent disbelief, especially when it affects how you are treated day to day, is worth raising with a counsellor, together if possible.** This is not an overreaction. Feeling consistently disbelieved by the person closest to you during a physically and emotionally difficult transition takes a real toll, and getting outside support for that is a reasonable, not extreme, step.
 
-## In the Indian Context
+## In everyday life
 
 Joint family living can make this harder, since a husband's disbelief is sometimes echoed, or even encouraged, by parents or in-laws who share the same lack of information, leaving a woman outnumbered in her own home on a subject only she is actually experiencing. It can help to address your husband privately first, away from the wider family, since he may be more willing to reconsider his position without an audience than in front of his parents. If in-laws are also part of the dismissal, [our guide on explaining perimenopause to extended family](/guide) covers that layer separately, since it usually needs a different approach than the one-on-one conversation with a husband does.
 

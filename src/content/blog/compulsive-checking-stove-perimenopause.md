@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["mental health", "anxiety", "brain fog", "life"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&h=675&fit=crop&q=80"
-imageAlt: "An Indian woman turning back to check her kitchen stove before leaving the house, representing compulsive checking behaviours in perimenopause"
+imageAlt: "A woman turning back to check her kitchen stove before leaving the house, representing compulsive checking behaviours in perimenopause"
 ---
 
 You lock the door, get halfway down the stairs, and turn back, certain you didn't actually switch off the gas, even though some part of you remembers doing it. Or you pat your bag three times in the first ten minutes of a journey, checking your phone, your wallet, your keys are all still there, even though you checked before you left the house. If this has started happening more in the last year or two, and you're in your 40s or early 50s, it is worth knowing this specific kind of anxious, repetitive checking is a real and fairly common perimenopausal pattern, not a sign you're losing your mind.
@@ -55,9 +55,9 @@ You lock the door, get halfway down the stairs, and turn back, certain you didn'
 
 **Set a reasonable limit for yourself.** If you've checked once and left the ritual phrase or action in place, try to let the second checking urge pass for a minute or two before acting on it. Often the urge fades once you give it a short pause rather than immediately obeying it, and each time you successfully resist, the loop weakens slightly.
 
-## In the Indian Context
+## In everyday life
 
-**Gas stoves remain the norm in most Indian kitchens, often without an automatic shut-off feature, which gives this particular anxiety a genuinely higher stakes backdrop than it might have with an induction or electric stove.** This is worth naming honestly: the anxiety isn't purely irrational, gas safety is a real consideration, which is partly why it's such a common specific fixation. A practical step some households find reassuring is installing a basic gas leak detector, a relatively inexpensive device, which can offer genuine peace of mind on top of any habit changes.
+**Gas stoves remain the norm in most kitchens, often without an automatic shut-off feature, which gives this particular anxiety a genuinely higher stakes backdrop than it might have with an induction or electric stove.** This is worth naming honestly: the anxiety isn't purely irrational, gas safety is a real consideration, which is partly why it's such a common specific fixation. A practical step some households find reassuring is installing a basic gas leak detector, a relatively inexpensive device, which can offer genuine peace of mind on top of any habit changes.
 
 **In joint families, it can also help to agree on a simple, visible signal, a specific knob position, a small sign, or asking whoever cooks last to confirm out loud, so the responsibility and the reassurance aren't resting on one person's uncertain memory alone.** This isn't about admitting failure, it's a practical adjustment many households make without anyone needing to over-explain why.
 

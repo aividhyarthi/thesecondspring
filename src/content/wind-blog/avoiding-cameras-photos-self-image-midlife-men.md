@@ -7,7 +7,7 @@ tags: ["self-image", "body image", "social media", "mood", "testosterone", "andr
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man stepping to the side, away from a group photo being taken at a family gathering"
+imageAlt: "A midlife man stepping to the side, away from a group photo being taken at a family gathering"
 ---
 
 You used to be in every family photo without thinking twice. Now you're the one hovering at the edge of the frame, offering to be the photographer instead, or quietly asking someone not to tag you in the wedding album that just went up on the family WhatsApp group. If you've noticed yourself doing this more in your 40s and 50s, you're far from alone, and the reasons behind it are more physical than most men realise.

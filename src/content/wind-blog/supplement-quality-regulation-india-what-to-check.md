@@ -7,7 +7,7 @@ tags: ["supplement regulation", "supplement quality", "supplements", "testostero
 readTime: "9 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man reading the label of a supplement bottle closely in a pharmacy aisle"
+imageAlt: "A midlife man reading the label of a supplement bottle closely in a pharmacy aisle"
 ---
 
 Deepak, 44, stood in a pharmacy aisle scrolling through supplement reviews on his phone, trying to work out which of five nearly identical bottles was actually worth buying. Every label promised something similar, "clinically tested," "lab verified," "premium quality," and none of it told him what he actually wanted to know: was there any independent check on what was really inside the bottle. That question is harder to answer in India than most men expect, and it matters more than the marketing on the box suggests.

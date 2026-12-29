@@ -42,7 +42,7 @@ ED becomes progressively more common with age, and estimates suggest a meaningfu
 
 ## Why does this feel so hard to talk about?
 
-**Many Indian men experience ED as a direct hit to their sense of masculinity, and that makes it one of the symptoms most likely to be hidden rather than mentioned, even to a spouse.** This silence often makes things worse in two ways: it delays a medical evaluation that might catch an underlying cardiovascular or hormonal issue early, and it can quietly strain a marriage when a partner is left guessing at what changed and why, sometimes assuming it reflects something about the relationship rather than a physical health matter.
+**Many men in India experience ED as a direct hit to their sense of masculinity, and that makes it one of the symptoms most likely to be hidden rather than mentioned, even to a spouse.** This silence often makes things worse in two ways: it delays a medical evaluation that might catch an underlying cardiovascular or hormonal issue early, and it can quietly strain a marriage when a partner is left guessing at what changed and why, sometimes assuming it reflects something about the relationship rather than a physical health matter.
 
 **A doctor has heard this exact concern many times before, and a factual, specific description is usually all that is needed to start the conversation**, something like: "I've been having trouble maintaining an erection consistently over the past couple of months, and I'd like it looked into."
 

@@ -61,14 +61,14 @@ Most women never see a testosterone number on a lab report in their life, and th
 
 **A number on a page is a starting point for a conversation, not a diagnosis.** Two women with an identical testosterone level can have completely different symptoms and completely different reasons to treat or not treat, which is exactly why this test is more useful in the hands of a specialist than as something to interpret alone from a printout.
 
-## In the Indian Context
+## In everyday life
 
-Testosterone testing for women is genuinely uncommon in routine Indian gynaecology practice, and many labs are set up primarily around testing men or women being evaluated for PCOS, not perimenopausal women with low libido. It is entirely reasonable to ask your gynaecologist directly, "would checking my testosterone level be useful here, given what I'm experiencing," rather than assuming the test does not exist or is not relevant to you. Cost is usually modest, typically comparable to other routine hormone panels, though it is worth confirming with the specific lab beforehand rather than assuming. If your regular gynaecologist is unfamiliar with ordering or interpreting it, a referral to a menopause specialist is a reasonable next step; [finding one in your city](/guide) does not have to mean starting from scratch each time.
+Testosterone testing for women is genuinely uncommon in routine gynaecology practice, and many labs are set up primarily around testing men or women being evaluated for PCOS, not perimenopausal women with low libido. It is entirely reasonable to ask your gynaecologist directly, "would checking my testosterone level be useful here, given what I'm experiencing," rather than assuming the test does not exist or is not relevant to you. Cost is usually modest, typically comparable to other routine hormone panels, though it is worth confirming with the specific lab beforehand rather than assuming. If your regular gynaecologist is unfamiliar with ordering or interpreting it, a referral to a menopause specialist is a reasonable next step; [finding one in your city](/guide) does not have to mean starting from scratch each time.
 
 ## Frequently Asked Questions
 
 **Can I just get a testosterone test on my own, without a doctor's order?**
-In many Indian cities, yes, private labs will run the test on request. The result is genuinely difficult to interpret without clinical context though, so it is worth having a doctor review it alongside your symptoms and oestrogen status rather than reading it in isolation.
+In many cities, yes, private labs will run the test on request. The result is genuinely difficult to interpret without clinical context though, so it is worth having a doctor review it alongside your symptoms and oestrogen status rather than reading it in isolation.
 
 **Does low testosterone always mean low libido?**
 No. Many women with low-normal testosterone have no libido concerns at all, and some women with low libido have completely normal testosterone levels, since sexual desire in perimenopause is influenced by oestrogen, mood, sleep, relationship context, and stress as well.

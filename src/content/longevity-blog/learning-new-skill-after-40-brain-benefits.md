@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1758272422634-e8ed8e252a14?w=1200&h=67
 imageAlt: "An older adult's hands writing in a notebook while learning something new"
 ---
 
-Most of us settle into a comfortable rotation of things we already know how to do well after 40. There is nothing wrong with that, and familiar hobbies genuinely help with stress and mood. But a specific, separate body of research suggests that deliberately picking up something you have never done before, not just doing more of what you already enjoy, may do something different for your brain as you age. This article looks at what that research actually shows, and how to realistically fit real novelty into a busy Indian household.
+Most of us settle into a comfortable rotation of things we already know how to do well after 40. There is nothing wrong with that, and familiar hobbies genuinely help with stress and mood. But a specific, separate body of research suggests that deliberately picking up something you have never done before, not just doing more of what you already enjoy, may do something different for your brain as you age. This article looks at what that research actually shows, and how to realistically fit real novelty into a busy household.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -65,7 +65,7 @@ A good rough test: if a task feels effortless and you rarely make mistakes doing
 </div>
 </div>
 
-For many Indian households, free local or low-cost options already exist: community classes in classical music or a regional craft, a neighbour willing to teach cooking from a different regional cuisine, an app for basic conversational Spanish or French, or a local library's weekend workshop. The specific skill matters far less than the fact that it is genuinely new to you.
+For many households, free local or low-cost options already exist: community classes in classical music or a regional craft, a neighbour willing to teach cooking from a different regional cuisine, an app for basic conversational Spanish or French, or a local library's weekend workshop. The specific skill matters far less than the fact that it is genuinely new to you.
 
 ## Is it ever too late to start?
 

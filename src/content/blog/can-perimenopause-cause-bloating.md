@@ -5,7 +5,7 @@ pubDate: 2025-05-26
 updatedDate: 2026-10-31
 author: "Priya Nair"
 image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman at a health consultation discussing digestive symptoms"
+imageAlt: "Woman at a health consultation discussing digestive symptoms"
 tags: ["perimenopause", "bloating", "digestion", "gut health", "symptoms", "diet"]
 readTime: "9 min read"
 ---
@@ -94,19 +94,19 @@ Managing bloating during perimenopause involves a combination of dietary changes
 
 **Stay well hydrated.** Dehydration concentrates the gut contents and slows transit. Aim for 8–10 glasses of water a day. Coconut water is also a good option: it is hydrating, high in potassium, and naturally low in sodium.
 
-**Eat probiotic-rich Indian foods.** Dahi (curd/yogurt), chaas (buttermilk), and fermented foods such as idli, dosa batter, and kanji all support a diverse gut microbiome. A daily serving of plain dahi is one of the simplest and most accessible interventions available. These provide live beneficial bacteria that support the estrobolome and overall gut function.
+**Eat probiotic-rich foods.** Dahi (curd/yogurt), chaas (buttermilk), and fermented foods such as idli, dosa batter, and kanji all support a diverse gut microbiome. A daily serving of plain dahi is one of the simplest and most accessible interventions available. These provide live beneficial bacteria that support the estrobolome and overall gut function.
 
 **Avoid carbonated drinks.** Fizzy drinks, including soda water, cold drinks, and carbonated juices, introduce CO₂ directly into the gut. During a period of already-slowed motility, this adds to gas accumulation significantly.
 
-**Avoid excess salt.** Salt drives water retention and worsens the bloated, puffy feeling. Indian diets can be high in hidden salt through pickles (achar), papads, salted snacks, and processed foods. Read labels and moderate these deliberately.
+**Avoid excess salt.** Salt drives water retention and worsens the bloated, puffy feeling. Diets can be high in hidden salt through pickles (achar), papads, salted snacks, and processed foods. Read labels and moderate these deliberately.
 
 **Eat smaller, more frequent meals.** Large meals late at night are a significant trigger. The gut motility slows further in the evening; a large meal before bed is more likely to ferment, distend the bowel with gas, and cause overnight bloating.
 
 ### Lifestyle Changes
 
-**Walk after meals.** A 10–20 minute walk after lunch or dinner significantly improves gut motility. It is one of the most evidence-backed interventions for bloating and constipation. It also helps manage cortisol and blood glucose. This is easy to build into an Indian daily routine and costs nothing.
+**Walk after meals.** A 10–20 minute walk after lunch or dinner significantly improves gut motility. It is one of the most evidence-backed interventions for bloating and constipation. It also helps manage cortisol and blood glucose. This is easy to build into a daily routine and costs nothing.
 
-**Manage stress actively.** Cortisol-driven bloating requires cortisol reduction. Yoga, pranayama, and meditation are all effective for cortisol management and have a long tradition in Indian health practice. Even 15–20 minutes daily of breathing exercises can make a meaningful difference over weeks.
+**Manage stress actively.** Cortisol-driven bloating requires cortisol reduction. Yoga, pranayama, and meditation are all effective for cortisol management and have a long tradition in health practice. Even 15–20 minutes daily of breathing exercises can make a meaningful difference over weeks.
 
 **Prioritise sleep.** Poor sleep raises cortisol and disrupts gut bacteria. Managing perimenopausal sleep disruption, through sleep hygiene, cooling the room, and addressing night sweats, also benefits gut symptoms.
 
@@ -138,6 +138,6 @@ Because perimenopause changes how your gut responds to the same food. The food h
 
 For some women, yes. Because bloating is partly driven by oestrogen fluctuations, stabilising oestrogen through HRT can reduce the gut disruption. However, HRT can also cause temporary bloating in the initial weeks. The decision to start HRT should be made with your gynaecologist based on your full symptom picture and health history. Bloating alone is rarely the primary reason to start HRT, but it may be one of several symptoms that tip the balance.
 
-### Which Indian foods make perimenopause bloating worse?
+### Which foods make perimenopause bloating worse?
 
 Foods most likely to worsen bloating during perimenopause include: pickles (achar) and papads due to high salt content driving water retention; maida-based foods (bread, biscuits, namkeen) due to rapid fermentation; carbonated drinks; large quantities of raw onion, cabbage, cauliflower, and beans if gut motility is already slow; and fried foods, which slow gastric emptying. This does not mean avoiding all of these permanently, it means being mindful of quantity and timing, and noting what your individual gut responds to.

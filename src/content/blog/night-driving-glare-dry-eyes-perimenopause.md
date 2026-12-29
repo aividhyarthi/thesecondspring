@@ -55,11 +55,11 @@ You used to drive home from a late dinner or pick your child up from tuition wit
 
 **If night vision problems are new, rapidly worsening, or accompanied by other visual changes like increasing difficulty with bright lights during the day, haloes around lights that weren't there before, or a general sense that your vision has dimmed, it's worth getting an eye check rather than assuming it's purely hormonal.** Cataracts become more common from your 40s onward and can specifically worsen glare and night vision, and this is easily checked and, when needed, very effectively treated, so it's not something to quietly attribute to perimenopause indefinitely without ruling it out.
 
-## In the Indian Context
+## In everyday life
 
-**Indian roads at night add their own layer of difficulty on top of any of this**: inconsistent streetlighting, vehicles with poorly aimed or excessively bright aftermarket headlights, and a higher density of oncoming traffic on many stretches all make glare more frequent here than in some other driving contexts. This isn't something you can fix personally, but it's worth acknowledging that if night driving feels harder for you now, the roads themselves are also genuinely more demanding, not just your eyes.
+**Roads at night add their own layer of difficulty on top of any of this**: inconsistent streetlighting, vehicles with poorly aimed or excessively bright aftermarket headlights, and a higher density of oncoming traffic on many stretches all make glare more frequent here than in some other driving contexts. This isn't something you can fix personally, but it's worth acknowledging that if night driving feels harder for you now, the roads themselves are also genuinely more demanding, not just your eyes.
 
-**Preservative-free lubricating eye drops are widely available at any pharmacy in India, usually costing under ₹200 for a bottle that lasts several weeks, making this one of the more affordable, low-effort fixes worth trying first.** If dryness is significant and drops alone aren't enough, an eye specialist (ophthalmologist) visit at a general hospital or eye clinic is reasonably accessible in most Indian cities and worth the appointment rather than persisting with discomfort indefinitely.
+**Preservative-free lubricating eye drops are widely available at any pharmacy in India, usually costing under ₹200 for a bottle that lasts several weeks, making this one of the more affordable, low-effort fixes worth trying first.** If dryness is significant and drops alone aren't enough, an eye specialist (ophthalmologist) visit at a general hospital or eye clinic is reasonably accessible in most cities and worth the appointment rather than persisting with discomfort indefinitely.
 
 | Symptom pattern | Likely explanation | What to try first |
 |---|---|---|

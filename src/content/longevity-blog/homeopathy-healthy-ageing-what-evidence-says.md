@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1742281257707-0c7f7e5ca9c6?w=1200&h=67
 imageAlt: "Small glass vials and bottles arranged on a wooden surface"
 ---
 
-Walk into almost any Indian neighbourhood and you will find a homeopathy clinic within a few minutes' walk, often as familiar a fixture as the general physician's chamber. For many families, it sits alongside allopathy and Ayurveda as a normal part of how healthcare decisions get made, including for the aches, low energy, and sleep troubles that tend to show up after 40. That familiarity is exactly why it is worth looking at honestly: what people actually turn to homeopathy for, and what the evidence says about whether it works.
+Walk into almost any neighbourhood and you will find a homeopathy clinic within a few minutes' walk, often as familiar a fixture as the general physician's chamber. For many families, it sits alongside allopathy and Ayurveda as a normal part of how healthcare decisions get made, including for the aches, low energy, and sleep troubles that tend to show up after 40. That familiarity is exactly why it is worth looking at honestly: what people actually turn to homeopathy for, and what the evidence says about whether it works.
 
 This is not an argument for or against homeopathy. It is a plain look at the landscape, so you can make an informed choice and know when it is time to see a doctor instead.
 
@@ -26,7 +26,7 @@ This is not an argument for or against homeopathy. It is a plain look at the lan
 </ul>
 </div>
 
-## Why do so many Indians turn to homeopathy as they get older?
+## Why do so many people in India turn to homeopathy as they get older?
 
 **Familiarity and accessibility play a big role.** Homeopathy has been practised in India for over a century and is recognised as one of the country's official AYUSH systems of medicine, alongside Ayurveda, Yoga, Unani, and Siddha. Clinics are common even in smaller towns, consultations tend to be shorter and less expensive than specialist visits, and many people grew up with a homeopathic doctor as a household fixture, the way earlier generations might have had a family physician.
 
@@ -87,7 +87,7 @@ Generally the remedies themselves carry low risk of direct interaction because o
 **Why do some people feel homeopathy works for them even if trials do not support it?**
 Several things can be happening at once: a genuine placebo response, the natural course of a mild illness improving on its own, the benefit of a longer and more attentive consultation, or regression to the mean, where symptoms that were unusually bad simply return toward normal over time. None of these mean the remedy itself had a specific biological effect, but the improvement people feel can still be real to them.
 
-Homeopathy occupies a genuinely complicated place in Indian healthcare: legally established, widely trusted by families, and scientifically contested at the same time. None of that needs to be resolved for you to make a sensible choice. Keep a doctor involved in anything that looks like a real medical concern, be skeptical of promises to treat or reverse ageing, and treat homeopathy, if you choose to use it, as one option among several rather than the whole plan.
+Homeopathy occupies a genuinely complicated place in healthcare: legally established, widely trusted by families, and scientifically contested at the same time. None of that needs to be resolved for you to make a sensible choice. Keep a doctor involved in anything that looks like a real medical concern, be skeptical of promises to treat or reverse ageing, and treat homeopathy, if you choose to use it, as one option among several rather than the whole plan.
 
 ---
 

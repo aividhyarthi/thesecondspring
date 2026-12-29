@@ -51,7 +51,7 @@ Arjuna (Terminalia arjuna) bark has held a specific reputation in Ayurveda for c
 
 **New chest pain, breathlessness, or palpitations should always be evaluated medically first**, rather than self-treated with Arjuna or any other remedy. Perimenopause itself can cause palpitations and a racing heart that are hormonal rather than cardiac in origin, but distinguishing the two reliably requires a doctor's evaluation, not guesswork at home.
 
-## In the Indian Context
+## In everyday life
 
 **Arjuna bark and powder are widely available across Ayurvedic pharmacies, general stores, and online platforms in India**, usually priced modestly, but, like other herbal products here, quality and actual concentration of active compounds vary considerably by brand in a loosely regulated supplement market. A qualified Ayurvedic practitioner can offer guidance on preparation and suitability for your individual constitution, but this should sit alongside, not instead of, a cardiologist or your gynaecologist's evaluation if you have any existing heart condition, risk factors, or are already on cardiac medication.
 

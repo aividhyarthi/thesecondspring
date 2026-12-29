@@ -41,7 +41,7 @@ This surprises women just as much as greying, and sometimes more. Hair that was 
 
 **Adjust your hair care to your new texture.** This is the single most useful shift. Hair that has become drier or frizzier usually needs a richer, more hydrating shampoo and conditioner than you used before, and may tolerate heat styling and frequent washing less well. Treating your current hair rather than your old hair's routine makes a real difference.
 
-**Deep condition regularly.** A weekly deep-conditioning treatment or hair oil massage (a well-loved tradition in many Indian households, with coconut, almond, or amla oil) supports moisture and can ease frizz and dryness.
+**Deep condition regularly.** A weekly deep-conditioning treatment or hair oil massage (a well-loved tradition in many households, with coconut, almond, or amla oil) supports moisture and can ease frizz and dryness.
 
 **Be gentle.** Finer, drier hair is more prone to breakage. Gentle detangling, wide-tooth combs, less aggressive heat styling, and silk or satin pillowcases reduce friction and damage.
 

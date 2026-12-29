@@ -67,11 +67,11 @@ Ask around and you'll find this is almost absurdly common among women in their l
 | Night sweats or temperature swing | Wakes damp, throws off blankets, needs a fan | Doctor, may consider HRT for vasomotor symptoms |
 | Sleep apnea | Snoring, gasping, waking unrefreshed regardless of hour | Doctor, may recommend a sleep study |
 
-## In the Indian context
+## In everyday life
 
-Many Indian households run warmer at night, especially without reliable air conditioning through most of the year, which can amplify the temperature-related piece of this pattern on top of the hormonal one. Joint family living can also mean less control over the household's sleep environment, room temperature, or noise, which compounds an already lighter sleep stage in the early hours.
+Many households run warmer at night, especially without reliable air conditioning through most of the year, which can amplify the temperature-related piece of this pattern on top of the hormonal one. Joint family living can also mean less control over the household's sleep environment, room temperature, or noise, which compounds an already lighter sleep stage in the early hours.
 
-Sleep is also rarely discussed as a standalone medical complaint in routine Indian check-ups. It's worth raising with your gynaecologist or doctor directly, in specific terms ("I wake at almost the exact same time every night, heart racing, can't fall back asleep") rather than a general "I'm not sleeping well", since the specific pattern actually helps a doctor identify which of these mechanisms is most likely at play.
+Sleep is also rarely discussed as a standalone medical complaint in routine check-ups. It's worth raising with your gynaecologist or doctor directly, in specific terms ("I wake at almost the exact same time every night, heart racing, can't fall back asleep") rather than a general "I'm not sleeping well", since the specific pattern actually helps a doctor identify which of these mechanisms is most likely at play.
 
 ## Frequently Asked Questions
 

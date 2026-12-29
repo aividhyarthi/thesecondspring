@@ -7,7 +7,7 @@ tags: ["allergies", "immune health", "inflammation", "andropause", "testosterone
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man sneezing into a tissue at home, dealing with new allergy symptoms"
+imageAlt: "A midlife man sneezing into a tissue at home, dealing with new allergy symptoms"
 ---
 
 Arvind, 46, had eaten prawns his whole life without a problem. Then one evening after a wedding dinner, his lips swelled and his skin broke out in hives, and he ended up in an emergency room convinced he was dying. His doctor's explanation surprised him: adult-onset allergies are genuinely common in midlife, and they can appear out of nowhere even to foods, pollens, or substances you've tolerated for decades. If you've suddenly developed a runny nose every dust season, a skin reaction to something familiar, or unexplained sneezing fits, this is more common than you'd think, and worth understanding rather than dismissing.
@@ -63,7 +63,7 @@ Self-diagnosing and cutting out foods on guesswork is a common trap, and it ofte
 | Carry emergency medication | Prescribed for anyone with a history of severe reactions | If you've had swelling, breathing difficulty, or fainting |
 | Address underlying inflammation | Discussed with your doctor, may include hormonal evaluation | If allergies appear alongside other new midlife symptoms |
 
-**Getting tested is genuinely useful, because guessing leads to either over-restriction (cutting out foods that were never the problem) or under-caution (continuing to eat something that is).** Allergy testing in most Indian metros is accessible through diagnostic labs and allergists, and a clear result is far more useful than years of trial and error.
+**Getting tested is genuinely useful, because guessing leads to either over-restriction (cutting out foods that were never the problem) or under-caution (continuing to eat something that is).** Allergy testing in most metros is accessible through diagnostic labs and allergists, and a clear result is far more useful than years of trial and error.
 
 **If new allergies show up alongside fatigue, weight changes, or mood shifts, it's worth mentioning all of it to your doctor together rather than treating each symptom as unrelated.** It doesn't mean testosterone is definitely the cause, but a broader picture sometimes reveals a hormonal pattern that a single symptom wouldn't.
 

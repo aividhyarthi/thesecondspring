@@ -16,7 +16,7 @@ This is worth taking seriously as a genuine life transition with real effects on
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>The empty nest transition is a real adjustment period that can affect mood, identity, and marital relationships, particularly in Indian families where children living at home has long been the cultural default. It typically eases within months as parents rebuild routine and purpose, and staying connected as a long-distance grandparent through regular video calls and planned visits meaningfully softens the loss for both generations.</p>
+<p>The empty nest transition is a real adjustment period that can affect mood, identity, and marital relationships, particularly in families where children living at home has long been the cultural default. It typically eases within months as parents rebuild routine and purpose, and staying connected as a long-distance grandparent through regular video calls and planned visits meaningfully softens the loss for both generations.</p>
 <ul>
 <li>Empty nest feelings are common and normal, not a sign that something is wrong with you or your family</li>
 <li>The transition often hits harder for the parent who built more of daily life around the children's schedule</li>
@@ -30,11 +30,11 @@ This is worth taking seriously as a genuine life transition with real effects on
 
 **Yes, and research on the "empty nest syndrome" (not a formal medical diagnosis, but a well-recognised pattern) consistently finds real, measurable dips in mood and sense of purpose for many parents in this transition, especially in the first several months.** The intensity varies considerably, some parents adjust within weeks, genuinely enjoying newfound time and space, while others experience a longer period of low mood, restlessness, or a felt loss of identity, particularly if a large share of their daily structure and sense of purpose had been built around parenting.
 
-**In Indian households, this can be compounded by the cultural weight attached to children living at home.** Where multigenerational living together was long assumed rather than questioned, a child moving to another city, or increasingly abroad, for work can carry an additional layer of loss beyond the practical, even when the parents are genuinely proud of the child's opportunity. **Both feelings, pride and grief, can be true at the same time, and neither cancels the other out.**
+**In households, this can be compounded by the cultural weight attached to children living at home.** Where multigenerational living together was long assumed rather than questioned, a child moving to another city, or increasingly abroad, for work can carry an additional layer of loss beyond the practical, even when the parents are genuinely proud of the child's opportunity. **Both feelings, pride and grief, can be true at the same time, and neither cancels the other out.**
 
 ### Does it affect one parent more than the other?
 
-**Often, yes, though not always along predictable lines.** Whichever parent's daily routine was more closely organised around the children's schedule, meals, school runs, homework, extracurriculars, tends to feel the structural gap more acutely, since an entire portion of the day now has no clear task attached to it. **This is frequently, though not exclusively, the mother in Indian households, given how caregiving roles are often distributed**, but the pattern can go either way depending on the family.
+**Often, yes, though not always along predictable lines.** Whichever parent's daily routine was more closely organised around the children's schedule, meals, school runs, homework, extracurriculars, tends to feel the structural gap more acutely, since an entire portion of the day now has no clear task attached to it. **This is frequently, though not exclusively, the mother in households, given how caregiving roles are often distributed**, but the pattern can go either way depending on the family.
 
 ## What happens to a marriage when the shared daily focus of parenting disappears?
 

@@ -7,12 +7,12 @@ tags: ["identity", "ageing", "social perception", "mood", "testosterone", "andro
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man sitting at a family gathering, surrounded by younger relatives calling him by a respectful title"
+imageAlt: "A middle-aged man sitting at a family gathering, surrounded by younger relatives calling him by a respectful title"
 ---
 
 It happens gradually and then all at once. A young colleague addresses you as "sir" without a trace of irony. A stranger's child calls you "uncle" in the lift. At a family function, you notice you're now the one being consulted for decisions rather than the one asking. Somewhere in your 40s, without a specific moment marking the change, you stop being the young guy in the room and become the senior one, the authority, the "uncle."
 
-For a lot of Indian men, this shift lands with more emotional weight than they expect. It's not just a word. It's a signal that a chapter has closed, one where you were still, in some sense, the up-and-comer, and a new one has opened, where you're expected to have the answers, hold the family together, and represent a generation rather than belong to the current one. Understanding why this lands the way it does, and how it connects to the hormonal changes of andropause, can make the transition feel less disorienting.
+For a lot of men in India, this shift lands with more emotional weight than they expect. It's not just a word. It's a signal that a chapter has closed, one where you were still, in some sense, the up-and-comer, and a new one has opened, where you're expected to have the answers, hold the family together, and represent a generation rather than belong to the current one. Understanding why this lands the way it does, and how it connects to the hormonal changes of andropause, can make the transition feel less disorienting.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -40,7 +40,7 @@ For a lot of Indian men, this shift lands with more emotional weight than they e
 
 ### The parts of this that are genuinely positive
 
-**Being seen as the senior figure also carries real weight and respect that's worth recognizing, not just the loss.** In Indian family and social structures, this shift often comes with being trusted for decisions, consulted for advice, and treated as someone whose opinion carries authority, a role many men come to value once the initial sting fades. It's not a purely negative transition, even if the first taste of it can feel that way.
+**Being seen as the senior figure also carries real weight and respect that's worth recognizing, not just the loss.** In family and social structures, this shift often comes with being trusted for decisions, consulted for advice, and treated as someone whose opinion carries authority, a role many men come to value once the initial sting fades. It's not a purely negative transition, even if the first taste of it can feel that way.
 
 | Reaction pattern | What's driving it | Healthier reframe |
 |---|---|---|
@@ -62,7 +62,7 @@ For a lot of Indian men, this shift lands with more emotional weight than they e
 
 **Naming the feeling, even just to yourself, takes some of its power away.** Men who consciously acknowledge "being called uncle bothered me more than I expected, and that's okay" tend to process the shift faster than men who dismiss the reaction as silly and push it down, only to have it resurface as low-grade irritability triggered by unrelated things.
 
-**Talking to peers going through the same thing helps more than most men expect, given how rarely this specific topic comes up in conversation between Indian men.** A five-minute joking exchange with a friend the same age, acknowledging the shared experience, often does more to normalize the feeling than weeks of privately stewing over it.
+**Talking to peers going through the same thing helps more than most men expect, given how rarely this specific topic comes up in conversation between men in India.** A five-minute joking exchange with a friend the same age, acknowledging the shared experience, often does more to normalize the feeling than weeks of privately stewing over it.
 
 **If the reaction feels disproportionately heavy, persistent, or tangled up with other symptoms like fatigue, low mood, or loss of interest in things you used to enjoy, it's worth mentioning to a doctor.** That combination can point toward andropause or a broader mood issue worth evaluating, rather than a purely social adjustment.
 

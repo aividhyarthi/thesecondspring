@@ -6,7 +6,7 @@ author: "Ananya Rao"
 tags: ["HRT", "hormones", "cycles", "perimenopause basics"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman in consultation with her doctor discussing starting hormone therapy while still having periods"
+imageAlt: "Woman in consultation with her doctor discussing starting hormone therapy while still having periods"
 ---
 
 One of the most persistent myths about hormone therapy is that it is only for women who have already reached menopause, meaning twelve full months without a period. Many women spend years enduring worsening symptoms, hot flashes, mood swings, brain fog, sleepless nights, simply waiting for their periods to stop first, because somewhere along the way they picked up the idea that starting earlier was not allowed, or not safe. It is neither. Hormone therapy is commonly and safely started during perimenopause, while periods are still happening, often irregularly, and for many women this is exactly when it helps the most.
@@ -58,9 +58,9 @@ There is no medical requirement to wait, and for many women, waiting means endur
 
 **Your personal and family medical history**, including any history of blood clots, breast cancer, or liver disease, since this shapes which formulation and delivery method is most appropriate for you.
 
-## In the Indian Context
+## In everyday life
 
-Many Indian women describe being told by family, and sometimes by doctors, to simply "wait until it's over" before considering any treatment, as though enduring years of disrupted sleep, mood changes, and physical discomfort is simply the expected cost of this life stage. This advice is not evidence-based, and it is entirely reasonable to push back on it, both with family and with a doctor who offers no other explanation. If irregular periods are already a source of anxiety or confusion at home, starting a cyclical hormone therapy regimen can sometimes add another layer of questions from family members about your cycle; deciding in advance how much you want to share, and with whom, can make this easier to navigate. Cost-wise, cyclical hormone therapy regimens are generally comparable in price to continuous regimens in India, so this should not be a deciding factor between the two approaches; ask your doctor directly for a monthly cost estimate for the specific formulation being suggested.
+Many women describe being told by family, and sometimes by doctors, to simply "wait until it's over" before considering any treatment, as though enduring years of disrupted sleep, mood changes, and physical discomfort is simply the expected cost of this life stage. This advice is not evidence-based, and it is entirely reasonable to push back on it, both with family and with a doctor who offers no other explanation. If irregular periods are already a source of anxiety or confusion at home, starting a cyclical hormone therapy regimen can sometimes add another layer of questions from family members about your cycle; deciding in advance how much you want to share, and with whom, can make this easier to navigate. Cost-wise, cyclical hormone therapy regimens are generally comparable in price to continuous regimens in India, so this should not be a deciding factor between the two approaches; ask your doctor directly for a monthly cost estimate for the specific formulation being suggested.
 
 | Feature | Starting HRT while still cycling | Starting HRT after menopause |
 |---|---|---|

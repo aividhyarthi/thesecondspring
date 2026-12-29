@@ -5,7 +5,7 @@ pubDate: 2025-05-27
 updatedDate: 2026-11-01
 author: "Kavita Menon"
 image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman looking thoughtful while reviewing health information on a tablet"
+imageAlt: "Woman looking thoughtful while reviewing health information on a tablet"
 tags: ["anovulation", "perimenopause", "hormones", "heavy periods", "progesterone"]
 readTime: "9 min read"
 ---

@@ -64,7 +64,7 @@ You used to be able to chat about nothing for an hour at a kitty party and come 
 | Feeling fine with close friends, drained by acquaintances | Tolerance drop is specific to low-reward interaction, not people generally | Protect energy for the interactions that matter most to you |
 | Exhaustion builds across a long social event | Depleted baseline from the day's brain fog and demands | Front-load rest before events you know will be socially heavy |
 
-**In the Indian context**, small talk is often a significant, almost ritual part of social and family life, kitty parties, extended family gatherings, neighbourhood interactions, and withdrawing from it can be read as rudeness or a sign something is personally wrong between you and the people involved. Naming this plainly as a genuine energy shift, the same way you'd mention being tired, rather than letting people assume you've become distant or unfriendly, usually smooths over the misunderstanding considerably.
+**In everyday life**, small talk is often a significant, almost ritual part of social and family life, kitty parties, extended family gatherings, neighbourhood interactions, and withdrawing from it can be read as rudeness or a sign something is personally wrong between you and the people involved. Naming this plainly as a genuine energy shift, the same way you'd mention being tired, rather than letting people assume you've become distant or unfriendly, usually smooths over the misunderstanding considerably.
 
 ## When to See a Doctor
 

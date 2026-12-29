@@ -9,7 +9,7 @@ image: "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=1200&h=67
 imageAlt: "Supplement capsules and an amber bottle on a light surface, representing evening primrose oil supplements"
 ---
 
-Evening primrose oil capsules sit on the supplement shelf of practically every Indian pharmacy, often right next to the calcium and multivitamin rows, frequently marketed with language like "hormonal balance" or "women's wellness." It's one of the first things many women try when hot flashes start, partly because it's easy to find without a prescription, and partly because it's been recommended for decades for everything from PMS to breast tenderness. Whether it actually does anything for hot flashes specifically is a separate, evidence-based question worth answering honestly before you spend another month and another bottle on it.
+Evening primrose oil capsules sit on the supplement shelf of practically every pharmacy, often right next to the calcium and multivitamin rows, frequently marketed with language like "hormonal balance" or "women's wellness." It's one of the first things many women try when hot flashes start, partly because it's easy to find without a prescription, and partly because it's been recommended for decades for everything from PMS to breast tenderness. Whether it actually does anything for hot flashes specifically is a separate, evidence-based question worth answering honestly before you spend another month and another bottle on it.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -63,11 +63,11 @@ Evening primrose oil capsules sit on the supplement shelf of practically every I
 | Key safety flag | May increase bleeding risk with anticoagulants or before surgery |
 | Typical India price range | Roughly ₹300 to ₹700 for a month's supply, depending on brand and dose |
 
-## In the Indian Context
+## In everyday life
 
 **India's supplement market is loosely regulated when it comes to verifying purity, actual GLA content, and manufacturing quality across brands, which matters more for a supplement like this where the evidence for the specific use you're buying it for is already weak.** A bottle with impressive packaging and confident claims about "hormonal balance" is not the same as a product that's been tested for consistent potency, and price alone doesn't reliably indicate quality.
 
-**If cost is a factor, and for many Indian households it genuinely is, it's worth weighing a few hundred rupees a month spent on a supplement with thin evidence against that same money going toward a proper gynaecologist consultation, which can point you toward options with stronger evidence for your specific symptoms and situation.** Neither choice needs guilt attached to it, but an informed choice tends to serve you better than an assumed one.
+**If cost is a factor, and for many households it genuinely is, it's worth weighing a few hundred rupees a month spent on a supplement with thin evidence against that same money going toward a proper gynaecologist consultation, which can point you toward options with stronger evidence for your specific symptoms and situation.** Neither choice needs guilt attached to it, but an informed choice tends to serve you better than an assumed one.
 
 ## Frequently Asked Questions
 

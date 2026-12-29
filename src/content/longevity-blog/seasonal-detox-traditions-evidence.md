@@ -1,6 +1,6 @@
 ---
 title: "Post-Monsoon Detox Traditions: What the Evidence Actually Says"
-description: "As the monsoon ends, many Indian households turn to seasonal cleansing rituals and light-eating traditions. Here is what actually happens in the body, and what the word detox does and does not mean scientifically."
+description: "As the monsoon ends, many households turn to seasonal cleansing rituals and light-eating traditions. Here is what actually happens in the body, and what the word detox does and does not mean scientifically."
 pubDate: 2026-09-17T10:17:06Z
 author: "Vikram Iyer"
 tags: ["Ayurveda", "digestive health", "longevity", "nutrition", "seasonal health"]
@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1742281257707-0c7f7e5ca9c6?w=1200&h=67
 imageAlt: "A simple bowl of light khichdi and vegetables on a wooden table"
 ---
 
-As the rains ease and the air starts to dry out, many Indian households quietly shift their eating habits, lighter meals, more khichdi, fewer heavy fried foods, sometimes a short period of deliberate simplicity in the kitchen. This kind of post-monsoon adjustment has been part of Ayurvedic seasonal thinking for centuries, framed around the idea of clearing accumulated dampness and easing digestion back into balance as the season turns.
+As the rains ease and the air starts to dry out, many households quietly shift their eating habits, lighter meals, more khichdi, fewer heavy fried foods, sometimes a short period of deliberate simplicity in the kitchen. This kind of post-monsoon adjustment has been part of Ayurvedic seasonal thinking for centuries, framed around the idea of clearing accumulated dampness and easing digestion back into balance as the season turns.
 
 Modern wellness culture has since attached the word "detox" to a version of this idea, often with far more dramatic claims: juice cleanses, elaborate cleansing kits, and promises of flushing toxins from the liver or blood. It is worth separating what is genuinely useful in the traditional practice from what has become marketing dressed up in the language of tradition, and being honest about what the body's own systems actually do without any special intervention.
 

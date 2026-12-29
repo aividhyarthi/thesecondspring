@@ -4,7 +4,7 @@ description: "Heavy perimenopausal periods typically last 2 to 8 years, but that
 pubDate: 2026-05-27
 author: "Kavita Menon"
 image: "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman speaking with a gynaecologist about heavy periods and perimenopausal bleeding"
+imageAlt: "Woman speaking with a gynaecologist about heavy periods and perimenopausal bleeding"
 tags: ["heavy periods", "perimenopause", "anovulation", "symptoms", "duration"]
 readTime: "8 min read"
 ---
@@ -30,7 +30,7 @@ As perimenopause progresses and anovulatory cycles become more frequent, the hea
 The timeline varies, but the general pattern looks like this:
 
 **Early perimenopause (late 30s to early 40s)**:
-Periods begin to change, heavier flow, more clots, worsening PMS. Cycles may still be relatively regular. Some cycles are heavy; others are normal. This phase can begin as early as 37–38 for Indian women (whose average menopause age is 46–47) and may last several years.
+Periods begin to change, heavier flow, more clots, worsening PMS. Cycles may still be relatively regular. Some cycles are heavy; others are normal. This phase can begin as early as 37–38 for women in India (whose average menopause age is 46–47) and may last several years.
 
 **Mid perimenopause (mid to late 40s)**:
 Heavy, clotty periods are more consistent. Cycles start to become irregular. Some months very heavy; occasional lighter cycles. This is often the most disruptive phase. Heavy bleeding is typically at its worst during this phase, often the 3–5 years before the final period.
@@ -38,9 +38,9 @@ Heavy, clotty periods are more consistent. Cycles start to become irregular. Som
 **Late perimenopause (late 40s to early 50s)**:
 Periods become increasingly infrequent, perhaps every 6–10 weeks. When they do come, they may be heavy, or they may be lighter as oestrogen also declines. Gaps between periods lengthen.
 
-**Menopause**: Defined as 12 consecutive months without a period. For Indian women, this occurs on average at age 46–47. After this point, there are no more periods.
+**Menopause**: Defined as 12 consecutive months without a period. For women in India, this occurs on average at age 46–47. After this point, there are no more periods.
 
-For the average Indian woman, the heavy period phase spans roughly **ages 40–47**, approximately 5–7 years, though significant variation exists. Some women have only 2–3 years of disruptive bleeding; others may have 8–10 years.
+For the average woman in India, the heavy period phase spans roughly **ages 40–47**, approximately 5–7 years, though significant variation exists. Some women have only 2–3 years of disruptive bleeding; others may have 8–10 years.
 
 [How long does perimenopause last overall? →](/blog/how-long-does-perimenopause-last)
 
@@ -50,7 +50,7 @@ Several factors can amplify or prolong heavy perimenopausal bleeding:
 
 ### Fibroids (Uterine Myomas)
 
-Fibroids are benign muscle growths in the uterus that are extremely common in Indian women in their 40s, present in approximately 40–50% of women in this age group. Submucosal fibroids (those inside the uterine cavity) cause the most significant bleeding. Fibroids and perimenopause frequently co-exist, and together they produce heavier bleeding than either alone.
+Fibroids are benign muscle growths in the uterus that are extremely common in women in India in their 40s, present in approximately 40–50% of women in this age group. Submucosal fibroids (those inside the uterine cavity) cause the most significant bleeding. Fibroids and perimenopause frequently co-exist, and together they produce heavier bleeding than either alone.
 
 The good news: fibroids shrink after menopause when oestrogen levels fall. In many women, heavy bleeding from combined fibroids and perimenopause resolves more quickly once oestrogen declines sufficiently.
 
@@ -60,7 +60,7 @@ Adenomyosis (where uterine lining tissue grows into the muscle of the uterus) ca
 
 ### Thyroid Dysfunction
 
-Both hypothyroidism (underactive thyroid) and hyperthyroidism can disrupt the menstrual cycle and worsen bleeding. Thyroid problems are common in Indian women and frequently occur alongside perimenopausal changes. Treating thyroid dysfunction can significantly reduce heavy bleeding.
+Both hypothyroidism (underactive thyroid) and hyperthyroidism can disrupt the menstrual cycle and worsen bleeding. Thyroid problems are common in women and frequently occur alongside perimenopausal changes. Treating thyroid dysfunction can significantly reduce heavy bleeding.
 
 ### Uterine Polyps
 
@@ -137,7 +137,7 @@ There is no single right answer, the best approach depends on your symptoms, you
 
 Yes. Once perimenopause is complete (once oestrogen and progesterone have both declined to post-menopausal levels) the uterine lining no longer responds to hormonal stimulation, and periods stop. The anovulatory heavy bleeding pattern ceases.
 
-For most Indian women, this natural resolution occurs around age 46–47. But the transition takes years, and the years of heavy bleeding in the interim are significant. Iron deficiency, anaemia, fatigue, and disrupted daily life are not trivial, and medical support is available.
+For most women in India, this natural resolution occurs around age 46–47. But the transition takes years, and the years of heavy bleeding in the interim are significant. Iron deficiency, anaemia, fatigue, and disrupted daily life are not trivial, and medical support is available.
 
 If you have been told to "just wait it out," you are entitled to push back and ask about active management options. Heavy perimenopausal bleeding is treatable. [Take our free symptom check →](/quiz) to understand your pattern before your gynaecologist appointment.
 
@@ -146,13 +146,13 @@ If you have been told to "just wait it out," you are entitled to push back and a
 ## Frequently Asked Questions
 
 **How long do heavy periods last in perimenopause?**
-Typically 2 to 8 years, spanning from when anovulatory cycles first become common (often the early 40s for Indian women) to when periods become infrequent and eventually stop (average menopause age of 46–47 in India). The exact duration depends on individual factors including whether fibroids or thyroid issues contribute. Effective treatment is available, there is no medical reason to endure years of heavy bleeding without management.
+Typically 2 to 8 years, spanning from when anovulatory cycles first become common (often the early 40s for women in India) to when periods become infrequent and eventually stop (average menopause age of 46–47 in India). The exact duration depends on individual factors including whether fibroids or thyroid issues contribute. Effective treatment is available, there is no medical reason to endure years of heavy bleeding without management.
 
 **Will heavy periods stop after menopause?**
 Yes. After 12 consecutive months without a period (the definition of menopause), the uterine lining no longer responds to hormonal stimulation. The anovulatory heavy bleeding pattern that drives heavy perimenopausal periods ceases. Fibroids, a common co-contributor, also shrink after menopause.
 
 **Is it normal to have very heavy periods in your 40s?**
-Very common, yes, but "normal" doesn't mean you have to manage it alone. Anovulatory cycles in perimenopause are the most common cause. However, fibroids (present in 40–50% of Indian women in their 40s), adenomyosis, polyps, and thyroid dysfunction can all contribute or compound it. A gynaecological evaluation will clarify what is driving the bleeding and what can help.
+Very common, yes, but "normal" doesn't mean you have to manage it alone. Anovulatory cycles in perimenopause are the most common cause. However, fibroids (present in 40–50% of women in India in their 40s), adenomyosis, polyps, and thyroid dysfunction can all contribute or compound it. A gynaecological evaluation will clarify what is driving the bleeding and what can help.
 
 **How do I know if my heavy periods are causing anaemia?**
 Ask your doctor for a serum ferritin test (not just haemoglobin). Ferritin below 30 µg/L causes significant fatigue, brain fog, and reduced resilience even when haemoglobin appears normal. Symptoms of significant iron deficiency include fatigue disproportionate to your activity level, breathlessness on mild exertion, racing heart, difficulty concentrating, hair shedding, and pallor inside the lower eyelids.

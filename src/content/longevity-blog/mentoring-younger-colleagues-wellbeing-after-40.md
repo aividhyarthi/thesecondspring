@@ -18,7 +18,7 @@ Somewhere in your 40s and 50s, workplaces start expecting something different fr
 <ul>
 <li>Mentors often report as much or more benefit from the relationship as the people they mentor</li>
 <li>Generativity, the urge to contribute to those who will outlast you, is linked to better midlife wellbeing</li>
-<li>Mentoring works both ways in multigenerational Indian workplaces, since younger colleagues often mentor older ones on technology</li>
+<li>Mentoring works both ways in multigenerational workplaces, since younger colleagues often mentor older ones on technology</li>
 <li>Informal mentoring is just as valuable as formal programmes, and often easier to start</li>
 <li>Workplace burnout or persistent low mood is worth discussing with a doctor or counsellor, and iCall (9152987821, Mon-Sat 8am-10pm) offers confidential support if you need someone to talk to</li>
 </ul>
@@ -38,9 +38,9 @@ Mentoring at work taps directly into this need. **Several workplace studies have
 
 **Most meaningful mentoring happens informally, not through official programmes.** It can be as simple as regularly making time for a newer colleague's questions, offering honest feedback when someone asks for it, or occasionally pulling a junior team member into a meeting specifically to build their visibility and confidence. Formal programmes help structure the relationship, but their absence is not a real barrier to mentoring meaningfully.
 
-## What does mentoring look like in Indian workplaces specifically?
+## What does mentoring look like in workplaces specifically?
 
-**Many Indian workplaces are genuinely multigenerational, often spanning three active generations on the same floor, which creates a distinctive two-way dynamic.** While a senior colleague might mentor a younger one on navigating office politics, client relationships, or domain expertise built over decades, the same younger colleague is often the one explaining a new software tool, an evolving industry trend, or a shift in client expectations around technology. This reverse mentoring is increasingly recognised as valuable in its own right, and embracing it, rather than resisting it as a loss of authority, tends to make the overall relationship work better for both people.
+**Many workplaces are genuinely multigenerational, often spanning three active generations on the same floor, which creates a distinctive two-way dynamic.** While a senior colleague might mentor a younger one on navigating office politics, client relationships, or domain expertise built over decades, the same younger colleague is often the one explaining a new software tool, an evolving industry trend, or a shift in client expectations around technology. This reverse mentoring is increasingly recognised as valuable in its own right, and embracing it, rather than resisting it as a loss of authority, tends to make the overall relationship work better for both people.
 
 <div class="ig">
 <div class="ig-head">STARTING TO MENTOR WITHOUT A FORMAL PROGRAMME</div>

@@ -37,7 +37,7 @@ It is worth being honest about the state of the evidence here: this is a genuine
 
 **Eat a varied, fibre-rich diet.** A wide range of plant foods, vegetables, fruits, whole grains, legumes, feeds a diverse and healthy population of gut bacteria. Variety matters as much as quantity, different fibres feed different beneficial bacteria, so a colourful, varied plate genuinely helps.
 
-**Include fermented foods.** As mentioned in our digestive health guide, curd, and naturally fermented foods common in Indian cooking like idli and dosa batter, introduce beneficial bacteria directly and support a healthy gut environment.
+**Include fermented foods.** As mentioned in our digestive health guide, curd, and naturally fermented foods common in cooking like idli and dosa batter, introduce beneficial bacteria directly and support a healthy gut environment.
 
 **Include phytoestrogen-rich foods.** Foods like soya, flaxseed (alsi), and legumes, covered in our guide to oestrogen-rich foods, interact with the gut microbiome in ways that may support a gentle, plant-based hormonal balance, working alongside the estrobolome connection.
 

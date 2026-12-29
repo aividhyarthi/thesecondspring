@@ -7,7 +7,7 @@ tags: ["parents", "childhood home", "nostalgia", "mood", "testosterone", "androp
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man sitting quietly on the steps of his childhood family home"
+imageAlt: "A middle-aged man sitting quietly on the steps of his childhood family home"
 ---
 
 You walk into the house you grew up in and something is different, and it isn't just the paint peeling in the same spot it always did. The stairs feel steeper than you remember. Your parents look smaller and slower. You find yourself more tired after the visit than the actual travel should explain, and a low mood settles in that takes a day or two to lift. Many men in midlife notice this shift without quite naming it.

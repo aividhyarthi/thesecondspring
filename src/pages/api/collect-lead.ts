@@ -16,7 +16,7 @@ export const POST: APIRoute = async ({ request }) => {
   let level: string;
   if (body.type === 'survey') level = `${section} | Survey | ${text(body.answers)}`;
   else if (body.type === 'contact') level = `Contact message | ${text(body.topic)} | ${text(body.name)} | ${String(body.message ?? '').slice(0, 1200)}`;
-  else if (body.type === 'updates') level = `${section} | Wants updates`;
+  else if (body.type === 'updates') level = `${section} | Wants updates${body.level ? ' | ' + text(body.level) : ''}`;
   else level = `${section} | ${text(body.level) || 'Symptom check started'}`;
 
   const url = new URL(process.env.APPS_SCRIPT_URL || FALLBACK_URL);

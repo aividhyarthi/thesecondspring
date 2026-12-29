@@ -19,7 +19,7 @@ If your knees ache after a long walk or your shoulder complains during strength 
 <li>Water buoyancy removes most of the weight-bearing stress on knees and hips</li>
 <li>Swimming improves cardiovascular fitness, lung capacity, and muscular endurance together</li>
 <li>It does not replace strength training for bone density, since bone needs weight-bearing load</li>
-<li>Pool access, hygiene, and chlorine sensitivity are real practical considerations in Indian cities</li>
+<li>Pool access, hygiene, and chlorine sensitivity are real practical considerations in cities</li>
 <li>Chest pain, breathlessness, or dizziness while swimming needs immediate medical attention, call 112</li>
 </ul>
 </div>
@@ -48,11 +48,11 @@ One caution worth knowing: cold water can trigger a reflex that raises heart rat
 | Cardiovascular benefit | High | Moderate to high | High | Low to moderate |
 | Bone density benefit | Minimal | Moderate | Minimal | High |
 | Full-body muscle involvement | High | Low | Moderate | High |
-| Access and cost in most Indian cities | Variable, often needs a club or gymkhana membership | Free, needs only safe footpaths | Moderate, needs a cycle and safe roads | Low, can be done at home |
+| Access and cost in most cities | Variable, often needs a club or gymkhana membership | Free, needs only safe footpaths | Moderate, needs a cycle and safe roads | Low, can be done at home |
 
 ## What actually gets in the way of swimming in India?
 
-**Access is the biggest barrier for most people, not fitness.** Public pools are uncommon in many Indian cities compared to parks for walking, and private clubs or gym pools often charge a membership that can run from a few thousand rupees a month to considerably more at premium clubs. Hygiene is another genuine concern, since poorly maintained pools can expose swimmers to skin infections, ear infections, and gastrointestinal illness. Before joining a pool, it is worth checking how often the water is tested and treated, and choosing a pool with visibly clear water and a reasonable swimmer-to-pool-size ratio.
+**Access is the biggest barrier for most people, not fitness.** Public pools are uncommon in many cities compared to parks for walking, and private clubs or gym pools often charge a membership that can run from a few thousand rupees a month to considerably more at premium clubs. Hygiene is another genuine concern, since poorly maintained pools can expose swimmers to skin infections, ear infections, and gastrointestinal illness. Before joining a pool, it is worth checking how often the water is tested and treated, and choosing a pool with visibly clear water and a reasonable swimmer-to-pool-size ratio.
 
 <div class="ig">
 <div class="ig-head">GETTING STARTED SAFELY</div>
@@ -69,7 +69,7 @@ Chlorine and skin dryness are common complaints, particularly for people whose s
 
 **Start with technique, not distance.** Many adults who learned to swim decades ago, or never properly learned at all, swim inefficiently and tire quickly, which makes the habit feel harder than it needs to be. A handful of lessons focused on breathing and stroke technique pays off far more than pushing through poor form. From there, two to three sessions a week of 20 to 30 minutes is a reasonable target, similar to general exercise guidelines for adults.
 
-If you have knee or hip osteoarthritis, a prior joint replacement, chronic back pain, or simply find walking painful, ask your doctor or physiotherapist whether swimming or water-based exercise classes, sometimes called aqua aerobics, would suit your specific situation. These classes are increasingly available at clubs and some hospitals' rehabilitation centres in larger Indian cities.
+If you have knee or hip osteoarthritis, a prior joint replacement, chronic back pain, or simply find walking painful, ask your doctor or physiotherapist whether swimming or water-based exercise classes, sometimes called aqua aerobics, would suit your specific situation. These classes are increasingly available at clubs and some hospitals' rehabilitation centres in larger cities.
 
 ## Frequently Asked Questions
 

@@ -57,9 +57,9 @@ You used to walk into the grocery store or scroll a delivery app with a mental l
 | Meal plan set once a week | Daily "what to cook" decisions on top of shopping | Households doing daily fresh-vegetable shopping |
 | Delegating some items to family | Total decision volume for one person | Larger joint-family households |
 
-## In the Indian Context
+## In everyday life
 
-**Many Indian households still combine a daily fresh-vegetable market run with a weekly larger stock-up, which effectively doubles the decision load compared with a single weekly shop.** If daily market visits have started to feel unusually draining, shifting some of that routine to a twice-weekly larger trip, with vegetables bought slightly more in bulk and stored carefully, can meaningfully cut the number of separate decision-heavy outings without changing what actually gets cooked.
+**Many households still combine a daily fresh-vegetable market run with a weekly larger stock-up, which effectively doubles the decision load compared with a single weekly shop.** If daily market visits have started to feel unusually draining, shifting some of that routine to a twice-weekly larger trip, with vegetables bought slightly more in bulk and stored carefully, can meaningfully cut the number of separate decision-heavy outings without changing what actually gets cooked.
 
 **Household shopping is also often still seen as one person's sole responsibility, frequently the woman managing the kitchen, even when energy for the task has genuinely changed.** Naming the shift plainly, "I'm finding the weekly shop more tiring than I used to, can we split the list or take turns with a few items," tends to land better with family than silently pushing through an exhausting task and feeling resentful afterward. If brain fog is showing up across several areas of daily life, not just shopping, [our free symptom check](/quiz) can help map the wider pattern, and [our community](/community) has other women trading practical systems for exactly this kind of household load.
 

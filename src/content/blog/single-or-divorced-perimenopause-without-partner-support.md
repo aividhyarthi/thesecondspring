@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["relationships", "community", "mental health", "life"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman managing perimenopause independently, representing strength and self-reliance"
+imageAlt: "Woman managing perimenopause independently, representing strength and self-reliance"
 ---
 
 Most articles about perimenopause and relationships assume there is a husband somewhere in the picture, someone to notice the mood swings, drive you home after a bad night, or sit in the waiting room while you get bloodwork done. If you are single, divorced, or widowed, a lot of that advice simply does not apply to you, and the gap it leaves can feel sharper than the symptoms themselves: who do you call at 2am when a hot flash and a panic spiral hit together, and there is no one on the other side of the bed to wake up and ask if you are okay?
@@ -62,9 +62,9 @@ Most articles about perimenopause and relationships assume there is a husband so
 | Household logistics during a bad flare | A part-time house help if the budget allows, or a reciprocal arrangement with a neighbour |
 | A second opinion on a treatment decision | A friend who can sit in on the appointment or a trusted second doctor |
 
-## In the Indian Context
+## In everyday life
 
-Being single, divorced, or widowed in midlife still carries social weight in many Indian communities, and going through perimenopause on top of that can bring an added layer of scrutiny, well-meaning relatives asking why you are not "settled," or assuming symptoms are simply "stress from being alone." It helps to separate what is actually true (you are managing a real hormonal transition, competently, on your own) from the social narrative others may project onto your situation. If your immediate family is not close by or not a source of support, building a network through a residential society, a workplace, or a dedicated online space like our [community](/community) can genuinely substitute for what family would otherwise provide, and many women say this becomes a source of real friendship, not just practical help. If you are ever in a moment where symptoms feel medically urgent and no one is immediately available, calling 112 (emergency) or going to the nearest hospital directly is always the right call, do not wait for someone else to arrange it for you.
+Being single, divorced, or widowed in midlife still carries social weight in many communities, and going through perimenopause on top of that can bring an added layer of scrutiny, well-meaning relatives asking why you are not "settled," or assuming symptoms are simply "stress from being alone." It helps to separate what is actually true (you are managing a real hormonal transition, competently, on your own) from the social narrative others may project onto your situation. If your immediate family is not close by or not a source of support, building a network through a residential society, a workplace, or a dedicated online space like our [community](/community) can genuinely substitute for what family would otherwise provide, and many women say this becomes a source of real friendship, not just practical help. If you are ever in a moment where symptoms feel medically urgent and no one is immediately available, calling 112 (emergency) or going to the nearest hospital directly is always the right call, do not wait for someone else to arrange it for you.
 
 ## Frequently Asked Questions
 

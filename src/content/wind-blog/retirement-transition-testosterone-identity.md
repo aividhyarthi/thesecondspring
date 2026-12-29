@@ -7,7 +7,7 @@ tags: ["retirement", "identity", "mood", "testosterone", "andropause"]
 readTime: "6 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A retired midlife Indian man sitting alone at home in the afternoon"
+imageAlt: "A retired midlife man sitting alone at home in the afternoon"
 ---
 
 A bank manager who retired at 58 after thirty two years finds his first few months at home unexpectedly hard, not because he misses the work itself, but because he no longer knows what he is for on a Tuesday afternoon. A retired army officer who was used to structure and rank finds himself irritable, low on energy, and uninterested in things he expected to enjoy once he had time for them. Both assume this is simply retirement adjustment. For many men, it is that and something more, because the years around retirement in India, typically the late fifties to mid sixties, overlap closely with the years testosterone naturally declines.

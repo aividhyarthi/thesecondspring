@@ -19,14 +19,14 @@ Oestrogen does not just regulate your cycle. It is one of the main protectors of
 
 When oestrogen begins to fall and fluctuate in perimenopause, that balance tips. Bone is broken down faster than it is rebuilt. Women can lose a meaningful percentage of their bone density in the few years surrounding the final period. This is the single fastest phase of bone loss in a woman's life.
 
-In India this matters even more. Bone density is on average lower in Indian women than in many Western populations, vitamin D deficiency is extremely common despite the sunshine, and calcium intake in many traditional diets falls short of what bones need. The combination means osteoporosis often arrives earlier and is underdiagnosed.
+In India this matters even more. Bone density is on average lower in women in India than in many Western populations, vitamin D deficiency is extremely common despite the sunshine, and calcium intake in many traditional diets falls short of what bones need. The combination means osteoporosis often arrives earlier and is underdiagnosed.
 
 <div class="ig">
 <div class="ig-head">Why Bone Loss Speeds Up in Perimenopause</div>
 <div class="ig-body">
 <div class="ig-row"><span class="ig-fill-peach">Oestrogen falls</span><span>The hormone that slows bone breakdown declines, so bone is lost faster than it is rebuilt</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Silent process</span><span>There are no symptoms — most women feel nothing until a fracture happens</span></div>
-<div class="ig-row"><span class="ig-fill-muted">Low baseline</span><span>Indian women often start with lower bone density and widespread vitamin D deficiency</span></div>
+<div class="ig-row"><span class="ig-fill-muted">Low baseline</span><span>women in India often start with lower bone density and widespread vitamin D deficiency</span></div>
 <div class="ig-row"><span class="ig-fill-green">Most preventable now</span><span>Action taken in your 40s protects bone for decades — this window does not come again</span></div>
 </div>
 </div>
@@ -35,17 +35,17 @@ In India this matters even more. Bone density is on average lower in Indian wome
 
 **Weight-bearing and resistance exercise.** This is the most powerful thing you can do, and it is often the most neglected. Bone responds to load. When muscles pull on bone and when bone bears your body weight, it signals the body to build and maintain density. Walking is good but not enough on its own. What bones respond to most is resistance training — lifting weights, using resistance bands, bodyweight exercises like squats and push-ups — and impact, such as brisk walking, stair climbing, or dancing. Aim for strength work two to three times a week. It is never too late to start, and the benefit is real at any age.
 
-**Calcium from food first.** Adult women need a substantial daily amount of calcium, and the need does not drop in perimenopause. Food sources are better absorbed and safer than relying on supplements alone. Indian diets offer many good sources: milk, curd, paneer, ragi (finger millet, exceptionally high in calcium), sesame seeds (til), almonds, green leafy vegetables like methi and amaranth, and small fish eaten with bones. If you eat dairy and ragi regularly, you may already be close to your target.
+**Calcium from food first.** Adult women need a substantial daily amount of calcium, and the need does not drop in perimenopause. Food sources are better absorbed and safer than relying on supplements alone. Diets offer many good sources: milk, curd, paneer, ragi (finger millet, exceptionally high in calcium), sesame seeds (til), almonds, green leafy vegetables like methi and amaranth, and small fish eaten with bones. If you eat dairy and ragi regularly, you may already be close to your target.
 
-**Vitamin D, which most Indians lack.** Calcium cannot be absorbed without vitamin D, and deficiency is the rule rather than the exception in India — including in sunny cities, because of indoor lifestyles, clothing, and skin pigmentation. This is one situation where testing and, if needed, supplementing under medical guidance makes a real difference. Ask your doctor for a vitamin D blood test.
+**Vitamin D, which most people in India lack.** Calcium cannot be absorbed without vitamin D, and deficiency is the rule rather than the exception in India — including in sunny cities, because of indoor lifestyles, clothing, and skin pigmentation. This is one situation where testing and, if needed, supplementing under medical guidance makes a real difference. Ask your doctor for a vitamin D blood test.
 
-**Protein.** Bone is not just minerals — about half of bone is protein. Many Indian women, especially vegetarians, eat less protein than they need. Include dals, beans, paneer, curd, eggs, soya, and nuts across the day.
+**Protein.** Bone is not just minerals — about half of bone is protein. Many women in India, especially vegetarians, eat less protein than they need. Include dals, beans, paneer, curd, eggs, soya, and nuts across the day.
 
 **Stopping smoking and limiting alcohol.** Both accelerate bone loss directly. If you smoke, this is one more strong reason to stop.
 
 ## What Quietly Harms Bone
 
-Crash dieting and being significantly underweight reduce bone density — body fat is not the enemy of bone that diet culture suggests. Excessive caffeine in very large amounts can slightly reduce calcium absorption. A completely sedentary routine, even in a slim person, allows bone to weaken because it is never loaded. And very high salt intake increases calcium loss through urine — relevant for many Indian diets high in pickles, papad, and processed snacks.
+Crash dieting and being significantly underweight reduce bone density — body fat is not the enemy of bone that diet culture suggests. Excessive caffeine in very large amounts can slightly reduce calcium absorption. A completely sedentary routine, even in a slim person, allows bone to weaken because it is never loaded. And very high salt intake increases calcium loss through urine — relevant for many diets high in pickles, papad, and processed snacks.
 
 ## Should You Get a Bone Density Test?
 

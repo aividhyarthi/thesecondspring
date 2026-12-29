@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1758272422634-e8ed8e252a14?w=1200&h=67
 imageAlt: "A diya and prayer items arranged quietly at a home altar in the early morning"
 ---
 
-A daily puja before the household wakes, a few minutes of japa on a mala, a quiet prayer said alone before sleep: for many Indians past 40, personal spiritual practice is simply part of the day, not something separate from health. What is less often discussed is what this specific, solitary kind of practice, distinct from attending a satsang or a temple gathering with others, actually appears to do for the person doing it.
+A daily puja before the household wakes, a few minutes of japa on a mala, a quiet prayer said alone before sleep: for many people in India past 40, personal spiritual practice is simply part of the day, not something separate from health. What is less often discussed is what this specific, solitary kind of practice, distinct from attending a satsang or a temple gathering with others, actually appears to do for the person doing it.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -25,7 +25,7 @@ A daily puja before the household wakes, a few minutes of japa on a mala, a quie
 
 ## Is there actually research on personal prayer, or is this just assumed to be good for you?
 
-**There is a real, if imperfect, evidence base.** Population studies across several countries, including research using Indian cohorts, have found that people who report regular personal religious or spiritual practice tend to report lower perceived stress, somewhat better self-rated wellbeing, and in some studies, lower markers of chronic stress such as cortisol patterns, compared with those who report no such practice. These are association studies, not controlled trials of prayer as a treatment, so the honest reading is "linked to" rather than "proven to cause."
+**There is a real, if imperfect, evidence base.** Population studies across several countries, including research using cohorts, have found that people who report regular personal religious or spiritual practice tend to report lower perceived stress, somewhat better self-rated wellbeing, and in some studies, lower markers of chronic stress such as cortisol patterns, compared with those who report no such practice. These are association studies, not controlled trials of prayer as a treatment, so the honest reading is "linked to" rather than "proven to cause."
 
 **The mechanism researchers point to is not supernatural, it is structural.** A short daily ritual, performed at a consistent time, gives the day an anchor. It typically involves slow, quiet, repetitive movement or speech (lighting a lamp, reciting a verse, counting beads), which shares features with practices researchers already recognise as calming: rhythmic breathing, repetition, and a brief withdrawal of attention from daily demands. Whether this is called prayer, meditation, or simply "a quiet moment," the physiological response looks similar.
 

@@ -7,7 +7,7 @@ tags: ["testosterone booster", "supplements", "supplement regulation", "testoste
 readTime: "10 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man discussing his treatment options with a doctor across a desk"
+imageAlt: "A midlife man discussing his treatment options with a doctor across a desk"
 ---
 
 Walk into almost any pharmacy or scroll through Instagram ads targeting men over 40, and you will find products confidently labelled "testosterone booster," "T-support," or "male vitality formula," often with a muscular man on the packaging and a list of ingredient names in Latin. It is a genuinely crowded, heavily marketed category, and it is worth learning to read one of these labels the way you would read a contract, carefully, and with a healthy amount of skepticism about the parts written in the smallest font.

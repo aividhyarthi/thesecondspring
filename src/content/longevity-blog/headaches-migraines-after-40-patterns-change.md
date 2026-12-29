@@ -36,7 +36,7 @@ This article walks through how headache and migraine patterns commonly shift aft
 
 **A steady daily headache, often described as a tight band around the head, becomes more common in midlife, and screen use is one of the more significant modern contributors.** Many people in their 40s and 50s now spend long hours at a computer for work, often with worsening near vision that goes uncorrected for longer than it should, both of which strain the muscles around the eyes, jaw, and neck in ways that commonly refer pain upward into tension-type headaches.
 
-**Poor sleep, jaw clenching, and simple dehydration, which becomes easier to underestimate as thirst sensation naturally reduces somewhat with age, are other frequently overlooked contributors.** A desk job with long, unbroken hours, common across many Indian workplaces, combines several of these factors at once: fixed posture, screen strain, and reduced movement throughout the day.
+**Poor sleep, jaw clenching, and simple dehydration, which becomes easier to underestimate as thirst sensation naturally reduces somewhat with age, are other frequently overlooked contributors.** A desk job with long, unbroken hours, common across many workplaces, combines several of these factors at once: fixed posture, screen strain, and reduced movement throughout the day.
 
 ## Is it possible to make headaches worse by treating them?
 

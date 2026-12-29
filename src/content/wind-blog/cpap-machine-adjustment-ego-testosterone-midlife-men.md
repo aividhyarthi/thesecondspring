@@ -53,9 +53,9 @@ A man in his early 50s brings home a CPAP machine after a sleep study confirmed 
 </div>
 </div>
 
-## Does an Indian household's sleeping arrangement make CPAP harder to stick with?
+## Does a household's sleeping arrangement make CPAP harder to stick with?
 
-**Shared bedrooms, joint-family living, and sometimes a spouse sleeping in a separate room temporarily during the adjustment period are realities worth naming rather than treating as embarrassing.** In many Indian homes, a bedroom is shared not just with a spouse but sometimes with the sound carrying to adjoining rooms in smaller apartments, and a new machine's hum or a restless first few weeks of mask adjustment can understandably draw comment from family. This is usually temporary. Most men and their partners report that the sound of the machine becomes background noise within a few weeks, often preferable to years of loud snoring and witnessed breathing pauses that worried a spouse far more than the device ever does.
+**Shared bedrooms, joint-family living, and sometimes a spouse sleeping in a separate room temporarily during the adjustment period are realities worth naming rather than treating as embarrassing.** In many homes, a bedroom is shared not just with a spouse but sometimes with the sound carrying to adjoining rooms in smaller apartments, and a new machine's hum or a restless first few weeks of mask adjustment can understandably draw comment from family. This is usually temporary. Most men and their partners report that the sound of the machine becomes background noise within a few weeks, often preferable to years of loud snoring and witnessed breathing pauses that worried a spouse far more than the device ever does.
 
 **Cost is a legitimate, separate consideration worth raising with your doctor upfront.** CPAP machines and ongoing mask and filter replacements represent a real expense in India's largely out-of-pocket healthcare landscape for this kind of equipment, and asking your doctor or sleep clinic directly about machine options, financing, or whether your health insurance covers durable medical equipment is a practical step, not an awkward one.
 

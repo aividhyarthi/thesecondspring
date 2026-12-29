@@ -7,7 +7,7 @@ tags: ["work travel", "conferences", "energy", "fatigue", "testosterone", "andro
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian businessman looking tired while waiting in an airport terminal with a suitcase"
+imageAlt: "A midlife businessman looking tired while waiting in an airport terminal with a suitcase"
 ---
 
 Ten years ago, a three-day industry conference in another city was nothing. Fly in, stand at the stall or booth all day, network over dinner, maybe a drink or two, up early the next morning to do it again. Now you're counting down to the return flight by lunch on day two, your feet ache from standing, and the client dinner that used to energise you just feels like one more thing to get through before you can finally sit down alone.

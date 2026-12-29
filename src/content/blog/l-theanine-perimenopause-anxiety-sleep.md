@@ -9,7 +9,7 @@ image: "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=1200&h=67
 imageAlt: "Capsule supplements and green tea leaves on a wooden surface"
 ---
 
-Among the newer supplements showing up in Indian pharmacies and wellness apps, L-theanine has built a reputation as a gentler option for anxiety and sleep, marketed as something that calms without making you drowsy the way some other options can. If racing thoughts at night or a baseline hum of anxiety during the day have become part of your perimenopause experience, it is worth understanding what this specific compound is, and what the research can genuinely support.
+Among the newer supplements showing up in pharmacies and wellness apps, L-theanine has built a reputation as a gentler option for anxiety and sleep, marketed as something that calms without making you drowsy the way some other options can. If racing thoughts at night or a baseline hum of anxiety during the day have become part of your perimenopause experience, it is worth understanding what this specific compound is, and what the research can genuinely support.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -57,11 +57,11 @@ Among the newer supplements showing up in Indian pharmacies and wellness apps, L
 | Saffron | Mild to moderate low mood | Thought to affect serotonin pathways |
 | 5-HTP | Mood and sleep, with caution around interactions | Serotonin precursor, risk of interaction with SSRIs |
 
-## In the Indian Context
+## In everyday life
 
 **L-theanine supplements are increasingly available in India through pharmacies and online retailers, though they remain less commonly stocked than more established options like magnesium or melatonin, and prices vary considerably between brands.** As with all supplements, India's regulatory environment for quality and purity testing is loosely enforced compared to pharmaceutical drugs, so actual content can vary between products claiming the same dose, and a higher price is not a guarantee of better quality.
 
-**If you already drink green tea regularly, you are consuming a smaller, variable amount of L-theanine alongside caffeine, which is a reasonable and low-risk way to get a mild version of this effect without a separate supplement.** For more persistent anxiety or sleep disruption, rather than experimenting with supplements alone, it can help to track your symptoms and bring a clear picture to your gynaecologist or doctor, who can help you weigh supplements, lifestyle changes, and, where it fits, hormone therapy together. [Our community](/community) is also a space where many Indian women compare notes on what has genuinely helped with perimenopausal anxiety and sleep.
+**If you already drink green tea regularly, you are consuming a smaller, variable amount of L-theanine alongside caffeine, which is a reasonable and low-risk way to get a mild version of this effect without a separate supplement.** For more persistent anxiety or sleep disruption, rather than experimenting with supplements alone, it can help to track your symptoms and bring a clear picture to your gynaecologist or doctor, who can help you weigh supplements, lifestyle changes, and, where it fits, hormone therapy together. [Our community](/community) is also a space where many women in India compare notes on what has genuinely helped with perimenopausal anxiety and sleep.
 
 ## Frequently Asked Questions
 

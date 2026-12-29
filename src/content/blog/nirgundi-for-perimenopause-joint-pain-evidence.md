@@ -59,7 +59,7 @@ If your knees have started aching in a way they never did in your thirties, or y
 
 **Oral tablets or extracts** carry more uncertainty, both in terms of how much active compound you're actually getting (since standardisation varies considerably between brands) and in terms of potential interaction with other medication you may be taking, particularly anti-inflammatory drugs or blood thinners, where combining effects isn't well mapped out.
 
-## In the Indian Context: Quality and Access
+## In everyday life: Quality and Access
 
 Nirgundi oil and tablets are widely and inexpensively available across India, at Ayurvedic pharmacies, general stores, and increasingly online, often marketed simply as a "joint pain oil" without much detail on standardisation or concentration.
 

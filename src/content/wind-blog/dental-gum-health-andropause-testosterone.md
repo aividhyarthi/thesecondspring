@@ -7,10 +7,10 @@ tags: ["dental health", "gum disease", "testosterone", "andropause", "inflammati
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man at a dental checkup, examining his health beyond the usual blood tests"
+imageAlt: "A midlife man at a dental checkup, examining his health beyond the usual blood tests"
 ---
 
-Ramesh, 47, noticed his gums bled every time he flossed. He put it down to "just getting older" and skipped the dentist for another year, the way most Indian men do. What he didn't know is that gum disease and hormonal decline often move together, each one quietly making the other worse. If you've noticed puffier gums, a receding gum line, or a mouth that just doesn't feel as healthy as it used to, this is worth fifteen minutes of your time.
+Ramesh, 47, noticed his gums bled every time he flossed. He put it down to "just getting older" and skipped the dentist for another year, the way most men do. What he didn't know is that gum disease and hormonal decline often move together, each one quietly making the other worse. If you've noticed puffier gums, a receding gum line, or a mouth that just doesn't feel as healthy as it used to, this is worth fifteen minutes of your time.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -57,7 +57,7 @@ Both directions appear to matter, and researchers describe it as a feedback loop
 
 ## What should you actually check, and how often?
 
-Indian men often treat the dentist as a place you visit only for pain, not prevention. That habit is worth breaking in midlife, the same way you'd stop skipping your annual blood work.
+Men often treat the dentist as a place you visit only for pain, not prevention. That habit is worth breaking in midlife, the same way you'd stop skipping your annual blood work.
 
 | Check | How often after 40 | What it catches |
 |---|---|---|
@@ -67,7 +67,7 @@ Indian men often treat the dentist as a place you visit only for pain, not preve
 | Testosterone level | If symptomatic, on doctor's advice | Andropause or late-onset hypogonadism (LOH) |
 | Self-check at home | Weekly | Bleeding while brushing, new gum sensitivity |
 
-**A dental cleaning every six months costs a fraction of what treating advanced gum disease costs later**, and in most Indian cities it's genuinely accessible: government dental colleges, insurance-linked clinics, and private practices all offer routine cleanings at reasonable rates. This is one midlife health habit where cost isn't really the barrier; attention is.
+**A dental cleaning every six months costs a fraction of what treating advanced gum disease costs later**, and in most cities it's genuinely accessible: government dental colleges, insurance-linked clinics, and private practices all offer routine cleanings at reasonable rates. This is one midlife health habit where cost isn't really the barrier; attention is.
 
 ## What can you actually do about it?
 
@@ -75,7 +75,7 @@ You don't need to overhaul your life to protect your gums, but a few specific ha
 
 **Quit or cut back on tobacco and paan, seriously.** Smoking and chewing tobacco are two of the strongest known accelerants of gum disease, and they compound whatever hormonal disadvantage midlife already brings. If you use either, this is one of the highest-leverage things you can change.
 
-**Treat diabetes and prediabetes as a dental priority, not just a sugar-level number.** Diabetes and gum disease worsen each other in a well-documented loop, and diabetes is extremely common alongside low testosterone in Indian men over 45. Getting your blood sugar under control helps your gums directly.
+**Treat diabetes and prediabetes as a dental priority, not just a sugar-level number.** Diabetes and gum disease worsen each other in a well-documented loop, and diabetes is extremely common alongside low testosterone in men in India over 45. Getting your blood sugar under control helps your gums directly.
 
 **Don't ignore dry mouth.** If your mouth feels persistently dry, mention it to both your dentist and your doctor rather than just drinking more water and moving on. It can be a side effect of medication, a sign of a broader hormonal picture, or both.
 

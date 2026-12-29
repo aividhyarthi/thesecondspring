@@ -4,7 +4,7 @@ description: "The first signs of perimenopause arrive years before hot flashes. 
 pubDate: 2026-05-27
 author: "Lakshmi Subramaniam"
 image: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman standing near a window with soft morning light on her face"
+imageAlt: "Woman standing near a window with soft morning light on her face"
 tags: ["signs", "symptoms", "perimenopause", "early perimenopause", "starting"]
 readTime: "8 min read"
 ---
@@ -86,7 +86,7 @@ As perimenopause advances into the mid-to-late 40s, hot flashes typically become
 
 The symptom profile of early perimenopause (worsening PMS, sleep disruption, new anxiety, heavier periods, brain fog) maps almost perfectly onto the symptoms of thyroid dysfunction, iron-deficiency anaemia, vitamin B12 deficiency, and chronic stress. These conditions are all more commonly investigated than perimenopause.
 
-Thyroid panels and haemoglobin tests are routine. FSH and oestradiol are not. Perimenopause is expected to look like hot flashes and irregular cycles, the earlier, subtler signs are invisible within Indian healthcare.
+Thyroid panels and haemoglobin tests are routine. FSH and oestradiol are not. Perimenopause is expected to look like hot flashes and irregular cycles, the earlier, subtler signs are invisible within healthcare.
 
 [Are you wondering whether this is perimenopause? →](/community/how-do-i-know-if-perimenopause) | [Is it perimenopause or something else? →](/community/perimenopause-or-something-else)
 
@@ -122,7 +122,7 @@ For most women, the first noticeable sign is a change in the menstrual cycle, of
 Yes. Many women experience significant perimenopausal symptoms for years while still cycling regularly. The cycle may shorten slightly, periods may become heavier, but regularity can persist into early perimenopause. Irregular cycles typically appear later in the transition.
 
 **How early can signs of perimenopause start?**
-For Indian women, early signs can appear in the late 30s. The average menopause age in India is 46 to 47, and the perimenopausal transition typically begins 4 to 10 years before the final period, meaning it often starts between 37 and 43. [See perimenopause symptoms in your 30s →](/blog/perimenopause-symptoms-30s)
+For women in India, early signs can appear in the late 30s. The average menopause age in India is 46 to 47, and the perimenopausal transition typically begins 4 to 10 years before the final period, meaning it often starts between 37 and 43. [See perimenopause symptoms in your 30s →](/blog/perimenopause-symptoms-30s)
 
 **Does perimenopause always start with hot flashes?**
 No. Hot flashes are more typical of mid-to-late perimenopause and menopause itself. The earlier signs (cycle changes, worsened PMS, sleep disruption, mood changes, and brain fog) usually arrive first, sometimes years before the first hot flash. Many women are in perimenopause for years before experiencing any hot flashes at all.

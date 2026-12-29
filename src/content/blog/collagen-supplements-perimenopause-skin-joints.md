@@ -59,7 +59,7 @@ Collagen powder has become one of the most heavily marketed supplements of the l
 
 **Manage your expectations around the timeline and the size of the effect.** Studies generally measure improvement over 8 to 12 weeks of consistent daily use, not days, and the improvements reported are measurable in research settings but often modest, not a dramatic visible transformation. If you try it, give it a fair, consistent trial period before deciding whether it is doing anything for you.
 
-**Meanwhile, the foundational things matter at least as much, arguably more, and have stronger, more established evidence behind them: adequate dietary protein (which gives your body the raw materials to make its own collagen), vitamin C (essential for your body's own collagen synthesis, and cheaply available through amla, citrus, and guava in an Indian diet), daily sunscreen (UV exposure accelerates collagen breakdown more than almost anything else), and not smoking.** A collagen supplement, if you choose to try one, works best as an addition to these basics, not a replacement for them.
+**Meanwhile, the foundational things matter at least as much, arguably more, and have stronger, more established evidence behind them: adequate dietary protein (which gives your body the raw materials to make its own collagen), vitamin C (essential for your body's own collagen synthesis, and cheaply available through amla, citrus, and guava in a diet), daily sunscreen (UV exposure accelerates collagen breakdown more than almost anything else), and not smoking.** A collagen supplement, if you choose to try one, works best as an addition to these basics, not a replacement for them.
 
 | Factor | Evidence strength | Practical note |
 |---|---|---|
@@ -68,11 +68,11 @@ Collagen powder has become one of the most heavily marketed supplements of the l
 | Dietary protein and vitamin C for the body's own collagen production | Strong, well established | Foundational regardless of whether you also supplement |
 | Daily sunscreen for collagen preservation | Strong, well established | Arguably the single most impactful, low-cost step |
 
-## In the Indian Context
+## In everyday life
 
 **Collagen supplements sold in India range widely in price, form (powder, sachets, capsules, drinkable ampoules), and source (bovine, marine, or plant-based "collagen boosters" that don't actually contain collagen at all, since plants don't produce it).** As with any supplement category in India, quality and labelling accuracy vary between brands, so checking for clear ingredient disclosure and an FSSAI licence number is worth doing before buying, the same basic checks that apply to any supplement purchase.
 
-**Amla (Indian gooseberry) deserves a specific mention here: it is one of the richest natural sources of vitamin C available in an Indian kitchen, and vitamin C is essential for your body's own collagen synthesis, arguably a more cost-effective daily habit than an imported collagen sachet.** Guava, citrus fruits, and bell peppers are similarly accessible vitamin C sources worth prioritising in the diet regardless of whether you also choose to supplement with collagen directly.
+**Amla (Indian gooseberry) deserves a specific mention here: it is one of the richest natural sources of vitamin C available in a kitchen, and vitamin C is essential for your body's own collagen synthesis, arguably a more cost-effective daily habit than an imported collagen sachet.** Guava, citrus fruits, and bell peppers are similarly accessible vitamin C sources worth prioritising in the diet regardless of whether you also choose to supplement with collagen directly.
 
 **If joint pain is significant or affecting daily function, it is worth a proper evaluation with a doctor rather than assuming a supplement will resolve it**, since joint pain in perimenopause can have several contributing causes, and a supplement, even one with some supporting evidence, is not a substitute for ruling out other explanations.
 

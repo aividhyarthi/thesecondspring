@@ -86,7 +86,7 @@ Perimenopause joint stiffness typically:
   <div class="ig-body">
     <div class="ig-row"><span class="ig-fill-green">Regular movement</span><span>The best thing you can do. Swimming, yoga, and walking reduce joint inflammation, improve lubrication, and strengthen the muscles that support painful joints. Starting gently is better than not starting at all.</span></div>
     <div class="ig-row"><span class="ig-fill-green">Strength training</span><span>Building muscle around joints (especially knees and hips) significantly reduces pain. Resistance training twice weekly has good evidence behind it for perimenopausal women.</span></div>
-    <div class="ig-row"><span class="ig-fill-green">Anti-inflammatory diet</span><span>Reduce refined carbohydrates, sugar, and processed oils. Increase omega-3 fats (flaxseed, walnuts, fish), colourful vegetables, turmeric with black pepper, and ginger. The Indian diet is already well-suited to this, whole dals, sabzis, and spices are genuinely helpful.</span></div>
+    <div class="ig-row"><span class="ig-fill-green">Anti-inflammatory diet</span><span>Reduce refined carbohydrates, sugar, and processed oils. Increase omega-3 fats (flaxseed, walnuts, fish), colourful vegetables, turmeric with black pepper, and ginger. The diet is already well-suited to this, whole dals, sabzis, and spices are genuinely helpful.</span></div>
     <div class="ig-row"><span class="ig-fill-peach">Warm compresses</span><span>For acute stiffness, a warm cloth or heating pad on the affected joint for 15–20 minutes in the morning before getting out of bed helps dramatically. Not a cure but meaningful daily relief.</span></div>
     <div class="ig-row"><span class="ig-fill-peach">Physiotherapy</span><span>A physiotherapist can assess your movement patterns and give you specific exercises for your problem joints. This is significantly underutilised in India and is not just for sports injuries or post-surgery.</span></div>
     <div class="ig-row"><span class="ig-fill-peach">Omega-3 supplementation</span><span>Fish oil supplements (or algae-based omega-3 for vegetarians) have reasonable evidence for reducing joint inflammation. Discuss dosage with your doctor before starting.</span></div>
@@ -97,11 +97,11 @@ Perimenopause joint stiffness typically:
 
 ---
 
-## The Indian Context
+## Everyday life
 
-In India, joint pain in women over 40 is frequently attributed to calcium deficiency, "Vata imbalance," weather changes, or simply ageing. While calcium does matter (and Indian women are often deficient), dismissing joint pain as a lifestyle issue means missing the hormonal driver entirely.
+In India, joint pain in women over 40 is frequently attributed to calcium deficiency, "Vata imbalance," weather changes, or simply ageing. While calcium does matter (and women in India are often deficient), dismissing joint pain as a lifestyle issue means missing the hormonal driver entirely.
 
-Many Indian women have been managing joint pain with over-the-counter pain relief for years without anyone asking about their menstrual cycle, perimenopause symptoms, or oestrogen levels. This is a significant gap in care.
+Many women have been managing joint pain with over-the-counter pain relief for years without anyone asking about their menstrual cycle, perimenopause symptoms, or oestrogen levels. This is a significant gap in care.
 
 Additionally, vitamin D deficiency is extremely prevalent in India (even in women with significant sun exposure) and low vitamin D meaningfully worsens joint and muscle pain. Getting vitamin D levels checked alongside hormone levels is worth doing if you have unexplained musculoskeletal pain.
 

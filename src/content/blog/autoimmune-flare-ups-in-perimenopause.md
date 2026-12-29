@@ -41,7 +41,7 @@ A woman with well-controlled rheumatoid arthritis suddenly finds her joints flar
 
 **Hashimoto's thyroiditis**, the most common cause of an underactive thyroid, frequently emerges or is diagnosed during this decade, and its symptoms (fatigue, weight changes, low mood, hair thinning) overlap almost entirely with perimenopause, making it one of the most commonly missed diagnoses in this age group.
 
-**Lupus**, while it can appear at any age, often has its symptoms intensify around hormonal transitions, and Indian women, along with other South Asian populations, carry a higher documented risk of lupus than some other groups, which makes vigilance particularly relevant here.
+**Lupus**, while it can appear at any age, often has its symptoms intensify around hormonal transitions, and women in India, along with other South Asian populations, carry a higher documented risk of lupus than some other groups, which makes vigilance particularly relevant here.
 
 **Psoriasis and psoriatic arthritis** can flare significantly with hormonal change, sometimes appearing for the first time in a woman's forties with joint pain that is mistaken for ordinary perimenopausal joint aches until skin changes make the pattern clearer.
 
@@ -73,7 +73,7 @@ A woman with well-controlled rheumatoid arthritis suddenly finds her joints flar
 | Additional signs | Hot flashes, mood changes, irregular periods | Low-grade fever, mouth ulcers, patchy hair loss, numbness |
 | Family history | Not specifically relevant | Parent or sibling with an autoimmune condition raises suspicion |
 
-**In the Indian context**, autoimmune conditions in women are frequently under-diagnosed or diagnosed late, partly because early symptoms like fatigue and joint pain are culturally normalised as an inevitable part of doing too much, and partly because rheumatology access is concentrated in larger cities, with real gaps in smaller towns. If a rheumatologist is not locally available, a general physician can order the initial screening blood tests and refer onward based on the results, and many tertiary government hospitals run rheumatology clinics at a much lower cost than private specialists, which is worth asking about directly if cost is a barrier.
+**In everyday life**, autoimmune conditions in women are frequently under-diagnosed or diagnosed late, partly because early symptoms like fatigue and joint pain are culturally normalised as an inevitable part of doing too much, and partly because rheumatology access is concentrated in larger cities, with real gaps in smaller towns. If a rheumatologist is not locally available, a general physician can order the initial screening blood tests and refer onward based on the results, and many tertiary government hospitals run rheumatology clinics at a much lower cost than private specialists, which is worth asking about directly if cost is a barrier.
 
 ## Frequently Asked Questions
 

@@ -7,7 +7,7 @@ tags: ["posture", "back pain", "desk job", "muscle loss", "testosterone", "andro
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man rubbing his lower back after a long day at a desk"
+imageAlt: "A midlife man in India rubbing his lower back after a long day at a desk"
 ---
 
 Sanjay, 45, has sat at the same desk for eighteen years. He never thought much about it until a routine flight left him unable to stand up straight afterward, and a friend pointed out he'd been walking with a visible forward stoop for months. His doctor's diagnosis wasn't a single injury, it was two decades of desk posture meeting a body that no longer has the muscle reserves to compensate the way it once did. If your lower back aches by mid-afternoon and your shoulders feel permanently rounded, this is worth understanding properly rather than just reaching for another painkiller.

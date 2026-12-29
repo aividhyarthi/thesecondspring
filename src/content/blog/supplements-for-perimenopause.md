@@ -16,7 +16,7 @@ A note before we start: food comes first. Supplements are meant to fill genuine 
 ## The Ones Worth Considering
 
 ### Vitamin D
-This is the one most Indian women genuinely need. Vitamin D deficiency is extremely common in India, even in sunny cities, because of indoor lifestyles, clothing, and skin pigmentation. It matters enormously in perimenopause because vitamin D is essential for the body to absorb calcium and protect bone, which is under threat as oestrogen falls. This is a case where a simple blood test tells you if you need it, and supplementing under medical guidance genuinely helps. Worth testing for.
+This is the one most women genuinely need. Vitamin D deficiency is extremely common in India, even in sunny cities, because of indoor lifestyles, clothing, and skin pigmentation. It matters enormously in perimenopause because vitamin D is essential for the body to absorb calcium and protect bone, which is under threat as oestrogen falls. This is a case where a simple blood test tells you if you need it, and supplementing under medical guidance genuinely helps. Worth testing for.
 
 ### Calcium (from food first)
 Calcium protects bone at exactly the time bone loss speeds up. The best source is food: milk, curd, paneer, ragi (finger millet, very high in calcium), sesame, almonds, and leafy greens. A supplement is useful only if your diet genuinely falls short, and it is best taken alongside adequate vitamin D. More is not better, so ask your doctor about the right amount rather than taking high doses on your own.
@@ -30,7 +30,7 @@ Omega-3 fatty acids support heart health, mood, and joints, all under pressure a
 <div class="ig">
 <div class="ig-head">Worth It vs Skip It</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-green">Vitamin D</span><span>Genuinely needed by most Indian women — test first, supplement if low. Protects bone</span></div>
+<div class="ig-row"><span class="ig-fill-green">Vitamin D</span><span>Genuinely needed by most women — test first, supplement if low. Protects bone</span></div>
 <div class="ig-row"><span class="ig-fill-green">Magnesium</span><span>Reasonable evidence for sleep, cramps, restless legs, and mood</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Calcium & omega-3</span><span>Useful if your diet falls short — food first, supplement to fill the gap</span></div>
 <div class="ig-row"><span class="ig-fill-peach">"Hormone balancing" blends</span><span>Vague claims, little evidence, often expensive — usually skip</span></div>

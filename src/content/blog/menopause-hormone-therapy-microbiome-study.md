@@ -41,11 +41,11 @@ The researchers suggest that microbiome information may eventually contribute to
 
 Women should not delay an appropriate medical consultation or start, stop or change hormone therapy based on a microbiome report. Treatment decisions need to consider symptoms, medical history, contraindications, preferences and the clinician's assessment. If you are weighing treatment, our guide on [whether to take oestrogen during perimenopause](/blog/should-i-take-estrogen-perimenopause) explains the usual considerations.
 
-## Why the research matters to Indian women
+## Why the research matters to women in India
 
 Vaginal and urinary symptoms are often difficult for women to discuss. Dryness, discomfort during sex, recurrent urinary symptoms and changes in sexual wellbeing can affect quality of life, yet some women may not mention them during a short appointment.
 
-This study is a reminder that menopause-related health is not limited to periods and hot flashes. It also shows why more research is needed across different populations. The study was conducted in China, and its results should not automatically be generalised to Indian women, whose health experiences and microbial environments may differ.
+This study is a reminder that menopause-related health is not limited to periods and hot flashes. It also shows why more research is needed across different populations. The study was conducted in China, and its results should not automatically be generalised to women in India, whose health experiences and microbial environments may differ.
 
 Women experiencing vaginal or urinary symptoms can raise them with a gynaecologist. Similar symptoms can have several causes, including infections and other conditions, so they should not automatically be attributed to menopause.
 
@@ -71,8 +71,8 @@ The study followed 356 perimenopausal women aged 40 to 55 at 14 centres in China
 **Can a microbiome test choose my menopause treatment?**
 Not at present. The study does not establish a validated test that clinicians can use routinely to select hormone therapy. Women should not start, stop or change hormone therapy based on a microbiome report.
 
-**Do the results apply to Indian women?**
-Not automatically. The study was conducted in China with a specific hormone regimen, and Indian women's health experiences and microbial environments may differ. Women with vaginal or urinary symptoms can raise them with a gynaecologist, since similar symptoms can have several causes, including infections.
+**Do the results apply to women?**
+Not automatically. The study was conducted in China with a specific hormone regimen, and women in India's health experiences and microbial environments may differ. Women with vaginal or urinary symptoms can raise them with a gynaecologist, since similar symptoms can have several causes, including infections.
 
 ## Sources
 

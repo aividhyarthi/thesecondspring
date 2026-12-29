@@ -1,18 +1,18 @@
 ---
 title: "Funding a Child's Education Abroad: The Financial and Emotional Toll on Midlife Fathers"
-description: "Sending a child abroad for higher studies has become a defining financial event for many Indian families. Here is why it hits midlife fathers so hard, and how to manage the pressure."
+description: "Sending a child abroad for higher studies has become a defining financial event for many families. Here is why it hits midlife fathers so hard, and how to manage the pressure."
 pubDate: 2026-10-15T08:17:00Z
 author: "Rajesh Kumar"
 tags: ["financial stress", "testosterone", "andropause", "fatherhood", "family"]
 readTime: "9 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man reviewing financial paperwork and loan documents at his dining table"
+imageAlt: "A midlife man reviewing financial paperwork and loan documents at his dining table"
 ---
 
 A father in his early fifties sits at the dining table with an education loan agreement, a currency conversion calculator, and a list of relatives he could ask if the numbers still don't add up by the time the semester fee is due. His son leaves for a master's programme abroad in six weeks. He is proud, genuinely, and also quietly terrified in a way he hasn't mentioned to anyone, including his wife.
 
-Sending a child abroad for higher education has become one of the biggest single financial commitments many Indian families make, often larger and more front-loaded than a home loan. This article looks specifically at why this particular financial pressure lands so hard on midlife men, what the real numbers look like, and how to carry it without quietly paying for it with your own health.
+Sending a child abroad for higher education has become one of the biggest single financial commitments many families make, often larger and more front-loaded than a home loan. This article looks specifically at why this particular financial pressure lands so hard on midlife men, what the real numbers look like, and how to carry it without quietly paying for it with your own health.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>

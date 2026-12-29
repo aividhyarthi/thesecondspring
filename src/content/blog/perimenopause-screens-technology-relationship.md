@@ -65,7 +65,7 @@ Some days you cannot put your phone down, scrolling for an hour without meaning 
 
 **If overwhelm is the bigger issue, permission to simply use screens less for a while is valid.** You do not owe every group chat, every notification, or every feed your immediate attention, and stepping back from some of it while your nervous system feels more reactive is a reasonable accommodation, not a failure to keep up.
 
-## In the Indian Context
+## In everyday life
 
 **Family WhatsApp groups carry a particular kind of pressure**, the expectation of quick replies, forwarded messages, and constant availability to extended family. It is entirely reasonable to mute a group during your working hours or your wind-down time in the evening and check it in a dedicated window instead, without that being read as disrespect, most relatives simply do not notice the difference in response time as much as we assume they will.
 

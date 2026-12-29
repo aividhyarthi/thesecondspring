@@ -59,7 +59,7 @@ If you've spent enough frustrated nights staring at the ceiling since perimenopa
 
 **Be realistic about timing.** Taking it right before you want to fall asleep is less effective for most people than taking it a little earlier in the evening, since it works as a signal preparing the body for sleep rather than an immediate switch.
 
-## In the Indian Context
+## In everyday life
 
 **Melatonin's regulatory status in India is worth understanding before you buy it.** Unlike in some countries where it is sold over the counter as a basic supplement, melatonin is technically available in India only by prescription in some formulations, while other melatonin-containing products are sold more loosely as supplements through pharmacies and online retailers. This inconsistency means the dose, purity, and even the accuracy of what's printed on the label can vary meaningfully between products, which is a real practical concern given India's generally loosely regulated supplement market. Buying from a reputable pharmacy, ideally with a doctor's specific recommendation on dose and brand, is a more reliable approach than ordering an imported bottle online without guidance.
 

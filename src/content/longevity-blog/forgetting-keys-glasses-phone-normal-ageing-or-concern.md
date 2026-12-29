@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1758272422634-e8ed8e252a14?w=1200&h=67
 imageAlt: "An older adult pausing thoughtfully at home while trying to recall where they placed something"
 ---
 
-Everyone who has turned 40 has had the moment: patting down pockets for a phone that is actually in your hand, retracing steps through the house for a set of keys, pushing glasses up onto your head only to go looking for them minutes later. It is such a universal experience that it has become something of a joke in Indian households, the running gag about "where did I keep it now." Mostly, it is nothing to worry about. But "mostly" is doing some work in that sentence, and it is worth knowing where the line actually sits.
+Everyone who has turned 40 has had the moment: patting down pockets for a phone that is actually in your hand, retracing steps through the house for a set of keys, pushing glasses up onto your head only to go looking for them minutes later. It is such a universal experience that it has become something of a joke in households, the running gag about "where did I keep it now." Mostly, it is nothing to worry about. But "mostly" is doing some work in that sentence, and it is worth knowing where the line actually sits.
 
 This is not about alarming anyone over an ordinary slip. It is about giving a clear, honest answer to a question a lot of people quietly wonder about and rarely ask out loud.
 

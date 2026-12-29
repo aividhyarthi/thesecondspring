@@ -57,7 +57,7 @@ Hormone tests are useful for specific situations, ruling out other conditions su
 
 **Seek a second opinion if you feel dismissed rather than assessed.** A doctor saying "your tests are normal" as a full stop, without discussing your symptom pattern, is different from a doctor who reviews everything together and reaches a considered opinion.
 
-## In the Indian Context
+## In everyday life
 
 Many diagnostic labs in India will run an FSH or full hormone panel readily and relatively affordably (often ₹800 to ₹2,500 depending on the panel and city), and it is common for women to be handed a "normal" printout with little context on what that number does and does not mean at this life stage. Because family and even some general physicians can treat a normal report as reassurance that "nothing is wrong," women can end up feeling both unwell and unheard at the same time. Seeking out a gynaecologist with specific experience in perimenopause, rather than relying on the report alone, makes a real difference here; ask directly whether they diagnose perimenopause primarily from symptoms or primarily from labs, since the answer tells you a great deal about how that conversation will go.
 

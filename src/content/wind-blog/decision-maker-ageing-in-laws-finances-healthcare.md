@@ -1,6 +1,6 @@
 ---
 title: "Becoming the Decision-Maker for Your In-Laws: Finances, Healthcare, and the Hormonal Toll"
-description: "Many Indian men in midlife quietly become the primary decision-maker for their ageing in-laws' money and medical care, often with little acknowledgment. Here's the hidden strain, and how to manage it."
+description: "Many men in midlife quietly become the primary decision-maker for their ageing in-laws' money and medical care, often with little acknowledgment. Here's the hidden strain, and how to manage it."
 pubDate: 2026-09-18T08:16:17Z
 author: "Arjun Mehta"
 tags: ["caregiving", "in-laws", "financial stress", "family", "mood", "testosterone", "andropause", "midlife health"]
@@ -12,7 +12,7 @@ imageAlt: "An older couple reviewing documents at a table with a younger family 
 
 When Arvind's father-in-law had a stroke, the family naturally turned to Arvind, the son-in-law with the steady job and the calm head, to sort out the hospital bills, the insurance claims, and eventually the property paperwork that hadn't been touched in a decade. His wife was too distraught to manage it. Her brother lived abroad. Arvind, at 51, became the de facto decision-maker for a household that wasn't technically his, on top of managing his own parents and his own declining energy.
 
-This is an increasingly common but rarely named role for midlife Indian men: becoming the practical authority over an in-law's finances and healthcare, often by default rather than by any formal arrangement. It carries real weight, real stress, and often no acknowledgment at all, and it lands at exactly the life stage when a man's own hormonal and physical resilience is already declining.
+This is an increasingly common but rarely named role for midlife men in India: becoming the practical authority over an in-law's finances and healthcare, often by default rather than by any formal arrangement. It carries real weight, real stress, and often no acknowledgment at all, and it lands at exactly the life stage when a man's own hormonal and physical resilience is already declining.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -28,7 +28,7 @@ This is an increasingly common but rarely named role for midlife Indian men: bec
 
 ## Why does this responsibility so often land on the son-in-law?
 
-**In many Indian families, the son-in-law is seen as the "outsider with the steady head": less emotionally entangled than the biological children, often financially literate, and available.** When an ageing in-law's health crisis or financial complexity hits, it's frequently easier for the family to lean on him than to have a harder conversation about which sibling should take the lead, particularly if the wife's siblings live in another city or abroad.
+**In many families, the son-in-law is seen as the "outsider with the steady head": less emotionally entangled than the biological children, often financially literate, and available.** When an ageing in-law's health crisis or financial complexity hits, it's frequently easier for the family to lean on him than to have a harder conversation about which sibling should take the lead, particularly if the wife's siblings live in another city or abroad.
 
 This isn't inherently unfair, and many men take on the role willingly out of genuine care for their in-laws. **What makes it heavier is the lack of formal acknowledgment.** There's rarely an explicit conversation establishing that this is now his job, what its boundaries are, or how long it's expected to last. He simply becomes the person everyone calls, indefinitely, without the authority or recognition that a formally appointed decision-maker would have.
 

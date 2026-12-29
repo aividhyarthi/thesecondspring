@@ -4,7 +4,7 @@ description: "Perimenopausal hormonal changes can begin in the late 30s. Here's 
 pubDate: 2026-05-27
 author: "Meera Pillai"
 image: "https://images.unsplash.com/photo-1531983412531-1f49a365ffed?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman in her late 30s sitting by a window in soft morning light"
+imageAlt: "woman in India in her late 30s sitting by a window in soft morning light"
 tags: ["symptoms", "perimenopause", "30s", "early perimenopause", "hormones"]
 readTime: "8 min read"
 ---
@@ -13,7 +13,7 @@ Yes, perimenopause symptoms can begin in your 30s. This is not widely known in I
 
 ## Can Perimenopause Really Start in Your 30s?
 
-Perimenopause is not a single event, it is a gradual hormonal transition that begins years, sometimes a decade, before the final menstrual period. In India, the average menopause age is 46 to 47. Working backward, the earliest hormonal changes (primarily declining progesterone and less reliable ovulation) can begin in the late 30s for many Indian women.
+Perimenopause is not a single event, it is a gradual hormonal transition that begins years, sometimes a decade, before the final menstrual period. In India, the average menopause age is 46 to 47. Working backward, the earliest hormonal changes (primarily declining progesterone and less reliable ovulation) can begin in the late 30s for many women in India.
 
 This is not the same as premature ovarian insufficiency (POI), which involves actual ovarian failure before age 40. What happens in the late 30s is subtler: cycles may still be regular, but the hormonal quality of those cycles is changing. Progesterone is produced in smaller amounts. Anovulatory cycles (where no egg is released despite bleeding) become more frequent. The result is a symptom pattern that mimics perimenopause in every way, because that is exactly what it is.
 
@@ -103,7 +103,7 @@ Three things combine to make perimenopause in the late 30s chronically under-dia
 
 **1. Blood tests are misleading**: Thyroid tests and haemoglobin checks are the default investigations for symptoms like fatigue, mood changes, and cycle changes. FSH and oestradiol are rarely checked. Normal thyroid results cause the investigation to stop, even when symptoms persist.
 
-**2. The "too young" response**: Many women report being told they are "too young for perimenopause" when they raise the possibility with their gynaecologist. The global average menopause age of 51 is often used as a reference, even though Indian women's average is 46 to 47, meaning perimenopause begins earlier.
+**2. The "too young" response**: Many women report being told they are "too young for perimenopause" when they raise the possibility with their gynaecologist. The global average menopause age of 51 is often used as a reference, even though women in India's average is 46 to 47, meaning perimenopause begins earlier.
 
 **3. All symptoms are attributed to stress**: In India, the symptom profile of early perimenopausal hormonal change (sleep disruption, mood changes, anxiety, fatigue) maps perfectly onto "too much stress." The hormonal explanation is invisible.
 
@@ -167,7 +167,7 @@ If symptoms are significantly affecting your daily life, speak to a gynaecologis
 ## Frequently Asked Questions
 
 **Can perimenopause start at 35?**
-Yes. While perimenopause most commonly begins between 40 and 45 for Indian women, the earliest hormonal shifts (declining progesterone and less reliable ovulation) can begin in the mid-to-late 30s. If you are 35 with clearly worsening PMS, heavier periods, and new sleep disruption, early perimenopausal changes are a plausible explanation.
+Yes. While perimenopause most commonly begins between 40 and 45 for women in India, the earliest hormonal shifts (declining progesterone and less reliable ovulation) can begin in the mid-to-late 30s. If you are 35 with clearly worsening PMS, heavier periods, and new sleep disruption, early perimenopausal changes are a plausible explanation.
 
 **How do I know if it's perimenopause or stress at 37?**
 Both cause sleep disruption, mood changes, and fatigue. The distinguishing feature of perimenopausal symptoms is that they correlate with your menstrual cycle (worst in the premenstrual week, briefly better when bleeding begins) and build progressively over months. Stress symptoms track external circumstances. A symptom diary over two to three months will usually clarify the pattern.

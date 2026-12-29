@@ -5,7 +5,7 @@ pubDate: 2025-05-26
 updatedDate: 2026-11-01
 author: "Meera Pillai"
 image: "https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman doctor in a medical consultation setting"
+imageAlt: "Woman doctor in a medical consultation setting"
 tags: ["perimenopause", "water retention", "oedema", "symptoms", "hormones", "diet"]
 readTime: "9 min read"
 ---
@@ -80,7 +80,7 @@ Conditions that can cause oedema and need to be ruled out include:
 
 **Kidney disease.** The kidneys regulate fluid balance; impaired kidneys can cause significant oedema. A basic renal panel (urea, creatinine) and urine test can screen for this.
 
-**Thyroid dysfunction.** Hypothyroidism (underactive thyroid) causes a specific type of tissue thickening called myxoedema, which can look like water retention. Thyroid conditions are common in Indian women over 40. A TSH blood test will screen for this.
+**Thyroid dysfunction.** Hypothyroidism (underactive thyroid) causes a specific type of tissue thickening called myxoedema, which can look like water retention. Thyroid conditions are common in women in India over 40. A TSH blood test will screen for this.
 
 **Venous insufficiency.** Weakened valves in the leg veins allow blood to pool in the lower legs, causing swelling and sometimes varicose veins. This is a structural issue that worsens with prolonged standing or sitting.
 
@@ -88,13 +88,13 @@ If you have any of these symptoms alongside your fluid retention, see a doctor r
 
 ## What Actually Helps Perimenopause Water Retention
 
-The good news is that perimenopause-driven water retention responds well to dietary and lifestyle changes. The following are evidence-based interventions with practical application in an Indian context.
+The good news is that perimenopause-driven water retention responds well to dietary and lifestyle changes. The following are evidence-based interventions with practical application.
 
 ### Reduce Dietary Salt
 
-This is the highest-impact dietary change. Indian diets can be significantly high in sodium, not just from table salt, but from:
+This is the highest-impact dietary change. Diets can be significantly high in sodium, not just from table salt, but from:
 
-- **Pickles (achar)**, among the saltiest foods in the Indian diet
+- **Pickles (achar)**, among the saltiest foods in the diet
 - **Papads**, high salt content, often eaten daily
 - **Packaged namkeen, biscuits, and snacks**
 - **Processed and canned foods**
@@ -104,10 +104,10 @@ Reducing these specifically (rather than eliminating salt from home-cooked food 
 
 ### Increase Potassium-Rich Foods
 
-Potassium opposes sodium in the body's fluid balance system. Higher potassium intake promotes sodium excretion and helps reduce fluid retention. Good Indian sources of potassium include:
+Potassium opposes sodium in the body's fluid balance system. Higher potassium intake promotes sodium excretion and helps reduce fluid retention. Good sources of potassium include:
 
 - **Bananas**, widely available, affordable, and potassium-dense
-- **Coconut water**, an excellent natural source of potassium and electrolytes; particularly useful in the Indian climate
+- **Coconut water**, an excellent natural source of potassium and electrolytes; particularly useful in the climate
 - **Sweet potato (shakarkandi)**, one of the most potassium-rich root vegetables
 - **Tomatoes, spinach, dal, and rajma**, all good everyday sources
 - **Citrus fruits**, mosambi (sweet lime) and oranges are useful
@@ -118,7 +118,7 @@ Building more of these into daily meals is both practical and beneficial.
 
 Many women reduce water intake when they feel bloated or puffy, reasoning that drinking less water will reduce the water in their tissues. This is the opposite of helpful.
 
-When the body is dehydrated, it retains water more aggressively as a protective mechanism. Staying well hydrated (8–10 glasses of water daily, more in hot Indian summers) signals to the body that water is available and reduces the hormonal drive to hoard it. Adequate hydration also supports kidney function, which helps clear excess sodium and fluid.
+When the body is dehydrated, it retains water more aggressively as a protective mechanism. Staying well hydrated (8–10 glasses of water daily, more in hot summers) signals to the body that water is available and reduces the hormonal drive to hoard it. Adequate hydration also supports kidney function, which helps clear excess sodium and fluid.
 
 Avoid substituting water with chai or coffee alone, both have mild diuretic effects but do not hydrate as effectively as plain water, and excess caffeine can worsen the sleep disruption that drives cortisol and fluid retention.
 
@@ -138,7 +138,7 @@ Elevating the legs above heart level for 20–30 minutes in the evening (lying d
 
 Magnesium plays a role in fluid balance regulation and has been associated with reduced fluid retention in some studies. Evidence in this specific area is still developing, but magnesium deficiency is common and the dietary sources are beneficial across multiple dimensions.
 
-Indian foods rich in magnesium include: almonds, cashews, sunflower seeds, dark leafy greens (palak, methi), dark chocolate, and whole grains such as bajra and jowar.
+Foods rich in magnesium include: almonds, cashews, sunflower seeds, dark leafy greens (palak, methi), dark chocolate, and whole grains such as bajra and jowar.
 
 ### Manage Stress and Sleep
 
@@ -146,7 +146,7 @@ As described above, cortisol is a direct driver of fluid retention. Managing cor
 
 Perimenopause-specific sleep disruption (from night sweats, anxiety, and waking in the early hours) responds to both lifestyle interventions (cool room, consistent sleep schedule, limiting screen time before bed) and, in some cases, medical treatment. Addressing the sleep disruption is not just about rest; it is a direct intervention for fluid retention and multiple other perimenopausal symptoms.
 
-Yoga, pranayama (particularly longer exhale breathing such as 4-7-8 breathing or anulom vilom), and mindfulness practices are all well-suited to an Indian context and are effective cortisol regulators.
+Yoga, pranayama (particularly longer exhale breathing such as 4-7-8 breathing or anulom vilom), and mindfulness practices are all well-suited to an Everyday Life and are effective cortisol regulators.
 
 ### A Note on Diuretics (Water Tablets)
 

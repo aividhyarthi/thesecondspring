@@ -47,7 +47,7 @@ The family WhatsApp group used to be background noise, a few good-morning messag
 
 **A brief, matter-of-fact explanation usually works better than either silent withdrawal or an elaborate justification.** Something like, "I'm muting notifications during work hours and checking in the evening instead, nothing's wrong, I just need fewer interruptions during the day," said once to close family, tends to be accepted without much fuss. Most relatives genuinely don't track your response time as closely as you imagine they do, and a reply that comes six hours later instead of twenty minutes rarely registers as a slight once they understand it's a general habit rather than something aimed at them specifically. If a particular relative does take it personally, that's a conversation worth having directly and kindly, rather than a reason to abandon the boundary altogether.
 
-## In the Indian Context
+## In everyday life
 
 **Joint-family WhatsApp groups often carry an unspoken expectation that quick replies signal respect and closeness, particularly toward elders, which can make muting one feel more fraught than it would in a smaller or less tightly connected family structure.** Framing a boundary around practicality rather than preference, "my phone buzzes constantly during work hours and I'm trying to focus better," tends to land more easily than a boundary framed purely around personal need, even though both are equally valid reasons. If forwards about perimenopause or menopause remedies are circulating in your family group, sharing one accurate, reassuring article occasionally, from a source like this one, can sometimes do more good than repeatedly correcting individual claims, without it becoming an ongoing point of friction.
 

@@ -18,7 +18,7 @@ This article looks at what spermidine actually is, what autophagy means in plain
 <p class="tldr-label">Quick Answer</p>
 <p>Spermidine is a naturally occurring compound found in foods like soybean products, mushrooms, and aged cheese, and it is involved in a cellular recycling process called autophagy that tends to decline with age. Early human studies on spermidine supplements are promising but small, short, and not yet conclusive, so current evidence supports getting spermidine through food rather than paying for a supplement with uncertain quality and dosing. Anyone considering it should talk to a doctor first, especially if they take other medications.</p>
 <ul>
-<li>Spermidine occurs naturally in many foods, including Indian staples like soybean (and fermented soy products), mushrooms, and whole grains</li>
+<li>Spermidine occurs naturally in many foods, including staples like soybean (and fermented soy products), mushrooms, and whole grains</li>
 <li>Autophagy is real, Nobel-recognised cell biology, but "boosting" it with a supplement is a much less certain claim</li>
 <li>Human trials on spermidine supplements are few, small, and mostly short-term</li>
 <li>India's supplement market is loosely regulated, so quality and actual spermidine content can vary between brands</li>
@@ -51,17 +51,17 @@ There is, as of now, no large, long-term, independent randomised trial showing t
 </div>
 </div>
 
-## Can you get spermidine from Indian food sources instead?
+## Can you get spermidine from food sources instead?
 
-Yes, and for most people this is the more sensible path right now. **Several foods already common in Indian kitchens are naturally rich in spermidine**, including soybean and soy products, mushrooms, whole wheat, certain lentils, and fermented foods. Getting it this way avoids the uncertainty of supplement dosing and comes bundled with fibre, protein, and other nutrients that a capsule cannot replicate.
+Yes, and for most people this is the more sensible path right now. **Several foods already common in kitchens are naturally rich in spermidine**, including soybean and soy products, mushrooms, whole wheat, certain lentils, and fermented foods. Getting it this way avoids the uncertainty of supplement dosing and comes bundled with fibre, protein, and other nutrients that a capsule cannot replicate.
 
 | Food source | Typical availability in India | Spermidine content |
 |---|---|---|
 | Soybean and soy products (tofu, soy chunks) | Widely available | High |
 | Mushrooms | Common in most cities | High |
-| Whole wheat and wheat germ | Staple in most Indian diets | Moderate to high |
+| Whole wheat and wheat germ | Staple in most diets | Moderate to high |
 | Green peas and certain legumes | Seasonal, widely available | Moderate |
-| Aged cheeses | Less common in traditional Indian cooking | High, where consumed |
+| Aged cheeses | Less common in traditional cooking | High, where consumed |
 
 ## Should you consider a spermidine supplement after 40?
 

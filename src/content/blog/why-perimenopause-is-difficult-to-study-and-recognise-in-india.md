@@ -28,7 +28,7 @@ The review found considerable variation in the way studies identified reproducti
 
 Most included studies were cross-sectional. Only seven studies, or 7.8%, were longitudinal, and four, or 4.4%, were nationally representative.
 
-These figures describe the studies included in the review. They are not estimates of how many Indian women experience perimenopause, nor do they measure how often Indian clinicians diagnose it correctly.
+These figures describe the studies included in the review. They are not estimates of how many women experience perimenopause, nor do they measure how often clinicians diagnose it correctly.
 
 ## Why does the way researchers classify perimenopause matter?
 
@@ -42,7 +42,7 @@ That creates several problems.
 
 **Symptoms can be attributed to the wrong stage.** If reproductive stage is not classified consistently, researchers may not know whether a finding is associated with early transition, late transition or postmenopause.
 
-**Local evidence becomes harder to interpret.** Indian studies need to describe who was included, how reproductive stage was assessed and which population the results represent.
+**Local evidence becomes harder to interpret.** studies from India need to describe who was included, how reproductive stage was assessed and which population the results represent.
 
 **Clinical recommendations have a weaker local evidence base.** Research can inform care only when the population and methods are clear enough to understand what the findings apply to.
 
@@ -56,13 +56,13 @@ The review argues that wider use of standardised frameworks such as STRAW+10 cou
 
 ## What does this mean for women in India?
 
-The review is about low- and middle-income countries as a group. It does not establish that every Indian study has used inconsistent methods, and it does not measure the accuracy of diagnosis in Indian hospitals.
+The review is about low- and middle-income countries as a group. It does not establish that every study has used inconsistent methods, and it does not measure the accuracy of diagnosis in hospitals.
 
-But it raises questions that matter for Indian research and healthcare.
+But it raises questions that matter for research from India and healthcare.
 
 India is not one uniform population. Women live in different regions, speak different languages, have different access to healthcare and may have very different experiences of work, nutrition, chronic illness and family responsibilities. Studies need to describe these differences rather than treating all midlife women as one group.
 
-A stronger Indian evidence base would include women from different states, income groups, rural and urban settings, and social backgrounds. It would follow women over time, record menstrual patterns carefully and explain how reproductive stage was determined.
+A stronger evidence base would include women from different states, income groups, rural and urban settings, and social backgrounds. It would follow women over time, record menstrual patterns carefully and explain how reproductive stage was determined.
 
 ## Does a changing period mean you are in perimenopause?
 
@@ -72,7 +72,7 @@ A clinician can assess menstrual history, age, symptoms and relevant medical his
 
 Very heavy bleeding, bleeding between periods, bleeding after sex or bleeding after menopause should not automatically be attributed to perimenopause. These symptoms deserve medical assessment.
 
-## What better Indian perimenopause research should look like
+## What better perimenopause research should look like
 
 The review points towards a practical research agenda:
 
@@ -107,7 +107,7 @@ No. It examined research methods in low- and middle-income countries. It did not
 
 There is no single blood test that confirms perimenopause in every woman. Assessment depends on age, menstrual history, symptoms and clinical context.
 
-### Why do Indian studies need to include different communities?
+### Why do studies from India need to include different communities?
 
 Women's health experiences and access to care vary by geography, income, work, health conditions and other factors. Diverse studies are needed before findings can be applied confidently across the country.
 

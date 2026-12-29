@@ -64,9 +64,9 @@ Somewhere in the middle of hot flashes, irregular periods, and brain fog, an une
 
 **Talk to someone who will not immediately try to fix or minimise it.** A friend who rushes to say "but you didn't even want more kids" is trying to help, but it can land as dismissal. What tends to help more is someone who can simply say, "that makes sense, tell me more."
 
-## In the Indian Context
+## In everyday life
 
-In many Indian families, a woman's value and identity have historically been tied closely to her fertility and her role as a mother, which can make this particular grief feel especially loaded, even for women who consciously reject that framing intellectually. Extended family conversations rarely make space for this kind of loss; a mother-in-law or aunt is far more likely to comment on menopause as simply "periods finally stopping, good riddance" than to ask how you are feeling about it. If you do not have anyone in your immediate circle who understands this, [our community](/community) includes other Indian women navigating the same quiet transition, often for the first time putting words to something they assumed only they felt.
+In many families, a woman's value and identity have historically been tied closely to her fertility and her role as a mother, which can make this particular grief feel especially loaded, even for women who consciously reject that framing intellectually. Extended family conversations rarely make space for this kind of loss; a mother-in-law or aunt is far more likely to comment on menopause as simply "periods finally stopping, good riddance" than to ask how you are feeling about it. If you do not have anyone in your immediate circle who understands this, [our community](/community) includes other women in India navigating the same quiet transition, often for the first time putting words to something they assumed only they felt.
 
 | If you are feeling | It may help to try |
 |---|---|

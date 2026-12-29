@@ -64,9 +64,9 @@ When people talk about hormone therapy for perimenopause, the conversation almos
 
 **Ask about cost directly.** Because this is a specialised, less standardised treatment, costs can vary considerably between clinics; it is fair to ask upfront rather than assume.
 
-## In the Indian Context
+## In everyday life
 
-Testosterone therapy for women is genuinely uncommon in Indian clinical practice, and many capable gynaecologists have simply never prescribed it, which is different from it being unsafe or unavailable. If your doctor is unfamiliar with it, that is worth naming directly rather than assuming it means the option does not exist for you; asking "would you be comfortable prescribing this, or could you refer me to someone who does" is a reasonable, non-confrontational way to move the conversation forward. Cultural discomfort discussing low libido openly, especially across generations within a joint family, can also make women reluctant to even raise the topic with a doctor; it is worth remembering that persistent, distressing low desire is a legitimate medical symptom, not a personal failing, and a specialist appointment is a private, one-on-one conversation, not something you need to explain to anyone else.
+Testosterone therapy for women is genuinely uncommon in clinical practice, and many capable gynaecologists have simply never prescribed it, which is different from it being unsafe or unavailable. If your doctor is unfamiliar with it, that is worth naming directly rather than assuming it means the option does not exist for you; asking "would you be comfortable prescribing this, or could you refer me to someone who does" is a reasonable, non-confrontational way to move the conversation forward. Cultural discomfort discussing low libido openly, especially across generations within a joint family, can also make women reluctant to even raise the topic with a doctor; it is worth remembering that persistent, distressing low desire is a legitimate medical symptom, not a personal failing, and a specialist appointment is a private, one-on-one conversation, not something you need to explain to anyone else.
 
 | Aspect | What to know |
 |---|---|

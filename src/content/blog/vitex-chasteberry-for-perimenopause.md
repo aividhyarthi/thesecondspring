@@ -56,7 +56,7 @@ Vitex agnus-castus, usually sold as vitex or chasteberry, turns up in nearly eve
 | Soy isoflavones (food) | Phytoestrogen | Modest, fairly consistent across diet studies | Rapid, significant symptom relief |
 | Hormone therapy | Direct hormone replacement | Hot flashes, night sweats, several other symptoms | N/A, well established |
 
-## In the Indian Context: A Common "Hormone Balance" Blend Ingredient
+## In everyday life: A Common "Hormone Balance" Blend Ingredient
 
 **Vitex is widely sold across India both as a standalone supplement and, more often, as one ingredient within multi-herb "hormone balance" or "women's wellness" blends that also include shatavari, ashwagandha, and sometimes evening primrose oil.** As with most herbal supplements sold in this category, India's loosely regulated supplement market means the actual standardised extract content can vary meaningfully between brands, and a product that lists vitex on the label does not guarantee a clinically relevant dose. If cyclical symptoms like premenstrual breast tenderness or mood changes are your main concern, and your cycles are still relatively regular, vitex has more evidence behind it than if your main complaint is hot flashes in later perimenopause. Either way, tell your gynaecologist what you are taking, particularly if you are also being evaluated for, or already on, hormone therapy or contraception.
 

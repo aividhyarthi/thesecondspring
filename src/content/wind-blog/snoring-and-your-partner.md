@@ -22,7 +22,7 @@ This article looks at why snoring gets worse in midlife, what it can signal abou
 <li>A partner's sleep quality often suffers as much as, or more than, the snorer's own</li>
 <li>Loud snoring with breathing pauses can indicate obstructive sleep apnoea, not just noise</li>
 <li>Sleep apnoea and low testosterone frequently occur together and can worsen each other</li>
-<li>Separate sleeping arrangements due to snoring are common in Indian households and worth addressing directly rather than quietly</li>
+<li>Separate sleeping arrangements due to snoring are common in households and worth addressing directly rather than quietly</li>
 </ul>
 </div>
 
@@ -34,7 +34,7 @@ This article looks at why snoring gets worse in midlife, what it can signal abou
 
 ## What is this actually doing to your partner?
 
-**It's easy to treat snoring as the snorer's problem alone, but the sleep disruption often lands harder on the partner.** A spouse lying next to loud, irregular snoring frequently experiences fragmented sleep and daytime fatigue of her own, even though she's not the one being diagnosed with anything. Over time this contributes to irritability and, in many Indian households, a quiet move to separate rooms nobody quite wants to discuss openly.
+**It's easy to treat snoring as the snorer's problem alone, but the sleep disruption often lands harder on the partner.** A spouse lying next to loud, irregular snoring frequently experiences fragmented sleep and daytime fatigue of her own, even though she's not the one being diagnosed with anything. Over time this contributes to irritability and, in many households, a quiet move to separate rooms nobody quite wants to discuss openly.
 
 **Separate sleeping arrangements because of snoring are common and not a sign of relationship failure.** But without an honest conversation about why, or any attempt to address the underlying cause, it can become a source of distance that has little to do with the marriage and everything to do with an unaddressed physical issue.
 

@@ -7,7 +7,7 @@ tags: ["fine motor skills", "handwriting", "confidence", "testosterone", "androp
 readTime: "6 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man's hand pausing over a signature line on an official document"
+imageAlt: "A midlife man's hand pausing over a signature line on an official document"
 ---
 
 It's a small, private moment: signing a loan document, a property paper, or a form at the sub-registrar's office, and noticing your hand isn't as steady as it used to be. The signature looks a little different from the one on your PAN card from fifteen years ago, slightly shakier, slightly slower. Nobody else in the room notices. You do. For many midlife men, this quiet loss of confidence in something as basic as handwriting is more unsettling than it should be, and testosterone decline is often part of what's actually going on underneath it.
@@ -20,7 +20,7 @@ This article looks at why fine motor control and hand steadiness can shift in mi
 <ul>
 <li>Fine motor precision naturally declines somewhat with age, independent of any hormone</li>
 <li>Lower testosterone contributes to reduced grip and forearm muscle strength, which affects pen control</li>
-<li>Most Indian professionals write by hand far less than a decade ago, and skills get rusty from disuse</li>
+<li>Most professionals write by hand far less than a decade ago, and skills get rusty from disuse</li>
 <li>A gradually shakier signature is usually benign; a sudden change or a resting tremor is not</li>
 <li>Grip strength exercises and simply writing more often can meaningfully improve hand steadiness</li>
 </ul>
@@ -36,7 +36,7 @@ This article looks at why fine motor control and hand steadiness can shift in mi
 
 ### The disuse factor nobody mentions
 
-**Most Indian professionals in their 40s and 50s simply write by hand far less than they did a decade or two ago.** Digital signatures, typing, and touchscreens have quietly replaced the daily handwriting practice that used to keep the small muscles of the hand sharp. A skill you rarely use gets rusty, the same way your handwriting would look different after a long illness kept you from writing for weeks, except this decline happens slowly enough that you don't notice it until a bank clerk asks you to sign again because it "doesn't quite match."
+**Most professionals in their 40s and 50s simply write by hand far less than they did a decade or two ago.** Digital signatures, typing, and touchscreens have quietly replaced the daily handwriting practice that used to keep the small muscles of the hand sharp. A skill you rarely use gets rusty, the same way your handwriting would look different after a long illness kept you from writing for weeks, except this decline happens slowly enough that you don't notice it until a bank clerk asks you to sign again because it "doesn't quite match."
 
 ## Is this something to worry about?
 

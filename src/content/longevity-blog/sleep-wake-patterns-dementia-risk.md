@@ -89,7 +89,7 @@ This study did not test an eight-hour sleep target or show that a specific durat
 
 The researchers examined the sleep-wake cycle as a combination of rest-activity rhythms, daytime movement, sleep and chronotype. Some risk patterns involved both low activity and disrupted sleep.
 
-**Does the study apply directly to Indian adults?**
+**Does the study apply directly to adults in India?**
 
 Not necessarily. It used a UK cohort. Similar research in more diverse populations is needed before drawing population-specific conclusions.
 

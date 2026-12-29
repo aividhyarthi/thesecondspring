@@ -45,7 +45,7 @@ Walk into almost any pharmacy or scroll through any online supplement store in I
 <div class="ig">
 <div class="ig-head">TRIBULUS: MARKETING CLAIM VS. ACTUAL EVIDENCE</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-muted">Marketing claim</span><span>Widely sold and promoted as a natural testosterone booster across Indian supplement shelves</span></div>
+<div class="ig-row"><span class="ig-fill-muted">Marketing claim</span><span>Widely sold and promoted as a natural testosterone booster across supplement shelves</span></div>
 <div class="ig-row"><span class="ig-fill-peach">What the research shows</span><span>Most well-controlled studies find no significant testosterone increase in men</span></div>
 <div class="ig-row"><span class="ig-fill-green">What's slightly more plausible</span><span>A possible modest effect on libido, through a mechanism separate from testosterone</span></div>
 </div>
@@ -53,7 +53,7 @@ Walk into almost any pharmacy or scroll through any online supplement store in I
 
 ## Is it safe to try, even without strong testosterone evidence?
 
-**Tribulus terrestris is generally considered reasonably well tolerated in short-term use for most healthy adults, but "reasonably well tolerated" is not the same as "risk-free for everyone."** It has documented mild diuretic effects, which matters for anyone with kidney conditions or who is on other medications affecting fluid balance. **There are also case reports, though rare, of liver effects with certain tribulus products, and as with most herbal supplements sold in India, quality, standardisation, and actual tribulus content can vary meaningfully between brands, since India's supplement market does not regulate herbal products with the same rigour as prescription medication.** Independent testing of herbal supplements in the Indian market has periodically found gaps between labelled and actual ingredient content, which is a reason for realistic caution rather than blanket avoidance.
+**Tribulus terrestris is generally considered reasonably well tolerated in short-term use for most healthy adults, but "reasonably well tolerated" is not the same as "risk-free for everyone."** It has documented mild diuretic effects, which matters for anyone with kidney conditions or who is on other medications affecting fluid balance. **There are also case reports, though rare, of liver effects with certain tribulus products, and as with most herbal supplements sold in India, quality, standardisation, and actual tribulus content can vary meaningfully between brands, since India's supplement market does not regulate herbal products with the same rigour as prescription medication.** Independent testing of herbal supplements in the market has periodically found gaps between labelled and actual ingredient content, which is a reason for realistic caution rather than blanket avoidance.
 
 **If you are on testosterone replacement therapy or being evaluated for low testosterone, tell your doctor before adding tribulus or any other supplement.** This matters particularly here, since a man might reasonably but mistakenly attribute a change in how he feels to tribulus rather than to his actual prescribed treatment or another factor entirely, complicating how his care is monitored and interpreted.
 

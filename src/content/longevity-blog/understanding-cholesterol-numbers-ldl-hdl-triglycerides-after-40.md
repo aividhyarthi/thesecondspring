@@ -12,16 +12,16 @@ imageAlt: "A doctor reviewing a medical report with a patient in a clinic"
 
 Most people get their first lipid profile somewhere around 40, often as part of a routine checkup, and are handed back a report with four or five numbers and a column of reference ranges that mean very little without explanation. "Your LDL is a bit high" is a common sentence to hear from a doctor, but what does that actually mean for your health, and what, if anything, should you do about it?
 
-This article walks through what a standard cholesterol test actually measures, what the numbers mean, and how doctors in India generally think about them after 40, including why heart disease risk in Indian adults does not always track the way global guidelines assume.
+This article walks through what a standard cholesterol test actually measures, what the numbers mean, and how doctors in India generally think about them after 40, including why heart disease risk in adults in India does not always track the way global guidelines assume.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>A lipid profile measures total cholesterol, LDL ("bad") cholesterol, HDL ("good") cholesterol, and triglycerides, and together these numbers help estimate your risk of heart disease over time. Lower LDL and triglycerides are generally better, higher HDL is generally better, but your doctor interprets these numbers alongside your age, blood pressure, diabetes status, and family history, not in isolation. Indian adults tend to develop heart disease earlier and with lower cholesterol thresholds than Western guidelines were originally built around, which is part of why regular testing after 40 matters.</p>
+<p>A lipid profile measures total cholesterol, LDL ("bad") cholesterol, HDL ("good") cholesterol, and triglycerides, and together these numbers help estimate your risk of heart disease over time. Lower LDL and triglycerides are generally better, higher HDL is generally better, but your doctor interprets these numbers alongside your age, blood pressure, diabetes status, and family history, not in isolation. adults in India tend to develop heart disease earlier and with lower cholesterol thresholds than Western guidelines were originally built around, which is part of why regular testing after 40 matters.</p>
 <ul>
 <li>LDL cholesterol contributes to artery plaque buildup; lower is generally better</li>
 <li>HDL cholesterol helps clear cholesterol from the bloodstream; higher is generally better</li>
 <li>Triglycerides reflect stored fat in the blood and are closely tied to diet and blood sugar</li>
-<li>Indian adults often show heart disease risk at lower LDL levels than international averages suggest</li>
+<li>adults in India often show heart disease risk at lower LDL levels than international averages suggest</li>
 <li>Numbers alone do not decide treatment; your doctor looks at your overall risk profile</li>
 </ul>
 </div>
@@ -36,11 +36,11 @@ This article walks through what a standard cholesterol test actually measures, w
 
 ### HDL: the protective one
 
-**HDL, or "good cholesterol," works in something closer to the opposite direction, helping transport excess cholesterol away from artery walls and back to the liver for processing.** Higher HDL is generally protective, and levels tend to be influenced by physical activity, body weight, and smoking status, among other factors. Interestingly, South Asian populations, including Indian adults, tend to show lower average HDL levels than some other populations, which is one of several reasons cardiologists in India often treat Indian patients as a somewhat higher cardiovascular risk group even at cholesterol levels that might look unremarkable on a Western reference chart.
+**HDL, or "good cholesterol," works in something closer to the opposite direction, helping transport excess cholesterol away from artery walls and back to the liver for processing.** Higher HDL is generally protective, and levels tend to be influenced by physical activity, body weight, and smoking status, among other factors. Interestingly, South Asian populations, including adults in India, tend to show lower average HDL levels than some other populations, which is one of several reasons cardiologists in India often treat patients as a somewhat higher cardiovascular risk group even at cholesterol levels that might look unremarkable on a Western reference chart.
 
 ### Triglycerides: the diet-sensitive number
 
-**Triglycerides measure fat circulating in your blood, and this number responds fairly quickly to diet, body weight, alcohol intake, and blood sugar control.** High triglycerides are strongly linked to insulin resistance and are common in people with central (abdominal) weight gain, a pattern that is especially prevalent in Indian adults even at body weights that would not be classified as obese by international standards.
+**Triglycerides measure fat circulating in your blood, and this number responds fairly quickly to diet, body weight, alcohol intake, and blood sugar control.** High triglycerides are strongly linked to insulin resistance and are common in people with central (abdominal) weight gain, a pattern that is especially prevalent in adults even at body weights that would not be classified as obese by international standards.
 
 | Measure | Generally desirable | Borderline | High |
 |---|---|---|---|
@@ -51,18 +51,18 @@ This article walks through what a standard cholesterol test actually measures, w
 
 *These ranges are general reference points, not a diagnosis. Your doctor interprets your actual numbers alongside your personal and family medical history.*
 
-## Why Indian adults are often treated as higher risk
+## Why adults in India are often treated as higher risk
 
 <div class="ig">
 <div class="ig-head">WHY "NORMAL" NUMBERS CAN STILL MEAN HIGHER RISK IN INDIA</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-green">Lower average HDL</span><span>Many Indian adults have naturally lower HDL levels than Western population averages</span></div>
+<div class="ig-row"><span class="ig-fill-green">Lower average HDL</span><span>Many adults in India have naturally lower HDL levels than Western population averages</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Higher triglyceride tendency</span><span>Central weight gain and insulin resistance are common even at a normal body mass index</span></div>
-<div class="ig-row"><span class="ig-fill-muted">Earlier heart disease onset</span><span>Heart attacks in Indian adults tend to occur roughly a decade earlier on average than in many Western populations</span></div>
+<div class="ig-row"><span class="ig-fill-muted">Earlier heart disease onset</span><span>Heart attacks in adults in India tend to occur roughly a decade earlier on average than in many Western populations</span></div>
 </div>
 </div>
 
-**This is exactly why many cardiologists in India apply somewhat stricter LDL targets for Indian patients than a global guideline chart might suggest at first glance, particularly for anyone with diabetes, a family history of early heart disease, or abdominal weight gain.** It is also a strong argument for not putting off your first lipid profile.
+**This is exactly why many cardiologists in India apply somewhat stricter LDL targets for patients than a global guideline chart might suggest at first glance, particularly for anyone with diabetes, a family history of early heart disease, or abdominal weight gain.** It is also a strong argument for not putting off your first lipid profile.
 
 ## What actually moves these numbers
 

@@ -30,13 +30,13 @@ This article looks at why feet change after 40, what plantar fasciitis and bunio
 
 **The ligaments that hold your foot's arch and structure together gradually lose some of their elasticity and tension over decades, much like ligaments elsewhere in the body.** This causes the foot to spread slightly, both in length and width, and the arch to flatten somewhat, a process that happens gradually enough that most people only notice it when old shoes stop fitting comfortably. This is a normal structural change rather than a sign that something has gone wrong, though it does mean the shoe size and width that fit well at 25 may genuinely no longer be correct at 45 or 55.
 
-**The fat pad on the sole of the foot, which cushions each step, also thins somewhat with age**, reducing natural shock absorption and making the foot more sensitive to hard surfaces and prolonged standing, particularly on the concrete and tile floors common in many Indian homes and workplaces.
+**The fat pad on the sole of the foot, which cushions each step, also thins somewhat with age**, reducing natural shock absorption and making the foot more sensitive to hard surfaces and prolonged standing, particularly on the concrete and tile floors common in many homes and workplaces.
 
 ## What is plantar fasciitis, and why is it so common after 40?
 
 **Plantar fasciitis is inflammation or irritation of the plantar fascia, a thick band of tissue running along the sole of the foot from the heel to the toes, and it is the single most common cause of heel pain in midlife.** The classic sign is a sharp, stabbing pain in the heel with the first steps after waking or after sitting for a while, which typically eases somewhat as you walk around but can return after long periods of standing or activity.
 
-**Several age-related factors converge to make this more likely after 40: reduced flexibility in the calf and Achilles tendon, the thinning fat pad mentioned above, carrying extra weight, and spending long hours standing on hard floors, whether from work or from household routines common in Indian family life.** It is rarely caused by a single dramatic injury, and more often develops gradually from this combination of ongoing, everyday strain.
+**Several age-related factors converge to make this more likely after 40: reduced flexibility in the calf and Achilles tendon, the thinning fat pad mentioned above, carrying extra weight, and spending long hours standing on hard floors, whether from work or from household routines common in family life.** It is rarely caused by a single dramatic injury, and more often develops gradually from this combination of ongoing, everyday strain.
 
 ## What exactly are bunions, and can you prevent them?
 
@@ -72,7 +72,7 @@ This article looks at why feet change after 40, what plantar fasciitis and bunio
 Feet genuinely widen and flatten somewhat with age as supporting ligaments lose some elasticity, independent of weight change. Getting your foot measured again as an adult, rather than assuming your shoe size from your twenties still applies, often resolves ongoing discomfort with footwear.
 
 **Is walking barefoot at home bad for my feet after 40?**
-Occasional barefoot walking is fine for most people, but prolonged barefoot time on hard floors like tile or concrete, common in many Indian homes, can worsen plantar fasciitis and general foot fatigue by removing cushioning and support. Keeping supportive slippers or sandals on for long periods at home is a reasonable, simple adjustment.
+Occasional barefoot walking is fine for most people, but prolonged barefoot time on hard floors like tile or concrete, common in many homes, can worsen plantar fasciitis and general foot fatigue by removing cushioning and support. Keeping supportive slippers or sandals on for long periods at home is a reasonable, simple adjustment.
 
 **Can plantar fasciitis go away on its own without treatment?**
 Mild cases sometimes improve gradually on their own, but consistent stretching and supportive footwear considerably speed recovery and reduce the chance of it becoming a long-standing problem. Most people see meaningful improvement within a few weeks of consistent self-care, and a doctor's or podiatrist's input is reasonable if it has not improved after 4 to 6 weeks.

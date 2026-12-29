@@ -7,7 +7,7 @@ tags: ["prostate health", "testosterone", "andropause", "late-onset hypogonadism
 readTime: "6 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A doctor discussing test results with a middle-aged Indian male patient"
+imageAlt: "A doctor discussing test results with a middle-aged male patient"
 ---
 
 Somewhere in his late 40s or 50s, a man starts noticing he gets up once, sometimes twice, during the night to urinate. He assumes it is just age, or maybe the extra cup of chai before bed. Around the same time, his energy and libido may also be quietly declining. These two changes, prostate symptoms and falling testosterone, often show up in the same years of a man's life, and the overlap causes genuine confusion, including a common fear that treating one might make the other worse.
@@ -68,7 +68,7 @@ Prostate-specific antigen (PSA) is a blood test that measures a protein made by 
 
 **General guidance in India suggests men consider a prostate conversation with a doctor from around age 50, or earlier, around 40 to 45, if there is a family history of prostate cancer.** This is a discussion to have with a doctor rather than a rule to self-apply, since screening recommendations vary and come with their own trade-offs around overdiagnosis of slow-growing, low-risk cases.
 
-**Cost is manageable for the basic steps.** A PSA blood test typically costs a few hundred to around a thousand rupees at most diagnostic labs in Indian cities, and a doctor consultation adds a modest fee on top. Further evaluation, like an ultrasound or biopsy if needed, costs more, but the initial screening step is well within reach for most families and worth prioritizing over years of silent worry.
+**Cost is manageable for the basic steps.** A PSA blood test typically costs a few hundred to around a thousand rupees at most diagnostic labs in cities, and a doctor consultation adds a modest fee on top. Further evaluation, like an ultrasound or biopsy if needed, costs more, but the initial screening step is well within reach for most families and worth prioritizing over years of silent worry.
 
 ## Frequently Asked Questions
 
@@ -81,7 +81,7 @@ Not always. It can be caused by BPH, but also by diabetes, excess fluid before b
 **Can low testosterone shrink an enlarged prostate?**
 Not reliably, and this is not a recommended approach to managing BPH. Treating an enlarged prostate and treating low testosterone are separate medical decisions that should each be guided by your doctor, not linked as a trade-off.
 
-**At what age should Indian men start getting PSA tests?**
+**At what age should men start getting PSA tests?**
 General guidance points to around age 50 for average-risk men, earlier around 40 to 45 with a family history of prostate cancer. Your doctor can advise on the right starting point and frequency based on your individual risk profile.
 
 Prostate health and testosterone are two separate threads of the same midlife story, and neither deserves to be ignored out of embarrassment. A short conversation with a doctor and a couple of inexpensive tests can replace years of quiet worry with an actual answer.

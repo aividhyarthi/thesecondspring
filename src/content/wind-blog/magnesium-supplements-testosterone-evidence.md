@@ -12,7 +12,7 @@ imageAlt: "A bottle of supplement capsules against a plain background"
 
 Magnesium doesn't get the same spotlight as vitamin D or zinc in conversations about men's hormonal health, but it is involved in over 300 enzymatic reactions in the body, including several relevant to testosterone production, sleep regulation, and muscle and nerve function. For a midlife man dealing with poor sleep, muscle cramps, or simply feeling run down, magnesium is worth understanding clearly, both what the evidence actually supports and where it stops.
 
-Refined-grain-heavy modern Indian diets, along with common midlife factors like diabetes, higher alcohol intake, and certain blood pressure medications, can all lower magnesium status, which makes this more relevant to Indian men in their 40s and 50s than the mineral's low profile might suggest.
+Refined-grain-heavy modern diets, along with common midlife factors like diabetes, higher alcohol intake, and certain blood pressure medications, can all lower magnesium status, which makes this more relevant to men in India in their 40s and 50s than the mineral's low profile might suggest.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -22,7 +22,7 @@ Refined-grain-heavy modern Indian diets, along with common midlife factors like 
 <li>Studies show magnesium deficiency is associated with lower testosterone, especially combined with physical inactivity</li>
 <li>Direct supplementation trials are few, small, and often paired with exercise in the study design</li>
 <li>Magnesium's clearer evidence is for sleep quality, muscle cramps, and insulin sensitivity</li>
-<li>Modern Indian diets, alcohol use, and diabetes medication can all lower magnesium status</li>
+<li>Modern diets, alcohol use, and diabetes medication can all lower magnesium status</li>
 </ul>
 </div>
 
@@ -57,7 +57,7 @@ Refined-grain-heavy modern Indian diets, along with common midlife factors like 
 </div>
 </div>
 
-## What should an Indian man check before considering magnesium?
+## What should a man check before considering magnesium?
 
 **Magnesium deficiency is more common than many men realise, driven by diets heavy in refined grains and processed food, higher alcohol consumption, and conditions like diabetes or use of certain diuretics and other blood pressure medications, all of which increase magnesium loss.** A blood test can check magnesium status, though it's worth knowing that standard serum magnesium tests only capture a small fraction of the body's total magnesium, so your doctor may weigh symptoms and risk factors alongside the number rather than relying on the blood level alone.
 
@@ -74,7 +74,7 @@ Common signs include muscle cramps, particularly at night, fatigue, poor sleep q
 This is one of magnesium's better-supported uses, particularly in people who are deficient, with several studies showing improved sleep quality and duration after correcting low magnesium status. Given how much poor sleep independently affects testosterone and overall andropause symptoms, this may be a genuinely useful angle regardless of any direct hormonal effect.
 
 **Can I get enough magnesium from my diet instead of a supplement?**
-For many people, yes, through foods like leafy greens, legumes, nuts, seeds, and whole grains, all of which feature in traditional Indian diets. Whether a supplement is actually needed depends on your individual diet and any risk factors for deficiency, which is worth discussing with your doctor rather than assuming either way.
+For many people, yes, through foods like leafy greens, legumes, nuts, seeds, and whole grains, all of which feature in traditional diets. Whether a supplement is actually needed depends on your individual diet and any risk factors for deficiency, which is worth discussing with your doctor rather than assuming either way.
 
 **Is magnesium safe to take long-term?**
 For most healthy adults without kidney disease, magnesium from food and reasonable supplemental doses is considered safe, but "reasonable" and "long-term" decisions are exactly the kind of thing that should be set with your doctor's guidance rather than an indefinite self-directed routine.

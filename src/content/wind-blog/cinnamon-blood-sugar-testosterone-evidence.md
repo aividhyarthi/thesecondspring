@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=67
 imageAlt: "Cinnamon sticks and powder on a wooden kitchen surface"
 ---
 
-Dalchini sits in nearly every Indian kitchen's spice box, used in everything from biryani to chai, and it has picked up a parallel reputation as a home remedy for blood sugar and, by extension, for testosterone. The logic usually goes: blood sugar problems are linked to low testosterone, cinnamon helps blood sugar, therefore cinnamon helps testosterone. Each step sounds reasonable on its own, but the full chain doesn't hold together as cleanly as it's often presented.
+Dalchini sits in nearly every kitchen's spice box, used in everything from biryani to chai, and it has picked up a parallel reputation as a home remedy for blood sugar and, by extension, for testosterone. The logic usually goes: blood sugar problems are linked to low testosterone, cinnamon helps blood sugar, therefore cinnamon helps testosterone. Each step sounds reasonable on its own, but the full chain doesn't hold together as cleanly as it's often presented.
 
 This piece looks at what cinnamon's research actually supports, where the testosterone claim comes from, and what a sensible, non-promotional way to think about it looks like for a midlife man managing blood sugar and energy.
 
@@ -58,7 +58,7 @@ This piece looks at what cinnamon's research actually supports, where the testos
 </div>
 </div>
 
-## Is cassia cinnamon, the common Indian variety, safe to use regularly?
+## Is cassia cinnamon, the common variety, safe to use regularly?
 
 **Most cinnamon sold in India, and most used in supplement capsules globally, is cassia cinnamon rather than the more expensive Ceylon or "true" cinnamon, and cassia contains a compound called coumarin, which can affect the liver at higher intake levels over time.** The amount used in everyday cooking, a pinch in chai or biryani, is well within safe limits for most people. The concern arises specifically with concentrated cinnamon supplements or extracts taken daily over months, which can deliver far more coumarin than cooking ever would.
 
@@ -74,7 +74,7 @@ No. Its effect is modest and should be viewed as a supportive addition to, never
 **How much cinnamon is safe to eat daily?**
 Ordinary cooking amounts, a teaspoon or less spread across meals in a day, are considered safe for most people. Concentrated supplement doses are a different matter and are worth discussing with your doctor, particularly given the coumarin content in cassia cinnamon.
 
-**Is Ceylon cinnamon better than the cassia cinnamon sold in most Indian shops?**
+**Is Ceylon cinnamon better than the cassia cinnamon sold in most shops?**
 Ceylon cinnamon contains much less coumarin, which matters mainly at higher, supplement-level doses rather than ordinary cooking use. For everyday cooking, cassia cinnamon in typical quantities is not considered a significant concern.
 
 **Can cinnamon help with low testosterone if my blood sugar is also high?**

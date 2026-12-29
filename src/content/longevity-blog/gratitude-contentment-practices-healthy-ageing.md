@@ -12,7 +12,7 @@ imageAlt: "Woman sitting cross-legged in a calm meditation pose"
 
 Gratitude practices tend to get filed under soft, feel-good wellness advice, the kind of thing that sounds nice but does not really change anything measurable. The actual research tells a more interesting story. A genuine and growing body of evidence links regular gratitude and contentment practices to lower stress hormones, better sleep, and even markers of cardiovascular health, effects that matter a great deal for anyone thinking seriously about ageing well.
 
-This is not about forcing positivity or pretending problems do not exist. It is about a specific, practical mental habit with real physiological effects, and how it fits naturally alongside older Indian traditions of contentment that already point in the same direction.
+This is not about forcing positivity or pretending problems do not exist. It is about a specific, practical mental habit with real physiological effects, and how it fits naturally alongside older traditions of contentment that already point in the same direction.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -21,7 +21,7 @@ This is not about forcing positivity or pretending problems do not exist. It is 
 <li>Gratitude practices are associated with lower cortisol and better heart rate variability in several studies</li>
 <li>The effect appears to work partly by reducing rumination, the repetitive negative thinking linked to stress and poor sleep</li>
 <li>Consistency matters more than intensity, a short daily or weekly habit outperforms an occasional elaborate one</li>
-<li>Contentment as a practiced mindset overlaps closely with santosha, a concept already present in Indian philosophical tradition</li>
+<li>Contentment as a practiced mindset overlaps closely with santosha, a concept already present in philosophical tradition</li>
 </ul>
 </div>
 
@@ -57,11 +57,11 @@ It does not need to be elaborate, and the research generally supports simpler, m
 </div>
 </div>
 
-## Does Indian tradition already have something like this?
+## Does tradition already have something like this?
 
 **Yes, and it predates the modern research by a very long time.** Santosha, contentment, is one of the niyamas, the observances described in classical yogic philosophy, and it describes a deliberate practice of accepting and appreciating what is present rather than constantly measuring life against what is missing. This is philosophically distinct from passivity or giving up ambition, it describes an internal steadiness that coexists with continuing to work toward goals, which lines up closely with what modern gratitude research actually finds: the benefit comes from where you direct attention repeatedly, not from abandoning effort or striving.
 
-Many Indian households already carry informal versions of this, a habit of counting blessings during a prayer, a moment of thanks before a meal, an evening reflection with family. Recognising these as genuine gratitude practices, rather than only religious formality, can make it easier to build on something that may already exist in your routine rather than starting an entirely new habit from scratch.
+Many households already carry informal versions of this, a habit of counting blessings during a prayer, a moment of thanks before a meal, an evening reflection with family. Recognising these as genuine gratitude practices, rather than only religious formality, can make it easier to build on something that may already exist in your routine rather than starting an entirely new habit from scratch.
 
 ## Can this actually help with something as physical as heart health?
 
@@ -81,7 +81,7 @@ It can be a useful supportive habit alongside other care, but it is not a treatm
 **Is there a wrong way to do a gratitude practice?**
 The main pitfall is vagueness, listing generic things like "family" or "health" without specificity tends to produce weaker effects than naming a particular moment or detail. Beyond that, there is no strict right or wrong way, consistency matters more than format.
 
-Gratitude and contentment are not a substitute for addressing genuine problems in your health, finances, or relationships. But as a low-cost, evidence-backed daily habit that fits naturally alongside traditions many Indian families already carry, it is one of the more accessible tools available for managing the stress that quietly works against healthy ageing.
+Gratitude and contentment are not a substitute for addressing genuine problems in your health, finances, or relationships. But as a low-cost, evidence-backed daily habit that fits naturally alongside traditions many families already carry, it is one of the more accessible tools available for managing the stress that quietly works against healthy ageing.
 
 ---
 

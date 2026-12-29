@@ -12,7 +12,7 @@ imageAlt: "Close-up of hands applying moisturizer to dry skin"
 
 If your skin has started feeling tighter after a shower, flaking more on your shins and forearms, or itching in a way it never used to, especially once winter arrives or the air conditioning runs all day, you are noticing one of the quieter but very common changes of ageing skin. It is easy to dismiss as "just dry weather," but there is a real, age-related reason your skin behaves differently now than it did at 25.
 
-This article covers why skin becomes drier and itchier after 40, what makes it worse in Indian conditions specifically, and what actually helps, as distinct from products that merely smell nice.
+This article covers why skin becomes drier and itchier after 40, what makes it worse in conditions specifically, and what actually helps, as distinct from products that merely smell nice.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -34,7 +34,7 @@ The net effect is that ageing skin simply holds onto moisture less effectively t
 
 ### Why does it feel worse in India specifically?
 
-**Several everyday Indian conditions genuinely worsen age-related skin dryness**, even though they feel unrelated to ageing at first glance:
+**Several everyday conditions genuinely worsen age-related skin dryness**, even though they feel unrelated to ageing at first glance:
 
 - **Hard water in many regions**: Mineral-heavy water can leave a residue that disrupts the skin barrier further
 - **Heavy air conditioning use**: Especially in offices and during hot months, AC significantly lowers indoor humidity, pulling moisture from skin

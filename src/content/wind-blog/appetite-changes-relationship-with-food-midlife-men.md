@@ -7,7 +7,7 @@ tags: ["appetite", "nutrition", "weight", "mood", "testosterone", "andropause", 
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A simple home-cooked Indian thali on a dining table"
+imageAlt: "A simple home-cooked thali on a dining table"
 ---
 
 Deepak noticed it first at a wedding: the buffet he'd have attacked without a second thought at 35 just didn't interest him at 46. He picked at his plate, left half of it, and couldn't explain why. Meanwhile his colleague Anil, going through a similarly rough patch at work, found himself snacking through the afternoon without any real hunger driving it, gaining eight kilos in a year he barely noticed passing.

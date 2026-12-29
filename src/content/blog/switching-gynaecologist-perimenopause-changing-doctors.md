@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["when to see doctor", "india", "hormones"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman speaking with a new gynaecologist, representing the process of switching doctors during perimenopause"
+imageAlt: "Woman speaking with a new gynaecologist, representing the process of switching doctors during perimenopause"
 ---
 
 She delivered your children. She has seen you through every scan, every scare, every awkward question for fifteen or twenty years. And now, when you finally bring up the fatigue, the mood swings, the periods that have gone strange, she tells you it is just stress, or age, or something you will "grow out of", and offers nothing beyond that. Switching gynaecologists at this point can feel less like a medical decision and more like a betrayal, of a relationship, of loyalty, of a person who has genuinely cared for you for decades. It is worth saying plainly: needing a doctor who takes perimenopause seriously is not disloyalty. It is simply what good care requires now, and there is a practical, respectful way to make the change without the guilt taking over.
@@ -39,7 +39,7 @@ She delivered your children. She has seen you through every scan, every scare, e
 
 **A long-time gynaecologist occupies a different emotional space than most other doctors.** She has often been present at some of the most significant, private moments of your life, deliveries, miscarriages, difficult diagnoses, in a way a dentist or general physician rarely is. Loyalty built over that history is real, and it is reasonable that ending it feels weightier than switching a doctor you have seen twice.
 
-**In many Indian families, the family gynaecologist is also a household institution, not just your own doctor.** She may have treated your mother, your sister, your sister-in-law, and be recommended within the extended family as a trusted name. Choosing to see someone else can feel like it reflects on the family's judgement, not just your own preference, which adds a layer of social pressure beyond the medical decision itself.
+**In many families, the family gynaecologist is also a household institution, not just your own doctor.** She may have treated your mother, your sister, your sister-in-law, and be recommended within the extended family as a trusted name. Choosing to see someone else can feel like it reflects on the family's judgement, not just your own preference, which adds a layer of social pressure beyond the medical decision itself.
 
 **None of this changes the basic medical reality: perimenopause and menopause care is its own area of expertise, and not every general gynaecologist has kept current with it.** A doctor can be an excellent, caring obstetrician and still have limited working knowledge of hormone therapy options, newer approaches to non-hormonal symptom management, or how to interpret perimenopausal test results, simply because it was not a major focus of their training or practice. Wanting a doctor with that specific, current expertise is not a judgement of her as a person or a doctor, it is a reasonable expectation for this particular stage of your care.
 
@@ -58,7 +58,7 @@ She delivered your children. She has seen you through every scan, every scare, e
 | Doctor is a long-time family fixture, switching feels socially loaded | A brief, honest explanation is enough, you do not owe more detail |
 | You feel guilty even considering it | Guilt is common but is not a reason to delay care that better serves your actual symptoms |
 
-## In the Indian Context
+## In everyday life
 
 **Finding a doctor with specific menopause expertise can take more searching in India than finding a general gynaecologist, since dedicated menopause clinics and formally trained menopause specialists are still relatively few and concentrated in larger cities.** If you are starting that search, [our guide to finding a menopause specialist in India](/guide) covers practical ways to identify doctors with genuine, current expertise in this area, which is worth doing before you commit to a switch so the new relationship is worth the disruption.
 

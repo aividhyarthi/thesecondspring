@@ -7,7 +7,7 @@ tags: ["career", "workplace stress", "fatigue", "brain fog", "confidence", "test
 readTime: "9 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man in formal wear reviewing notes before a meeting"
+imageAlt: "A middle-aged man in formal wear reviewing notes before a meeting"
 ---
 
 There's a particular kind of dread that shows up a few days before an annual appraisal or a job interview once you're in your late 40s: not just the usual nerves, but a quieter worry that you won't be as sharp in the room as you used to be. Maybe you've noticed you take longer to find the right word lately, or that your energy dips hard by mid-afternoon, right when the meeting is scheduled. For a lot of men going through andropause, the fear isn't the questions themselves, it's whether their body will show up the way it used to.

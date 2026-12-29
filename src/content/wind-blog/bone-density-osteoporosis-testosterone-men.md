@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=67
 imageAlt: "A middle-aged man doing weight-bearing exercise with dumbbells in a gym"
 ---
 
-Ask most Indian men in their 40s or 50s about osteoporosis, and they'll tell you it's something their mother or aunt needs to worry about after menopause. It's a reasonable assumption, and it's wrong. Testosterone plays a direct role in maintaining bone density, and as it declines through midlife, men lose bone mass too, quietly and without symptoms, until a fracture from a fall that shouldn't have caused one reveals how much strength was already gone.
+Ask most men in India in their 40s or 50s about osteoporosis, and they'll tell you it's something their mother or aunt needs to worry about after menopause. It's a reasonable assumption, and it's wrong. Testosterone plays a direct role in maintaining bone density, and as it declines through midlife, men lose bone mass too, quietly and without symptoms, until a fracture from a fall that shouldn't have caused one reveals how much strength was already gone.
 
 This article explains how testosterone and bone density are connected, who's actually at risk, and what a sensible screening and prevention plan looks like for midlife men.
 
@@ -21,7 +21,7 @@ This article explains how testosterone and bone density are connected, who's act
 <li>Testosterone supports bone-building cells directly and indirectly through estrogen conversion</li>
 <li>Bone loss in men is silent, there's usually no pain or symptom until a fracture occurs</li>
 <li>Men with low testosterone, a family history of osteoporosis, or long-term steroid use face higher risk</li>
-<li>A DEXA bone density scan is the standard test, and it's more accessible in Indian cities than most men realise</li>
+<li>A DEXA bone density scan is the standard test, and it's more accessible in cities than most men realise</li>
 <li>Weight-bearing exercise and strength training are among the most effective, low-cost prevention tools available</li>
 </ul>
 </div>
@@ -38,7 +38,7 @@ Unlike joint pain or fatigue, bone density loss produces no day-to-day symptom. 
 
 **Not every midlife man needs to worry equally, but certain factors raise risk meaningfully.** Low testosterone confirmed by a blood test is one. A family history of osteoporosis or hip fracture in a parent is another. Long-term use of corticosteroid medication for another condition, heavy long-term alcohol use, smoking, and a sedentary lifestyle with little weight-bearing activity all add to risk. Men who've had testicular conditions, undergone treatment that lowers testosterone (such as for prostate cancer), or have a low body weight are also at higher risk than average.
 
-| Risk factor | Raises bone loss risk | Common in Indian midlife men | Action |
+| Risk factor | Raises bone loss risk | Common in midlife men | Action |
 |---|---|---|---|
 | Confirmed low testosterone | Yes, directly | Increasingly common with age | Discuss bone screening with your doctor |
 | Family history of osteoporosis or hip fracture | Yes | Often unknown or unasked about | Ask older relatives, mention it at your checkup |
@@ -48,7 +48,7 @@ Unlike joint pain or fatigue, bone density loss produces no day-to-day symptom. 
 
 ## What does a bone density check actually involve?
 
-**The standard test is a DEXA scan (dual-energy X-ray absorptiometry), and it's far more accessible than most men assume.** It's a painless, quick scan available at most diagnostic imaging centres in major Indian cities, typically costing somewhere in the range of ₹1,500 to ₹3,500 depending on the city and facility. It's not part of routine annual checkups for men the way it increasingly is for postmenopausal women, so you generally have to ask for it specifically. If you have any of the risk factors above, especially confirmed low testosterone, it's a reasonable and low-effort test to raise with your doctor rather than waiting for a fracture to prompt one.
+**The standard test is a DEXA scan (dual-energy X-ray absorptiometry), and it's far more accessible than most men assume.** It's a painless, quick scan available at most diagnostic imaging centres in major cities, typically costing somewhere in the range of ₹1,500 to ₹3,500 depending on the city and facility. It's not part of routine annual checkups for men the way it increasingly is for postmenopausal women, so you generally have to ask for it specifically. If you have any of the risk factors above, especially confirmed low testosterone, it's a reasonable and low-effort test to raise with your doctor rather than waiting for a fracture to prompt one.
 
 <div class="ig">
 <div class="ig-head">BUILDING BONE STRENGTH IN MIDLIFE</div>
@@ -63,7 +63,7 @@ Unlike joint pain or fatigue, bone density loss produces no day-to-day symptom. 
 
 **Weight-bearing and resistance exercise is the single most effective, accessible tool you have.** Bone responds to load. Walking helps, but strength training, using weights, resistance bands, or bodyweight exercises like squats and push-ups, does more, because it places direct mechanical stress on bone in a way that prompts it to stay dense rather than thin out. Two to three sessions a week, even modest ones, make a measurable difference over a year.
 
-**Calcium and vitamin D matter, but food first, supplements second.** Dairy, leafy greens like spinach and moringa, and ragi are all reasonable dietary calcium sources common in Indian diets. Vitamin D is harder to get from food alone and often needs sensible sun exposure or a supplement, but get a blood level checked before starting one rather than guessing at a dose.
+**Calcium and vitamin D matter, but food first, supplements second.** Dairy, leafy greens like spinach and moringa, and ragi are all reasonable dietary calcium sources common in diets. Vitamin D is harder to get from food alone and often needs sensible sun exposure or a supplement, but get a blood level checked before starting one rather than guessing at a dose.
 
 **If low testosterone is confirmed and your doctor recommends treatment, bone health is one of several reasons it might be worth considering**, alongside energy, mood, and libido. This is a decision to make with your doctor based on your full picture, not something to pursue based on bone density concerns alone.
 
@@ -75,7 +75,7 @@ Osteoporosis in men doesn't announce itself. Taking it seriously in your 40s and
 Men can and do get osteoporosis, though it's diagnosed later on average than in women, partly because it's underscreened in men and partly because male bone loss tends to start later and progress more slowly. Roughly one in five men over 50 will experience an osteoporosis-related fracture in their lifetime, so it's a real risk, not a rare exception.
 
 **At what age should a man consider a bone density scan?**
-There's no single Indian guideline mandating routine screening age for men, unlike for postmenopausal women. Most doctors would consider it reasonable from the late 40s or 50s onward, especially with any risk factor present, such as confirmed low testosterone, long-term steroid use, or a family history of fracture. Ask your doctor what makes sense for your specific situation.
+There's no single guideline mandating routine screening age for men, unlike for postmenopausal women. Most doctors would consider it reasonable from the late 40s or 50s onward, especially with any risk factor present, such as confirmed low testosterone, long-term steroid use, or a family history of fracture. Ask your doctor what makes sense for your specific situation.
 
 **Does testosterone replacement therapy improve bone density?**
 For men with confirmed low testosterone, TRT can help stabilise or modestly improve bone density over time, though it's generally considered alongside other factors like exercise and nutrition rather than as a standalone fix. This is a decision to make with your doctor, weighing your full symptom picture, not something to pursue for bone health reasons alone.

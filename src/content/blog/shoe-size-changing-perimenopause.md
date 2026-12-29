@@ -56,9 +56,9 @@ You bought these sandals two years ago. They fit perfectly then. Now, by the tim
 </div>
 </div>
 
-## In the Indian Context
+## In everyday life
 
-**Traditional Indian footwear, especially closed-toe formal shoes for work, or tightly strapped sandals and juttis bought for a wedding months in advance, can become genuinely uncomfortable if your foot shape has shifted and you haven't accounted for it.** It's worth trying on wedding or festival footwear again closer to the actual event rather than relying on a fitting from months earlier, since swelling tends to be worse during long days of standing, heat, and salty festival food. If your work requires formal closed shoes, choosing a slightly roomier fit or a style with some give, rather than the snug fit you may have preferred in your twenties and thirties, reduces discomfort considerably. Mentioning persistent swelling to your gynaecologist is also worthwhile if it's frequent, since it can be one more data point in understanding your broader hormonal pattern alongside things like bloating or water retention elsewhere in the body.
+**Traditional footwear, especially closed-toe formal shoes for work, or tightly strapped sandals and juttis bought for a wedding months in advance, can become genuinely uncomfortable if your foot shape has shifted and you haven't accounted for it.** It's worth trying on wedding or festival footwear again closer to the actual event rather than relying on a fitting from months earlier, since swelling tends to be worse during long days of standing, heat, and salty festival food. If your work requires formal closed shoes, choosing a slightly roomier fit or a style with some give, rather than the snug fit you may have preferred in your twenties and thirties, reduces discomfort considerably. Mentioning persistent swelling to your gynaecologist is also worthwhile if it's frequent, since it can be one more data point in understanding your broader hormonal pattern alongside things like bloating or water retention elsewhere in the body.
 
 ## Table: Managing Changing Foot Fit
 

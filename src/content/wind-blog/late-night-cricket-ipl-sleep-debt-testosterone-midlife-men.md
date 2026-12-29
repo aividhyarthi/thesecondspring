@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=67
 imageAlt: "A television glowing in a dim living room late at night"
 ---
 
-An IPL playoff that goes to a Super Over, or an India match against Australia that starts at 9:30pm and stretches past 1am, has been a fixture of many Indian men's lives since college. In his twenties, a man could watch the full match, sleep four or five hours, and still get through the next day at work on sheer willpower and chai. At 45, the same late night leaves him foggy, short-tempered, and dragging through the following afternoon, sometimes for two days rather than one.
+An IPL playoff that goes to a Super Over, or an India match against Australia that starts at 9:30pm and stretches past 1am, has been a fixture of many men in India's lives since college. In his twenties, a man could watch the full match, sleep four or five hours, and still get through the next day at work on sheer willpower and chai. At 45, the same late night leaves him foggy, short-tempered, and dragging through the following afternoon, sometimes for two days rather than one.
 
 This article looks at why occasional late-night sports viewing costs more after 40, what it actually does to sleep and testosterone, and how to watch the match without wrecking the week.
 
@@ -68,7 +68,7 @@ A film has a fixed, known end time. A cricket match does not. Rain delays, Super
 
 **Is it the late night itself or the screen and excitement that causes the problem?** Likely a combination of all three: the shortened sleep window, the bright screen delaying melatonin release, and the adrenaline of a close finish keeping the body too alert to fall asleep quickly even after the television is switched off.
 
-A late IPL finish or a World Cup chase is one of the genuine small pleasures of midlife for many Indian men, and giving it up entirely is not the point of any of this. Being honest about the cumulative cost during tournament season, and protecting the recovery night that follows, is what actually keeps both the enjoyment and the testosterone intact.
+A late IPL finish or a World Cup chase is one of the genuine small pleasures of midlife for many men, and giving it up entirely is not the point of any of this. Being honest about the cumulative cost during tournament season, and protecting the recovery night that follows, is what actually keeps both the enjoyment and the testosterone intact.
 
 ---
 

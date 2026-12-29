@@ -39,9 +39,9 @@ For men with confirmed deficiency, a specialist may discuss possible benefits an
 
 Lifestyle changes may help when low testosterone is associated with obesity, poor sleep, inactivity or other reversible health factors. These changes are not a guaranteed substitute for treatment in men with an established hormonal disorder.
 
-## The Indian context
+## Everyday life
 
-Diabetes, excess weight, sleep apnoea and cardiovascular disease are important health issues for many Indian men in midlife. They can overlap with symptoms sometimes attributed to low testosterone. A proper medical assessment is more useful than buying a testosterone booster online or relying on a single test.
+Diabetes, excess weight, sleep apnoea and cardiovascular disease are important health issues for many men in midlife. They can overlap with symptoms sometimes attributed to low testosterone. A proper medical assessment is more useful than buying a testosterone booster online or relying on a single test.
 
 Be cautious about supplements and products promising to raise testosterone naturally. Claims may be stronger than the evidence, and products can contain undeclared ingredients or interact with medicines.
 

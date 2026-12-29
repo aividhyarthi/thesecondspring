@@ -25,7 +25,7 @@ A doctor experienced in perimenopause will listen to your symptom picture, ask a
 
 ---
 
-**The quickest way to start understanding what you're experiencing is our free 3-minute symptom check, built specifically for Indian women.**
+**The quickest way to start understanding what you're experiencing is our free 3-minute symptom check, built specifically for women in India.**
 
 **[Take the quiz →](/quiz)**
 
@@ -88,7 +88,7 @@ AMH is more stable across the cycle than FSH or oestradiol (it can be tested on 
 
 ### Thyroid Function (TSH, Free T3, Free T4)
 
-Hypothyroidism is extremely common in Indian women and its symptoms (fatigue, weight gain, mood changes, brain fog, irregular periods, hair loss) overlap significantly with perimenopause. Every woman presenting with possible perimenopause symptoms should have thyroid function checked.
+Hypothyroidism is extremely common in women and its symptoms (fatigue, weight gain, mood changes, brain fog, irregular periods, hair loss) overlap significantly with perimenopause. Every woman presenting with possible perimenopause symptoms should have thyroid function checked.
 
 Both conditions can coexist. Treating hypothyroidism while perimenopause is also present will improve some symptoms but not others.
 
@@ -102,17 +102,17 @@ Vitamin D deficiency is widespread in India and contributes to fatigue, mood cha
 
 ### Vitamin B12
 
-B12 deficiency is particularly common in vegetarian Indian women and can cause fatigue, brain fog, mood changes, and neurological symptoms, all of which overlap with perimenopause.
+B12 deficiency is particularly common in vegetarian women in India and can cause fatigue, brain fog, mood changes, and neurological symptoms, all of which overlap with perimenopause.
 
 ---
 
 ## What the Numbers Mean in Practice
 
-### Reading Indian Lab Reports
+### Reading Lab Reports
 
-Indian diagnostic labs (Thyrocare, SRL, Apollo Diagnostics) use standard international reference ranges. However, reference ranges can vary between labs and are not always age-stratified.
+Diagnostic labs (Thyrocare, SRL, Apollo Diagnostics) use standard international reference ranges. However, reference ranges can vary between labs and are not always age-stratified.
 
-For perimenopause-relevant tests, approximate Indian lab reference ranges to be aware of:
+For perimenopause-relevant tests, approximate lab reference ranges to be aware of:
 
 | Test | Typical Follicular Phase Range | Perimenopause Indicator |
 |------|-------------------------------|------------------------|
@@ -128,7 +128,7 @@ These ranges are guides, not definitive thresholds. Interpretation should be don
 
 **Note:** Lab reference ranges for ferritin often start at 12–20 ng/mL, but a level below 50 ng/mL is frequently associated with fatigue and hair loss in women. A result flagged 'normal' by the lab may still be worth treating if you are symptomatic, discuss with your doctor.
 
-### Cost at Indian Diagnostic Labs
+### Cost at Diagnostic Labs
 
 Testing is genuinely affordable in India. Approximate costs at labs like Thyrocare, SRL, and Apollo Diagnostics:
 
@@ -189,7 +189,7 @@ Once you have a clearer picture, read about the [treatments actually available f
 
 ---
 
-**The first step is understanding your own symptom picture. Our free 3-minute symptom check was built specifically for Indian women navigating this transition.**
+**The first step is understanding your own symptom picture. Our free 3-minute symptom check was built specifically for women in India navigating this transition.**
 
 **[Take the quiz →](/quiz)**
 

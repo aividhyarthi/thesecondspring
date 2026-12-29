@@ -7,7 +7,7 @@ tags: ["taste changes", "zinc", "nutrition", "testosterone", "andropause", "midl
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man tasting food from a pot in the kitchen with a slightly puzzled expression"
+imageAlt: "A midlife man tasting food from a pot in the kitchen with a slightly puzzled expression"
 ---
 
 Your wife's cooking hasn't changed, but somehow her sambar tastes blander than it used to. You're adding extra salt at the table, reaching for more chilli than you ever did before, or noticing that food just doesn't have the same punch it did a decade ago. If your sense of taste seems to have quietly dulled in midlife, it's a genuine, physiological shift, and zinc, closely linked to testosterone, is often part of the explanation.
@@ -16,7 +16,7 @@ This article explains why taste perception changes with age, how zinc and testos
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Taste sensitivity genuinely declines with age for most people, and zinc deficiency, which is common in Indian diets and also linked to lower testosterone, can independently blunt taste perception further. The good news is this is often at least partly correctable through diet and, if needed, a doctor-guided approach to zinc and overall nutrition, rather than something you simply have to accept.</p>
+<p>Taste sensitivity genuinely declines with age for most people, and zinc deficiency, which is common in diets and also linked to lower testosterone, can independently blunt taste perception further. The good news is this is often at least partly correctable through diet and, if needed, a doctor-guided approach to zinc and overall nutrition, rather than something you simply have to accept.</p>
 <ul>
 <li>Taste buds naturally decline in number and sensitivity with age, starting gradually from midlife onward</li>
 <li>Zinc is essential for taste bud renewal, and zinc deficiency is a well-documented cause of reduced taste sensitivity</li>
@@ -63,7 +63,7 @@ This article explains why taste perception changes with age, how zinc and testos
 
 ## What can you actually do about it?
 
-**Include zinc-rich Indian foods regularly rather than assuming your diet already covers it.** Pumpkin seeds, chickpeas, cashews, eggs, and lean meat for non-vegetarians are all reasonable dietary sources. We've covered zinc-rich Indian foods and testosterone in more depth separately, and the same foods that support testosterone also support taste bud health.
+**Include zinc-rich foods regularly rather than assuming your diet already covers it.** Pumpkin seeds, chickpeas, cashews, eggs, and lean meat for non-vegetarians are all reasonable dietary sources. We've covered zinc-rich foods and testosterone in more depth separately, and the same foods that support testosterone also support taste bud health.
 
 **Be cautious about compensating with extra salt and spice long-term.** It's a natural instinct to add more seasoning when food tastes bland, but consistently heavier salt intake can work against blood pressure management over time, something worth being mindful of in midlife when cardiovascular risk is already rising. Using aromatics, fresh herbs, and acidity like lemon can boost perceived flavour without relying purely on salt.
 

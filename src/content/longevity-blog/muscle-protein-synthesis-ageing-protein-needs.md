@@ -7,7 +7,7 @@ tags: ["protein", "muscle health", "longevity", "strength training", "nutrition"
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1532029837206-abbe2b7620e3?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A plate of dal, paneer, and vegetables representing a protein-rich Indian meal"
+imageAlt: "A plate of dal, paneer, and vegetables representing a protein-rich meal"
 ---
 
 You might be eating roughly the same amount of protein you did at 30, yet finding it harder to maintain muscle and strength in your 40s and beyond. This is not in your head, and it is not simply about doing more push-ups. Your body's ability to use protein to build muscle actually becomes less efficient with age, a shift that has real consequences for strength, metabolism, and independence later in life, and understanding it changes how much protein you should actually be eating.
@@ -18,9 +18,9 @@ You might be eating roughly the same amount of protein you did at 30, yet findin
 <ul>
 <li>Muscle mass naturally declines with age, a process called sarcopenia, starting as early as the 30s and accelerating after 60</li>
 <li>The same protein dose that builds muscle in a 25-year-old produces a smaller response in someone over 60, requiring a larger per-meal dose</li>
-<li>Most Indian diets are relatively carbohydrate-heavy and can fall short on protein, especially at breakfast and lunch</li>
+<li>Most diets are relatively carbohydrate-heavy and can fall short on protein, especially at breakfast and lunch</li>
 <li>Strength training amplifies how effectively the body uses dietary protein for muscle maintenance</li>
-<li>Good Indian sources include dals, paneer, curd, eggs, fish, chicken, soya, and combining grains with legumes for complete amino acid profiles</li>
+<li>Good sources include dals, paneer, curd, eggs, fish, chicken, soya, and combining grains with legumes for complete amino acid profiles</li>
 </ul>
 </div>
 
@@ -38,11 +38,11 @@ You might be eating roughly the same amount of protein you did at 30, yet findin
 
 ## How much protein do you actually need after 40?
 
-**General population guidelines, often around 0.8 grams per kilogram of body weight daily, were designed to prevent deficiency, not to optimise muscle maintenance in an ageing body.** Most researchers studying muscle health in older adults now suggest higher targets, commonly in the range of 1 to 1.2 grams per kilogram daily for general healthy ageing, and up to 1.2 to 1.6 grams per kilogram for those actively strength training or recovering from illness or surgery. For a 70 kilogram adult, that works out to roughly 70 to 110 grams of protein spread across the day, depending on activity level, a notably higher target than many people currently eat, particularly in typical Indian dietary patterns that can be relatively carbohydrate-heavy, especially at breakfast (a common pattern of parathas, poha, or idli with lower protein content) and lunch.
+**General population guidelines, often around 0.8 grams per kilogram of body weight daily, were designed to prevent deficiency, not to optimise muscle maintenance in an ageing body.** Most researchers studying muscle health in older adults now suggest higher targets, commonly in the range of 1 to 1.2 grams per kilogram daily for general healthy ageing, and up to 1.2 to 1.6 grams per kilogram for those actively strength training or recovering from illness or surgery. For a 70 kilogram adult, that works out to roughly 70 to 110 grams of protein spread across the day, depending on activity level, a notably higher target than many people currently eat, particularly in typical dietary patterns that can be relatively carbohydrate-heavy, especially at breakfast (a common pattern of parathas, poha, or idli with lower protein content) and lunch.
 
 **Distribution across the day matters as much as the total.** Research suggests roughly 25 to 30 grams of good-quality protein per meal is a reasonable target to meaningfully trigger muscle protein synthesis in someone over 40, meaning a single large protein-rich dinner is less effective than spreading adequate protein across breakfast, lunch, and dinner.
 
-| Meal | Common lower-protein Indian pattern | A protein-forward adjustment |
+| Meal | Common lower-protein pattern | A protein-forward adjustment |
 |---|---|---|
 | Breakfast | Poha, parathas, or idli alone | Add curd, paneer, eggs, or a side of sprouts |
 | Lunch | Rice, one vegetable, small dal portion | Larger dal or rajma portion, add curd or a boiled egg |
@@ -58,7 +58,7 @@ You might be eating roughly the same amount of protein you did at 30, yet findin
 </div>
 </div>
 
-## What are good protein sources for Indian diets?
+## What are good protein sources for diets?
 
 **Vegetarian and vegan options are entirely workable with some planning.** Dals and legumes (moong, chana, rajma, urad), paneer, curd and other dairy, soya products like tofu and soya chunks, and combining grains with legumes across the day all contribute meaningfully. For those who eat eggs, fish, or chicken, these are efficient, complete protein sources that make hitting higher targets somewhat easier. Protein powder, used as a convenient top-up rather than a primary source, can help people who struggle to eat enough through food alone, particularly older adults with reduced appetite, though whole foods remain the foundation.
 

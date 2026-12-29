@@ -7,7 +7,7 @@ tags: ["health insurance", "insurance claims", "healthcare access", "testosteron
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man sorting through medical bills and insurance forms at his dining table"
+imageAlt: "A midlife man sorting through medical bills and insurance forms at his dining table"
 ---
 
 Vivek, 46, had a health insurance policy through his employer for over a decade and assumed that meant his testosterone blood test and the specialist consultation that followed would simply be covered. Instead, he spent three weeks going back and forth with his insurer's TPA, submitting the same prescription twice, and eventually paying out of pocket for the specialist visit because it was classified as a "consultation only" claim that fell below the reimbursement threshold. Having insurance and successfully using it for a hormonal health concern turned out to be two very different things.

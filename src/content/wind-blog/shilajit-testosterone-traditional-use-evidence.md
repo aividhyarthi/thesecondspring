@@ -14,7 +14,7 @@ Shilajit has become one of the most aggressively marketed substances in the men'
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Shilajit is a naturally occurring mineral-rich substance used in Ayurveda for centuries as a rasayana, a rejuvenative substance, for general vitality and strength, and a small number of modern clinical studies have found modest testosterone increases in some groups of men taking purified shilajit. The evidence base is still limited in size and quality, and purity and contamination are genuine practical concerns given how loosely regulated the Indian shilajit market is, so sourcing and medical guidance both matter more here than with most supplements.</p>
+<p>Shilajit is a naturally occurring mineral-rich substance used in Ayurveda for centuries as a rasayana, a rejuvenative substance, for general vitality and strength, and a small number of modern clinical studies have found modest testosterone increases in some groups of men taking purified shilajit. The evidence base is still limited in size and quality, and purity and contamination are genuine practical concerns given how loosely regulated the shilajit market is, so sourcing and medical guidance both matter more here than with most supplements.</p>
 <ul>
 <li>Shilajit has centuries of traditional Ayurvedic use as a broad rejuvenative, not narrowly for testosterone</li>
 <li>A small number of modern trials suggest modest testosterone increases, but the research base remains limited</li>
@@ -38,7 +38,7 @@ Shilajit has become one of the most aggressively marketed substances in the men'
 
 ### Purity is the real practical concern
 
-**Because shilajit is a naturally sourced substance, contamination with heavy metals, particularly lead, arsenic, and mercury, has been documented in some unregulated or improperly purified commercial products, which is a genuine safety issue distinct from the question of whether it works.** Studies using purified, pharmaceutical-grade shilajit go through processing steps specifically designed to remove these contaminants, and this is not something a typical commercial jar sold in an Indian pharmacy or online marketplace can be assumed to have undergone. This is one of the more serious, specific quality concerns in the supplement pillar of andropause care.
+**Because shilajit is a naturally sourced substance, contamination with heavy metals, particularly lead, arsenic, and mercury, has been documented in some unregulated or improperly purified commercial products, which is a genuine safety issue distinct from the question of whether it works.** Studies using purified, pharmaceutical-grade shilajit go through processing steps specifically designed to remove these contaminants, and this is not something a typical commercial jar sold in a pharmacy or online marketplace can be assumed to have undergone. This is one of the more serious, specific quality concerns in the supplement pillar of andropause care.
 
 | Aspect | Traditional Ayurvedic view | Current research status |
 |---|---|---|
@@ -67,7 +67,7 @@ Shilajit has become one of the most aggressively marketed substances in the men'
 **Is shilajit safe to take alongside testosterone replacement therapy (TRT)?**
 This should only be decided in conversation with your doctor. There is limited research on interactions between shilajit and prescribed testosterone treatment, and self-combining supplements with hormonal medication without medical guidance carries real risk, including complicating how your treatment response is monitored.
 
-**How is purified shilajit different from what's sold in most Indian shops?**
+**How is purified shilajit different from what's sold in most shops?**
 Purified, pharmaceutical-grade shilajit used in clinical research goes through specific processing to standardise its composition and remove contaminants like heavy metals. Many commercially available products have not been through equivalent testing or purification, which is why sourcing and product quality genuinely matter here.
 
 **Does shilajit work faster than other Ayurvedic herbs like ashwagandha for testosterone?**

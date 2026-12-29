@@ -10,11 +10,11 @@ image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=67
 imageAlt: "An older adult waiting at a city bus stop"
 ---
 
-For many people, giving up or cutting back on driving feels like losing independence itself, which is exactly why so many continue driving longer than their reflexes, vision, or confidence comfortably allow. But staying mobile does not have to mean staying behind the wheel. Indian cities, uneven as public transport infrastructure can be, actually offer more realistic alternatives than most people over 60 give them credit for. This article looks at what those options actually involve.
+For many people, giving up or cutting back on driving feels like losing independence itself, which is exactly why so many continue driving longer than their reflexes, vision, or confidence comfortably allow. But staying mobile does not have to mean staying behind the wheel. Cities, uneven as public transport infrastructure can be, actually offer more realistic alternatives than most people over 60 give them credit for. This article looks at what those options actually involve.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Giving up regular driving after 60 does not have to mean losing mobility or independence, since buses, metro systems, autos, and ride-hailing apps can realistically replace most everyday trips in Indian cities, often with senior citizen concessions that make them cheaper than driving. The bigger challenge is usually psychological and logistical, learning new routes and routines, rather than the transport itself being unavailable.</p>
+<p>Giving up regular driving after 60 does not have to mean losing mobility or independence, since buses, metro systems, autos, and ride-hailing apps can realistically replace most everyday trips in cities, often with senior citizen concessions that make them cheaper than driving. The bigger challenge is usually psychological and logistical, learning new routes and routines, rather than the transport itself being unavailable.</p>
 <ul>
 <li>Most state transport corporations and metro systems offer senior citizen fare concessions, typically 25 to 50 percent off</li>
 <li>Ride-hailing apps remove the physical strain of driving while preserving door-to-door convenience</li>
@@ -34,7 +34,7 @@ For many people, giving up or cutting back on driving feels like losing independ
 
 ### City buses and metro systems
 
-Most major Indian cities now have reasonably extensive bus networks, and metro systems in cities like Delhi, Mumbai, Bengaluru, Chennai, Kolkata, Hyderabad, and several others have expanded considerably over the past decade. **Senior citizen concessions are genuinely worth claiming.** Many state transport corporations offer fare reductions, usually requiring an age-proof document, and several metro systems offer similar concessions or dedicated seating. The main practical hurdles are navigating stairs where lifts are unreliable, standing during crowded hours, and learning routes that were never part of your routine before.
+Most major cities now have reasonably extensive bus networks, and metro systems in cities like Delhi, Mumbai, Bengaluru, Chennai, Kolkata, Hyderabad, and several others have expanded considerably over the past decade. **Senior citizen concessions are genuinely worth claiming.** Many state transport corporations offer fare reductions, usually requiring an age-proof document, and several metro systems offer similar concessions or dedicated seating. The main practical hurdles are navigating stairs where lifts are unreliable, standing during crowded hours, and learning routes that were never part of your routine before.
 
 ### Autos, cabs, and ride-hailing apps
 
@@ -83,7 +83,7 @@ Many cities have limited paratransit or accessible transport schemes for people 
 **Is giving up driving the same as giving up independence?**
 No, though it can feel that way initially. Most people who make the switch find that, once they have learned new routines, their actual independence, measured by how often they go where they want to go, barely changes, while the stress of driving itself disappears.
 
-Staying mobile after 60 is less about which mode of transport you use and more about not letting the shift stop you from going where you want to go. With a little planning, Indian cities offer more realistic alternatives to driving than most people expect.
+Staying mobile after 60 is less about which mode of transport you use and more about not letting the shift stop you from going where you want to go. With a little planning, cities offer more realistic alternatives to driving than most people expect.
 
 ---
 

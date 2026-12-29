@@ -6,7 +6,7 @@ author: "Meera Pillai"
 tags: ["brain fog", "fatigue", "lifestyle", "diet", "stress"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A tired-looking Indian woman standing at her kitchen counter with vegetables laid out, unable to decide what to cook, representing perimenopause cooking fatigue"
+imageAlt: "A tired-looking woman standing at her kitchen counter with vegetables laid out, unable to decide what to cook, representing perimenopause cooking fatigue"
 ---
 
 You used to be the one who bookmarked recipes, who tried a new sabzi because a cousin mentioned it at a wedding, who enjoyed the small creative puzzle of what to make for dinner. Now you stand in front of the fridge most evenings and make the same four or five dishes on a loop, not because you don't know how to cook anything else, but because even deciding on something new feels like more effort than you have left in you. If cooking has quietly gone from something you enjoyed to something you just get through, perimenopause is very likely part of why, and you are far from the only woman in her 40s describing exactly this.
@@ -64,7 +64,7 @@ You used to be the one who bookmarked recipes, who tried a new sabzi because a c
 | Enjoying the process of experimenting | Dopamine reward from novelty is blunted | Lean into a reliable rotation without guilt; enjoyment can return in smaller doses |
 | Cooking most dishes from scratch daily | Daily effort compounds on top of fatigue | Batch-prep bases (chopped vegetables, soaked dal) over two to three days |
 
-**In the Indian context**, the expectation that a woman, especially the primary home cook in a joint family, will produce varied, fresh, often elaborate meals daily is a significant unspoken load. Many women also feel they cannot openly say "I don't have it in me to cook something new right now" without it being read as laziness or a lapse in care for the family. Naming this as a real physiological symptom, the same way you would name fatigue or joint pain, can make it easier to ask for a simpler rotation or some help without feeling you are failing at a core role.
+**In everyday life**, the expectation that a woman, especially the primary home cook in a joint family, will produce varied, fresh, often elaborate meals daily is a significant unspoken load. Many women also feel they cannot openly say "I don't have it in me to cook something new right now" without it being read as laziness or a lapse in care for the family. Naming this as a real physiological symptom, the same way you would name fatigue or joint pain, can make it easier to ask for a simpler rotation or some help without feeling you are failing at a core role.
 
 ## When to See a Doctor
 

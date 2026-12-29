@@ -1,16 +1,16 @@
 ---
-title: "Hernia Repair After 40: The Surgery Many Indian Men Keep Postponing"
-description: "An inguinal hernia is common after 40 and usually needs surgery eventually, but embarrassment and denial make many Indian men delay it for years. Here's what to know, and why waiting carries real risk."
+title: "Hernia Repair After 40: The Surgery Many men in India Keep Postponing"
+description: "An inguinal hernia is common after 40 and usually needs surgery eventually, but embarrassment and denial make many men in India delay it for years. Here's what to know, and why waiting carries real risk."
 pubDate: 2026-10-25T08:20:00Z
 author: "Sanjay Verma"
 tags: ["hernia", "surgery", "andropause", "testosterone", "health anxiety"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man sitting on an examination table, hand resting near his lower abdomen, waiting to speak with a doctor"
+imageAlt: "A middle-aged man in India sitting on an examination table, hand resting near his lower abdomen, waiting to speak with a doctor"
 ---
 
-A man notices a soft bulge near his groin, usually after lifting something heavy or straining during a bowel movement. It is not always painful at first, so he tells himself it is nothing, maybe a pulled muscle, and goes back to his day. Months later, the bulge is still there, maybe a little bigger, and he has quietly worked out a system of avoiding heavy lifting rather than getting it checked. This pattern, more than almost any other midlife health issue, is one Indian men put off for embarrassingly long periods.
+A man notices a soft bulge near his groin, usually after lifting something heavy or straining during a bowel movement. It is not always painful at first, so he tells himself it is nothing, maybe a pulled muscle, and goes back to his day. Months later, the bulge is still there, maybe a little bigger, and he has quietly worked out a system of avoiding heavy lifting rather than getting it checked. This pattern, more than almost any other midlife health issue, is one men in India put off for embarrassingly long periods.
 
 This article covers what an inguinal hernia actually is, why so many men delay the simple fix for it, and what it does and doesn't have to do with the broader hormonal picture of midlife.
 
@@ -32,7 +32,7 @@ This article covers what an inguinal hernia actually is, why so many men delay t
 
 **Midlife is a common time for hernias to become noticeable, not because of any single cause, but because of accumulated strain meeting weaker tissue.** Years of desk-job sitting, reduced core strength, and sometimes weight gain around the midsection all add pressure to a part of the body that was already structurally vulnerable. A single heavy lift, a bout of hard coughing, or straining on the toilet is often just the final trigger on a weak spot that had been building for years.
 
-## Why do so many Indian men delay getting it treated?
+## Why do so many men delay getting it treated?
 
 **The embarrassment factor is real and specific.** A bulge near the groin feels different to talk about than a knee problem or back pain, and many men, especially in joint-family settings without much privacy to discuss personal health, simply avoid raising it with anyone, including a doctor. Some men quietly modify their lives around it instead: avoiding lifting grandchildren, skipping the gym, letting a younger colleague carry the heavier boxes, all without explaining why.
 

@@ -7,7 +7,7 @@ tags: ["hearing loss", "presbycusis", "ageing", "testosterone", "andropause", "m
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man in conversation, leaning slightly forward to listen"
+imageAlt: "A middle-aged man in conversation, leaning slightly forward to listen"
 ---
 
 You've started asking your wife to repeat herself more often, especially when the TV or a fan is running in the background. Restaurant conversations feel harder to follow than they used to, not because you're distracted, but because the voices seem to blur together against the noise around you. It's easy to write this off as "just getting older," but it's worth understanding what's actually changing, since some of it is ordinary ageing and some of it is worth a proper hearing check.
@@ -39,7 +39,7 @@ Because presbycusis and andropause both tend to become noticeable around the sam
 
 **Cardiovascular health has a real, well-documented connection to hearing.** The inner ear depends on a rich, delicate blood supply, and conditions that affect blood vessels generally, high blood pressure, high cholesterol, diabetes, can also affect the small vessels feeding the cochlea. This is part of why hearing loss is sometimes described as an early marker worth paying attention to for broader cardiovascular and metabolic health, not just an isolated ear issue.
 
-**Noise exposure is cumulative and often underestimated.** Years of loud traffic, construction sites, factory floors, loud workplace machinery, or simply years of headphone use at high volume all add up, and the damage from noise exposure is generally permanent once it occurs. Many Indian cities carry substantial ambient noise, and men in occupations with regular loud-equipment exposure, driving, manufacturing, construction supervision, may notice hearing changes earlier than their peers in quieter work environments.
+**Noise exposure is cumulative and often underestimated.** Years of loud traffic, construction sites, factory floors, loud workplace machinery, or simply years of headphone use at high volume all add up, and the damage from noise exposure is generally permanent once it occurs. Many cities carry substantial ambient noise, and men in occupations with regular loud-equipment exposure, driving, manufacturing, construction supervision, may notice hearing changes earlier than their peers in quieter work environments.
 
 | Contributing factor | How it affects hearing | What helps |
 |---|---|---|
@@ -80,7 +80,7 @@ Presbycusis often becomes subtly noticeable from the mid-40s onward, though it v
 Yes, particularly if you've noticed any difficulty with speech in noisy settings or find yourself asking people to repeat themselves. Early detection allows for better management and rules out other treatable causes like earwax buildup, which is a common and easily fixed cause of muffled hearing.
 
 **Can loud traffic and city noise in India really damage hearing over time?**
-Yes, cumulative exposure to loud ambient noise, traffic, construction, and workplace machinery, contributes to permanent hearing damage over years. This is a genuine occupational and environmental health consideration for many Indian men, particularly those in noisy work environments.
+Yes, cumulative exposure to loud ambient noise, traffic, construction, and workplace machinery, contributes to permanent hearing damage over years. This is a genuine occupational and environmental health consideration for many men, particularly those in noisy work environments.
 
 Hearing changes rarely get the same attention as more visible andropause symptoms, but they're worth taking seriously in their own right. If conversations are getting harder to follow, a straightforward hearing test can tell you what's actually going on, and there's a lot that can be done once you know.
 

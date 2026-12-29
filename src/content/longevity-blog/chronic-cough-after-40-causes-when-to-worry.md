@@ -71,7 +71,7 @@ This article walks through what typically explains a cough that will not quit af
 **How long is too long for a cough to last before I should see a doctor?**
 A cough lasting more than three weeks, especially one that is not steadily improving, is worth discussing with a doctor. You do not need to wait the full eight weeks that defines a "chronic" cough medically before getting it checked.
 
-**Can air pollution in Indian cities cause a chronic cough on its own?**
+**Can air pollution in cities cause a chronic cough on its own?**
 Yes, chronic exposure to poor air quality can irritate the airways and contribute to a persistent cough or worsen underlying asthma, particularly during high-pollution months. It is worth mentioning your local air quality and any seasonal pattern to your doctor.
 
 **Why does cough syrup not seem to help my cough at all?**

@@ -6,14 +6,14 @@ author: "Sunita Reddy"
 tags: ["life", "family", "relationships", "mental health", "community"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman preparing food in a bright kitchen, representing the household responsibilities of an eldest daughter-in-law during perimenopause"
+imageAlt: "Woman preparing food in a bright kitchen, representing the household responsibilities of an eldest daughter-in-law during perimenopause"
 ---
 
 As the eldest daughter-in-law, the household has probably run through you for years without much question: the festival planning, the meal decisions, the in-laws' medicines, the younger bahus and their adjustment, the small daily judgement calls that keep a joint family functioning. Nobody assigned you this role explicitly, it simply became yours. Now, in the middle of perimenopause, the exhaustion, brain fog, and short fuse that come with it are colliding with a role that assumes you have unlimited bandwidth, and pretending that collision isn't happening is getting harder by the week.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>The eldest daughter-in-law role in many Indian joint families carries an unspoken expectation of constant availability and capability, which perimenopause symptoms like fatigue, brain fog, and irritability make genuinely harder to sustain. Naming your limits honestly, redistributing specific tasks, and protecting small pockets of rest are more realistic strategies than trying to keep performing at your old capacity.</p>
+<p>The eldest daughter-in-law role in many joint families carries an unspoken expectation of constant availability and capability, which perimenopause symptoms like fatigue, brain fog, and irritability make genuinely harder to sustain. Naming your limits honestly, redistributing specific tasks, and protecting small pockets of rest are more realistic strategies than trying to keep performing at your old capacity.</p>
 <ul>
 <li>The "default manager" role many eldest bahus hold was never designed with hormonal symptoms in mind</li>
 <li>Fatigue and brain fog make the constant multitasking this role demands noticeably harder in perimenopause</li>
@@ -71,9 +71,9 @@ Women in this position describe snapping at a younger daughter-in-law over somet
 | Mediating between family members | Irritability makes patience harder to access | Step back from minor conflicts when possible; pick your battles |
 | Being "always available" | No built-in rest mechanism in the role | Protect a small daily pocket of time that is genuinely yours |
 
-## In the Indian Context
+## In everyday life
 
-The eldest daughter-in-law's role carries real weight in many Indian households, not just logistical but symbolic, tied to seniority, respect, and the smooth functioning of the joint family unit. That weight makes it genuinely harder to say "I'm struggling" without it feeling like an admission of failure at something bigger than a to-do list. But joint families, at their best, are built on the idea that no single person should carry everything alone, and reminding your family of that, gently and directly, is not a betrayal of the role, it's what keeps the role sustainable for you and workable for whoever holds it after you. If the exhaustion of managing your household is affecting your health, [our free symptom check](/quiz) can help you understand what's hormonal and what may need medical attention, and [our community](/community) has other women navigating this exact combination of family role and perimenopause.
+The eldest daughter-in-law's role carries real weight in many households, not just logistical but symbolic, tied to seniority, respect, and the smooth functioning of the joint family unit. That weight makes it genuinely harder to say "I'm struggling" without it feeling like an admission of failure at something bigger than a to-do list. But joint families, at their best, are built on the idea that no single person should carry everything alone, and reminding your family of that, gently and directly, is not a betrayal of the role, it's what keeps the role sustainable for you and workable for whoever holds it after you. If the exhaustion of managing your household is affecting your health, [our free symptom check](/quiz) can help you understand what's hormonal and what may need medical attention, and [our community](/community) has other women navigating this exact combination of family role and perimenopause.
 
 ## Frequently Asked Questions
 

@@ -98,7 +98,7 @@ The same hormonal transition causes libido to fall in other women, or in the sam
 
 ---
 
-## What the Indian context adds
+## What everyday life adds
 
 Sexual desire (and changes in it) is rarely discussed openly by women in India. This is particularly true in midlife. Many women who experience increased desire during perimenopause feel confused, ashamed, or convinced something is wrong with them, especially if their desire does not match their partner's or does not fit cultural scripts about how women "should" feel at this age.
 

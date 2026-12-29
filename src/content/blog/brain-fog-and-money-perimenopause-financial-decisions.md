@@ -6,7 +6,7 @@ author: "Divya Krishnan"
 tags: ["brain fog", "symptoms", "cognitive", "money", "perimenopause"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1666214280557-f1b5022eb634?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman sitting with her head in her hands at a desk covered in bills and paperwork, representing brain fog affecting financial decisions"
+imageAlt: "Woman sitting with her head in her hands at a desk covered in bills and paperwork, representing brain fog affecting financial decisions"
 ---
 
 A late fee on a credit card you always pay on time. A recurring subscription you meant to cancel two months ago and simply forgot. A larger, slightly impulsive purchase you cannot fully explain, made on a night you were exhausted and not thinking clearly. Individually, these look like ordinary lapses anyone might have. Strung together during perimenopause, alongside word-finding trouble and general forgetfulness, they can point to something more specific: brain fog quietly affecting your financial decisions, a consequence almost nobody warns women about.
@@ -60,9 +60,9 @@ A late fee on a credit card you always pay on time. A recurring subscription you
 
 **Loop in a trusted person for major decisions, not daily ones.** For significant financial commitments, a large investment, a property decision, a loan, it is reasonable to ask a spouse, sibling, or financial advisor to review it with you during this period, not because you cannot manage your own money, but because a second set of eyes is a sensible safeguard during a known cognitive symptom, the same way you might double-check important emails.
 
-## In the Indian Context
+## In everyday life
 
-Many Indian women, particularly those managing household finances, joint family expenses, or supporting ageing parents financially, are already handling a heavier-than-average cognitive load around money, which makes brain fog's effect on financial decisions land harder. If household finances are managed jointly with a husband or family member, it can help to say plainly, "I'm having more trouble than usual keeping track of the small recurring payments right now, can we set up autopay for the fixed ones," rather than trying to quietly manage a growing sense of overwhelm alone. This is a practical request, not an admission of failure, and most partners respond better to a specific, solvable ask than to a vague sense that something feels harder than it used to.
+Many women in India, particularly those managing household finances, joint family expenses, or supporting ageing parents financially, are already handling a heavier-than-average cognitive load around money, which makes brain fog's effect on financial decisions land harder. If household finances are managed jointly with a husband or family member, it can help to say plainly, "I'm having more trouble than usual keeping track of the small recurring payments right now, can we set up autopay for the fixed ones," rather than trying to quietly manage a growing sense of overwhelm alone. This is a practical request, not an admission of failure, and most partners respond better to a specific, solvable ask than to a vague sense that something feels harder than it used to.
 
 | Financial task | Brain fog risk | Simple safeguard |
 |---|---|---|

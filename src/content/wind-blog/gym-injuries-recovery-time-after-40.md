@@ -41,7 +41,7 @@ A man in his 40s tweaks his lower back doing the same deadlift weight he's lifte
 
 **It's usually a combination, and that's worth knowing rather than assuming it's purely age.** Some slowdown in recovery is a normal part of ageing for every man, regardless of hormone levels. But men with clinically low testosterone often report recovery times noticeably longer than peers of a similar age and training history, along with other symptoms like persistent fatigue or reduced strength gains despite consistent training. If recovery feels disproportionately slow compared to men your own age who train similarly, it's a reasonable thing to raise with a doctor.
 
-**A blood test can help separate "this is just midlife" from "this is worth addressing."** A doctor can check testosterone alongside markers like inflammation and vitamin D, both of which also affect tissue repair and are common gaps in Indian diets. This isn't about chasing a supplement or a quick fix, it's about understanding whether there's a specific, treatable factor slowing your recovery beyond ordinary ageing.
+**A blood test can help separate "this is just midlife" from "this is worth addressing."** A doctor can check testosterone alongside markers like inflammation and vitamin D, both of which also affect tissue repair and are common gaps in diets. This isn't about chasing a supplement or a quick fix, it's about understanding whether there's a specific, treatable factor slowing your recovery beyond ordinary ageing.
 
 | Recovery experience | Likely normal ageing | Worth checking with a doctor |
 |---|---|---|

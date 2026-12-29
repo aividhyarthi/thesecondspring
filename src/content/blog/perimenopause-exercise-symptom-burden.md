@@ -31,7 +31,7 @@ Physical activity has established benefits beyond menopause symptoms. Depending 
 
 A balanced routine may include walking or another activity that raises the heart rate, strength-building exercises and balance work. The right starting point depends on a person's health, mobility, symptoms and previous activity levels.
 
-## A realistic approach for Indian women
+## A realistic approach for women
 
 A formal gym membership is not necessary for everyone. Brisk walking, dancing, cycling, or suitable home-based strength exercises can be ways to build activity into daily life. The important thing is to choose an activity that is safe, accessible and sustainable.
 

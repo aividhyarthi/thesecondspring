@@ -1,20 +1,20 @@
 ---
 title: "Karwa Chauth: Why More Husbands Are Fasting Too, and What It Means for Your Own Symptoms"
-description: "A growing number of Indian husbands now fast alongside their wives on Karwa Chauth. Here's what reciprocal fasting means for a man managing andropause symptoms of his own."
+description: "A growing number of husbands now fast alongside their wives on Karwa Chauth. Here's what reciprocal fasting means for a man managing andropause symptoms of his own."
 pubDate: 2026-10-03T04:16:24Z
 author: "Sanjay Verma"
 tags: ["Karwa Chauth", "fasting", "relationships", "mood", "testosterone", "andropause", "midlife health"]
 readTime: "9 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian couple sharing a quiet moment at a window, waiting for moonrise"
+imageAlt: "A midlife couple sharing a quiet moment at a window, waiting for moonrise"
 ---
 
 Sanjay, 47, had watched his wife fast on Karwa Chauth for twenty-two years without ever giving up so much as his morning chai. This year, without much discussion, he decided to fast alongside her, from before sunrise to moonrise, no food, no water. He wasn't trying to make a statement. He just wanted to understand, for one day, what she went through every year, and to be useful to her rather than a bystander who happened to be in the house. He also found out, within a few hours, that a man managing his own midlife symptoms needs to think about a fast very differently than he expected.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Reciprocal Karwa Chauth fasting, where husbands fast alongside their wives, has become more common among younger and midlife Indian couples, and it can be done safely by most healthy men for a single day. For a man already managing andropause symptoms like fatigue, irritability, or blood sugar swings, a few practical adjustments around the fast, and open communication with his wife about both of their needs, matter more than the gesture itself.</p>
+<p>Reciprocal Karwa Chauth fasting, where husbands fast alongside their wives, has become more common among younger and midlife couples, and it can be done safely by most healthy men for a single day. For a man already managing andropause symptoms like fatigue, irritability, or blood sugar swings, a few practical adjustments around the fast, and open communication with his wife about both of their needs, matter more than the gesture itself.</p>
 <ul>
 <li>A single dawn-to-moonrise fast is generally safe for healthy men, with doctor input if you have diabetes or another condition</li>
 <li>Andropause can already cause fatigue and irritability, which a fast can temporarily sharpen</li>

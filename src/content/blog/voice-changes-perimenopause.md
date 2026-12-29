@@ -70,9 +70,9 @@ Common changes described include a huskier or slightly rougher voice quality, es
 | Subtly lower resting pitch | Relative shift in oestrogen-to-androgen balance | Usually no treatment needed; mention to a doctor if it feels significant to you |
 | Persistent hoarseness beyond a few weeks | Not typically hormonal alone | Requires an ENT evaluation |
 
-## In the Indian Context
+## In everyday life
 
-For Indian women in client-facing, teaching, or leadership roles, where speaking clearly and confidently for long stretches is a daily professional requirement, a voice that tires or sounds different can feel like an unexpected professional vulnerability on top of everything else perimenopause is already asking you to manage. It is also worth knowing that Indian ENT and voice clinics, increasingly present in larger cities, do see and treat hormonally related voice changes, so this is not a symptom you need to simply live with silently if it is significantly affecting your work or confidence. If a changing voice is one of several unexplained symptoms you have been noticing, [our free symptom check](/quiz) can help connect the pattern, and [our guide](/guide) covers more of the lesser-known ways perimenopause shows up in the body.
+For women in client-facing, teaching, or leadership roles, where speaking clearly and confidently for long stretches is a daily professional requirement, a voice that tires or sounds different can feel like an unexpected professional vulnerability on top of everything else perimenopause is already asking you to manage. It is also worth knowing that ENT and voice clinics, increasingly present in larger cities, do see and treat hormonally related voice changes, so this is not a symptom you need to simply live with silently if it is significantly affecting your work or confidence. If a changing voice is one of several unexplained symptoms you have been noticing, [our free symptom check](/quiz) can help connect the pattern, and [our guide](/guide) covers more of the lesser-known ways perimenopause shows up in the body.
 
 ## Frequently Asked Questions
 

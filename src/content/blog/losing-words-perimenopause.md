@@ -37,7 +37,7 @@ This is the fear underneath the fear, and it deserves a direct answer: no, occas
 
 Dementia-related word loss tends to be progressive, doesn't fluctuate with your cycle, and usually comes with other consistent changes in judgement, orientation, or daily functioning. Perimenopausal word-finding trouble tends to come and go, often tracks with hormonal shifts across the month, and coexists with sleep, mood, or hot flash symptoms. It also tends to improve once hormone levels stabilise after menopause.
 
-**In the Indian context**: Word-finding lapses in a woman's 40s are frequently brushed off as "just being tired" or, worse, quietly worried about in private as an early dementia sign, without anyone raising it with a doctor. Neither response gets to the real, treatable, hormonal cause.
+**In everyday life**: Word-finding lapses in a woman's 40s are frequently brushed off as "just being tired" or, worse, quietly worried about in private as an early dementia sign, without anyone raising it with a doctor. Neither response gets to the real, treatable, hormonal cause.
 
 ## Is It Perimenopause, ADHD, or Something Else?
 
@@ -74,7 +74,7 @@ These two aren't mutually exclusive. Some women have undiagnosed ADHD their whol
 - **Sleep first.** Since sleep disruption compounds word-finding trouble specifically, improving sleep often produces a noticeable improvement in this symptom before anything else does.
 - **Slow down, don't panic.** The harder you search for a word under pressure, the more elusive it becomes. Pausing, breathing, and letting your brain work without forcing it usually gets there faster than scrambling.
 - **Write things down in the moment.** Keeping a small note of words, names, or points you want to make before a conversation or meeting reduces the real-time retrieval load.
-- **Rule out other causes.** Thyroid dysfunction, iron deficiency, and vitamin B12 deficiency can all cause similar word-finding and memory symptoms, and are common in Indian women. A simple blood panel can rule these in or out.
+- **Rule out other causes.** Thyroid dysfunction, iron deficiency, and vitamin B12 deficiency can all cause similar word-finding and memory symptoms, and are common in women in India. A simple blood panel can rule these in or out.
 - **HRT is worth discussing.** For many women, restoring stable oestrogen levels through hormone therapy meaningfully improves word-finding and other cognitive symptoms. This is a conversation to have with a menopause-aware gynaecologist.
 
 If this is one of several symptoms you're noticing, [take our free symptom check](/quiz) to see the fuller pattern, not just this one piece of it.

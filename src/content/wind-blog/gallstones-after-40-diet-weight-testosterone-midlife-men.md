@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=67
 imageAlt: "A middle-aged man pressing a hand to his side in discomfort after a meal"
 ---
 
-A sudden, gripping pain under the right ribs after a heavy, ghee-laden meal, one that comes in waves and sometimes radiates to the shoulder blade, sends a fair number of midlife Indian men to the emergency room every year. More often than not, the diagnosis is gallstones: small, hardened deposits that form in the gallbladder and occasionally block its outlet.
+A sudden, gripping pain under the right ribs after a heavy, ghee-laden meal, one that comes in waves and sometimes radiates to the shoulder blade, sends a fair number of midlife men to the emergency room every year. More often than not, the diagnosis is gallstones: small, hardened deposits that form in the gallbladder and occasionally block its outlet.
 
 Gallstones aren't traditionally framed as a hormone issue, and in most cases, the hormone connection is modest at best. But the same midlife changes that affect testosterone, weight gain, insulin resistance, and shifting fat distribution, also raise gallstone risk, which is why the two conditions show up together often enough to be worth untangling properly.
 

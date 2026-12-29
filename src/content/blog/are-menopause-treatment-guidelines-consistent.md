@@ -49,9 +49,9 @@ There are several reasons.
 
 ## What does this mean for women in India?
 
-The review examined US guidelines, not Indian clinical practice. Its results should not be presented as an audit of Indian doctors or Indian hospitals.
+The review examined US guidelines, not clinical practice. Its results should not be presented as an audit of doctors or hospitals.
 
-India has its own 2026 Clinical Practice Guidelines for Menopause from the Indian Menopause Society. That is an important local reference, and women should discuss treatment options in the context of Indian guidance, locally available medicines, affordability and their own medical history.
+India has its own 2026 Clinical Practice Guidelines for Menopause from the Indian Menopause Society. That is an important local reference, and women should discuss treatment options in the context of guidance, locally available medicines, affordability and their own medical history.
 
 The wider lesson is that a recommendation should come with an explanation. Women deserve to know what evidence supports an option, what uncertainty remains and why a clinician believes it may or may not suit them.
 
@@ -79,7 +79,7 @@ Women should not feel they have to choose between blindly accepting advice and t
 
 ## Frequently asked questions
 
-### Did the review study Indian menopause guidelines?
+### Did the review study menopause guidelines?
 
 No. It examined US guidelines and consensus statements published from 2014 to 2024.
 

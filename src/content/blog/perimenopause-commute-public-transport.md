@@ -67,11 +67,11 @@ The Mumbai local, a packed Delhi metro at rush hour, a bus with no working fan i
 
 **For dizziness: if you can, sit or crouch down rather than staying upright, and hold onto something stable.** If a seat is available, take it without hesitation, asking a fellow passenger to swap if you need to. If dizziness feels severe or you feel close to fainting, it is safer to get off at the next stop and sit somewhere stationary until it passes than to push through to your destination.
 
-## In the Indian Context
+## In everyday life
 
 **Reserved women's compartments on trains and metros, where available, are worth using deliberately during this stage even if you don't normally bother**, since they tend to be somewhat less crowded and often have better airflow than general compartments, both of which meaningfully reduce hot flash triggers.
 
-**If your office has any flexibility around start times, even a 30-minute shift to avoid the absolute peak crush is worth requesting, framed simply as a health-related adjustment rather than needing to explain the full perimenopausal picture if you'd rather not.** Many Indian workplaces are increasingly used to flexible-hours requests post-pandemic, which makes this a more realistic ask than it might have been a few years ago.
+**If your office has any flexibility around start times, even a 30-minute shift to avoid the absolute peak crush is worth requesting, framed simply as a health-related adjustment rather than needing to explain the full perimenopausal picture if you'd rather not.** Many workplaces are increasingly used to flexible-hours requests post-pandemic, which makes this a more realistic ask than it might have been a few years ago.
 
 ## When to See a Doctor
 

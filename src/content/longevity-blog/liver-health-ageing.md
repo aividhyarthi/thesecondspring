@@ -12,13 +12,13 @@ imageAlt: "Fresh vegetables and whole foods arranged on a kitchen counter, suppo
 
 Ask most people to name the organs they worry about as they age, and the liver rarely makes the list. The heart gets attention, the knees get attention, even the eyes get attention, but the liver quietly does over 500 jobs, filtering toxins, processing every medication you take, storing energy, making the proteins that clot your blood, and regulating cholesterol, without ever really announcing when something is going wrong. That silence is the problem. By the time liver disease causes symptoms, a significant portion of the organ has often already been affected.
 
-This article looks at what actually happens to the liver as we age, why fatty liver disease has become so common among Indians who don't drink at all, and what genuinely protects this organ over the decades.
+This article looks at what actually happens to the liver as we age, why fatty liver disease has become so common among people in India who don't drink at all, and what genuinely protects this organ over the decades.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>The liver has no pain nerves and enormous reserve capacity, so damage builds silently for years before symptoms appear. The biggest modern threat isn't alcohol alone, it's fatty liver disease linked to excess weight, sugar, and inactivity, which now affects a large share of Indian adults regardless of drinking habits. Regular movement, a mostly whole-food diet, weight management, and avoiding unnecessary medication or supplement overload are the main protective steps.</p>
+<p>The liver has no pain nerves and enormous reserve capacity, so damage builds silently for years before symptoms appear. The biggest modern threat isn't alcohol alone, it's fatty liver disease linked to excess weight, sugar, and inactivity, which now affects a large share of adults regardless of drinking habits. Regular movement, a mostly whole-food diet, weight management, and avoiding unnecessary medication or supplement overload are the main protective steps.</p>
 <ul>
-<li>Fatty liver disease (now called MASLD) affects an estimated one in three urban Indian adults, many of whom don't drink</li>
+<li>Fatty liver disease (now called MASLD) affects an estimated one in three urban adults, many of whom don't drink</li>
 <li>The liver often shows no symptoms until 70-80% of its function is already affected</li>
 <li>Waist circumference and blood sugar matter more to liver health than most people realise</li>
 <li>Simple blood tests (liver function tests) can catch problems years before symptoms appear</li>
@@ -34,7 +34,7 @@ Ageing itself changes the liver somewhat, blood flow to it decreases gradually, 
 
 ## What is fatty liver disease, and why is it so common now, even in people who don't drink?
 
-**Metabolic dysfunction-associated steatotic liver disease (MASLD), previously called non-alcoholic fatty liver disease, happens when fat builds up inside liver cells.** It's strongly linked to excess weight (particularly abdominal fat), insulin resistance, type 2 diabetes, and high triglycerides, the same cluster of issues that drives heart disease. Indian population studies have found MASLD in a striking proportion of urban adults, including many who are not conventionally "overweight" by international standards but carry excess fat around the abdomen and organs, a pattern researchers sometimes call the Asian phenotype of metabolic risk.
+**Metabolic dysfunction-associated steatotic liver disease (MASLD), previously called non-alcoholic fatty liver disease, happens when fat builds up inside liver cells.** It's strongly linked to excess weight (particularly abdominal fat), insulin resistance, type 2 diabetes, and high triglycerides, the same cluster of issues that drives heart disease. population in India studies have found MASLD in a striking proportion of urban adults, including many who are not conventionally "overweight" by international standards but carry excess fat around the abdomen and organs, a pattern researchers sometimes call the Asian phenotype of metabolic risk.
 
 Left unmanaged for years, this fat buildup can progress to inflammation (steatohepatitis), scarring (fibrosis), and eventually cirrhosis, though this progression is slow and, importantly, often reversible in its earlier stages with sustained lifestyle change.
 

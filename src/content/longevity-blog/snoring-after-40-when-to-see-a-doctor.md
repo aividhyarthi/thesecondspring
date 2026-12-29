@@ -78,7 +78,7 @@ For many people, yes, significantly, since excess tissue around the neck is one 
 **Do nasal strips or sprays actually help?**
 They can help in specific cases, mainly when congestion or a narrow nasal passage is the main contributor, by improving airflow through the nose. They are less effective when the snoring originates from the throat rather than the nose.
 
-**Is snoring worse in humid or polluted Indian cities?**
+**Is snoring worse in humid or polluted cities?**
 It can be, since poor air quality and seasonal allergies both contribute to nasal congestion, which forces more breathing through the mouth and increases throat vibration during sleep.
 
 **Should I get a sleep study even if I don't feel particularly tired?**

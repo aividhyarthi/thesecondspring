@@ -45,7 +45,7 @@ For women, the wider message is that midlife health deserves attention even when
 
 ## What does this mean for women in India?
 
-The study used data from the United States and Israel. Its findings should not be assumed to describe every Indian population in exactly the same way. Differences in health conditions, diet, access to care, genetics and the way medical records are collected may influence how the findings apply locally.
+The study used data from the United States and Israel. Its findings should not be assumed to describe every population in India in exactly the same way. Differences in health conditions, diet, access to care, genetics and the way medical records are collected may influence how the findings apply locally.
 
 Still, the research offers a reason to take midlife health conversations seriously. Women can discuss menstrual changes, sleep, hot flashes, bone health, cholesterol and other concerns with their healthcare professional. Testing should be based on symptoms, personal risk and clinical judgement, not on a new study alone. Our guide on [how perimenopause is tested for](/blog/how-to-test-for-perimenopause) explains what testing can and cannot tell you, and [how long perimenopause lasts](/blog/how-long-does-perimenopause-last) covers the timeline.
 

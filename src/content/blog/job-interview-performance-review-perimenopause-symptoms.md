@@ -6,7 +6,7 @@ author: "Ananya Rao"
 tags: ["life", "working women", "brain fog", "hot flashes"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian professional woman preparing for a meeting, representing perimenopause and high-stakes work moments"
+imageAlt: "Professional woman preparing for a meeting, representing perimenopause and high-stakes work moments"
 ---
 
 You have rehearsed your answers, ironed your blazer, and pulled up your notes for the appraisal meeting, and then it happens: your face floods with heat, your heart starts thumping, and the word you needed a second ago has simply vanished. An interview or a performance review is stressful enough without your own body adding an unpredictable second layer on top of it. If you have started dreading these moments specifically because of perimenopause symptoms, you are far from alone, and there is a genuine amount you can do to prepare for them.
@@ -58,11 +58,11 @@ You have rehearsed your answers, ironed your blazer, and pulled up your notes fo
 
 **Legally, in India, perimenopause is not yet a formally recognised category requiring workplace accommodation the way some conditions are, so disclosure decisions rest more on your read of your specific workplace culture than on any guaranteed protection.** That may change as awareness grows, but for now, deciding case by case, based on your relationship with the specific manager or interviewer, is the realistic approach.
 
-## In the Indian Context
+## In everyday life
 
-**Performance review culture in many Indian workplaces still rewards a composed, unflappable presentation, which can make a visible hot flash or a stumble feel especially exposing.** It helps to remember that interviewers and managers are generally focused on your answers and your track record far more than on a moment of visible flushing, which often registers to them as "the room feels warm" rather than anything specific about you.
+**Performance review culture in many workplaces still rewards a composed, unflappable presentation, which can make a visible hot flash or a stumble feel especially exposing.** It helps to remember that interviewers and managers are generally focused on your answers and your track record far more than on a moment of visible flushing, which often registers to them as "the room feels warm" rather than anything specific about you.
 
-**If your organisation has an HR policy around flexible scheduling or wellness rooms, even if not framed around menopause specifically, it is worth knowing what exists before you need it.** Some larger Indian companies have begun introducing menopause-aware policies in recent years, though coverage is still inconsistent, and asking HR quietly what flexibility exists is a reasonable step that does not require disclosing symptoms in detail.
+**If your organisation has an HR policy around flexible scheduling or wellness rooms, even if not framed around menopause specifically, it is worth knowing what exists before you need it.** Some larger companies have begun introducing menopause-aware policies in recent years, though coverage is still inconsistent, and asking HR quietly what flexibility exists is a reasonable step that does not require disclosing symptoms in detail.
 
 **If brain fog or hot flashes are affecting your work enough that you are considering major decisions, like turning down a promotion opportunity or avoiding interviews altogether, that is worth raising with a doctor or gynaecologist rather than absorbing quietly.** Treatment options, including hormone therapy, can meaningfully reduce symptom frequency and severity for many women, and a free symptom check through a tool like /quiz can be a useful first step in understanding whether what you are experiencing fits a treatable pattern.
 

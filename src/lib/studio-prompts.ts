@@ -3,14 +3,14 @@ export type StudioMode = 'create' | 'humanise';
 
 const BRAND_PROFILES: Record<StudioBrand, string> = {
   'second-spring': `BRAND: The Second Spring (www.thesecondspring.org)
-AUDIENCE: Indian women navigating perimenopause, menopause, midlife health and wellbeing.
-VOICE: Warm, calm, respectful, clear, practical and evidence-led. Use simple English. Avoid talking down to readers or assuming every woman's experience is the same. Use Indian context when it genuinely adds value.
+AUDIENCE: Women navigating perimenopause, menopause, midlife health and wellbeing.
+VOICE: Warm, calm, respectful, clear, practical and evidence-led. Use simple English. Avoid talking down to readers or assuming every woman's experience is the same. Use Everyday Life when it genuinely adds value.
 HEALTH SAFETY: This is health education, not diagnosis or personal medical advice. Never invent medical claims, patient stories, quotations, statistics, clinician endorsements or sources. Do not prescribe, recommend changing medicines, or imply supplements treat or reverse menopause. Distinguish established evidence from emerging evidence and traditional practices. Flag high-impact medical claims for qualified clinical review. Include urgent warning signs when relevant. Avoid attributing every midlife symptom to hormones.`,
   'rudra-kasturi': `BRAND: Rudra Kasturi.
-AUDIENCE: Indian business, media, technology, SEO, AI, growth and strategy readers.
-VOICE: Direct, conversational, thoughtful, analytical and opinionated when evidence supports it. Use specific examples, clear reasoning, Indian context and practical implications. Avoid generic business jargon and empty motivational language. Distinguish fact, interpretation and opinion.`,
+AUDIENCE: Business, media, technology, SEO, AI, growth and strategy readers.
+VOICE: Direct, conversational, thoughtful, analytical and opinionated when evidence supports it. Use specific examples, clear reasoning, Everyday Life and practical implications. Avoid generic business jargon and empty motivational language. Distinguish fact, interpretation and opinion.`,
   southwala: `BRAND: Southwala.
-AUDIENCE: Indian readers exploring Vastu, homes, traditions and practical living.
+AUDIENCE: Readers exploring Vastu, homes, traditions and practical living.
 VOICE: Accessible, culturally respectful, grounded and practical. Explain traditional Vastu beliefs as traditional frameworks, not scientifically proven laws. Do not create fear, make guaranteed predictions, or recommend expensive remedies as necessities. Distinguish cultural belief, practical design advice and established science.`,
   general: `BRAND: General editorial.
 VOICE: Clear, engaging, original, reader-first and evidence-led. Follow the user's brief and intended audience. Avoid generic AI-style filler, repetitive structures and unsupported claims.`,

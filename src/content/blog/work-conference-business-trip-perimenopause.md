@@ -41,7 +41,7 @@ The email lands: three days, a different city, back-to-back sessions, a panel yo
 
 ## What If My Period Starts Unexpectedly on the Trip?
 
-**Pack as if it might, regardless of your cycle dates.** Irregular cycles are one of the most common perimenopause changes, and "I'm not due" stops being a reliable guide once your cycle has become unpredictable. A spare pad, a change of underwear, and knowledge of where the nearest pharmacy is relative to your hotel or venue cover most situations. Most hotels and conference venues in Indian cities have a pharmacy within easy reach, and hotel front desks are generally happy to point you to the nearest one if you ask.
+**Pack as if it might, regardless of your cycle dates.** Irregular cycles are one of the most common perimenopause changes, and "I'm not due" stops being a reliable guide once your cycle has become unpredictable. A spare pad, a change of underwear, and knowledge of where the nearest pharmacy is relative to your hotel or venue cover most situations. Most hotels and conference venues in cities have a pharmacy within easy reach, and hotel front desks are generally happy to point you to the nearest one if you ask.
 
 ## How Do I Protect Sleep When the Bed, Room, and Time Zone Are All Different?
 
@@ -51,7 +51,7 @@ The email lands: three days, a different city, back-to-back sessions, a panel yo
 
 **That's entirely your call, and there's no single right answer.** Some women find it easier to mention casually to a trusted colleague that they run warm these days, mostly to pre-empt any comment if they need to step out or adjust a thermostat. Others prefer to manage it privately and see no reason to disclose anything. Neither approach is wrong, the goal is whatever lets you focus on the actual work rather than managing other people's reactions.
 
-## In the Indian Context
+## In everyday life
 
 **Domestic business travel in India often means unpredictable air conditioning, from freezing conference halls to poorly ventilated cab rides**, so packing a genuinely adjustable layering system matters more here than it might for travel in more climate-consistent environments. **If your company has a wellness or HR policy, it's worth knowing whether it covers things like requesting a preferred hotel room type or flexibility around back-to-back scheduling**, since some organisations are more accommodating than employees realise, but only if asked. **For women in client-facing or leadership roles, where visible symptoms can feel higher-stakes professionally**, a calm, prepared approach, water within reach, a fan in your bag, a buffer built into the schedule, usually does more to protect your composure than trying to suppress the symptom itself. If work travel is becoming something you dread specifically because of unmanaged symptoms rather than the travel itself, that's worth raising with your doctor, effective treatment options exist and shouldn't be something you simply work around indefinitely.
 

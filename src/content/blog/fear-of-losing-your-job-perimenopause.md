@@ -6,14 +6,14 @@ author: "Ananya Rao"
 tags: ["working women", "workplace", "anxiety", "confidence", "mental health"]
 readTime: "9 min read"
 image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian working woman looking anxious at her desk, worried about job security during perimenopause"
+imageAlt: "Working woman looking anxious at her desk, worried about job security during perimenopause"
 ---
 
-Appraisal season arrives, and instead of the usual mild dread, you find yourself genuinely frightened. You have missed a deadline you would never normally have missed. You froze in a meeting when a straightforward question was asked. You have started rehearsing explanations in your head for things nobody has actually questioned yet. Underneath the daily symptoms of perimenopause, a quieter, more specific fear has taken hold: what if this costs me my job? This fear is common, rarely spoken about openly at work, and worth examining honestly, both the part that is a distorted symptom of anxiety and hormonal change, and the part that reflects a real, if under-discussed, risk in Indian workplaces.
+Appraisal season arrives, and instead of the usual mild dread, you find yourself genuinely frightened. You have missed a deadline you would never normally have missed. You froze in a meeting when a straightforward question was asked. You have started rehearsing explanations in your head for things nobody has actually questioned yet. Underneath the daily symptoms of perimenopause, a quieter, more specific fear has taken hold: what if this costs me my job? This fear is common, rarely spoken about openly at work, and worth examining honestly, both the part that is a distorted symptom of anxiety and hormonal change, and the part that reflects a real, if under-discussed, risk in workplaces.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>The fear of losing your job in perimenopause is usually driven by a mix of genuine, temporary cognitive symptoms (brain fog, word-finding trouble, slower processing under pressure) and an anxiety response that exaggerates the actual risk. Most performance dips caused by perimenopause are manageable and reversible with the right strategies and, where needed, medical treatment; very few women are actually let go for perimenopause-related symptoms, though the fear itself, and gaps in how Indian workplaces handle this, are real enough to take seriously.</p>
+<p>The fear of losing your job in perimenopause is usually driven by a mix of genuine, temporary cognitive symptoms (brain fog, word-finding trouble, slower processing under pressure) and an anxiety response that exaggerates the actual risk. Most performance dips caused by perimenopause are manageable and reversible with the right strategies and, where needed, medical treatment; very few women are actually let go for perimenopause-related symptoms, though the fear itself, and gaps in how workplaces handle this, are real enough to take seriously.</p>
 <ul>
 <li>Brain fog and fatigue can genuinely affect output, but this is usually a phase, not a permanent decline</li>
 <li>Anxiety tends to overestimate how visible your symptoms are to colleagues and managers</li>
@@ -44,7 +44,7 @@ Appraisal season arrives, and instead of the usual mild dread, you find yourself
 
 ## What Are Your Actual Rights and Protections in India?
 
-**There is currently no dedicated Indian law that protects employees specifically for perimenopause or menopause symptoms**, unlike the legal protections that exist around pregnancy and maternity. This is an important gap to know about honestly rather than assume away.
+**There is currently no dedicated law that protects employees specifically for perimenopause or menopause symptoms**, unlike the legal protections that exist around pregnancy and maternity. This is an important gap to know about honestly rather than assume away.
 
 **General protections against unfair dismissal still apply.** Depending on your employment type and the applicable state and central labour laws, an employer generally cannot terminate you without due process, documented cause, and (for many categories of employees) notice or severance as per your contract and applicable law. A sudden, undocumented dismissal citing vague "performance issues" is worth taking to a labour consultant or lawyer for review, not accepting quietly.
 
@@ -74,9 +74,9 @@ Appraisal season arrives, and instead of the usual mild dread, you find yourself
 | Medical appointments and any treatment started | Creates a documented medical basis if a performance conversation happens | As they occur |
 | Wins and positive outcomes, not just tasks | Directly counters catastrophic thinking with evidence | Weekly |
 
-## In the Indian Context
+## In everyday life
 
-Job insecurity fears in perimenopause often carry extra weight for Indian women who are, in many households, still expected to be the primary earner's support system or the family's caregiving backbone, or both, alongside their own income. A real or perceived job loss in your 40s can feel catastrophic not just professionally but for the whole household's financial planning, particularly if you are also funding a child's education or supporting ageing parents. This is worth naming honestly rather than minimising; the stakes genuinely are higher for many Indian women at this life stage than the fear alone would suggest, which is exactly why a factual, documented approach (rather than anxious guessing) matters so much. If workplace stress is compounding your symptoms, [our free symptom check](/quiz) can help you understand what is driving what, and [our guide](/guide) has more on finding a doctor who takes working women's symptoms seriously.
+Job insecurity fears in perimenopause often carry extra weight for women who are, in many households, still expected to be the primary earner's support system or the family's caregiving backbone, or both, alongside their own income. A real or perceived job loss in your 40s can feel catastrophic not just professionally but for the whole household's financial planning, particularly if you are also funding a child's education or supporting ageing parents. This is worth naming honestly rather than minimising; the stakes genuinely are higher for many women in India at this life stage than the fear alone would suggest, which is exactly why a factual, documented approach (rather than anxious guessing) matters so much. If workplace stress is compounding your symptoms, [our free symptom check](/quiz) can help you understand what is driving what, and [our guide](/guide) has more on finding a doctor who takes working women's symptoms seriously.
 
 ## Frequently Asked Questions
 

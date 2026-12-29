@@ -1,6 +1,6 @@
 ---
 title: "Protein Intake After 40: How Much You Actually Need and Why It Changes"
-description: "The protein target that worked for you at 25 is not enough at 45. Here is why protein needs rise with age and declining testosterone, and how much Indian men should actually be eating."
+description: "The protein target that worked for you at 25 is not enough at 45. Here is why protein needs rise with age and declining testosterone, and how much men should actually be eating."
 pubDate: 2026-09-08T13:00:00Z
 author: "Arjun Mehta"
 tags: ["protein", "nutrition", "testosterone", "muscle loss", "midlife health"]
@@ -18,7 +18,7 @@ A man who has eaten more or less the same diet for twenty years often notices, s
 <ul>
 <li>Muscle becomes harder to build and easier to lose with age, a process called anabolic resistance</li>
 <li>Declining testosterone independently reduces muscle protein synthesis, adding to the effect of age alone</li>
-<li>Most Indian diets, especially vegetarian ones, fall short of higher midlife protein targets without deliberate planning</li>
+<li>Most diets, especially vegetarian ones, fall short of higher midlife protein targets without deliberate planning</li>
 <li>Protein timing across the day matters, not just the total amount eaten</li>
 </ul>
 </div>
@@ -42,9 +42,9 @@ The core reason is a phenomenon researchers call anabolic resistance. **As men a
 
 These are general guidelines, not fixed prescriptions, and men with kidney disease or other specific medical conditions should have protein targets set individually by their doctor rather than following a general range.
 
-## Why do Indian diets often fall short?
+## Why do diets often fall short?
 
-**Traditional Indian meal patterns, particularly vegetarian ones built heavily around rice, roti, and dal, can genuinely fall short of higher midlife protein targets without deliberate adjustment.** Dal, while a valuable protein source, contains less protein per serving than most people assume relative to its volume, and a typical vegetarian thali can look substantial while still landing well under 60 grams of total protein for the day.
+**Traditional meal patterns, particularly vegetarian ones built heavily around rice, roti, and dal, can genuinely fall short of higher midlife protein targets without deliberate adjustment.** Dal, while a valuable protein source, contains less protein per serving than most people assume relative to its volume, and a typical vegetarian thali can look substantial while still landing well under 60 grams of total protein for the day.
 
 ### Practical ways to close the gap
 
@@ -55,7 +55,7 @@ This does not require abandoning familiar food or switching to imported suppleme
 <div class="ig-body">
 <div class="ig-row"><span class="ig-fill-peach">Anabolic resistance sets in with age</span><span>Muscle needs a bigger protein signal to build the same amount it once did easily</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Falling testosterone compounds it</span><span>Lower testosterone independently reduces how efficiently the body uses protein to build muscle</span></div>
-<div class="ig-row"><span class="ig-fill-muted">Many Indian diets fall short by default</span><span>Rice, roti, and dal-heavy meals often land under midlife protein targets without adjustment</span></div>
+<div class="ig-row"><span class="ig-fill-muted">Many diets fall short by default</span><span>Rice, roti, and dal-heavy meals often land under midlife protein targets without adjustment</span></div>
 <div class="ig-row"><span class="ig-fill-green">Small, consistent changes close the gap</span><span>An extra portion of dal, paneer, curd, or eggs at each meal adds up across a week</span></div>
 </div>
 </div>

@@ -1,6 +1,6 @@
 ---
 title: "Sitting Cross-Legged on the Floor After 40: Why It's Harder, and What Your Joints Are Telling You"
-description: "From temple visits to floor-seated family meals, sitting cross-legged is woven into daily Indian life. Here is why it gets harder after 40, and what the discomfort does and doesn't mean."
+description: "From temple visits to floor-seated family meals, sitting cross-legged is woven into daily life. Here is why it gets harder after 40, and what the discomfort does and doesn't mean."
 pubDate: 2026-10-18T08:16:49Z
 author: "Rohan Kapoor"
 tags: ["joint health", "testosterone", "andropause", "flexibility", "ageing"]
@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=67
 imageAlt: "Bare feet and folded legs on a floor mat during a seated family gathering"
 ---
 
-Floor seating is everywhere in Indian life: a pooja at home, a langar at the gurdwara, a wedding mandap, a family lunch on the floor at a grandparent's house, sitting on a durrie during a condolence visit. A man who sat cross-legged without a second thought for thirty years finds himself at 45, after twenty minutes on the floor, needing to grab a chair's armrest and haul himself up while his knees crack and his lower back groans. It can feel embarrassing in a room full of people who seem unaffected. It is also an extremely common, well-explained part of midlife joint and muscle change.
+Floor seating is everywhere in life: a pooja at home, a langar at the gurdwara, a wedding mandap, a family lunch on the floor at a grandparent's house, sitting on a durrie during a condolence visit. A man who sat cross-legged without a second thought for thirty years finds himself at 45, after twenty minutes on the floor, needing to grab a chair's armrest and haul himself up while his knees crack and his lower back groans. It can feel embarrassing in a room full of people who seem unaffected. It is also an extremely common, well-explained part of midlife joint and muscle change.
 
 This article looks at why floor-sitting gets harder specifically after 40, how much of it is actually about testosterone versus simple mechanics, and what genuinely helps.
 
@@ -32,7 +32,7 @@ This article looks at why floor-sitting gets harder specifically after 40, how m
 
 ### The desk job factor
 
-Most Indian men in midlife now spend their working day in an office chair, unlike earlier generations who routinely sat and worked on the floor. That quiet disappearance of daily floor-sitting "practice," independent of ageing itself, is a large part of why today's 45-year-olds struggle with something their fathers managed easily into their seventies.
+Most men in India in midlife now spend their working day in an office chair, unlike earlier generations who routinely sat and worked on the floor. That quiet disappearance of daily floor-sitting "practice," independent of ageing itself, is a large part of why today's 45-year-olds struggle with something their fathers managed easily into their seventies.
 
 ## Is this about testosterone, or is it just mechanical?
 

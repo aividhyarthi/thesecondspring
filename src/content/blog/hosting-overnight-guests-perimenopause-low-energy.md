@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["life", "family", "fatigue", "india"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman preparing food in a bright kitchen, representing the demands of hosting overnight guests during perimenopause"
+imageAlt: "Woman preparing food in a bright kitchen, representing the demands of hosting overnight guests during perimenopause"
 ---
 
 The message arrives: your husband's cousin and family are coming to stay for four days, or your parents are visiting for a fortnight, or a relative is passing through the city and, naturally, staying with you. Ten years ago this was simply what you did, extra bedding sorted, extra meals planned, guests welcomed without much second thought. Now the same news lands with a wave of dread you feel guilty even naming. If hosting overnight guests has started to feel genuinely depleting in a way it never used to, perimenopause is very likely part of why.
@@ -53,9 +53,9 @@ The message arrives: your husband's cousin and family are coming to stay for fou
 
 **Protecting even a small amount of daily quiet time is worth being deliberate about, even mid-stay.** A short walk alone, thirty minutes with the door closed, or simply stepping into the kitchen for a few unhurried minutes can function as a genuine reset, and framing it practically, resting, getting some air, checking on something, tends to be accepted without requiring a longer explanation.
 
-## In the Indian Context
+## In everyday life
 
-**Hospitality carries significant cultural weight in most Indian families, and the idea of a guest, particularly an elder or in-law, feeling anything less than fully welcomed can carry real social and emotional pressure, especially for the woman of the house.** This makes it genuinely harder to say no or to scale back hosting during perimenopause, even when your body is clearly asking for less, since the expectation of seamless hospitality is often unspoken but deeply felt.
+**Hospitality carries significant cultural weight in most families, and the idea of a guest, particularly an elder or in-law, feeling anything less than fully welcomed can carry real social and emotional pressure, especially for the woman of the house.** This makes it genuinely harder to say no or to scale back hosting during perimenopause, even when your body is clearly asking for less, since the expectation of seamless hospitality is often unspoken but deeply felt.
 
 **It is worth remembering that a slightly simpler meal, a shorter stay, or a guest occasionally helping with a task is not a failure of hospitality, it is a reasonable adjustment during a genuinely demanding stage of life.** If you are the primary host in a joint family setup, having a direct, private conversation with your spouse or a trusted elder about sharing the load during this period, rather than absorbing it all silently, tends to be far more sustainable than pushing through and resenting it quietly.
 

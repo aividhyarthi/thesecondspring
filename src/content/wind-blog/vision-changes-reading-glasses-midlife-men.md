@@ -7,7 +7,7 @@ tags: ["vision changes", "presbyopia", "eye health", "andropause", "ageing", "mi
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man holding a document at arm's length to read it clearly"
+imageAlt: "A midlife man holding a document at arm's length to read it clearly"
 ---
 
 Vikram, 44, started holding his phone further and further away to read messages, until one day his teenage daughter laughed and handed him her reading glasses "for old people." He waved it off, but a week later he was squinting at a restaurant menu under dim lighting, arm fully extended, and it stopped being funny. If your eyes suddenly seem to need more light and more distance than they used to, you're not imagining it, and you're definitely not alone.
@@ -49,7 +49,7 @@ Most of what men notice in their 40s is ordinary and manageable. But a smaller n
 </div>
 </div>
 
-**Diabetes and high blood pressure, both more common after 40 in Indian men, can affect the eyes in ways that look similar to normal ageing at first.** Diabetic changes to the retina often show no symptoms in early stages, which is exactly why an eye exam after 40 should include more than just a reading test. A comprehensive dilated exam checks the retina, the optic nerve, and eye pressure, catching issues years before they'd otherwise be noticed.
+**Diabetes and high blood pressure, both more common after 40 in men in India, can affect the eyes in ways that look similar to normal ageing at first.** Diabetic changes to the retina often show no symptoms in early stages, which is exactly why an eye exam after 40 should include more than just a reading test. A comprehensive dilated exam checks the retina, the optic nerve, and eye pressure, catching issues years before they'd otherwise be noticed.
 
 ## What actually helps, practically?
 

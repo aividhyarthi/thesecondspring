@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=67
 imageAlt: "A father sitting at a home dining table with his child's school notebooks"
 ---
 
-A father sits down after dinner to help his ten-year-old with a maths problem and realises, a few lines in, that he genuinely cannot follow the method being taught. It is not that the maths itself is hard; it is that the method has changed since he was in school, and somewhere in the explanation he loses the thread entirely. His daughter looks at him, waiting, and for a moment he feels a flash of something uncomfortable that has nothing to do with the homework itself. This moment repeats, in different subjects, across many Indian households, and it deserves a clearer explanation than quietly feeling like you are losing your edge.
+A father sits down after dinner to help his ten-year-old with a maths problem and realises, a few lines in, that he genuinely cannot follow the method being taught. It is not that the maths itself is hard; it is that the method has changed since he was in school, and somewhere in the explanation he loses the thread entirely. His daughter looks at him, waiting, and for a moment he feels a flash of something uncomfortable that has nothing to do with the homework itself. This moment repeats, in different subjects, across many households, and it deserves a clearer explanation than quietly feeling like you are losing your edge.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -31,7 +31,7 @@ A father sits down after dinner to help his ten-year-old with a maths problem an
 
 ## Is the syllabus actually different, or does it just feel that way?
 
-**It is genuinely different, not just a trick of memory.** Methods for teaching basic arithmetic in Indian schools have shifted repeatedly over the past two decades, often emphasising conceptual, visual approaches over the rote formulas many parents learned. Science and social studies content gets revised on its own cycle too, introducing terms, frameworks, and even factual updates that simply did not exist in an older syllabus. **This means a father who was genuinely strong at maths or science in his own school years can legitimately not recognise the specific method being taught today**, which is a curriculum gap, not a cognitive one.
+**It is genuinely different, not just a trick of memory.** Methods for teaching basic arithmetic in schools have shifted repeatedly over the past two decades, often emphasising conceptual, visual approaches over the rote formulas many parents learned. Science and social studies content gets revised on its own cycle too, introducing terms, frameworks, and even factual updates that simply did not exist in an older syllabus. **This means a father who was genuinely strong at maths or science in his own school years can legitimately not recognise the specific method being taught today**, which is a curriculum gap, not a cognitive one.
 
 | What's actually happening | What it is not |
 |---|---|

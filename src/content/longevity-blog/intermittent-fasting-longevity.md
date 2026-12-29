@@ -7,7 +7,7 @@ tags: ["intermittent fasting", "longevity", "metabolic health", "nutrition", "we
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1742281257707-0c7f7e5ca9c6?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian thali with rice, dal, and vegetables arranged on a plate"
+imageAlt: "Thali with rice, dal, and vegetables arranged on a plate"
 ---
 
 Intermittent fasting has gone from a niche bodybuilding trick to one of the most discussed longevity habits in wellness circles, often presented as a near-magical switch that triggers cellular repair the moment you skip breakfast. The reality sits somewhere between that hype and the opposite claim that fasting is nothing more than calorie counting in disguise.
@@ -50,9 +50,9 @@ These are more aggressive patterns, either eating very little every other day, o
 | 5:2 fasting | Normal eating 5 days, calorie restriction 2 days | People comfortable with occasional low-calorie days |
 | Alternate-day fasting | Very low calories every other day | Only under medical guidance, harder to sustain long term |
 
-## Is intermittent fasting compatible with Indian eating patterns and festivals?
+## Is intermittent fasting compatible with eating patterns and festivals?
 
-**Many traditional Indian eating rhythms already resemble a mild form of time-restricted eating.** An early dinner followed by a gap until breakfast, or the common practice of not eating late at night, fits naturally into a 12 to 14 hour overnight fast without needing a formal plan. Religious fasting practices, whether during Navratri, Ramzan, or other observances, are a different matter, since they often involve specific food restrictions rather than pure time restriction, and can affect hydration and blood sugar differently. Anyone managing diabetes, low blood pressure, or another chronic condition should speak with a doctor before combining religious fasting with a longevity-focused fasting routine, since medication timing often needs adjustment.
+**Many traditional eating rhythms already resemble a mild form of time-restricted eating.** An early dinner followed by a gap until breakfast, or the common practice of not eating late at night, fits naturally into a 12 to 14 hour overnight fast without needing a formal plan. Religious fasting practices, whether during Navratri, Ramzan, or other observances, are a different matter, since they often involve specific food restrictions rather than pure time restriction, and can affect hydration and blood sugar differently. Anyone managing diabetes, low blood pressure, or another chronic condition should speak with a doctor before combining religious fasting with a longevity-focused fasting routine, since medication timing often needs adjustment.
 
 <div class="ig">
 <div class="ig-head">WHAT FASTING CAN AND CANNOT DO</div>

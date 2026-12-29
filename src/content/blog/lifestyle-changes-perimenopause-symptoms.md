@@ -8,7 +8,7 @@ tags: ["lifestyle", "diet", "exercise", "sleep", "stress", "perimenopause"]
 readTime: "9 min read"
 featured: true
 image: "https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman doing yoga outdoors in the morning light, representing wellness during midlife"
+imageAlt: "Woman doing yoga outdoors in the morning light, representing wellness during midlife"
 ---
 
 You cannot out-exercise perimenopause. You cannot diet your way past it. But what you do every day (what you eat, how you move, how you sleep, how you manage the stress in your life) has a genuine, measurable impact on how your symptoms feel and how well your body navigates this transition.
@@ -22,16 +22,16 @@ Here is what the evidence actually supports, no fads, no miracle supplements, no
 What you eat during perimenopause affects your hormones, your metabolism, your bones, your mood, and your sleep. That is not an exaggeration, it is physiology.
 
 **Protein at every meal**
-As oestrogen declines, muscle mass falls more quickly. Muscle burns more calories at rest, supports bone density, and helps regulate blood sugar. Higher protein intake protects muscle. Aim for a palm-sized portion at every meal: eggs, paneer, curd, dal, rajma, chana, chicken, fish, tofu. Most Indian women eat far less protein than they need.
+As oestrogen declines, muscle mass falls more quickly. Muscle burns more calories at rest, supports bone density, and helps regulate blood sugar. Higher protein intake protects muscle. Aim for a palm-sized portion at every meal: eggs, paneer, curd, dal, rajma, chana, chicken, fish, tofu. Most women in India eat far less protein than they need.
 
 **Fewer refined carbohydrates, not zero**
 Declining oestrogen increases insulin resistance, your body becomes less efficient at processing sugar and refined carbs. This drives belly fat accumulation and energy crashes. You don't need to cut carbs entirely. Shifting toward whole grains (brown rice, millets like ragi and jowar, oats), reducing maida-based foods, and eating carbohydrates alongside protein and fibre all help blood sugar stay stable.
 
 **Calcium and vitamin D**
-Bone loss accelerates during perimenopause. Indian women already have among the lowest vitamin D levels in the world. Calcium-rich foods (curd, paneer, ragi, til (sesame), dark leafy greens) are essential. Vitamin D from sunlight is the most effective source; 20–30 minutes of morning sun on arms and legs daily is meaningful. A supplement (1000–2000 IU/day) is often needed, check your blood levels first. This is appropriate for maintenance once levels are corrected. If you are deficient, your doctor may prescribe a higher loading dose, do not self-prescribe high-dose supplementation without testing.
+Bone loss accelerates during perimenopause. Women already have among the lowest vitamin D levels in the world. Calcium-rich foods (curd, paneer, ragi, til (sesame), dark leafy greens) are essential. Vitamin D from sunlight is the most effective source; 20–30 minutes of morning sun on arms and legs daily is meaningful. A supplement (1000–2000 IU/day) is often needed, check your blood levels first. This is appropriate for maintenance once levels are corrected. If you are deficient, your doctor may prescribe a higher loading dose, do not self-prescribe high-dose supplementation without testing.
 
 **Phytoestrogens**
-These are plant compounds that weakly mimic oestrogen in the body. Traditional Indian food is already rich in them: soya (in all its forms), flaxseeds (alsi), sesame seeds, lentils, chickpeas. There is evidence that regular consumption can mildly reduce hot flashes in some women, and they are simply good nutrition regardless.
+These are plant compounds that weakly mimic oestrogen in the body. Traditional food is already rich in them: soya (in all its forms), flaxseeds (alsi), sesame seeds, lentils, chickpeas. There is evidence that regular consumption can mildly reduce hot flashes in some women, and they are simply good nutrition regardless.
 
 **Reduce alcohol**
 Alcohol worsens almost every perimenopausal symptom: it disrupts sleep, raises cortisol, worsens hot flashes, and impairs the liver's ability to metabolise hormones. Even small amounts have a disproportionate impact during this transition. Reducing (not necessarily eliminating) makes a noticeable difference for many women.
@@ -96,7 +96,7 @@ Most supplements for perimenopause are not well-evidenced. A few are:
 
 | Supplement | Evidence | Notes |
 |---|---|---|
-| **Vitamin D3** | Strong | Most Indian women are deficient. Test first. |
+| **Vitamin D3** | Strong | Most women in India are deficient. Test first. |
 | **Magnesium glycinate** | Good | Sleep, mood, muscle cramps. 200–400mg before bed. |
 | **Omega-3 (fish oil or algae)** | Good | Mood, cardiovascular, joint inflammation. |
 | **Calcium** | Moderate | Only if dietary intake is low. Combine with vitamin D. |

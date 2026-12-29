@@ -62,7 +62,7 @@ This article explains the actual evidence behind the most studied of these signs
 
 ## Why this is genuinely useful to know after 40
 
-**The real value of these signs is not prediction, it is prompting.** Many Indian adults, especially men, tend to put off a basic cardiovascular risk check until symptoms force the issue, and heart disease in India has a well-documented pattern of striking earlier than in many Western populations. An unusual observation in the mirror, a crease, a skin patch, a thinning crown, is a low-stakes, free reminder to book the blood pressure cuff and lipid panel you were probably due for anyway, rather than something to lose sleep over on its own.
+**The real value of these signs is not prediction, it is prompting.** Many adults in India, especially men, tend to put off a basic cardiovascular risk check until symptoms force the issue, and heart disease in India has a well-documented pattern of striking earlier than in many Western populations. An unusual observation in the mirror, a crease, a skin patch, a thinning crown, is a low-stakes, free reminder to book the blood pressure cuff and lipid panel you were probably due for anyway, rather than something to lose sleep over on its own.
 
 ## Frequently Asked Questions
 

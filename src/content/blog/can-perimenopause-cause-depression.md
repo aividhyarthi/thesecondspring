@@ -20,7 +20,7 @@ The core reason is hormonal. Oestrogen is not just a reproductive hormone, it is
 
 When oestrogen levels fluctuate erratically (as they do throughout perimenopause) these neurotransmitter systems become destabilised. This is not a metaphor. Brain imaging studies show measurable changes in serotonin transporter binding and dopamine pathway activity during perimenopause. The result can be persistent low mood, emotional blunting, tearfulness, irritability, and loss of interest in things that previously brought pleasure.
 
-It is also worth noting what else is happening during this life phase. Many Indian women in their early-to-mid 40s are simultaneously managing ageing parents, teenage children, career pressures, shifting identities, and a culture that rarely acknowledges the menopause transition openly. These psychosocial stressors are real and they compound the biological vulnerability. But the biology is the primary driver, and recognising that is important because it means the mood shift is not a sign that something is wrong with *you*. It is a sign that something is changing in your hormonal environment, and that change is treatable.
+It is also worth noting what else is happening during this life phase. Many women in India in their early-to-mid 40s are simultaneously managing ageing parents, teenage children, career pressures, shifting identities, and a culture that rarely acknowledges the menopause transition openly. These psychosocial stressors are real and they compound the biological vulnerability. But the biology is the primary driver, and recognising that is important because it means the mood shift is not a sign that something is wrong with *you*. It is a sign that something is changing in your hormonal environment, and that change is treatable.
 
 ---
 
@@ -60,7 +60,7 @@ If you are in distress right now, please contact **iCall: 9152987821** (Mon–Sa
 
 ## The stigma problem in India
 
-In many Indian families and communities, a woman expressing persistent low mood may be told she is being dramatic, that it is "just tension," that she should pray more, stay busy, or think of others. Depression carries significant stigma, it is often framed as a character weakness rather than a medical condition.
+In many families and communities, a woman expressing persistent low mood may be told she is being dramatic, that it is "just tension," that she should pray more, stay busy, or think of others. Depression carries significant stigma, it is often framed as a character weakness rather than a medical condition.
 
 This is one of the reasons perimenopausal depression is so consistently undertreated in India. Women internalise the message that what they are experiencing is not legitimate, delay seeking help for years, and are sometimes misdiagnosed when they do present to a doctor.
 

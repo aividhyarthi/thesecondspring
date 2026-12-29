@@ -10,13 +10,13 @@ image: "https://images.unsplash.com/photo-1742281257707-0c7f7e5ca9c6?w=1200&h=67
 imageAlt: "A glass of milk and a small bowl of sesame seeds on a kitchen counter"
 ---
 
-Calcium is probably the first supplement most Indians over 40 think of when bone health comes up, usually after a doctor mentions bone density or a relative breaks a hip. But calcium supplements are not as simple as "more is better." The evidence on who actually needs them, and what can go wrong if you overdo it, is more nuanced than most pharmacy counters let on.
+Calcium is probably the first supplement most people in India over 40 think of when bone health comes up, usually after a doctor mentions bone density or a relative breaks a hip. But calcium supplements are not as simple as "more is better." The evidence on who actually needs them, and what can go wrong if you overdo it, is more nuanced than most pharmacy counters let on.
 
 This article looks at what calcium supplements can realistically do for your bones after 40, who genuinely needs one, and why the current medical advice has shifted away from routine calcium pills for everyone.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Calcium supplements can help close a genuine dietary gap, but they are not a substitute for calcium-rich food, vitamin D, and weight-bearing exercise, and taking more calcium than your body needs does not make your bones stronger. Most Indian adults can meet their calcium needs through diet alone, and supplements are best reserved for people with a diagnosed deficiency or a doctor's specific recommendation.</p>
+<p>Calcium supplements can help close a genuine dietary gap, but they are not a substitute for calcium-rich food, vitamin D, and weight-bearing exercise, and taking more calcium than your body needs does not make your bones stronger. Most adults in India can meet their calcium needs through diet alone, and supplements are best reserved for people with a diagnosed deficiency or a doctor's specific recommendation.</p>
 <ul>
 <li>Food sources (dairy, ragi, sesame, leafy greens) are generally absorbed better than supplement pills</li>
 <li>Routine high-dose calcium supplementation without a proven deficiency is no longer broadly recommended</li>
@@ -26,9 +26,9 @@ This article looks at what calcium supplements can realistically do for your bon
 </ul>
 </div>
 
-## Do most Indian adults over 40 actually need a calcium supplement?
+## Do most adults in India over 40 actually need a calcium supplement?
 
-**Not automatically.** A large share of the Indian diet, when it includes dairy, sesame (til), ragi, and leafy vegetables, can supply reasonable amounts of calcium without any pill. The bigger and more common gap in Indian adults is actually vitamin D, not calcium itself, because without enough vitamin D, the body cannot absorb the calcium you already eat efficiently.
+**Not automatically.** A large share of the diet, when it includes dairy, sesame (til), ragi, and leafy vegetables, can supply reasonable amounts of calcium without any pill. The bigger and more common gap in adults is actually vitamin D, not calcium itself, because without enough vitamin D, the body cannot absorb the calcium you already eat efficiently.
 
 Doctors generally consider a calcium supplement when someone's diet is genuinely low in calcium-rich foods (someone who avoids dairy, eats very little greens or sesame, and has limited sun exposure), or when a bone scan or blood test flags an actual deficiency. Taking a calcium tablet "just in case" is not what current medical guidance supports.
 
@@ -49,9 +49,9 @@ For years, calcium pills were almost a reflex recommendation for anyone over 40,
 
 ### How much calcium does an adult over 40 actually need?
 
-Indian dietary guidelines (ICMR-NIN) suggest roughly 1,000 mg of calcium a day for most adults, rising somewhat after menopause and for older adults generally, though figures vary by source. The practical way to think about it is less about hitting an exact number daily and more about eating calcium-containing foods regularly across the week.
+Dietary guidelines (ICMR-NIN) suggest roughly 1,000 mg of calcium a day for most adults, rising somewhat after menopause and for older adults generally, though figures vary by source. The practical way to think about it is less about hitting an exact number daily and more about eating calcium-containing foods regularly across the week.
 
-| Food (common Indian serving) | Approximate calcium contribution |
+| Food (common serving) | Approximate calcium contribution |
 |---|---|
 | A glass of milk or a cup of curd | Moderate to high |
 | A tablespoon of sesame seeds (til) or til-based chikki | Moderate, often underestimated |

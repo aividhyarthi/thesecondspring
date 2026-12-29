@@ -1,9 +1,9 @@
 ---
-title: "Poha, Idli, or Paratha: What Your Traditional Indian Breakfast Is Doing to Your Blood Sugar"
-description: "Traditional Indian breakfasts range from steamed and fermented to deep-fried, and the metabolic impact varies a lot. Here's what the evidence actually shows about the most common choices."
+title: "Poha, Idli, or Paratha: What Your Traditional Breakfast Is Doing to Your Blood Sugar"
+description: "Traditional breakfasts range from steamed and fermented to deep-fried, and the metabolic impact varies a lot. Here's what the evidence actually shows about the most common choices."
 pubDate: 2026-09-16T08:16:39Z
 author: "Priya Nair"
-tags: ["Indian diet", "metabolic health", "blood sugar", "nutrition", "longevity"]
+tags: ["Diet", "metabolic health", "blood sugar", "nutrition", "longevity"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=675&fit=crop&q=80"
@@ -16,7 +16,7 @@ This isn't about declaring one regional breakfast superior to another. It's abou
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Traditional Indian breakfasts that are fermented, steamed, and paired with protein, like idli, dosa, and dhokla, tend to produce a gentler blood sugar rise than refined, deep-fried options like puri or heavily oiled paratha. The preparation method, portion size, and what's eaten alongside the main dish (curd, dal, vegetables) matter as much as the base ingredient itself.</p>
+<p>Traditional breakfasts that are fermented, steamed, and paired with protein, like idli, dosa, and dhokla, tend to produce a gentler blood sugar rise than refined, deep-fried options like puri or heavily oiled paratha. The preparation method, portion size, and what's eaten alongside the main dish (curd, dal, vegetables) matter as much as the base ingredient itself.</p>
 <ul>
 <li>Fermentation in idli, dosa, and dhokla batter modestly lowers the glycaemic impact compared to unfermented versions</li>
 <li>Deep-fried breakfasts like puri and bhatura cause the sharpest post-meal blood sugar and calorie load</li>
@@ -38,7 +38,7 @@ This is a rare case where a very old culinary technique, developed for reasons o
 
 This doesn't mean puri and bhatura need to disappear from your life entirely. It means treating them as the occasional, festive food they historically were, rather than a routine weekday breakfast.
 
-### Comparing common Indian breakfasts
+### Comparing common breakfasts
 
 | Breakfast | Typical glycaemic impact | Notes |
 |---|---|---|
@@ -83,7 +83,7 @@ Some research suggests eating protein and vegetables before refined carbohydrate
 **How much oil in paratha or poha actually matters for heart health?**
 The cumulative oil across a week matters more than any single meal. A lightly oiled paratha or poha made with a teaspoon or two of oil per serving is very different, over months and years, from the same dish prepared with generous ghee or oil daily. Being mindful of quantity, more than eliminating oil entirely, is the more sustainable approach.
 
-There's no need to abandon the breakfast you grew up with in pursuit of some imagined ideal diet. Most Indian breakfast traditions already have real strengths, fermentation, whole grains, lentil pairings, built in. The opportunity is usually in small adjustments: a bit more protein, a bit less oil, a millet swap here and there, rather than a wholesale change.
+There's no need to abandon the breakfast you grew up with in pursuit of some imagined ideal diet. Most breakfast traditions already have real strengths, fermentation, whole grains, lentil pairings, built in. The opportunity is usually in small adjustments: a bit more protein, a bit less oil, a millet swap here and there, rather than a wholesale change.
 
 ---
 

@@ -13,13 +13,13 @@ If you've spent any time with an Ayurvedic practitioner about perimenopausal ski
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Manjistha (Rubia cordifolia, Indian madder) is traditionally used in Ayurveda as a "blood purifier" and skin-support herb, often recommended for pigmentation, acne, and inflammatory skin conditions. Small studies suggest it has antioxidant and anti-inflammatory properties, but robust clinical trials specifically on perimenopausal skin changes don't exist, and it should never replace a dermatologist's or gynaecologist's evaluation of new skin changes in your forties.</p>
+<p>Manjistha (Rubia cordifolia, madder) is traditionally used in Ayurveda as a "blood purifier" and skin-support herb, often recommended for pigmentation, acne, and inflammatory skin conditions. Small studies suggest it has antioxidant and anti-inflammatory properties, but robust clinical trials specifically on perimenopausal skin changes don't exist, and it should never replace a dermatologist's or gynaecologist's evaluation of new skin changes in your forties.</p>
 <ul>
 <li>Manjistha is traditionally classified in Ayurveda as a "rakta shodhak" (blood purifier) and skin-supportive herb</li>
 <li>It is most often used for pigmentation, acne, and inflammatory skin complaints, not specifically marketed for hormonal symptoms like hot flashes</li>
 <li>Laboratory and animal studies show antioxidant and anti-inflammatory activity; human trial data is limited</li>
 <li>New pigmentation, moles, or skin changes in perimenopause should be checked by a doctor before trying any herbal approach</li>
-<li>Quality and purity vary significantly across Indian herbal product brands, so sourcing matters</li>
+<li>Quality and purity vary significantly across herbal product brands, so sourcing matters</li>
 </ul>
 </div>
 
@@ -59,7 +59,7 @@ This is the honest, slightly unsatisfying answer: **anecdotally, many women repo
 | Hormonal acne | Used in multi-herb skin formulations | Limited, mostly traditional | Doctor-guided treatment if persistent/severe |
 | Inflammatory skin conditions | Long traditional use | Some anti-inflammatory lab evidence | Medical evaluation for diagnosis first |
 
-## In the Indian context: what to actually check before buying
+## In everyday life: what to actually check before buying
 
 Manjistha is widely available as loose powder, capsules, and as an ingredient in combination Ayurvedic skin tablets, often priced anywhere from roughly ₹150 to ₹400 for a month's supply depending on the brand and form. **Because India's herbal supplement market is loosely regulated**, purity, actual herb content, and contamination risk vary meaningfully between manufacturers, some products are tested and standardised, others are not. If you do explore manjistha, that variability is a real reason to buy from an established, quality-tested source rather than the cheapest option, and to mention it to your doctor, particularly if you're also on any prescribed medication, since herb-drug interactions are under-studied for many Ayurvedic compounds.
 

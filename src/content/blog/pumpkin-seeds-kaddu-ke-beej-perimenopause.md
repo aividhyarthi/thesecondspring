@@ -13,12 +13,12 @@ A small bag of roasted kaddu ke beej, kept next to the laptop or in the car for 
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Pumpkin seeds are a good source of magnesium, zinc, and tryptophan, nutrients genuinely relevant to sleep, mood, and muscle cramps in perimenopause, and a reasonable addition to an Indian diet for that reason alone. There is no solid clinical evidence that they shift oestrogen or progesterone levels in any meaningful way, so claims tying them to direct "hormone balancing" or trends like seed cycling go well beyond what research actually supports.</p>
+<p>Pumpkin seeds are a good source of magnesium, zinc, and tryptophan, nutrients genuinely relevant to sleep, mood, and muscle cramps in perimenopause, and a reasonable addition to a diet for that reason alone. There is no solid clinical evidence that they shift oestrogen or progesterone levels in any meaningful way, so claims tying them to direct "hormone balancing" or trends like seed cycling go well beyond what research actually supports.</p>
 <ul>
 <li>A good source of magnesium and zinc, both relevant to sleep, mood, and muscle cramps</li>
 <li>Contain tryptophan, a building block for serotonin and melatonin, in meaningful but modest amounts</li>
 <li>No credible evidence they meaningfully shift oestrogen or progesterone, so "seed cycling" claims are not supported by research</li>
-<li>A cheap, accessible, roughly 3,000 to 5,000 rupees a kilogram snack in most Indian cities, easy to add to an existing diet</li>
+<li>A cheap, accessible, roughly 3,000 to 5,000 rupees a kilogram snack in most cities, easy to add to an existing diet</li>
 <li>Won't replace medical treatment for significant sleep, mood, or hormonal symptoms</li>
 </ul>
 </div>
@@ -39,7 +39,7 @@ A small bag of roasted kaddu ke beej, kept next to the laptop or in the car for 
 
 **Pumpkin seeds are genuinely nutrient-dense for their size.** A roughly 30 gram serving, about a small handful, provides a meaningful share of daily magnesium and zinc needs, along with healthy fats, fibre, and a modest amount of plant protein. This is the uncontroversial, well-supported part of the pumpkin seed story: as a food, added to an already reasonable diet, they are a sensible, low-cost choice.
 
-**Magnesium deficiency is common and often overlooked in Indian diets**, particularly when meals lean heavily on refined grains rather than whole grains, pulses, nuts, and seeds. Magnesium plays a role in muscle relaxation, nerve function, and sleep quality, which is part of why it comes up often in conversations about perimenopausal sleep problems and night cramps, alongside other magnesium-rich foods already covered in our guide to magnesium-rich Indian foods for sleep and cramps.
+**Magnesium deficiency is common and often overlooked in diets**, particularly when meals lean heavily on refined grains rather than whole grains, pulses, nuts, and seeds. Magnesium plays a role in muscle relaxation, nerve function, and sleep quality, which is part of why it comes up often in conversations about perimenopausal sleep problems and night cramps, alongside other magnesium-rich foods already covered in our guide to magnesium-rich foods for sleep and cramps.
 
 ## Do Pumpkin Seeds Actually Help You Sleep?
 
@@ -59,9 +59,9 @@ A small bag of roasted kaddu ke beej, kept next to the laptop or in the car for 
 
 **People on blood pressure medication or with kidney issues should be mildly cautious with very large quantities**, since pumpkin seeds are relatively high in potassium and magnesium, both of which matter more if kidney function is already compromised. For most women without an existing kidney condition, this is a minor consideration rather than a reason to avoid them.
 
-## In the Indian Context
+## In everyday life
 
-**Pumpkin seeds are widely available in Indian supermarkets, online grocery platforms, and many local kirana stores**, typically priced somewhere between ₹300 and ₹500 for a 100 gram pack, making a regular habit genuinely affordable for most households. They are also easy to work into familiar dishes, roasted and added to raita, mixed into homemade trail mix (chikki, laddoo, or a simple roasted mix with til and flax), or sprinkled over a bowl of dal or sabzi for texture.
+**Pumpkin seeds are widely available in supermarkets, online grocery platforms, and many local kirana stores**, typically priced somewhere between ₹300 and ₹500 for a 100 gram pack, making a regular habit genuinely affordable for most households. They are also easy to work into familiar dishes, roasted and added to raita, mixed into homemade trail mix (chikki, laddoo, or a simple roasted mix with til and flax), or sprinkled over a bowl of dal or sabzi for texture.
 
 **If sleep problems, mood swings, or fatigue are significant enough to affect your daily functioning**, a handful of seeds is a reasonable addition to your routine but not a substitute for evaluation. [Our free symptom check](/quiz) can help you work out what's likely hormonal and worth raising with your gynaecologist, since significant sleep disruption and mood changes in perimenopause are genuinely treatable, often well beyond what diet alone can address.
 
@@ -78,7 +78,7 @@ A small bag of roasted kaddu ke beej, kept next to the laptop or in the car for 
 No clinical evidence supports a meaningful hormone-balancing effect, from pumpkin seeds alone or from seed cycling specifically. They offer genuine nutritional benefits (magnesium, zinc, healthy fats) that support overall wellbeing, which is different from directly correcting hormonal fluctuations.
 
 **Should I eat them raw or roasted?**
-Both are fine nutritionally. Dry roasting without added oil or excess salt preserves most of the nutrient value while improving taste and shelf life, which is why roasted pumpkin seeds are the more common choice in Indian kitchens.
+Both are fine nutritionally. Dry roasting without added oil or excess salt preserves most of the nutrient value while improving taste and shelf life, which is why roasted pumpkin seeds are the more common choice in kitchens.
 
 **Can I eat pumpkin seeds alongside hormone therapy?**
 Yes, there is no known meaningful interaction between pumpkin seeds and hormone therapy. As with any dietary habit, mentioning what you regularly eat to your doctor is reasonable practice, particularly if you are also taking other supplements.

@@ -7,7 +7,7 @@ tags: ["family pressure", "identity", "decision fatigue", "mood", "testosterone"
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man on the phone at his desk, surrounded by family members waiting for his opinion"
+imageAlt: "A midlife man on the phone at his desk, surrounded by family members waiting for his opinion"
 ---
 
 Anand, 48, is the one everyone calls. His sister wants his opinion on a job offer, his mother wants him to decide which hospital for a checkup, his wife wants his read on a school admission form, his brother-in-law wants advice on a property deal. He's been "the practical one" since his twenties, and he used to wear it comfortably. Lately he's noticed himself dreading his phone ringing, not because he minds helping, but because he genuinely doesn't always have an answer anymore, and admitting that feels harder than it should. If you've always been the family's go-to problem solver and that role has started to feel heavier rather than natural, the shift is real, and it has a specific cause.

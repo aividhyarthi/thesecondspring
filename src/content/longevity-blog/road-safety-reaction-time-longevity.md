@@ -7,7 +7,7 @@ tags: ["road safety", "reaction time", "cognitive health", "longevity", "healthy
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758272422634-e8ed8e252a14?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A person driving attentively on a busy Indian road during daytime"
+imageAlt: "A person driving attentively on a busy road during daytime"
 ---
 
 Longevity conversations tend to circle around diet, exercise, and sleep, and rarely land on something as ordinary as how quickly you react when a scooter cuts in front of your car, or a vehicle turns without signalling. Yet road traffic injuries remain a leading cause of preventable death and disability in India, and reaction time, along with vision and hearing, changes gradually with age in ways that genuinely affect how safely you drive and walk.
@@ -27,7 +27,7 @@ This is not about frightening anyone off the road. It is about treating reaction
 
 ## Does reaction time actually get slower as you get older?
 
-**Yes, on average, though the decline is more gradual than most people assume and varies enormously between individuals.** Simple reaction time, how quickly you press a brake pedal in response to a single, expected signal, tends to slow only modestly through the 40s and 50s for most healthy adults. What changes more noticeably is complex reaction time, your ability to process several things at once, such as watching for pedestrians, checking mirrors, and judging the speed of an oncoming vehicle simultaneously. This "divided attention" skill is what actually matters most in real Indian traffic conditions, which rarely present one clean, expected signal at a time.
+**Yes, on average, though the decline is more gradual than most people assume and varies enormously between individuals.** Simple reaction time, how quickly you press a brake pedal in response to a single, expected signal, tends to slow only modestly through the 40s and 50s for most healthy adults. What changes more noticeably is complex reaction time, your ability to process several things at once, such as watching for pedestrians, checking mirrors, and judging the speed of an oncoming vehicle simultaneously. This "divided attention" skill is what actually matters most in real traffic conditions, which rarely present one clean, expected signal at a time.
 
 **Vision and hearing changes compound this effect substantially.** Reduced night vision, slower adjustment to glare from oncoming headlights, and mild hearing loss that makes it harder to notice a horn or a siren all reduce the information your brain has to react to in the first place, independent of how fast your reflexes themselves are working. For many people over 40, addressing these sensory changes, through updated glasses, treating cataracts when they develop, or getting a hearing evaluation, does more for road safety than anything related to reaction speed directly.
 
@@ -59,7 +59,7 @@ This is not about frightening anyone off the road. It is about treating reaction
 
 ## Does this apply to walking and cycling too, not just driving?
 
-**Yes, and pedestrian safety deserves just as much attention, particularly in Indian cities where footpaths are inconsistent and traffic patterns are unpredictable.** Slower reaction time and reduced peripheral vision affect how quickly you can respond to a vehicle approaching from an angle, step back from an unexpected obstacle, or judge whether there is enough time to cross before an oncoming vehicle arrives. **Crossing at marked, signalled crossings where available, avoiding distraction from phone use while walking near traffic, and allowing more time than you think you need to cross busy roads** are all simple habits that meaningfully reduce pedestrian risk as reaction time gradually changes with age.
+**Yes, and pedestrian safety deserves just as much attention, particularly in cities where footpaths are inconsistent and traffic patterns are unpredictable.** Slower reaction time and reduced peripheral vision affect how quickly you can respond to a vehicle approaching from an angle, step back from an unexpected obstacle, or judge whether there is enough time to cross before an oncoming vehicle arrives. **Crossing at marked, signalled crossings where available, avoiding distraction from phone use while walking near traffic, and allowing more time than you think you need to cross busy roads** are all simple habits that meaningfully reduce pedestrian risk as reaction time gradually changes with age.
 
 **Balance also plays a role here that connects to reaction time.** A momentary stumble while stepping off a kerb or dodging a vehicle requires quick balance recovery, and balance, like reaction time, benefits substantially from regular strength and balance-focused exercise, making this yet another area where a consistent movement habit pays off in ways that go beyond the obvious.
 

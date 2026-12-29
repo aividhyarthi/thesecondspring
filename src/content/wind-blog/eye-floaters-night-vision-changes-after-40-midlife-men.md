@@ -7,7 +7,7 @@ tags: ["eye health", "vision changes", "ageing", "andropause", "midlife health",
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man having his eyes examined by an ophthalmologist in a clinic"
+imageAlt: "A middle-aged man having his eyes examined by an ophthalmologist in a clinic"
 ---
 
 Anil, 51, first noticed it on a long drive home after dark: oncoming headlights seemed to bloom into a blinding glare the way they never used to, and a persistent grey speck kept drifting across his vision whenever he looked at a plain wall. He assumed it was just tiredness until his wife pointed out he'd been squinting at the television for weeks. Floaters, glare sensitivity, and difficulty seeing in low light are extremely common after 40, but they range from completely harmless to genuinely urgent, and knowing the difference matters.
@@ -70,7 +70,7 @@ This is the part worth remembering clearly, because it's genuinely time-sensitiv
 
 ## Why does an eye exam after 40 matter beyond just vision?
 
-**A comprehensive eye exam does more than check whether you need reading glasses; it also screens for signs of diabetes, high blood pressure, and glaucoma**, conditions that often show early changes in the blood vessels and nerve of the retina before they produce symptoms elsewhere in the body. Given how common undiagnosed diabetes and hypertension are in midlife Indian men, an eye exam is a reasonably efficient way to catch an early warning sign of a broader health issue, not just a vision-correction appointment.
+**A comprehensive eye exam does more than check whether you need reading glasses; it also screens for signs of diabetes, high blood pressure, and glaucoma**, conditions that often show early changes in the blood vessels and nerve of the retina before they produce symptoms elsewhere in the body. Given how common undiagnosed diabetes and hypertension are in midlife men, an eye exam is a reasonably efficient way to catch an early warning sign of a broader health issue, not just a vision-correction appointment.
 
 ## Frequently Asked Questions
 

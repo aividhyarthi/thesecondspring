@@ -9,7 +9,7 @@ image: "https://images.unsplash.com/photo-1576086213369-97a306d36557?w=1200&h=67
 imageAlt: "Pilgrims walking along a mountain path toward a temple, representing religious pilgrimage travel in India"
 ---
 
-Pilgrimage travel occupies a different category from ordinary tourism in Indian family life. A trip to Vaishno Devi, the Char Dham circuit, Sabarimala, or Amarnath is rarely optional in the way a holiday is, it is something planned around a vow, a family tradition, or simply a long-held wish, and it is not easily postponed just because your body is going through perimenopause right now. The trouble is that these particular trips combine almost everything that makes perimenopausal symptoms harder: steep climbs, high altitude, extreme temperature swings, long queues, and limited access to clean restrooms or quiet rest spots, all at once.
+Pilgrimage travel occupies a different category from ordinary tourism in family life. A trip to Vaishno Devi, the Char Dham circuit, Sabarimala, or Amarnath is rarely optional in the way a holiday is, it is something planned around a vow, a family tradition, or simply a long-held wish, and it is not easily postponed just because your body is going through perimenopause right now. The trouble is that these particular trips combine almost everything that makes perimenopausal symptoms harder: steep climbs, high altitude, extreme temperature swings, long queues, and limited access to clean restrooms or quiet rest spots, all at once.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -57,7 +57,7 @@ Pilgrimage travel occupies a different category from ordinary tourism in Indian 
 
 **Many pilgrimage trips are made with extended family or large community groups**, where the unspoken expectation is often that everyone moves together at the same pace. Telling your husband, children, or travel group in advance that you may need to go slower, rest more, or take an alternative mode of ascent, rather than explaining it awkwardly on the day, generally gets a more understanding response and avoids you feeling pressured into pushing past what feels manageable.
 
-## In the Indian context
+## In everyday life
 
 **Most major pilgrimage sites now have decent basic medical infrastructure**, including first-aid posts and, at larger sites like Vaishno Devi and the Char Dham circuit, doctors on standby given how many pilgrims of all ages make these journeys. Knowing where the nearest medical post is at the start of the day is a small, practical step worth taking, the way you would check for a restroom location.
 

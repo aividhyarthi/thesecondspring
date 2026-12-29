@@ -64,7 +64,7 @@ This article looks at both threads together: why joints tend to hurt more in the
 
 ## Does Ayurveda have anything genuinely useful to add here?
 
-**Ayurveda's concept of varsha ritucharya, the seasonal routine specific to monsoon, has historically emphasised keeping the body warm, eating freshly cooked and easily digestible food, and being cautious about raw or roadside food during the rains, guidance that lines up reasonably well with modern hygiene advice for the same season.** This tradition also pays particular attention to joint and digestive comfort during monsoon, reflecting centuries of close observation of how this specific season affects the body in the Indian subcontinent.
+**Ayurveda's concept of varsha ritucharya, the seasonal routine specific to monsoon, has historically emphasised keeping the body warm, eating freshly cooked and easily digestible food, and being cautious about raw or roadside food during the rains, guidance that lines up reasonably well with modern hygiene advice for the same season.** This tradition also pays particular attention to joint and digestive comfort during monsoon, reflecting centuries of close observation of how this specific season affects the body in the subcontinent.
 
 **The sensible approach is to treat varsha ritucharya as a thoughtful complement to standard medical precautions, not a substitute for them, particularly for infection risk or for managing a diagnosed arthritis condition.** A qualified Ayurvedic practitioner can offer more personalised seasonal guidance within this tradition, alongside, not instead of, your doctor's advice for any existing joint condition or chronic illness.
 

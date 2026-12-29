@@ -6,10 +6,10 @@ author: "Kavita Menon"
 tags: ["bleeding", "india", "community", "life"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1576086213369-97a306d36557?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman navigating religious and cultural expectations while managing unpredictable perimenopause bleeding"
+imageAlt: "Woman navigating religious and cultural expectations while managing unpredictable perimenopause bleeding"
 ---
 
-In many Indian households, the rule around temple visits and menstruation is simple, even if unspoken: you know when your period is coming, and you plan around it. Perimenopause quietly breaks that assumption. Cycles shorten, then lengthen, spotting shows up between periods, a period that was due last week arrives instead in the middle of a family puja. For women who observe purity practices around menstruation, this unpredictability creates a genuinely awkward, rarely discussed problem: how do you follow rules built around a predictable cycle when your body has stopped being predictable at all?
+In many households, the rule around temple visits and menstruation is simple, even if unspoken: you know when your period is coming, and you plan around it. Perimenopause quietly breaks that assumption. Cycles shorten, then lengthen, spotting shows up between periods, a period that was due last week arrives instead in the middle of a family puja. For women who observe purity practices around menstruation, this unpredictability creates a genuinely awkward, rarely discussed problem: how do you follow rules built around a predictable cycle when your body has stopped being predictable at all?
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -62,9 +62,9 @@ In many Indian households, the rule around temple visits and menstruation is sim
 | Frequent, hard-to-track spotting | Loose symptom tracking over a few months to spot any emerging pattern |
 | Any bleeding after 12 months with no periods | Always needs gynaecological evaluation, regardless of amount or context |
 
-## In the Indian Context
+## In everyday life
 
-Menstrual purity practices, restrictions around temple entry, cooking, or participating in certain rituals during a period, remain part of daily life for many Indian families, even as attitudes shift generation to generation. Perimenopause complicates this in a way that rarely comes up in either medical or religious conversations: a body that no longer follows a predictable monthly rhythm makes rule-following genuinely harder, not through any lack of effort or faith. There is real variation in how different families and individual women choose to navigate this, some maintaining full observance with more flexible planning, others adapting their own practice during this transitional stage, and neither approach is more "correct" than the other. If irregular bleeding is also affecting your day-to-day confidence or causing real anxiety, [our free symptom check](/quiz) can help you understand your pattern better, and [our community](/community) is a space where women discuss exactly these quieter, less-talked-about parts of the transition.
+Menstrual purity practices, restrictions around temple entry, cooking, or participating in certain rituals during a period, remain part of daily life for many families, even as attitudes shift generation to generation. Perimenopause complicates this in a way that rarely comes up in either medical or religious conversations: a body that no longer follows a predictable monthly rhythm makes rule-following genuinely harder, not through any lack of effort or faith. There is real variation in how different families and individual women choose to navigate this, some maintaining full observance with more flexible planning, others adapting their own practice during this transitional stage, and neither approach is more "correct" than the other. If irregular bleeding is also affecting your day-to-day confidence or causing real anxiety, [our free symptom check](/quiz) can help you understand your pattern better, and [our community](/community) is a space where women discuss exactly these quieter, less-talked-about parts of the transition.
 
 ## Frequently Asked Questions
 

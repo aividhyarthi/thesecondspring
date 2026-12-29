@@ -37,7 +37,7 @@ Perimenopause and chronic stress feed each other in a way that can feel impossib
 
 ## Why Does Ashwagandha Have Better Evidence Than Most Ayurvedic Herbs?
 
-**Ashwagandha has attracted more Western and Indian research funding and clinical trial interest than most traditional herbs, partly because "adaptogens" (substances thought to help the body handle stress) became a popular research area over the last two decades.** This means there are genuinely more randomised, placebo-controlled human trials to draw on than for many other Ayurvedic remedies, several of which show statistically meaningful reductions in perceived stress and in cortisol, the hormone most closely tied to the body's stress response.
+**Ashwagandha has attracted more Western and research from India funding and clinical trial interest than most traditional herbs, partly because "adaptogens" (substances thought to help the body handle stress) became a popular research area over the last two decades.** This means there are genuinely more randomised, placebo-controlled human trials to draw on than for many other Ayurvedic remedies, several of which show statistically meaningful reductions in perceived stress and in cortisol, the hormone most closely tied to the body's stress response.
 
 **This does not mean the evidence is as strong as for, say, a well-established medication.** Most trials remain relatively small (dozens to a couple of hundred participants), study durations are typically short (weeks to a few months, not years), and results, while generally positive, are not universally consistent across every study. It is fair to describe the evidence as "reasonably encouraging for stress" rather than "proven beyond doubt."
 
@@ -49,13 +49,13 @@ Perimenopause and chronic stress feed each other in a way that can feel impossib
 
 ## Who Should Be Cautious or Check with a Doctor First?
 
-**Ashwagandha is not automatically appropriate for everyone.** It can affect thyroid hormone levels, which matters if you have a thyroid condition (common enough in Indian women to be worth checking), and it is generally advised against during pregnancy. It may also interact with sedatives, thyroid medication, or immunosuppressants. None of this means it is dangerous for most healthy adults, but it does mean a conversation with your doctor, particularly if you take regular medication or have a thyroid or autoimmune condition, is a sensible step before starting rather than an unnecessary one.
+**Ashwagandha is not automatically appropriate for everyone.** It can affect thyroid hormone levels, which matters if you have a thyroid condition (common enough in women to be worth checking), and it is generally advised against during pregnancy. It may also interact with sedatives, thyroid medication, or immunosuppressants. None of this means it is dangerous for most healthy adults, but it does mean a conversation with your doctor, particularly if you take regular medication or have a thyroid or autoimmune condition, is a sensible step before starting rather than an unnecessary one.
 
-## In the Indian Context
+## In everyday life
 
 **Ashwagandha is one of the most widely available Ayurvedic herbs in India, sold as churna, tablets, and capsules across price points, from budget pharmacy brands to premium wellness labels.** As with most herbal products, price does not reliably indicate quality or standardisation, and a qualified Ayurvedic practitioner or a pharmacist you trust is a better guide to product selection than marketing alone.
 
-**Many Indian households already have some familiarity with ashwagandha, sometimes recommended by an elder for "strength" or general vitality long before perimenopause is part of the conversation, which can make it feel like a low-stakes, familiar option to try.** That familiarity is reasonable, but it is still worth mentioning to your doctor if you are also managing perimenopausal symptoms or taking other medication, since the context of use matters even for a herb with a long history.
+**Many households already have some familiarity with ashwagandha, sometimes recommended by an elder for "strength" or general vitality long before perimenopause is part of the conversation, which can make it feel like a low-stakes, familiar option to try.** That familiarity is reasonable, but it is still worth mentioning to your doctor if you are also managing perimenopausal symptoms or taking other medication, since the context of use matters even for a herb with a long history.
 
 **If joint-family stress, caregiving load, and lack of personal time are significant contributors to your stress levels, it is worth being honest that no herb addresses those root causes.** Ashwagandha may help you cope with stress physiologically, but it works alongside, not instead of, actually reducing where possible or getting support for an unsustainable load.
 

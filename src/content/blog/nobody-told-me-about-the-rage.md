@@ -74,9 +74,9 @@ Part of it is medical: anger has historically been under-researched compared wit
 | Involves fear of losing control physically, or thoughts of harming yourself or others | Needs urgent support, not just symptom management | Contact a mental health professional or a helpline immediately |
 | Alongside persistent low mood or hopelessness | May involve depression alongside hormonal changes | Seek a combined evaluation, not hormones alone |
 
-## In the Indian Context
+## In everyday life
 
-In many Indian households, anger in a woman, particularly a mother or daughter-in-law, is treated as a failure of temperament rather than a symptom of anything, and there is often real pressure to suppress it entirely rather than understand it. Joint-family living can also mean less physical space to simply step away and cool down when a flare hits. If this is your situation, it can help to name it plainly to whoever you live with: "this is hormonal, it is called perimenopause, and I am working on it," rather than absorbing the anger silently or apologising endlessly without an explanation. A free symptom check through a tool like the site's `/quiz` can also be a useful, low-pressure way to put language to what you're experiencing before a doctor's appointment, especially if you're not sure how to describe it out loud yet.
+In many households, anger in a woman, particularly a mother or daughter-in-law, is treated as a failure of temperament rather than a symptom of anything, and there is often real pressure to suppress it entirely rather than understand it. Joint-family living can also mean less physical space to simply step away and cool down when a flare hits. If this is your situation, it can help to name it plainly to whoever you live with: "this is hormonal, it is called perimenopause, and I am working on it," rather than absorbing the anger silently or apologising endlessly without an explanation. A free symptom check through a tool like the site's `/quiz` can also be a useful, low-pressure way to put language to what you're experiencing before a doctor's appointment, especially if you're not sure how to describe it out loud yet.
 
 ## Frequently Asked Questions
 

@@ -33,7 +33,7 @@ There is also an indirect route. **Testosterone decline often brings fatigue, di
 
 **Depression in men frequently does not look like the sadness or tearfulness people commonly associate with the word.** It is more likely to show up as irritability, a short temper with family, withdrawal from friends and hobbies, increased focus on work as a distraction, or a general sense of numbness rather than visible distress. A man himself may not recognise these patterns as depression at all, more often describing himself as "just stressed" or "just tired," which makes it easier to overlook, both by the man experiencing it and by people around him, including doctors who do not ask directly.
 
-Within many Indian households, there is also an added layer of expectation that a man in midlife, often a primary earner and the one others lean on, should not appear to be struggling. **This pressure to hold things together can delay a man from naming what he is feeling, sometimes for years.**
+Within many households, there is also an added layer of expectation that a man in midlife, often a primary earner and the one others lean on, should not appear to be struggling. **This pressure to hold things together can delay a man from naming what he is feeling, sometimes for years.**
 
 ### How low testosterone and depression can reinforce each other
 

@@ -70,7 +70,7 @@ You used to be the one dancing closest to the speakers at a wedding sangeet, or 
 | Headphones or a car stereo at your old favourite volume | Lower baseline tolerance even without a crowd | Lowering default volume, noticing the new comfortable level without judgement |
 | A sudden loud, sharp noise (firecrackers, a loud announcement) | Heightened startle and stress response | Brief grounding techniques, stepping away if possible |
 
-**In the Indian context**, loud sound is genuinely hard to avoid during wedding season and major festivals, from sangeet DJs to loudspeakers at pandals and processions, which can make this symptom feel like an unavoidable clash with social life rather than something you can simply sidestep. Carrying music-grade earplugs in your bag as routinely as you might carry a fan or your medication, as covered in our piece on the perimenopause bag many Indian women now carry, is a small, practical way to stay present at these events without paying for it afterward.
+**In everyday life**, loud sound is genuinely hard to avoid during wedding season and major festivals, from sangeet DJs to loudspeakers at pandals and processions, which can make this symptom feel like an unavoidable clash with social life rather than something you can simply sidestep. Carrying music-grade earplugs in your bag as routinely as you might carry a fan or your medication, as covered in our piece on the perimenopause bag many women now carry, is a small, practical way to stay present at these events without paying for it afterward.
 
 ## Frequently Asked Questions
 

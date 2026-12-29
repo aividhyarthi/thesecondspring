@@ -59,7 +59,7 @@ Bone density declines at an accelerated rate in the years after menopause — mo
 
 MHT significantly reduces the rate of bone loss after menopause. Long-term MHT users consistently show higher bone mineral density and substantially lower rates of osteoporotic fractures — hip fractures, spine fractures, and wrist fractures — compared to non-users.
 
-For Indian women, this is particularly relevant. India has a high burden of osteoporosis, worsened by calcium and vitamin D deficiency, and a cultural tendency toward lower sun exposure for women in many communities. The fracture risk from osteoporosis is life-altering: hip fractures in older women carry a 25% one-year mortality rate.
+For women, this is particularly relevant. India has a high burden of osteoporosis, worsened by calcium and vitamin D deficiency, and a cultural tendency toward lower sun exposure for women in many communities. The fracture risk from osteoporosis is life-altering: hip fractures in older women carry a 25% one-year mortality rate.
 
 MHT taken during the window of accelerated bone loss (the decade after menopause) can have lasting protective effects on bone architecture, even after it is discontinued.
 
@@ -167,9 +167,9 @@ Oral (tablet) oestrogen increases the risk of DVT (deep vein thrombosis) and pul
 
 ---
 
-## MHT in the Indian Context
+## MHT in everyday life
 
-Post-menopausal hormone therapy remains significantly underused in India — surveys suggest that fewer than 5% of eligible Indian women use MHT, compared to 10–15% in the UK and higher rates in parts of Europe.
+Post-menopausal hormone therapy remains significantly underused in India — surveys suggest that fewer than 5% of eligible women in India use MHT, compared to 10–15% in the UK and higher rates in parts of Europe.
 
 Contributing factors include:
 - Limited awareness among women and, in some cases, among primary care doctors
@@ -177,7 +177,7 @@ Contributing factors include:
 - Historical confusion from the 2002 WHI study that was widely (but inaccurately) extrapolated to all women
 - Access: specialist gynaecological consultations are not universally accessible
 
-Indian women starting menopause earlier (average 46–47 years vs. 51 in Western populations) spend more years in the post-menopausal state — which may actually strengthen the case for discussing MHT, given the longer duration of oestrogen deficiency affecting bones, cognition, and cardiovascular health.
+Women in India starting menopause earlier (average 46–47 years vs. 51 in Western populations) spend more years in the post-menopausal state — which may actually strengthen the case for discussing MHT, given the longer duration of oestrogen deficiency affecting bones, cognition, and cardiovascular health.
 
 ---
 

@@ -7,7 +7,7 @@ tags: ["adaptability", "flexibility", "stress", "cortisol", "testosterone", "and
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man looking at his phone with a frustrated expression after a sudden plan change"
+imageAlt: "A midlife man looking at his phone with a frustrated expression after a sudden plan change"
 ---
 
 A relative calls to say the wedding venue has changed at the last minute, or your flight gets rescheduled by six hours right as you're about to leave for the airport. At 30, this would have been an irritation you shrugged off within minutes. At 47, it lingers, you feel your jaw tighten, your patience with your family thins out for the rest of the day, and you can't quite explain why something so small threw you so far off balance. If sudden changes of plan have started rattling you more than they used to, you're not imagining it, and testosterone decline is part of the reason.

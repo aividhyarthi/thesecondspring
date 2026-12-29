@@ -5,12 +5,20 @@ interface Props { section: SectionKey; }
 const { section } = Astro.props;
 const theme = THEME[section];
 ---
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
     <header class="top">
       <div class="in bar">
         <a class="brand" href={theme.home}>
           <img src={theme.mark} alt="" width="40" height="40" />
           <span><span class="brand-name">{theme.name}</span><span class="brand-tag">{theme.tag}</span></span>
         </a>
+        <div class="right">
+        {section !== 'site' && (
+          <a class="home" href="/" aria-label="Home: The Second Spring">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M5 9.5V21h5v-6h4v6h5V9.5"/></svg>
+            <span>Home</span>
+          </a>
+        )}
         <nav class="wide" aria-label="Main">{MENU[section].map(([t, h]) => <a href={h}>{t}</a>)}</nav>
         <details class="menu">
           <summary aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary>
@@ -19,5 +27,6 @@ const theme = THEME[section];
             {section !== 'site' && <a href="/">The Second Spring home</a>}
           </nav>
         </details>
+        </div>
       </div>
     </header>

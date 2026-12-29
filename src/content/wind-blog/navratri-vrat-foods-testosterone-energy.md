@@ -7,7 +7,7 @@ tags: ["fasting", "nutrition", "Navratri", "andropause", "testosterone", "midlif
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man at a festive meal table with traditional Navratri fasting foods laid out"
+imageAlt: "A midlife man at a festive meal table with traditional Navratri fasting foods laid out"
 ---
 
 A man in his late forties observing a full nine-day Navratri fast for the first time in years notices that by day four he's running on singhara atta puris and fruit, and feeling noticeably more tired and foggy than he expected. He isn't eating less food than he thinks, he's eating the wrong combination of it, and that distinction matters more for a man already managing declining testosterone than it did when he fasted in his twenties.
@@ -28,7 +28,7 @@ This isn't about whether to fast, that's a personal and religious choice. It's a
 
 ## Why does Navratri fasting hit harder for men in midlife than it used to?
 
-**A Navratri fast cuts out grains, lentils, and onion-garlic for nine days, which removes a lot of a typical Indian man's usual protein and fibre sources all at once.** If those aren't deliberately replaced with vrat-permitted alternatives, the fast quietly becomes a nine-day stretch of mostly starch and fried food, which is harder on blood sugar and energy than the pre-fast diet was. A man in his twenties with a higher baseline testosterone and more metabolic flexibility absorbs that shift more easily than a man in his forties or fifties already dealing with some degree of andropause.
+**A Navratri fast cuts out grains, lentils, and onion-garlic for nine days, which removes a lot of a typical man in India's usual protein and fibre sources all at once.** If those aren't deliberately replaced with vrat-permitted alternatives, the fast quietly becomes a nine-day stretch of mostly starch and fried food, which is harder on blood sugar and energy than the pre-fast diet was. A man in his twenties with a higher baseline testosterone and more metabolic flexibility absorbs that shift more easily than a man in his forties or fifties already dealing with some degree of andropause.
 
 ### The problem usually isn't the fasting itself, it's the food choices within it
 

@@ -57,11 +57,11 @@ A reunion message landing in your batch's WhatsApp group used to mean excitement
 | Clothing uncertainty | Try your planned outfit a few days ahead, not the morning of, so there is time to adjust |
 | Anticipatory dread | Decide your exit time in advance, and tell a trusted friend attending so you have an easy, pre-agreed reason to leave |
 
-## In the Indian Context
+## In everyday life
 
-**Indian school and college reunions often carry an additional layer of scrutiny around visible markers of "success," marriage status, children, career, and appearance, all of which can get discussed openly and sometimes bluntly in a way that feels different from how closer friends might raise the same topics.** If specific questions you expect to find intrusive, about weight, about marriage, about why you look tired, are likely to come up, having a brief, prepared response ready in advance, said lightly rather than defensively, tends to shut down the line of questioning faster than being caught off guard.
+**School and college reunions often carry an additional layer of scrutiny around visible markers of "success," marriage status, children, career, and appearance, all of which can get discussed openly and sometimes bluntly in a way that feels different from how closer friends might raise the same topics.** If specific questions you expect to find intrusive, about weight, about marriage, about why you look tired, are likely to come up, having a brief, prepared response ready in advance, said lightly rather than defensively, tends to shut down the line of questioning faster than being caught off guard.
 
-**It is also completely reasonable to attend selectively**, going to one event within a multi-day reunion schedule rather than all of them, or leaving a WhatsApp group reunion thread without responding to every message, without needing to justify this to anyone. Many women find that discussing these specific social dynamics with others who understand the hormonal backdrop helps more than discussing them with people who have not been through this stage yet; [our community](/community) has honest conversations from Indian women navigating exactly these situations.
+**It is also completely reasonable to attend selectively**, going to one event within a multi-day reunion schedule rather than all of them, or leaving a WhatsApp group reunion thread without responding to every message, without needing to justify this to anyone. Many women find that discussing these specific social dynamics with others who understand the hormonal backdrop helps more than discussing them with people who have not been through this stage yet; [our community](/community) has honest conversations from women in India navigating exactly these situations.
 
 ## Frequently Asked Questions
 

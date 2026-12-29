@@ -7,7 +7,7 @@ tags: ["heart health", "fitness", "testosterone", "cardiovascular health", "andr
 readTime: "9 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man discussing his health with a doctor in a clinic"
+imageAlt: "A middle-aged man discussing his health with a doctor in a clinic"
 ---
 
 A man in his early 50s lives on the fourth floor of a building with no lift, a climb he has done thousands of times without a second thought. One ordinary evening, carrying the week's groceries, he reaches his landing genuinely out of breath, heart pounding, and has to stand still for a moment before unlocking his door. He tells himself it's the bags, or the heat, but a small, persistent part of him wonders if something has actually changed. It usually has, and it's worth figuring out what.

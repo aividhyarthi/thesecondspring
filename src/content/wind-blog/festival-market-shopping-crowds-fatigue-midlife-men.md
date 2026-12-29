@@ -7,7 +7,7 @@ tags: ["festivals", "crowds", "decision fatigue", "sensory tolerance", "testoste
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man walking through a crowded festival market carrying shopping bags, looking tired"
+imageAlt: "A midlife man walking through a crowded festival market carrying shopping bags, looking tired"
 ---
 
 With Navratri underway and Diwali approaching, the family shopping list is growing: sweets for relatives, new clothes for the kids, gifts for colleagues, decorations for the house. A trip to a packed festival market used to be something you handled without much thought. Now, two hours into weaving through crowded lanes, haggling over prices, and carrying bags in the heat, you're irritable, drained, and ready to hand the rest of the list to anyone who'll take it.

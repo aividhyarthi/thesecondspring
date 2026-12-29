@@ -17,7 +17,7 @@ You spent the whole auto ride rehearsing it. The sleep thing, the joint pain, th
 <ul>
 <li>In-the-moment recall under mild stress is exactly what perimenopausal brain fog disrupts most, which is why mental rehearsal alone often fails</li>
 <li>A written list, handed over or read from directly, bypasses the memory step entirely instead of fighting it</li>
-<li>Short, rushed consultation times common in Indian clinics and hospitals make this harder, so a written list also saves time for both of you</li>
+<li>Short, rushed consultation times common in clinics and hospitals make this harder, so a written list also saves time for both of you</li>
 <li>Ranking questions by priority matters, since you may not get through all of them in a short appointment</li>
 <li>If this keeps happening across multiple important appointments, it's worth mentioning to your doctor as a specific symptom, not a personal failing</li>
 </ul>
@@ -67,9 +67,9 @@ You spent the whole auto ride rehearsing it. The sleep thing, the joint pain, th
 | Writing the doctor's answers down immediately | Prevents forgetting advice as quickly as you forgot the question | Appointments involving test results or new instructions |
 | Bringing a companion | A second memory in the room, for both questions and answers | Major appointments: diagnosis, treatment decisions, test results |
 
-## In the Indian Context: Making a Short Appointment Work for You
+## In everyday life: Making a Short Appointment Work for You
 
-**Many Indian clinics and hospitals run genuinely tight schedules**, with a packed waiting room visibly reminding you how little time you likely have. A written list, handed over at the start, often actually saves time rather than costing it, since it lets the doctor scan your concerns quickly instead of trying to draw them out of you one at a time through follow-up questions.
+**Many clinics and hospitals run genuinely tight schedules**, with a packed waiting room visibly reminding you how little time you likely have. A written list, handed over at the start, often actually saves time rather than costing it, since it lets the doctor scan your concerns quickly instead of trying to draw them out of you one at a time through follow-up questions.
 
 **If English isn't the language you think most clearly in under pressure**, writing your list in whichever language, or mix of languages, comes most naturally is far more useful than trying to translate your symptoms into formal English on the spot, which adds yet another cognitive task on top of an already strained one.
 

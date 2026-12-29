@@ -1,22 +1,22 @@
 ---
-title: "Micronutrient Gaps in Indian Diets After 40, and How to Close Them"
-description: "Vitamin D, B12, calcium, and a handful of other micronutrients fall short in a surprising number of Indian diets after 40. Here is what actually tends to run low, and the realistic way to fix it."
+title: "Micronutrient Gaps in Diets After 40, and How to Close Them"
+description: "Vitamin D, B12, calcium, and a handful of other micronutrients fall short in a surprising number of diets after 40. Here is what actually tends to run low, and the realistic way to fix it."
 pubDate: 2026-10-04T02:17:00Z
 author: "Priya Nair"
-tags: ["micronutrients", "nutrition", "Indian diet", "fatigue", "healthy ageing"]
+tags: ["micronutrients", "nutrition", "Diet", "fatigue", "healthy ageing"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1742281257707-0c7f7e5ca9c6?w=1200&h=675&fit=crop&q=80"
-imageAlt: "An Indian thali with rice, dal, and vegetables, representing everyday food choices and micronutrient intake"
+imageAlt: "A thali with rice, dal, and vegetables, representing everyday food choices and micronutrient intake"
 ---
 
 A plate of dal, roti, vegetables, and rice looks complete, and in many ways it is. But "complete" on the plate does not always translate into "sufficient" in the bloodstream, and after 40, small shortfalls that the body once compensated for quietly start to show up as fatigue, brittle nails, slow-healing cuts, or a doctor raising an eyebrow at a routine blood report.
 
-This isn't an argument for supplement shelves or imported superfoods. It's a look at which micronutrients actually tend to run low in Indian diets as people cross into their 40s, why that happens even when meals look balanced, and what a sensible, food-first response looks like.
+This isn't an argument for supplement shelves or imported superfoods. It's a look at which micronutrients actually tend to run low in diets as people cross into their 40s, why that happens even when meals look balanced, and what a sensible, food-first response looks like.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Vitamin D, vitamin B12, calcium, magnesium, and iron are the micronutrients most commonly found low in Indian adults after 40, often despite diets that look varied and adequate. Most gaps can be identified with a simple blood test and closed mainly through food and sunlight, with a doctor-guided supplement used only where a genuine deficiency is confirmed.</p>
+<p>Vitamin D, vitamin B12, calcium, magnesium, and iron are the micronutrients most commonly found low in adults in India after 40, often despite diets that look varied and adequate. Most gaps can be identified with a simple blood test and closed mainly through food and sunlight, with a doctor-guided supplement used only where a genuine deficiency is confirmed.</p>
 <ul>
 <li>Vitamin D deficiency is extremely common in India despite abundant sunlight</li>
 <li>Vitamin B12 is a particular risk for vegetarians and vegans as absorption also slows with age</li>
@@ -32,7 +32,7 @@ This isn't an argument for supplement shelves or imported superfoods. It's a loo
 
 **Modern urban life adds its own layer.** Longer indoor working hours mean less sun exposure for vitamin D, highly processed or restaurant food tends to be lower in micronutrient density than home-cooked meals even when it looks similar in volume, and the sheer busyness of midlife can mean meals get smaller or more repetitive than they once were.
 
-## Which deficiencies actually show up most often in Indian blood tests?
+## Which deficiencies actually show up most often in blood tests?
 
 ### Vitamin D
 
@@ -44,13 +44,13 @@ This isn't an argument for supplement shelves or imported superfoods. It's a loo
 
 ### Calcium and magnesium
 
-**Many Indian households assume dairy intake automatically covers calcium, but portion sizes of milk, curd, and paneer are often smaller than people assume, and absorption also depends on adequate vitamin D.** Magnesium, found in whole grains, legumes, nuts, and leafy greens, is easy to under-eat once a diet leans more toward refined grains and less toward these whole foods.
+**Many households assume dairy intake automatically covers calcium, but portion sizes of milk, curd, and paneer are often smaller than people assume, and absorption also depends on adequate vitamin D.** Magnesium, found in whole grains, legumes, nuts, and leafy greens, is easy to under-eat once a diet leans more toward refined grains and less toward these whole foods.
 
 ### Iron and zinc
 
 **Iron needs actually change after 40, particularly for women once menstrual blood loss patterns shift, but iron status should never be assumed in either direction.** Too little iron causes fatigue and poor concentration, while too much, taken without a genuine deficiency, can also cause problems, which is exactly why a blood test should guide any decision here rather than habit or marketing.
 
-| Nutrient | Common gap in Indian diets | Good food sources | Worth testing if |
+| Nutrient | Common gap in diets | Good food sources | Worth testing if |
 |---|---|---|---|
 | Vitamin D | Very common | Sunlight exposure, fortified foods, fatty fish | Fatigue, bone or joint pain, low sun exposure |
 | Vitamin B12 | Common, especially vegetarians | Dairy, eggs, meat, fortified foods | Vegetarian diet, fatigue, tingling, memory concerns |

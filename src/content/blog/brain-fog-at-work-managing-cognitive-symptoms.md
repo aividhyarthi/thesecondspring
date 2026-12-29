@@ -6,7 +6,7 @@ author: "Lakshmi Subramaniam"
 tags: ["brain fog", "working women", "symptoms", "mental health"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1512314889357-e157c22f938d?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian working woman at her desk trying to focus through perimenopause brain fog"
+imageAlt: "Working woman at her desk trying to focus through perimenopause brain fog"
 ---
 
 You are mid-sentence in a meeting and the word is simply gone. Not on the tip of your tongue, gone entirely, the way a browser tab closes without warning. You reread the same paragraph of an email four times and still cannot tell anyone what it said. You walk into a colleague's cabin and cannot remember why. If this is happening to you at work in your late thirties, forties, or fifties, you are not imagining it, and you are not alone: perimenopausal brain fog is one of the most common and most disruptive symptoms women report on the job, and it rarely gets named for what it is.
@@ -60,9 +60,9 @@ For most women, no. This kind of brain fog is a well-documented, temporary featu
 
 **Be selective with caffeine and alcohol.** Both can worsen sleep quality and next-day cognitive symptoms even when they feel like they help in the moment.
 
-## In the Indian Context
+## In everyday life
 
-Brain fog at work carries a particular weight in Indian workplaces, where many women in their forties and fifties are also senior decision-makers, are rarely offered any flexibility around perimenopause, and often feel they cannot mention a hormonal cause without risking being seen as less capable, especially in male-dominated leadership rooms. Very few Indian companies have any policy or awareness around perimenopause, unlike the more established conversations now happening around maternity or mental health at work. If you do decide to say something to a manager, framing it factually and briefly, the way you would mention any temporary health matter, tends to land better than either full disclosure or complete silence. It is also worth knowing that this is not a reflection of your competence or seniority: many women describe brain fog hitting hardest at the exact career stage where they are managing the most, not the least.
+Brain fog at work carries a particular weight in workplaces, where many women in their forties and fifties are also senior decision-makers, are rarely offered any flexibility around perimenopause, and often feel they cannot mention a hormonal cause without risking being seen as less capable, especially in male-dominated leadership rooms. Very few companies have any policy or awareness around perimenopause, unlike the more established conversations now happening around maternity or mental health at work. If you do decide to say something to a manager, framing it factually and briefly, the way you would mention any temporary health matter, tends to land better than either full disclosure or complete silence. It is also worth knowing that this is not a reflection of your competence or seniority: many women describe brain fog hitting hardest at the exact career stage where they are managing the most, not the least.
 
 | Symptom at work | What it can look like | What helps most |
 |---|---|---|

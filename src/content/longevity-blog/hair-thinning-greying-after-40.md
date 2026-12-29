@@ -30,7 +30,7 @@ This article looks at what is actually happening to hair as you age, which chang
 
 **Hair gets its colour from pigment cells called melanocytes that sit inside each hair follicle.** As you age, these cells gradually produce less melanin and eventually stop working altogether in a given follicle, leaving that strand to grow in without pigment, which appears grey or white. This is a genuinely predictable biological process, not a sign of poor health, and the age at which it starts is largely determined by genetics. If your parents went grey early, there is a reasonable chance you will too, regardless of diet or stress levels, though severe prolonged stress is thought to play a modest accelerating role in some people.
 
-**Premature greying, generally meaning before 20 in Indian populations, is a different situation** and more often linked to genetics, certain autoimmune conditions, or nutritional deficiencies, and is worth a doctor's evaluation. Greying that starts gradually in your late 30s or 40s, however, sits well within the normal range.
+**Premature greying, generally meaning before 20 in populations in India, is a different situation** and more often linked to genetics, certain autoimmune conditions, or nutritional deficiencies, and is worth a doctor's evaluation. Greying that starts gradually in your late 30s or 40s, however, sits well within the normal range.
 
 ## Is hair thinning after 40 the same thing as hair loss?
 
@@ -60,7 +60,7 @@ This article looks at what is actually happening to hair as you age, which chang
 
 ## What nutritional factors actually matter?
 
-**Diet plays a genuine, though limited, role in hair health, mainly through a small number of specific deficiencies that are common in Indian adults.** Iron deficiency, which is widespread among Indian women in particular, is a well-documented contributor to hair thinning and is worth checking with a simple blood test. Vitamin B12 deficiency, more common in people following strictly vegetarian diets without adequate supplementation, and low vitamin D levels have also been linked to hair changes, though the evidence for vitamin D specifically is less conclusive.
+**Diet plays a genuine, though limited, role in hair health, mainly through a small number of specific deficiencies that are common in adults in India.** Iron deficiency, which is widespread among women in India in particular, is a well-documented contributor to hair thinning and is worth checking with a simple blood test. Vitamin B12 deficiency, more common in people following strictly vegetarian diets without adequate supplementation, and low vitamin D levels have also been linked to hair changes, though the evidence for vitamin D specifically is less conclusive.
 
 **Protein intake matters too**, since hair is largely made of a protein called keratin, and chronically inadequate protein intake can affect hair growth and strength over time. This is one more reason to pay attention to protein intake across the day as you age, something covered in more depth in our piece on changing protein needs after 40.
 
@@ -72,9 +72,9 @@ This is a personal decision with no health requirement either way. **Colouring g
 
 | Approach | What to know |
 |---|---|
-| Letting hair grey naturally | No health downside; a growing and visible trend among Indian professionals of all genders |
+| Letting hair grey naturally | No health downside; a growing and visible trend among professionals of all genders |
 | Colouring with dye | Generally safe with reasonable care; patch test first if you have sensitive skin |
-| Henna and natural dyes | A traditional option many Indians use; still worth a patch test for allergy-prone skin |
+| Henna and natural dyes | A traditional option many people in India use; still worth a patch test for allergy-prone skin |
 | Hair thickening or growth products | Evidence varies widely by product; a dermatologist can advise on which, if any, make sense for your situation |
 
 ## Frequently Asked Questions
@@ -86,7 +86,7 @@ Not overnight in the literal sense, but severe acute stress has been linked in s
 If the thinning feels faster than expected, is patchy, or comes with other symptoms like fatigue, it is reasonable to ask your doctor for basic blood tests, typically including iron studies, thyroid function, and vitamin B12, since these are common and treatable contributors.
 
 **Do hair oils and scalp massages actually help?**
-Regular gentle scalp massage may modestly improve local blood flow and is a low-risk, pleasant habit, and traditional oiling practices common in Indian households are generally safe for most people. However, neither reverses genetic greying or significantly changes pattern hair loss on its own.
+Regular gentle scalp massage may modestly improve local blood flow and is a low-risk, pleasant habit, and traditional oiling practices common in households are generally safe for most people. However, neither reverses genetic greying or significantly changes pattern hair loss on its own.
 
 **Is it normal for hair loss to be worse for women around perimenopause?**
 Yes, hormonal shifts during this transition can genuinely affect hair density for many women, and it is worth discussing with a doctor, who can rule out other contributing factors and discuss reasonable options.

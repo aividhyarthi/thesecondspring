@@ -40,7 +40,7 @@ A useful midlife health conversation can go beyond weight alone. Depending on pe
 
 Strength-building activity, adequate nutrition and regular movement are sensible parts of healthy ageing for many adults. The right plan depends on health conditions, injuries, fitness and medical advice. Women should not start supplements, hormone therapy or restrictive diets based on a single observational study.
 
-## The Indian context
+## Everyday life
 
 In India, midlife women may be managing work, caregiving and household responsibilities while having little time for structured exercise. Strength activity does not necessarily require a gym, but it should be appropriate to the person's health and ability. A doctor or qualified physiotherapist can help someone who has joint pain, osteoporosis, heart disease or other medical conditions choose a safe starting point.
 
@@ -62,7 +62,7 @@ The review did find that resistance training improved muscle and abdominal-adipo
 | Resistance training improved muscle or abdominal adiposity outcomes in several included trials. | The best programme for every woman, or whether it prevents cardiovascular events. |
 | Visceral fat is the body-composition measure with the strongest link to cardiovascular risk factors in this review. | Whether body-composition changes directly cause clinical cardiovascular events. |
 
-The review is not an India-specific study, and its findings should not be read as measurements of Indian women. Women in India may have different diets, activity patterns, healthcare access and chronic disease profiles, so more Indian longitudinal research is needed to understand how body composition changes across the menopause transition in different communities.
+The review is not an India-specific study, and its findings should not be read as measurements of women in India. Women in India may have different diets, activity patterns, healthcare access and chronic disease profiles, so more longitudinal research is needed to understand how body composition changes across the menopause transition in different communities.
 
 ## A new study looks at BMI and symptom burden
 

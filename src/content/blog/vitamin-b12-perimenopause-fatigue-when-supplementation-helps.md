@@ -37,7 +37,7 @@ Vitamin B12 has quietly become one of the most reached-for supplements for perim
 
 ## Why B12 Deficiency Is So Common in India Specifically
 
-**Vitamin B12 is found almost exclusively in animal-derived foods, meat, fish, eggs, and dairy, with essentially no reliable amount in plant foods unless they are specifically fortified.** India has one of the highest rates of vegetarianism in the world, and even among people who do eat meat, portion sizes and frequency vary widely. National health data has repeatedly found B12 deficiency to be widespread across Indian populations, cutting across income levels and regions, not a niche concern limited to strict vegans.
+**Vitamin B12 is found almost exclusively in animal-derived foods, meat, fish, eggs, and dairy, with essentially no reliable amount in plant foods unless they are specifically fortified.** India has one of the highest rates of vegetarianism in the world, and even among people who do eat meat, portion sizes and frequency vary widely. National health data has repeatedly found B12 deficiency to be widespread across populations in India, cutting across income levels and regions, not a niche concern limited to strict vegans.
 
 **Even a largely dairy-inclusive vegetarian diet does not fully protect against this**, since B12 content in dairy is comparatively modest and absorption can also be affected by gut health, certain medications (including some long-term acid-reducing medications), and age-related changes in stomach acid production, which becomes more relevant as women move through their 40s and 50s.
 
@@ -66,9 +66,9 @@ Vitamin B12 has quietly become one of the most reached-for supplements for perim
 | Normal B12, still fatigued | Unlikely to meaningfully help | Consider iron, thyroid, sleep quality, and perimenopause itself as other angles |
 | Borderline B12, strong symptoms | Worth discussing further testing (methylmalonic acid or homocysteine) with your doctor | Don't rely on the borderline number alone either way |
 
-## In the Indian Context
+## In everyday life
 
-**B12 testing is inexpensive and widely available across Indian diagnostic labs, typically in a similar price range to a ferritin test**, and can usually be added to a routine blood panel with a single extra request. Given how common deficiency is here, it is a reasonable, low-cost test to specifically ask for if fatigue is a significant complaint, rather than assuming perimenopause explains everything by default.
+**B12 testing is inexpensive and widely available across diagnostic labs, typically in a similar price range to a ferritin test**, and can usually be added to a routine blood panel with a single extra request. Given how common deficiency is here, it is a reasonable, low-cost test to specifically ask for if fatigue is a significant complaint, rather than assuming perimenopause explains everything by default.
 
 **For confirmed deficiency, doctors in India commonly prescribe either oral B12 supplementation or, for more significant deficiency, injectable B12, depending on severity and how well oral absorption is working**, followed by a repeat blood test to confirm levels have recovered. This is a standard, well-established treatment pathway, not an experimental one.
 
@@ -83,7 +83,7 @@ No. B12 deficiency can cause fatigue, brain fog, and mood changes that overlap w
 Many people notice improvement in energy within a few weeks, though full correction of levels, and improvement in any nerve-related symptoms like tingling, can take a few months of consistent supplementation, confirmed with a repeat blood test.
 
 **Is it possible to be vegetarian in India and not be B12 deficient?**
-Yes, particularly with regular dairy intake, fortified foods where available, or awareness of the risk leading to earlier testing, but it is genuinely common enough among Indian vegetarians that testing rather than assuming either way is the more reliable approach.
+Yes, particularly with regular dairy intake, fortified foods where available, or awareness of the risk leading to earlier testing, but it is genuinely common enough among vegetarians that testing rather than assuming either way is the more reliable approach.
 
 **Should I just start taking a B12 supplement without testing, since it's considered low risk?**
 It's reasonable to discuss this with your doctor, but testing first is generally the better strategy so you know whether B12 is actually contributing to your fatigue, rather than spending months on a supplement addressing the wrong cause while the real one goes unexamined.

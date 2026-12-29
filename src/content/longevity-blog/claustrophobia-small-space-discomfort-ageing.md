@@ -44,7 +44,7 @@ This is more common than most people realise, and it is rarely just "in your hea
 
 **Hormonal shifts, particularly around and after menopause for women, can also lower the threshold for anxiety symptoms generally**, making situations that were previously tolerable feel more physically uncomfortable, including a faster heart rate or a sense of breathlessness in enclosed spaces.
 
-## Where does this show up most in daily Indian life?
+## Where does this show up most in daily life?
 
 | Situation | Why it can feel harder after 40 | What helps |
 |---|---|---|

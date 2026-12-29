@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["life", "relationships", "family", "india"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian family having a conversation at home, representing a new daughter-in-law or son-in-law joining the household during perimenopause"
+imageAlt: "Family having a conversation at home, representing a new daughter-in-law or son-in-law joining the household during perimenopause"
 ---
 
 A new daughter-in-law moving in, or a son-in-law becoming a regular, permanent presence at family gatherings, is a significant household shift under any circumstances: new routines to negotiate, a new person's habits and preferences to accommodate, your own role in the family quietly shifting whether you intend it to or not. Going through this exact adjustment while you are also managing perimenopause, with its own mood swings, lower patience reserves, and unpredictable energy, adds a layer that nobody really prepares you for. You might find yourself more irritable than you want to be over small things, or surprised by how much emotional space the transition takes up on top of everything else you are already managing.
@@ -70,9 +70,9 @@ A new daughter-in-law moving in, or a son-in-law becoming a regular, permanent p
 | The new family member seeming distant or anxious | Normal adjustment nerves on their side too | One-on-one low-pressure time, direct warmth |
 | Feeling exhausted trying to manage everyone's adjustment | Overcompensating on top of already lower reserves | Delegate, lower the bar for "perfect integration" |
 
-## In the Indian Context
+## In everyday life
 
-Joint and extended family structures in India often mean a new daughter-in-law moves directly into the existing household, or a son-in-law becomes a frequent, expected presence at every family occasion from early on, compressing an adjustment that might otherwise unfold more gradually. This is also frequently happening at the exact life stage, a child's marriage in their mid-to-late 20s or early 30s, when the parent is in her own mid-40s and squarely in perimenopause, making the overlap described here a common rather than unusual experience. If the broader emotional weight of this life stage, alongside other family and identity changes, is sitting heavily, our [community](/community) has other Indian women navigating similar transitions, and our [guide](/guide) covers more on managing mood and identity shifts through perimenopause.
+Joint and extended family structures in India often mean a new daughter-in-law moves directly into the existing household, or a son-in-law becomes a frequent, expected presence at every family occasion from early on, compressing an adjustment that might otherwise unfold more gradually. This is also frequently happening at the exact life stage, a child's marriage in their mid-to-late 20s or early 30s, when the parent is in her own mid-40s and squarely in perimenopause, making the overlap described here a common rather than unusual experience. If the broader emotional weight of this life stage, alongside other family and identity changes, is sitting heavily, our [community](/community) has other women in India navigating similar transitions, and our [guide](/guide) covers more on managing mood and identity shifts through perimenopause.
 
 ## Frequently Asked Questions
 

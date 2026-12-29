@@ -58,11 +58,11 @@ This is different from most other eye conditions in one important way: it is not
 
 **Not really, and that is an important thing to accept rather than fight.** Unlike some age-related changes that respond to lifestyle habits, presbyopia follows a fairly predictable physical timeline tied to the lens itself, and there is no supplement, exercise, or eye drop with solid evidence of reversing it. Eye exercises marketed as presbyopia "cures" do not have credible scientific support.
 
-What you can do is manage it well: get your prescription updated as your needs change (it typically increases gradually until your mid 60s before stabilising), avoid straining your eyes unnecessarily by delaying glasses out of vanity, and use good lighting when reading or doing close work, especially important in Indian homes and offices where lighting can be dim or indirect.
+What you can do is manage it well: get your prescription updated as your needs change (it typically increases gradually until your mid 60s before stabilising), avoid straining your eyes unnecessarily by delaying glasses out of vanity, and use good lighting when reading or doing close work, especially important in homes and offices where lighting can be dim or indirect.
 
 ## When is it more than just presbyopia?
 
-An eye check at this age is a genuinely good opportunity, not just to get reading glasses, but to screen for other conditions that become more common after 40, such as early cataracts, glaucoma, and diabetic eye changes, particularly relevant given how common diabetes is among Indian adults. See a doctor promptly, rather than assuming it is just presbyopia, if you notice:
+An eye check at this age is a genuinely good opportunity, not just to get reading glasses, but to screen for other conditions that become more common after 40, such as early cataracts, glaucoma, and diabetic eye changes, particularly relevant given how common diabetes is among adults in India. See a doctor promptly, rather than assuming it is just presbyopia, if you notice:
 
 | Symptom | What it could suggest |
 |---|---|

@@ -1,6 +1,6 @@
 ---
 title: "Hearing Aids in India After 50: Cost, Types, and Getting Past the Stigma of Wearing One"
-description: "Most Indians who could benefit from a hearing aid never get one, often for years longer than necessary. Here is what hearing aids actually cost in India, the main types available, and why the stigma around wearing one is worth pushing past."
+description: "Most people in India who could benefit from a hearing aid never get one, often for years longer than necessary. Here is what hearing aids actually cost in India, the main types available, and why the stigma around wearing one is worth pushing past."
 pubDate: 2026-10-17T06:15:00Z
 author: "Sunita Reddy"
 tags: ["hearing health", "healthy ageing", "ageing in place"]
@@ -36,7 +36,7 @@ This delay has a real cost. Research consistently links untreated hearing loss t
 
 ### What the test usually involves
 
-A pure-tone audiometry test, where you respond to beeps at different pitches and volumes through headphones, plus sometimes a speech-recognition test, takes roughly 30 to 45 minutes and is available at most ENT clinics and dedicated hearing centres in Indian cities and increasingly in smaller towns.
+A pure-tone audiometry test, where you respond to beeps at different pitches and volumes through headphones, plus sometimes a speech-recognition test, takes roughly 30 to 45 minutes and is available at most ENT clinics and dedicated hearing centres in cities and increasingly in smaller towns.
 
 ## What are the actual types, and what drives the price difference?
 

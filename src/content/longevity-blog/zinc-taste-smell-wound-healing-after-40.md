@@ -16,7 +16,7 @@ This article looks specifically at that lesser-known side of zinc after 40, who 
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Zinc is essential for the enzymes that maintain taste buds, support your sense of smell, and drive the early stages of wound repair, and a genuine deficiency can blunt taste, dull smell, and slow healing. Most people who eat a varied Indian diet with some dairy, legumes, nuts, and either meat or eggs get enough zinc from food alone, but older adults, strict vegetarians and vegans, and anyone with chronic gut conditions are at higher risk of running low.</p>
+<p>Zinc is essential for the enzymes that maintain taste buds, support your sense of smell, and drive the early stages of wound repair, and a genuine deficiency can blunt taste, dull smell, and slow healing. Most people who eat a varied diet with some dairy, legumes, nuts, and either meat or eggs get enough zinc from food alone, but older adults, strict vegetarians and vegans, and anyone with chronic gut conditions are at higher risk of running low.</p>
 <ul>
 <li>Zinc deficiency can genuinely blunt taste and smell, not just "feeling off"</li>
 <li>Slow-healing wounds are worth mentioning to your doctor, zinc is one of several possible factors</li>

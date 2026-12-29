@@ -29,7 +29,7 @@ Perimenopausal hair loss is almost never caused by a single factor. It is typica
       </div>
       <div class="ig-step">
         <div class="ig-step-num">2</div>
-        <div class="ig-step-text"><strong>Iron deficiency from heavy perimenopausal periods.</strong> Iron is essential for hair follicle cell division and growth. Low ferritin (stored iron) — which is very common in Indian women with heavy periods — causes hair shedding that compounds the hormonal loss. This is one of the most frequently missed and most treatable causes of hair loss in women aged 40–55.</div>
+        <div class="ig-step-text"><strong>Iron deficiency from heavy perimenopausal periods.</strong> Iron is essential for hair follicle cell division and growth. Low ferritin (stored iron) — which is very common in women with heavy periods — causes hair shedding that compounds the hormonal loss. This is one of the most frequently missed and most treatable causes of hair loss in women aged 40–55.</div>
       </div>
       <div class="ig-step">
         <div class="ig-step-num">3</div>
@@ -56,9 +56,9 @@ If any of these are abnormal, treating them will produce more significant improv
 
 ## 1. Iron — the most commonly missed treatable cause
 
-Iron deficiency is one of the most common causes of hair loss in Indian women with heavy perimenopausal periods. Research suggests that ferritin levels below 30–50 ng/mL are associated with increased hair shedding, even when haemoglobin is still within the normal range.
+Iron deficiency is one of the most common causes of hair loss in women in India with heavy perimenopausal periods. Research suggests that ferritin levels below 30–50 ng/mL are associated with increased hair shedding, even when haemoglobin is still within the normal range.
 
-**Dietary iron sources for Indian diets:**
+**Dietary iron sources for diets:**
 
 <div class="ig">
   <div class="ig-head">🌿 Iron-Rich Foods to Prioritise</div>
@@ -99,7 +99,7 @@ If ferritin is confirmed low, iron supplementation is typically needed to restor
 
 ## 2. Protein — the building material for hair
 
-Hair is made of keratin, a protein. Insufficient dietary protein directly limits the hair follicle's capacity to produce new strands. Many Indian women, particularly those with vegetarian diets, do not consume adequate protein — and in perimenopause, protein needs increase.
+Hair is made of keratin, a protein. Insufficient dietary protein directly limits the hair follicle's capacity to produce new strands. Many women, particularly those with vegetarian diets, do not consume adequate protein — and in perimenopause, protein needs increase.
 
 Include a protein source at every meal: dal, paneer, curd, eggs, fish, chicken, rajma, chana, tofu, soya. A protein target of approximately 1.2–1.5g per kg body weight per day is appropriate during perimenopause.
 

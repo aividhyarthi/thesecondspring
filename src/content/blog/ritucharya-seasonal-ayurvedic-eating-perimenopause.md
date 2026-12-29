@@ -6,10 +6,10 @@ author: "Lakshmi Subramaniam"
 tags: ["natural remedies", "ayurveda", "india", "diet"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Seasonal Indian produce and spices, representing ritucharya and Ayurvedic seasonal eating for perimenopause"
+imageAlt: "Seasonal produce and spices, representing ritucharya and Ayurvedic seasonal eating for perimenopause"
 ---
 
-If you grew up in an Indian household, you likely absorbed some version of ritucharya without ever hearing the word for it: your grandmother insisting on cooling foods like curd and cucumber through the peak of summer, a shift toward warm, oily, grounding meals as winter set in, a certain wariness around heavy, rich food during the monsoon. Ritucharya, the Ayurvedic practice of adjusting diet and daily routine with the seasons, is increasingly suggested as a tool for managing perimenopause symptoms. Here is what it actually claims and where the evidence stands.
+If you grew up in a household, you likely absorbed some version of ritucharya without ever hearing the word for it: your grandmother insisting on cooling foods like curd and cucumber through the peak of summer, a shift toward warm, oily, grounding meals as winter set in, a certain wariness around heavy, rich food during the monsoon. Ritucharya, the Ayurvedic practice of adjusting diet and daily routine with the seasons, is increasingly suggested as a tool for managing perimenopause symptoms. Here is what it actually claims and where the evidence stands.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -63,9 +63,9 @@ If you grew up in an Indian household, you likely absorbed some version of rituc
 
 **It is also worth applying some individual judgement rather than treating classical guidance as universally prescriptive.** Ritucharya was developed as general population-level guidance centuries ago, not personalised to modern life, individual health conditions, or specific hormonal circumstances, so a version adapted sensibly to your actual life and needs will usually serve you better than rigid adherence.
 
-## In the Indian Context
+## In everyday life
 
-**Most Indian households already practise a loose, informal version of ritucharya without naming it, shifting toward lighter food in summer, richer food in winter, caution around raw food in monsoon, so formalising it as a conscious perimenopause-management tool is often a smaller adjustment than it sounds.** Many of the seasonal ingredients it recommends, seasonal fruit, curd, ghee in the colder months, are already affordable and accessible staples rather than requiring anything specialised or expensive.
+**Most households already practise a loose, informal version of ritucharya without naming it, shifting toward lighter food in summer, richer food in winter, caution around raw food in monsoon, so formalising it as a conscious perimenopause-management tool is often a smaller adjustment than it sounds.** Many of the seasonal ingredients it recommends, seasonal fruit, curd, ghee in the colder months, are already affordable and accessible staples rather than requiring anything specialised or expensive.
 
 **A qualified, BAMS-trained Ayurvedic practitioner can offer more individualised seasonal guidance than a general framework can, particularly if you want recommendations tailored to your specific constitution and symptom pattern.** If you are also on hormone therapy or other prescribed medication, telling both your Ayurvedic practitioner and your gynaecologist about everything you are taking or eating with medicinal intent matters, since some herbs and preparations used alongside seasonal regimens can interact with medication.
 

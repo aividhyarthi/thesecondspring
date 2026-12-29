@@ -47,7 +47,7 @@ You used to be the person who could cook dinner, help with homework, and field a
 
 **Reducing the number of switches matters more than trying to get better at switching.** Batching similar tasks together, replying to messages in one dedicated window rather than constantly, for instance, reduces the total number of costly switches in a day. Protecting short, uninterrupted blocks for anything that requires real concentration, even fifteen or twenty minutes, lets you avoid paying the switching cost repeatedly during that task. Writing things down the moment they occur to you, rather than trying to hold them in your head while finishing something else, offloads the working-memory burden that makes switching so taxing. None of this is about becoming a better multitasker, it's about multitasking less, on purpose, because the honest cost-benefit has genuinely changed.
 
-## In the Indian Context
+## In everyday life
 
 **Joint-family and working-women households in India often demand exactly the kind of constant task-switching that's hardest on a perimenopausal brain: cooking while supervising a child's online class, managing a parent's medication schedule while on a video call, replying to a family WhatsApp group while finishing office work.** Naming this pattern out loud to family, "I need ten minutes without being interrupted to finish this properly," is a reasonable, non-dramatic request, not a sign you're no longer capable. If this is significantly affecting your work performance or daily functioning, it's worth mentioning to your doctor, since ruling out other contributing factors, like thyroid changes, poor sleep, or iron deficiency, is a reasonable step alongside recognising the hormonal piece.
 

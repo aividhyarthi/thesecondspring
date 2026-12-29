@@ -28,7 +28,7 @@ Most people notice it in passing first. A wedding ring that used to slip off eas
 
 **Yes, and most people underestimate how much.** Fingers are made up of soft tissue with very little room to expand, so even small shifts in fluid balance show up quickly as tightness. It is completely normal for rings to fit more loosely first thing in the morning and more snugly by evening, especially after a day of sitting, standing for long stretches, eating salty food, or being out in heat and humidity. Gravity pulls fluid downward through the day when you are upright, and heat causes blood vessels to dilate and let more fluid move into surrounding tissue, both temporary and harmless.
 
-**Salt is probably the single biggest everyday driver.** Indian diets, particularly restaurant and packaged food, tend to run high in sodium, and sodium pulls water with it into tissue spaces. A salty meal the night before, a long flight (cabin pressure changes add to this), or a day with very little movement can all leave rings feeling tighter than usual the next morning, and this typically settles within a day or two on its own.
+**Salt is probably the single biggest everyday driver.** diets, particularly restaurant and packaged food, tend to run high in sodium, and sodium pulls water with it into tissue spaces. A salty meal the night before, a long flight (cabin pressure changes add to this), or a day with very little movement can all leave rings feeling tighter than usual the next morning, and this typically settles within a day or two on its own.
 
 ## Why do rings seem to get permanently tighter after 40, not just day to day?
 

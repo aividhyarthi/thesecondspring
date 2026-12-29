@@ -7,7 +7,7 @@ tags: ["gratitude", "contentment", "mood", "emotional health", "testosterone", "
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man sitting quietly on his balcony with a cup of tea, looking content"
+imageAlt: "A midlife man sitting quietly on his balcony with a cup of tea, looking content"
 ---
 
 Anand, 52, expected midlife to feel like loss, and in some ways it has, less energy, a body that recovers slower, symptoms he's still getting used to. What surprised him was something else entirely: a quieter satisfaction with an ordinary Sunday that would have felt boring to him at 30. He wasn't chasing the next promotion or the next purchase the way he once did, and it took him a while to realize that wasn't apathy, it was something closer to contentment. Not every emotional shift in midlife is a loss, and this one deserves as much attention as the harder ones.

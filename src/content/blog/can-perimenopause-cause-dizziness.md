@@ -54,7 +54,7 @@ Disrupted sleep (from night sweats, insomnia, or frequent waking) is nearly univ
 
 Perimenopause often brings heavier, more irregular periods before they stop. Heavy menstrual bleeding over months or years can deplete iron stores and cause iron-deficiency anaemia. A common and prominent symptom of anaemia is dizziness, particularly on exertion, or when standing. Other signs include fatigue, pallor, shortness of breath on effort, and cold hands and feet.
 
-If your periods have been heavier than usual for several cycles and you are experiencing dizziness, ask your doctor for a full blood count and ferritin level. Iron-deficiency anaemia is extremely common in Indian women in this age group and is frequently missed. Treating it can resolve dizziness entirely. Heavy periods during perimenopause are usually driven by anovulatory cycles, see our guide to [anovulation and perimenopause](/blog/anovulation-perimenopause-link) for why this happens.
+If your periods have been heavier than usual for several cycles and you are experiencing dizziness, ask your doctor for a full blood count and ferritin level. Iron-deficiency anaemia is extremely common in women in India in this age group and is frequently missed. Treating it can resolve dizziness entirely. Heavy periods during perimenopause are usually driven by anovulatory cycles, see our guide to [anovulation and perimenopause](/blog/anovulation-perimenopause-link) for why this happens.
 
 ---
 

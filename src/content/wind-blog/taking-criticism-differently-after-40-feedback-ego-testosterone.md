@@ -7,7 +7,7 @@ tags: ["feedback", "workplace stress", "mood", "identity", "testosterone", "andr
 readTime: "9 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man sitting alone, deep in thought after a work conversation"
+imageAlt: "A middle-aged man sitting alone, deep in thought after a work conversation"
 ---
 
 You used to be able to hear a pointed comment from your manager, shrug, and move on with your day. Lately, the same kind of feedback sits with you for hours, sometimes longer. You replay it in the car, bring a version of it home, and find yourself irritable with your family over something that has nothing to do with them. If this sounds familiar, you're not imagining it, and you're not alone. Plenty of men notice that criticism, even mild, constructive criticism, lands differently after 40 than it did at 28.
@@ -37,7 +37,7 @@ Chronic stress raises cortisol, and sustained high cortisol can suppress testost
 
 ## Ego, identity, and why status feels more fragile now
 
-**For many Indian men, professional standing carries weight beyond the paycheck.** It's tied to being seen as capable, as the provider, as someone whose family and community respect. In your 20s and 30s, there's an implicit sense that you have time to recover from a setback. By your late 40s, with children's education, ageing parents, and retirement all visibly closer, a piece of critical feedback can feel less like a correction and more like a verdict on whether you're still keeping pace, which raises the emotional stakes considerably.
+**For many men, professional standing carries weight beyond the paycheck.** It's tied to being seen as capable, as the provider, as someone whose family and community respect. In your 20s and 30s, there's an implicit sense that you have time to recover from a setback. By your late 40s, with children's education, ageing parents, and retirement all visibly closer, a piece of critical feedback can feel less like a correction and more like a verdict on whether you're still keeping pace, which raises the emotional stakes considerably.
 
 This isn't irrational. The stakes genuinely are different in midlife. But recognising that the intensity of your reaction is partly about the broader context, not solely about the feedback itself, can help you separate the signal (what's actually being asked of you) from the noise (what it's triggering emotionally).
 

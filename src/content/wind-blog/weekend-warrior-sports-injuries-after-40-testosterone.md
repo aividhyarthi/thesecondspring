@@ -7,7 +7,7 @@ tags: ["fitness", "injury recovery", "testosterone", "exercise", "midlife men"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man sitting on the sidelines of a weekend cricket match icing his knee"
+imageAlt: "A midlife man sitting on the sidelines of a weekend cricket match icing his knee"
 ---
 
 Every society apartment complex and office group has one: the Sunday cricket match or badminton session that's been running for years, where a man who played competitively in college now shows up once a week to relive it. In his thirties, a hard slide or an awkward smash left nothing more than mild soreness by Monday. In his late forties, the same session leaves a pulled hamstring, a tender shoulder, or a knee that takes two weeks to feel normal again. He hasn't gotten less fit, exactly. Something about recovery itself has changed, and testosterone is part of the reason why.
@@ -58,7 +58,7 @@ Some baseline strength work during the week, even two short sessions focused on 
 
 ## Should you just stop playing?
 
-**Almost never, and doctors generally don't recommend that.** Weekend sport is one of the more enjoyable, socially sustaining forms of exercise many Indian men have in midlife, and the camaraderie of a regular match matters for mental health, not just fitness. The better approach is adjusting how you prepare and recover around it: a genuine five to ten minute dynamic warm-up before play, some strength and mobility work on two other days of the week, and treating the day after a hard match as a recovery day rather than pushing through soreness at the gym too.
+**Almost never, and doctors generally don't recommend that.** Weekend sport is one of the more enjoyable, socially sustaining forms of exercise many men have in midlife, and the camaraderie of a regular match matters for mental health, not just fitness. The better approach is adjusting how you prepare and recover around it: a genuine five to ten minute dynamic warm-up before play, some strength and mobility work on two other days of the week, and treating the day after a hard match as a recovery day rather than pushing through soreness at the gym too.
 
 **If an injury happens, giving it proper time to heal matters more after 40 than it did at 25.** Playing through a half-healed strain to avoid letting the team down is a common way a two-week injury becomes a two-month one. A short break from the match, with your teammates knowing why, costs far less than a tendon injury that lingers all season.
 

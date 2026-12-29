@@ -68,9 +68,9 @@ For most of your adult life, you had a reliable, almost automatic skill: a diplo
 | Feeling relieved rather than guilty afterward | Honest expression without the usual editing effort | No fix needed, worth noticing which version you actually prefer |
 | Repeated friction with the same person | Pattern showing up disproportionately in one relationship | Naming the pattern to them directly, rather than letting it go unexplained |
 
-## In the Indian Context
+## In everyday life
 
-**Indian social and family life often places a particularly high value on diplomatic speech, saying the respectful thing to an elder, softening disagreement with in-laws, managing what is and is not said in front of extended family, which can make a reduced filter feel like a bigger rupture here than it might in a culture with more conversational directness built into its norms generally.** A daughter-in-law who has spent years carefully managing what she says around her in-laws may find this shift especially disorienting, since it can feel like losing a skill that was explicitly expected of her, rather than simply a private personality quirk. It can help to remember that this is a hormonal pattern affecting a specific cognitive process, not a sudden breakdown in your values or your respect for the people around you, even on days when it does not feel that way in the moment.
+**Social and family life often places a particularly high value on diplomatic speech, saying the respectful thing to an elder, softening disagreement with in-laws, managing what is and is not said in front of extended family, which can make a reduced filter feel like a bigger rupture here than it might in a culture with more conversational directness built into its norms generally.** A daughter-in-law who has spent years carefully managing what she says around her in-laws may find this shift especially disorienting, since it can feel like losing a skill that was explicitly expected of her, rather than simply a private personality quirk. It can help to remember that this is a hormonal pattern affecting a specific cognitive process, not a sudden breakdown in your values or your respect for the people around you, even on days when it does not feel that way in the moment.
 
 ## Frequently Asked Questions
 

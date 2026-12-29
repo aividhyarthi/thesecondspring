@@ -64,7 +64,7 @@ If your usual two cups of filter coffee or three cups of chai have started leavi
 
 **The most effective single change for most people is moving the cutoff time earlier, rather than cutting total volume**, since timing matters as much as amount for sleep disruption specifically. A reasonable starting point is no caffeine after early to mid-afternoon, adjusted based on how you personally respond, since some people clear it faster than others even within the same age group. **If total volume is the concern, for heart palpitations or anxiety rather than sleep, reducing gradually over one to two weeks avoids the rebound headache that comes from stopping abruptly**, which is a genuine and well-documented withdrawal effect, not a sign of weak willpower.
 
-**Traditional Indian chai, often made with milk and sometimes ginger or cardamom, has somewhat lower caffeine content per cup than filter coffee or plain black tea, which is worth knowing if you are trying to moderate intake without giving up the ritual entirely.** Switching some afternoon cups to a decaffeinated version, or to a plain warm drink like lemon water or herbal tisane, preserves the habit and the pause it offers in the day, while reducing the caffeine load reaching your evening.
+**Traditional chai, often made with milk and sometimes ginger or cardamom, has somewhat lower caffeine content per cup than filter coffee or plain black tea, which is worth knowing if you are trying to moderate intake without giving up the ritual entirely.** Switching some afternoon cups to a decaffeinated version, or to a plain warm drink like lemon water or herbal tisane, preserves the habit and the pause it offers in the day, while reducing the caffeine load reaching your evening.
 
 ## Frequently Asked Questions
 

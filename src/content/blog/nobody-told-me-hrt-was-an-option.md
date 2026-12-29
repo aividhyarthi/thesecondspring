@@ -35,7 +35,7 @@ This is not to say hormone therapy is right for everyone, or that every symptom 
 
 Hormone therapy, often called HRT, replaces the oestrogen, and usually progesterone, that decline during perimenopause and menopause. It is available in several forms, including tablets, patches, gels, and sprays, and can be adjusted in dose and delivery method depending on your symptoms and history. It is generally considered safe and often first-line for most women under 60 or within ten years of their last period, though it is not automatically right for every woman, particularly those with a personal history of certain cancers or blood clots, which is exactly why an individual conversation with a doctor matters.
 
-**In the Indian context**, awareness of hormone therapy as an option remains limited even among educated, urban women, partly because menopause and perimenopause are rarely discussed openly, whether at home, at work, or in general practice. Many Indian women only hear about it from a friend, a workplace conversation, or social media, rather than from their own doctor, which is precisely the gap this article is trying to close.
+**In everyday life**, awareness of hormone therapy as an option remains limited even among educated, urban women, partly because menopause and perimenopause are rarely discussed openly, whether at home, at work, or in general practice. Many women in India only hear about it from a friend, a workplace conversation, or social media, rather than from their own doctor, which is precisely the gap this article is trying to close.
 
 ## How to Bring It Up Yourself
 
@@ -49,7 +49,7 @@ You do not need to wait for a doctor to raise hormone therapy. You can simply as
 
 ## If a Doctor Seems Unfamiliar With It
 
-Not every doctor keeps up equally with current menopause care, through no fault of their own; it is a small part of a broad training. If a doctor seems uncertain or hesitant when you raise hormone therapy, it is reasonable to ask for a referral to a gynaecologist with a specific interest in menopause, sometimes attached to a dedicated menopause clinic in larger Indian cities. Seeking this out is not going over anyone's head; it is simply finding the right specialist for a specific question.
+Not every doctor keeps up equally with current menopause care, through no fault of their own; it is a small part of a broad training. If a doctor seems uncertain or hesitant when you raise hormone therapy, it is reasonable to ask for a referral to a gynaecologist with a specific interest in menopause, sometimes attached to a dedicated menopause clinic in larger cities. Seeking this out is not going over anyone's head; it is simply finding the right specialist for a specific question.
 
 ## You Are Allowed to Ask Now, Even Years In
 

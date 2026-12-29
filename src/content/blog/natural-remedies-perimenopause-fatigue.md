@@ -27,7 +27,7 @@ For a full overview of natural approaches to all perimenopause symptoms, see our
       </div>
       <div class="ig-step">
         <div class="ig-step-num">2</div>
-        <div class="ig-step-text"><strong>Iron deficiency anaemia from heavy periods.</strong> Perimenopausal heavy bleeding causes ongoing blood loss month after month. The body cannot replace iron stores fast enough. Fatigue caused by iron deficiency is distinct from hormonal fatigue — it is profound, physical, and often accompanied by breathlessness, cold extremities, and palpitations. It is extremely common in Indian women and frequently missed.</div>
+        <div class="ig-step-text"><strong>Iron deficiency anaemia from heavy periods.</strong> Perimenopausal heavy bleeding causes ongoing blood loss month after month. The body cannot replace iron stores fast enough. Fatigue caused by iron deficiency is distinct from hormonal fatigue — it is profound, physical, and often accompanied by breathlessness, cold extremities, and palpitations. It is extremely common in women and frequently missed.</div>
       </div>
       <div class="ig-step">
         <div class="ig-step-num">3</div>
@@ -51,7 +51,7 @@ Before any natural approach to fatigue, the most important step is identifying t
 
 **Thyroid function (TSH and free T4):** Hypothyroidism is extremely common in perimenopausal women, frequently missed, and causes fatigue that will not respond to any natural approach until it is treated.
 
-**Vitamin B12:** B12 deficiency causes profound fatigue, and is common in Indian vegetarian and vegan diets. It is easily identified and easily treated.
+**Vitamin B12:** B12 deficiency causes profound fatigue, and is common in vegetarian and vegan diets. It is easily identified and easily treated.
 
 Addressing any of these, if present, will produce more significant improvement in fatigue than any lifestyle change.
 
@@ -74,7 +74,7 @@ Cognitive Behavioural Therapy for Insomnia (CBT-I) has the best evidence for per
 ## 2. Iron-rich foods and addressing anaemia
 
 <div class="ig">
-  <div class="ig-head">🩸 Iron-Rich Foods for Indian Diets</div>
+  <div class="ig-head">🩸 Iron-Rich Foods for Diets</div>
   <div class="ig-body">
     <div class="ig-row">
       <span class="ig-label">Palak / methi / amaranth</span>
@@ -140,7 +140,7 @@ Fatigue is significantly worsened by nutritional gaps. Two are particularly rele
 
 **Protein:** Insufficient protein intake accelerates muscle loss and reduces the amino acid precursors available for neurotransmitter synthesis (serotonin, dopamine) and energy metabolism. Include a protein source at every meal.
 
-**B vitamins** — particularly B12, B6, and folate — are essential for energy metabolism at the cellular level. B12 deficiency (very common in vegetarian Indian women) causes profound fatigue. B6 and folate are found in a wide variety of Indian foods (dal, green vegetables, whole grains) and are rarely deficient in those eating a varied diet.
+**B vitamins** — particularly B12, B6, and folate — are essential for energy metabolism at the cellular level. B12 deficiency (very common in vegetarian women in India) causes profound fatigue. B6 and folate are found in a wide variety of foods (dal, green vegetables, whole grains) and are rarely deficient in those eating a varied diet.
 
 ---
 
@@ -148,7 +148,7 @@ Fatigue is significantly worsened by nutritional gaps. Two are particularly rele
 
 Perimenopausal fatigue is often made significantly worse by the cumulative load of everything else that is happening simultaneously — heavy periods, poor sleep, mood changes, life demands. Addressing any one of these reduces the total burden and frees some energy.
 
-In the Indian context, this often means confronting deeply ingrained expectations: that women manage household, children, parents, and work without needing rest or support. Naming the physiological reality of perimenopause — that the body is undergoing a significant hormonal transition that has measurable effects on energy and capacity — is a step toward allowing appropriate support and adjustment of expectations.
+In everyday life, this often means confronting deeply ingrained expectations: that women manage household, children, parents, and work without needing rest or support. Naming the physiological reality of perimenopause — that the body is undergoing a significant hormonal transition that has measurable effects on energy and capacity — is a step toward allowing appropriate support and adjustment of expectations.
 
 ---
 

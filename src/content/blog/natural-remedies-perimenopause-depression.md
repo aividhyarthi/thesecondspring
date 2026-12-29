@@ -100,7 +100,7 @@ This is one of the few supplements with enough evidence to recommend specificall
 
 Isolation worsens depression rapidly. The tendency to withdraw when low — which feels instinctive — actually reinforces and deepens the depressed state by removing social stimulation, perspective, and the neurochemical benefits of human connection (oxytocin, serotonin).
 
-In the Indian context, there is an additional layer: perimenopause is rarely discussed openly, even within families. Many women are dealing with significant psychological distress while presenting as "fine" to their households. Finding even one other person to speak honestly with — whether a friend, a counsellor, or a support group — is a meaningful clinical intervention.
+In everyday life, there is an additional layer: perimenopause is rarely discussed openly, even within families. Many women are dealing with significant psychological distress while presenting as "fine" to their households. Finding even one other person to speak honestly with — whether a friend, a counsellor, or a support group — is a meaningful clinical intervention.
 
 Structured therapy is worth considering: Cognitive Behavioural Therapy (CBT) has strong evidence for depression and is increasingly available in India through online platforms. This is not a sign of weakness — it is using an evidence-based tool.
 

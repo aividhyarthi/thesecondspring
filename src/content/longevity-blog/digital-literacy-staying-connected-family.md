@@ -12,7 +12,7 @@ imageAlt: "A desk with a computer screen in a dimly lit room"
 
 For many families today, a grandchild's school event, a son's promotion, or a daughter's new home get shared first, sometimes only, on a phone screen through a video call or a messaging app. For older adults who did not grow up with this technology, or who find it genuinely confusing and occasionally frightening given how common online scams targeting older people have become, the digital world can feel like one more thing to keep up with rather than a genuine convenience.
 
-Digital literacy, the practical ability to use phones, video calls, and messaging apps comfortably and safely, is increasingly a real factor in staying connected to family, particularly for the many Indian families now spread across different cities or countries. The good news is that becoming reasonably comfortable with the handful of tools that matter most does not require becoming an expert in everything.
+Digital literacy, the practical ability to use phones, video calls, and messaging apps comfortably and safely, is increasingly a real factor in staying connected to family, particularly for the many families now spread across different cities or countries. The good news is that becoming reasonably comfortable with the handful of tools that matter most does not require becoming an expert in everything.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>

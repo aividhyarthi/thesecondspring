@@ -6,7 +6,7 @@ author: "Ananya Rao"
 tags: ["lifestyle", "alcohol", "hot flashes", "sleep"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian wedding function setting, representing the specific ways perimenopause changes social drinking at events"
+imageAlt: "Wedding function setting, representing the specific ways perimenopause changes social drinking at events"
 ---
 
 At home, you've mostly figured out your new normal with alcohol: a glass of wine most nights is fine, two isn't. But then a wedding, a work party, or a friend's anniversary happens, and the same amount that's usually manageable leaves you with a flush that won't quit, a headache by 10pm, and a next day that feels disproportionately brutal for what you actually drank. This isn't a contradiction of what you already know about perimenopause and alcohol, it's a different, event-specific version of the same shift, and it's worth understanding on its own terms.
@@ -62,7 +62,7 @@ At home, you've mostly figured out your new normal with alcohol: a glass of wine
 | A work party | One or two drinks, later timing | Later bedtime, work stress already present | Watch the clock as much as the glass count |
 | A festival gathering | Multiple rounds over several hours | Extended exposure time, harder to track total intake | Decide your total for the evening before you arrive |
 
-**In the Indian context**, wedding season in particular can mean several such events in close succession, sometimes three or four functions across a week, each with its own late night and rich food. It's worth thinking of the season as a whole rather than resetting your plan for every individual event, since the cumulative effect of several heavy nights close together on sleep and hot flashes is often what actually wears a person down, more than any single evening on its own.
+**In everyday life**, wedding season in particular can mean several such events in close succession, sometimes three or four functions across a week, each with its own late night and rich food. It's worth thinking of the season as a whole rather than resetting your plan for every individual event, since the cumulative effect of several heavy nights close together on sleep and hot flashes is often what actually wears a person down, more than any single evening on its own.
 
 ## When to Take a Longer Look at Your Drinking
 

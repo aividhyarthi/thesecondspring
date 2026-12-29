@@ -72,11 +72,11 @@ A doctor can usually sort out the cause with a pelvic exam, and depending on fin
 | Infection/irritation | Spotting with itching, odour, or unusual discharge | Swab test and targeted treatment |
 | Postmenopausal bleeding (any pattern) | Any bleeding, light or heavy, after 12 months without a period | See a doctor promptly, do not wait |
 
-## In the Indian context
+## In everyday life
 
 Talking about bleeding during or after sex is one of the harder conversations to start, especially in a joint family setup where privacy is limited and even booking a gynaecologist appointment can invite questions. It helps to know that this is an extremely common reason women visit gynaecologists during their forties, and a good doctor will not treat it as unusual or embarrassing.
 
-Cost is a real factor for many women deciding whether to get this checked. A gynaecologist consultation typically runs ₹500 to ₹1,500 in most Indian cities, and if a Pap smear or pelvic ultrasound is recommended, budget roughly ₹800 to ₹2,500 more depending on the city and whether you go private or through a diagnostic chain. Many women skip the Pap smear specifically out of discomfort or cost, but cervical cancer screening guidelines in India recommend it periodically through your forties and fifties regardless of symptoms, and a bleeding-after-sex visit is a natural moment to get it done if you are due.
+Cost is a real factor for many women deciding whether to get this checked. A gynaecologist consultation typically runs ₹500 to ₹1,500 in most cities, and if a Pap smear or pelvic ultrasound is recommended, budget roughly ₹800 to ₹2,500 more depending on the city and whether you go private or through a diagnostic chain. Many women skip the Pap smear specifically out of discomfort or cost, but cervical cancer screening guidelines in India recommend it periodically through your forties and fifties regardless of symptoms, and a bleeding-after-sex visit is a natural moment to get it done if you are due.
 
 If distance or scheduling is the barrier, a teleconsultation with a gynaecologist is a reasonable first step to describe the pattern and get guidance on whether an in-person exam is urgent. You can also use a free symptom check at [/quiz](/quiz) to organise what you are noticing before that conversation, or read more on evaluating perimenopausal bleeding through [/guide](/guide).
 

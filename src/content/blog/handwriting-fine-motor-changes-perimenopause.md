@@ -73,9 +73,9 @@ You sign a bank form and glance down to find your own signature looks unfamiliar
 | A rhythmic tremor present even at rest | No | Yes, promptly |
 | Accompanied by weakness, numbness, or dropping objects unexpectedly | No | Yes, promptly |
 
-## In the Indian Context
+## In everyday life
 
-Handwriting still carries real, practical weight in Indian daily life in a way it may not everywhere: signing bank documents, property papers, and cheques, filling government forms by hand, writing a child's school diary, addressing wedding invitations. A visibly shakier signature can feel disproportionately unsettling when it intersects with important paperwork, and it is worth knowing this is a recognised, explainable symptom rather than a sign that something is seriously wrong. If fine motor changes are part of a wider pattern that is affecting your confidence or daily functioning, [our free symptom check](/quiz) can help you see the full picture rather than worrying over this symptom in isolation, and a conversation with your gynaecologist about your overall hormone picture is a reasonable next step if it is troubling you.
+Handwriting still carries real, practical weight in daily life in a way it may not everywhere: signing bank documents, property papers, and cheques, filling government forms by hand, writing a child's school diary, addressing wedding invitations. A visibly shakier signature can feel disproportionately unsettling when it intersects with important paperwork, and it is worth knowing this is a recognised, explainable symptom rather than a sign that something is seriously wrong. If fine motor changes are part of a wider pattern that is affecting your confidence or daily functioning, [our free symptom check](/quiz) can help you see the full picture rather than worrying over this symptom in isolation, and a conversation with your gynaecologist about your overall hormone picture is a reasonable next step if it is troubling you.
 
 ## Frequently Asked Questions
 

@@ -30,7 +30,7 @@ Which blood sugar numbers should you actually be tracking, and how often? Beyond
 
 **Fasting glucose measures blood sugar after roughly eight hours without food, and it is a reasonable starting point, but it has a real blind spot.** Many people with early insulin resistance maintain a normal fasting number for years while their blood sugar spikes significantly after meals, a pattern fasting glucose alone will not catch. This is one reason doctors increasingly recommend pairing fasting glucose with HbA1c, which reflects average blood sugar exposure over roughly the past three months and is harder to skew with a single good or bad day.
 
-**HbA1c is measured as a percentage, and the general reference ranges most Indian labs use are below 5.7 percent as normal, 5.7 to 6.4 percent as prediabetes, and 6.5 percent or above as consistent with diabetes**, though your doctor should interpret your specific result alongside your full health picture, since ranges can vary slightly by lab and individual context.
+**HbA1c is measured as a percentage, and the general reference ranges most labs use are below 5.7 percent as normal, 5.7 to 6.4 percent as prediabetes, and 6.5 percent or above as consistent with diabetes**, though your doctor should interpret your specific result alongside your full health picture, since ranges can vary slightly by lab and individual context.
 
 ### What about post-meal blood sugar specifically?
 
@@ -38,7 +38,7 @@ A blood sugar test taken one to two hours after a meal, sometimes called a postp
 
 ## Is waist size actually a meaningful metabolic marker?
 
-Yes, more than many people realise. **Fat stored around the abdomen, sometimes called visceral fat, behaves differently from fat elsewhere in the body and is more strongly linked to insulin resistance and metabolic disease.** A simple waist circumference measurement, generally considered a risk indicator above roughly 90 centimetres for men and 80 centimetres for women in most Indian clinical guidance, is a quick, free way to track a genuinely meaningful metabolic signal at home, alongside whatever your doctor is tracking through blood tests.
+Yes, more than many people realise. **Fat stored around the abdomen, sometimes called visceral fat, behaves differently from fat elsewhere in the body and is more strongly linked to insulin resistance and metabolic disease.** A simple waist circumference measurement, generally considered a risk indicator above roughly 90 centimetres for men and 80 centimetres for women in most clinical guidance, is a quick, free way to track a genuinely meaningful metabolic signal at home, alongside whatever your doctor is tracking through blood tests.
 
 | Marker | What it tells you | How often to check |
 |---|---|---|

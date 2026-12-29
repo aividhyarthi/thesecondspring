@@ -7,7 +7,7 @@ tags: ["midlife psychology", "purpose", "identity", "testosterone", "andropause"
 readTime: "9 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man sitting quietly on his balcony with a cup of tea, looking content"
+imageAlt: "A midlife man sitting quietly on his balcony with a cup of tea, looking content"
 ---
 
 A man in his early 50s, who has spent three decades building a career nobody outside his company will remember in twenty years, starts a WhatsApp group to teach his nephews and younger cousins the family business his father built. He cannot fully explain why it matters to him so much now, when it never occurred to him in his thirties. This pull toward mentoring, documenting, and building something that outlasts you has a name in psychology, and it shows up at a predictable point in a man's life for reasons that are both emotional and, in part, biological.
@@ -38,7 +38,7 @@ It is worth distinguishing a healthy, even energising, pull toward mentoring or 
 
 ## How do men in India typically act on this urge, and does it help?
 
-**The most common and genuinely satisfying outlets tend to be concrete and relational rather than abstract: mentoring younger colleagues or relatives, becoming more involved in a family business's next generation, documenting family history or recipes, volunteering time to a cause, or simply making more effort to pass on practical skills to children and nephews.** In many Indian families, this often shows up as a man suddenly taking his role as an elder more seriously, organising family gatherings, or becoming the one who tells the stories that used to annoy him when his own father told them. Research on generativity broadly supports that men who find active, concrete ways to express this drive report higher life satisfaction than those who experience it mainly as private worry or comparison with what others have achieved by their age.
+**The most common and genuinely satisfying outlets tend to be concrete and relational rather than abstract: mentoring younger colleagues or relatives, becoming more involved in a family business's next generation, documenting family history or recipes, volunteering time to a cause, or simply making more effort to pass on practical skills to children and nephews.** In many families, this often shows up as a man suddenly taking his role as an elder more seriously, organising family gatherings, or becoming the one who tells the stories that used to annoy him when his own father told them. Research on generativity broadly supports that men who find active, concrete ways to express this drive report higher life satisfaction than those who experience it mainly as private worry or comparison with what others have achieved by their age.
 
 | Expression of the legacy urge | How it tends to feel |
 |---|---|

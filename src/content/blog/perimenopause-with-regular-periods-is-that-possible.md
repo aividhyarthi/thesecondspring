@@ -71,9 +71,9 @@ This is where many women hit a wall, because a single hormone blood test taken o
 | Brain fog | Intermittent, comes and goes | More persistent |
 | Periods themselves | Regular, flow may be slightly different | Irregular, sometimes heavier or skipped |
 
-## In the Indian context
+## In everyday life
 
-Many Indian gynaecologists, especially in smaller cities or general practice settings, are trained to look for irregular periods as the primary flag for perimenopause, which means women with regular cycles and clear symptoms are often told to see a psychiatrist for "stress" or a general physician for "fatigue" instead. If this happens to you, it is reasonable to ask directly whether perimenopause has been considered as part of the picture, particularly if you are in your late thirties or forties.
+Many gynaecologists, especially in smaller cities or general practice settings, are trained to look for irregular periods as the primary flag for perimenopause, which means women with regular cycles and clear symptoms are often told to see a psychiatrist for "stress" or a general physician for "fatigue" instead. If this happens to you, it is reasonable to ask directly whether perimenopause has been considered as part of the picture, particularly if you are in your late thirties or forties.
 
 Bringing a written symptom timeline to the appointment, even a simple note on your phone tracking mood, sleep, and period dates for two to three months, tends to shift these conversations faster than describing symptoms from memory in a rushed 10 minute consult. You can start that tracking through [/quiz](/quiz), or read more about the full range of early signs at [/guide](/guide).
 

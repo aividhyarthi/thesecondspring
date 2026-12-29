@@ -67,7 +67,7 @@ This pattern matters because many conditions cause leg discomfort, but few follo
 </div>
 </div>
 
-**In vegetarian-heavy Indian diets, borderline-low iron stores are genuinely common**, even in people who are not clinically anaemic, which makes the ferritin check particularly relevant here rather than an obscure or unnecessary test. If lifestyle changes and iron correction are not enough, a doctor has several prescription options that specifically target restless legs syndrome and can be considered for more persistent cases.
+**In vegetarian-heavy diets, borderline-low iron stores are genuinely common**, even in people who are not clinically anaemic, which makes the ferritin check particularly relevant here rather than an obscure or unnecessary test. If lifestyle changes and iron correction are not enough, a doctor has several prescription options that specifically target restless legs syndrome and can be considered for more persistent cases.
 
 ## Frequently Asked Questions
 

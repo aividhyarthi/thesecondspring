@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1742281257707-0c7f7e5ca9c6?w=1200&h=67
 imageAlt: "A doctor reviewing a blood test report with a patient"
 ---
 
-Omega-3 fatty acid capsules sit on more Indian bathroom shelves than almost any other supplement except perhaps a multivitamin. They are marketed for the heart, the brain, the joints, and lately, for ageing itself. Omega-3s also happen to be one of the more genuinely researched supplement categories in the world, which makes them a useful case study in the gap between "some evidence" and "proven to add years to your life."
+Omega-3 fatty acid capsules sit on more bathroom shelves than almost any other supplement except perhaps a multivitamin. They are marketed for the heart, the brain, the joints, and lately, for ageing itself. Omega-3s also happen to be one of the more genuinely researched supplement categories in the world, which makes them a useful case study in the gap between "some evidence" and "proven to add years to your life."
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -78,7 +78,7 @@ Omega-3 fatty acid capsules sit on more Indian bathroom shelves than almost any 
 **Is fish oil the same as omega-3 supplements?**
 Fish oil is one common source of omega-3 supplements, specifically providing EPA and DHA. Algae-based supplements provide the same EPA and DHA without using fish, which is useful for vegetarians, while flaxseed oil provides ALA, a different and less directly active form.
 
-**Can I get enough omega-3 from an Indian vegetarian diet?**
+**Can I get enough omega-3 from a vegetarian diet?**
 It is possible but requires deliberate effort, mainly through walnuts, flaxseed, and chia seeds for ALA, since the conversion to EPA and DHA in the body is limited. Algae-based DHA supplements are a reasonable vegetarian option if your doctor recommends supplementing.
 
 **How long does it take to see any benefit from omega-3 supplements?**

@@ -61,7 +61,7 @@ If you have ever been handed a small stick of liquorice root, yashtimadhu, by an
 | On diuretics or heart medication | Combined potassium-lowering effect can become clinically significant |
 | Pregnant or planning pregnancy | Generally advised against during pregnancy; discuss with your doctor |
 
-## In the Indian Context: A Common Household Herb, Not a Harmless One
+## In everyday life: A Common Household Herb, Not a Harmless One
 
 **Yashtimadhu is sold widely and inexpensively across India, often without clear dosing guidance on the packaging, and many households already keep it on hand for sore throats or digestive complaints, which can make it feel more like a kitchen staple than a herb that needs medical oversight.** That familiarity is exactly why the blood pressure risk is worth naming clearly: a herb your grandmother used occasionally for a cough is not automatically safe to take daily, long-term, for a different purpose, at a different life stage, when your cardiovascular risk profile has changed. If you already see an Ayurvedic practitioner, telling them explicitly that you are perimenopausal and ask about blood pressure monitoring while using it is a reasonable, practical step, and the same information is worth passing to your gynaecologist or doctor, particularly if you are also being evaluated for hormone therapy or already have borderline blood pressure readings.
 

@@ -1,5 +1,5 @@
 ---
-title: "The Noise Around You Is Ageing Your Ears: Practical Hearing Protection for Daily Indian Life"
+title: "The Noise Around You Is Ageing Your Ears: Practical Hearing Protection for Daily Life"
 description: "Traffic, construction, festival speakers, and earphones at high volume add up. Here's how everyday noise exposure damages hearing, and the practical steps that actually reduce it."
 pubDate: 2026-09-16T06:16:39Z
 author: "Sunita Reddy"
@@ -7,10 +7,10 @@ tags: ["hearing health", "noise exposure", "longevity", "healthy ageing", "preve
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758272422634-e8ed8e252a14?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Busy Indian street with traffic, representing everyday noise exposure"
+imageAlt: "Busy street with traffic, representing everyday noise exposure"
 ---
 
-Step outside in most Indian cities and the noise starts immediately: traffic horns, construction, loudspeakers, and if it's festival season, sound systems that carry for kilometres. Most of us tune it out as background, an unavoidable feature of daily life. But hearing does not tune it out. Every loud sound your ears process leaves a small, usually invisible mark, and over decades those marks accumulate into measurable, often preventable hearing loss.
+Step outside in most cities and the noise starts immediately: traffic horns, construction, loudspeakers, and if it's festival season, sound systems that carry for kilometres. Most of us tune it out as background, an unavoidable feature of daily life. But hearing does not tune it out. Every loud sound your ears process leaves a small, usually invisible mark, and over decades those marks accumulate into measurable, often preventable hearing loss.
 
 This is different from the hearing loss that comes with ageing alone. Noise-induced hearing loss has a cause you can actually do something about, today, without any special equipment beyond a pair of earplugs. Here's what the exposure actually looks like and what genuinely reduces the damage.
 
@@ -28,7 +28,7 @@ This is different from the hearing loss that comes with ageing alone. Noise-indu
 
 ## How loud is actually too loud?
 
-**Sound is measured in decibels, and the scale is logarithmic**, meaning every 10-decibel increase represents roughly a tenfold increase in sound intensity. A quiet room sits around 30-40 decibels. Normal conversation is about 60. Heavy Indian city traffic often runs 80-90 decibels, a loud market or wedding function can hit 95-100, and a festival sound system or firecracker can exceed 120, loud enough to cause damage within seconds.
+**Sound is measured in decibels, and the scale is logarithmic**, meaning every 10-decibel increase represents roughly a tenfold increase in sound intensity. A quiet room sits around 30-40 decibels. Normal conversation is about 60. Heavy city traffic often runs 80-90 decibels, a loud market or wedding function can hit 95-100, and a festival sound system or firecracker can exceed 120, loud enough to cause damage within seconds.
 
 As a rough rule, if you have to raise your voice to be heard by someone an arm's length away, the environment is likely loud enough to cause gradual damage with repeated, sustained exposure.
 
@@ -67,7 +67,7 @@ This is why the ringing or muffled feeling after a loud event, a wedding band, a
 
 **Hearing loss in midlife is one of the more consistently identified modifiable risk factors for faster cognitive decline in later life**, likely because straining to hear places extra load on the brain over years, and because hearing loss often leads to social withdrawal, which independently affects mental health and cognitive health. This does not mean hearing loss causes dementia directly, but the association is strong enough that hearing protection and, when needed, hearing aids are increasingly viewed by doctors as part of long-term brain health, not a separate, lower-priority concern.
 
-**Occupational exposure deserves specific mention.** Anyone working around traffic, construction, factory machinery, or amplified sound for long hours, a genuinely common situation for many Indian workers, faces meaningfully elevated lifetime risk and should use proper hearing protection, not improvised alternatives like cotton or tissue, which do very little.
+**Occupational exposure deserves specific mention.** Anyone working around traffic, construction, factory machinery, or amplified sound for long hours, a genuinely common situation for many workers, faces meaningfully elevated lifetime risk and should use proper hearing protection, not improvised alternatives like cotton or tissue, which do very little.
 
 ## Frequently Asked Questions
 

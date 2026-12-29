@@ -1,6 +1,6 @@
 ---
 title: "Finding Companionship Again After 50: Dating, Remarriage, and Widowhood in Later Life"
-description: "More Indians in their 50s, 60s, and beyond are openly considering new relationships after widowhood, divorce, or separation. Here is why it is becoming more visible, what actually holds people back, and what is worth thinking through first."
+description: "More people in India in their 50s, 60s, and beyond are openly considering new relationships after widowhood, divorce, or separation. Here is why it is becoming more visible, what actually holds people back, and what is worth thinking through first."
 pubDate: 2026-10-10T10:00:00Z
 author: "Sunita Reddy"
 tags: ["relationships", "widowhood", "social connection", "healthy ageing", "mental health"]
@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=67
 imageAlt: "An older couple sharing a quiet, comfortable moment together at home"
 ---
 
-For a long time, the quiet expectation in many Indian families was that widowhood, especially for women, meant the end of romantic life altogether, something to be endured rather than moved through. That expectation is loosening, slowly and unevenly, but genuinely. More people in their 50s, 60s, and 70s, after losing a spouse, going through divorce, or simply finding themselves alone later in life, are openly considering companionship again, sometimes to the surprise and discomfort of their own grown children.
+For a long time, the quiet expectation in many families was that widowhood, especially for women, meant the end of romantic life altogether, something to be endured rather than moved through. That expectation is loosening, slowly and unevenly, but genuinely. More people in their 50s, 60s, and 70s, after losing a spouse, going through divorce, or simply finding themselves alone later in life, are openly considering companionship again, sometimes to the surprise and discomfort of their own grown children.
 
 This article looks at why this shift is becoming more visible in India, what genuinely holds people back from considering it, whether it is actually good for health and longevity, and the practical and family conversations worth having before moving forward.
 

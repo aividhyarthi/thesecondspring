@@ -7,7 +7,7 @@ tags: ["monsoon", "joint pain", "mood", "testosterone", "andropause", "midlife h
 readTime: "6 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man rubbing his knee near a rain-streaked window during monsoon season"
+imageAlt: "A midlife man rubbing his knee near a rain-streaked window during monsoon season"
 ---
 
 For most of your life, monsoon probably meant chai at the window, the smell of wet earth, and a welcome break from the heat. Somewhere after 40, it also started meaning stiff knees on the stairs, a dull ache in your shoulder that wasn't there in May, and a mood that seems to sink along with the barometric pressure. If the rains feel harder on your body and your temper than they used to, you're not imagining it, and testosterone decline is often part of why.

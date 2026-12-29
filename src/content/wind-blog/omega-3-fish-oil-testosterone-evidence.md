@@ -18,7 +18,7 @@ Walk into any pharmacy or scroll through a health app in India and you'll find o
 <ul>
 <li>Omega-3s have strong evidence for heart health and inflammation, which indirectly supports hormonal health</li>
 <li>Direct evidence for omega-3s raising testosterone specifically is early and modest, not conclusive</li>
-<li>Fatty fish, walnuts, and flaxseed are the main whole-food sources relevant to Indian diets</li>
+<li>Fatty fish, walnuts, and flaxseed are the main whole-food sources relevant to diets</li>
 <li>Supplement quality and dosage vary widely in India's loosely regulated market</li>
 <li>Tell your doctor before starting fish oil supplements, especially if you're on blood thinners or TRT</li>
 </ul>
@@ -34,15 +34,15 @@ Walk into any pharmacy or scroll through a health app in India and you'll find o
 
 **A handful of small studies have looked at omega-3 supplementation and testosterone levels directly, with mixed and modest results.** Some studies in men with low omega-3 status at baseline showed small improvements in testosterone-related markers after supplementation, while others, particularly in men who already had adequate omega-3 intake, showed no meaningful change. The honest summary is that omega-3s may help most in men who are genuinely deficient, and the effect size, where it exists, tends to be modest rather than dramatic.
 
-## Where do Indian men actually get their omega-3s?
+## Where do men in India actually get their omega-3s?
 
-**Fatty fish is the richest natural source, but it's not part of every Indian diet.** Mackerel (bangda), sardines, and salmon are among the higher-omega-3 fish available in Indian markets, particularly along the coasts. For non-vegetarian men who eat fish regularly, two servings a week is a commonly cited target that aligns with general cardiovascular guidance.
+**Fatty fish is the richest natural source, but it's not part of every diet.** Mackerel (bangda), sardines, and salmon are among the higher-omega-3 fish available in markets, particularly along the coasts. For non-vegetarian men who eat fish regularly, two servings a week is a commonly cited target that aligns with general cardiovascular guidance.
 
 **Vegetarian and vegan men have real plant-based options, though the conversion is less efficient.** Flaxseed, chia seeds, and walnuts provide ALA, which the body converts to the more active EPA and DHA forms, but that conversion process is inefficient, often under 10 percent. This means vegetarian men genuinely benefit from these foods but may have lower effective omega-3 status than fish-eating men on paper, which is part of why some vegetarian men and their doctors discuss algae-based DHA supplements, a vegetarian source that bypasses fish entirely.
 
 ## Omega-3 sources: what they offer
 
-| Source | Omega-3 type | Practical note for Indian men |
+| Source | Omega-3 type | Practical note for men in India |
 |---|---|---|
 | Mackerel, sardines | EPA and DHA (most bioavailable) | Widely available, affordable coastal fish, good regular option |
 | Salmon | EPA and DHA | Available but pricier and less commonly a daily staple |

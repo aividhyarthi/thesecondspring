@@ -17,7 +17,7 @@ If you've ever been told your thyroid levels are "borderline" or "within range, 
 <ul>
 <li>Selenium is essential for converting thyroid hormone into its active form; a genuine deficiency can worsen thyroid function</li>
 <li>The clearest supplement evidence is in autoimmune thyroid disease (Hashimoto's), where it may modestly reduce thyroid antibody levels</li>
-<li>Most people eating a varied Indian diet are not significantly selenium-deficient, so blanket supplementation isn't automatically useful</li>
+<li>Most people eating a varied diet are not significantly selenium-deficient, so blanket supplementation isn't automatically useful</li>
 <li>The gap between a helpful dose and an excessive one is narrower than for many other minerals; more is not better here</li>
 <li>Thyroid problems and perimenopause cause overlapping symptoms (fatigue, weight change, mood, hair thinning), so testing matters more than guessing</li>
 </ul>
@@ -55,9 +55,9 @@ If you've ever been told your thyroid levels are "borderline" or "within range, 
 
 **Taking a selenium supplement on top of an already adequate dietary intake**, rather than correcting a genuine deficiency, is the scenario most likely to push someone toward the upper end of safe intake without realising it, especially if the supplement is combined with fortified foods or multivitamins that also contain selenium.
 
-## In the Indian Context: Testing Before Supplementing
+## In everyday life: Testing Before Supplementing
 
-**Thyroid dysfunction is common in Indian women and significantly overlaps in symptoms with perimenopause**, fatigue, weight changes, hair thinning, low mood, and irregular periods can all point to either cause, or both at once. This overlap is exactly why a doctor ordering a thyroid panel (TSH, and often T3, T4, and thyroid antibodies if autoimmune disease is suspected) matters more here than guessing based on symptoms alone.
+**Thyroid dysfunction is common in women and significantly overlaps in symptoms with perimenopause**, fatigue, weight changes, hair thinning, low mood, and irregular periods can all point to either cause, or both at once. This overlap is exactly why a doctor ordering a thyroid panel (TSH, and often T3, T4, and thyroid antibodies if autoimmune disease is suspected) matters more here than guessing based on symptoms alone.
 
 **India's supplement market is loosely regulated**, which means the actual selenium content in an over-the-counter capsule can vary from what the label states, and combination "thyroid support" supplements may stack selenium with iodine and other minerals in ways that aren't individually dosed for your situation. A basic thyroid panel, available at most diagnostic labs for roughly ₹400 to ₹900 depending on which markers are included, gives you (and your doctor) something concrete to act on instead of a guess.
 

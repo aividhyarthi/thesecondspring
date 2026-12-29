@@ -7,10 +7,10 @@ tags: ["home safety", "downsizing", "healthy ageing", "longevity", "stress manag
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=675&fit=crop&q=80"
-imageAlt: "An older Indian couple reviewing house plans together at a table"
+imageAlt: "An older couple reviewing house plans together at a table"
 ---
 
-Once the children move out, or once stairs start feeling like a daily negotiation, many Indian households in their 50s and 60s start thinking seriously about the house itself: renovate the old family home, or move to something smaller and simpler. Either project sounds like a logistics and budget question. It is also, quietly, a health question, and one that rarely gets discussed that way.
+Once the children move out, or once stairs start feeling like a daily negotiation, many households in their 50s and 60s start thinking seriously about the house itself: renovate the old family home, or move to something smaller and simpler. Either project sounds like a logistics and budget question. It is also, quietly, a health question, and one that rarely gets discussed that way.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>

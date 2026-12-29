@@ -63,7 +63,7 @@ You know the walk would help. You know the fifteen-minute strength routine on yo
 | Rotate activities | Restores some novelty-driven motivation | Sticking rigidly to one routine that has gone stale |
 | Fix sleep alongside exercise | Addresses a shared hormonal root cause | Treating low motivation as a willpower problem alone |
 
-**In the Indian context**, exercise motivation often collides with a household schedule that isn't built around anyone's personal energy dips. Cooking for a joint family before 8am, managing children's school runs, or being expected to be available to in-laws throughout the day can leave genuinely no natural gap for movement, even on days when motivation is otherwise fine. Where possible, treating a short daily window, even ten minutes before the household wakes up, as non-negotiable rather than optional tends to survive a busy household better than a longer session you're hoping to fit in "later."
+**In everyday life**, exercise motivation often collides with a household schedule that isn't built around anyone's personal energy dips. Cooking for a joint family before 8am, managing children's school runs, or being expected to be available to in-laws throughout the day can leave genuinely no natural gap for movement, even on days when motivation is otherwise fine. Where possible, treating a short daily window, even ten minutes before the household wakes up, as non-negotiable rather than optional tends to survive a busy household better than a longer session you're hoping to fit in "later."
 
 ## When It's More Than Just Motivation
 

@@ -7,7 +7,7 @@ tags: ["natural remedies", "lifestyle", "supplements", "perimenopause"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman preparing food in a bright kitchen, surrounded by whole foods and spices"
+imageAlt: "Woman preparing food in a bright kitchen, surrounded by whole foods and spices"
 ---
 
 If you've typed "natural remedies for perimenopause" into a search engine lately, you'll know: the results are overwhelming, conflicting, and often trying to sell you something.
@@ -34,18 +34,18 @@ Phytoestrogens are plant compounds that can weakly bind to oestrogen receptors i
 
 Multiple randomised controlled trials support modest benefits for hot flashes and night sweats in women who consume meaningful quantities of phytoestrogen-rich foods. Population studies have found that Japanese women (who eat soy throughout their lives) report fewer severe hot flashes than Western women — though genetics and other dietary factors likely also play a role.
 
-**Indian food sources are excellent here.** If you eat:
+**Food sources are excellent here.** If you eat:
 - **Soy** (soya chunks, tofu, soya milk)
 - **Flaxseed / alsi** — easily added to roti dough, smoothies, or curd
 - **Sesame seeds / til** — til chikki, tahini, sprinkled on vegetables
-- **Lentils / dal** — which most Indian women eat daily anyway
+- **Lentils / dal** — which most women eat daily anyway
 - **Chickpeas / chana** — chole, hummus, roasted chana
 
 ...you are likely getting meaningful phytoestrogen intake already. The evidence supports prioritising these foods rather than extracting them into concentrated supplement form.
 
 ### Magnesium
 
-Magnesium is involved in sleep regulation, nerve function, muscle relaxation, and mood. Deficiency is common in Indian women. There is good evidence that magnesium supplementation improves sleep quality and reduces anxiety — two major perimenopausal complaints.
+Magnesium is involved in sleep regulation, nerve function, muscle relaxation, and mood. Deficiency is common in women in India. There is good evidence that magnesium supplementation improves sleep quality and reduces anxiety — two major perimenopausal complaints.
 
 **Suggested forms**: Magnesium glycinate or magnesium citrate are better absorbed than magnesium oxide (the cheapest form, found in many supplements, and poorly absorbed). Available widely in India from pharmacies and online.
 
@@ -143,7 +143,7 @@ If you are on any prescription medication, check interactions before starting an
 
 ## The Bottom Line
 
-A handful of natural approaches genuinely help: eating phytoestrogen-rich Indian foods (soy, flaxseed, til, dal), ensuring adequate vitamin D and magnesium, doing regular strength training and yoga, and practising mindfulness.
+A handful of natural approaches genuinely help: eating phytoestrogen-rich foods (soy, flaxseed, til, dal), ensuring adequate vitamin D and magnesium, doing regular strength training and yoga, and practising mindfulness.
 
 Most expensive "menopause supplement" formulations are not supported by robust evidence. India's traditional herbal remedies have cultural value and some may offer modest benefits — but they have not been studied rigorously enough to serve as the foundation of perimenopause management.
 
@@ -178,7 +178,7 @@ The most evidence-backed non-hormonal approaches for hot flashes are: regular ae
 **Is shatavari good for perimenopause?**
 The evidence for shatavari in perimenopause is very limited — mostly animal studies and small, poorly designed human trials. No robust clinical trial supports recommending it for hot flashes or mood. It may be safe at standard doses for most women, but it cannot currently be recommended as a perimenopause treatment based on available evidence.
 
-**Which Indian foods help with perimenopause symptoms?**
+**Which foods help with perimenopause symptoms?**
 Foods rich in phytoestrogens — til (sesame seeds), alsi (flaxseeds), soy and soy products, rajma, chana, and lentils — may help mildly reduce oestrogen-related symptoms. Ragi is excellent for calcium and bone health. Nuts, seeds, and oily fish support mood and cardiovascular health. A diet based on whole grains, vegetables, legumes, and adequate protein is the most consistent evidence-based approach.
 
 **Are herbal supplements for menopause safe?**

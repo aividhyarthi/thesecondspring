@@ -7,7 +7,7 @@ tags: ["health anxiety", "testosterone test", "avoidance", "andropause", "health
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man staring at an unopened blood test requisition form on his desk"
+imageAlt: "A midlife man staring at an unopened blood test requisition form on his desk"
 ---
 
 Manoj, 50, has had a testosterone blood test sitting as a pending item on his doctor's recommendation for over a year. He knows where the lab is. He has the requisition form. He's simply never gone. When his wife asks, he says he'll "get to it next week." This isn't laziness or a busy schedule, not really. Underneath it is a quieter, more specific fear: that the test will confirm something is genuinely wrong, and that once it's confirmed in writing, he'll have to deal with it. Manoj isn't unusual. Avoiding a blood test out of fear of the result is one of the most common, least discussed reasons midlife men delay getting help.
@@ -32,9 +32,9 @@ This is a well-recognised pattern in health psychology, not a personal failing. 
 
 **Most men who avoid a testosterone test aren't actually afraid of a specific number on a lab report.** They're afraid of what a low number might mean about them: that ageing has caught up with them, that they're somehow less of a man, that they'll be prescribed something they associate with weakness or illness, or that their symptoms, fatigue, low libido, irritability, will be confirmed as "real" rather than something they can keep pushing through. In a culture where men are rarely encouraged to discuss vulnerability, a low testosterone reading can feel less like a medical data point and more like a verdict on masculinity itself, even though that framing has no basis in fact.
 
-### Indian men face specific added layers here
+### Men face specific added layers here
 
-Health-seeking behaviour research consistently shows Indian men delay preventive care more than women, often citing work demands, but underlying that is frequently a mix of stoicism, discomfort discussing symptoms seen as embarrassing, and a joint-family culture where health problems can become everyone's business the moment they're named out loud. **A private, unnamed worry feels more controllable than a diagnosis the whole family might end up discussing at dinner.**
+Health-seeking behaviour research consistently shows men in India delay preventive care more than women, often citing work demands, but underlying that is frequently a mix of stoicism, discomfort discussing symptoms seen as embarrassing, and a joint-family culture where health problems can become everyone's business the moment they're named out loud. **A private, unnamed worry feels more controllable than a diagnosis the whole family might end up discussing at dinner.**
 
 <div class="ig">
 <div class="ig-head">WHAT'S REALLY BEHIND THE AVOIDANCE</div>

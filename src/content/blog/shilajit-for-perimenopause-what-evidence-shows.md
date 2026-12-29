@@ -64,7 +64,7 @@ A few years ago, shilajit mostly came up in conversations about men's vitality s
 | Biggest safety concern | Heavy metal contamination in poorly purified or untested products |
 | Who should be especially cautious | Anyone with kidney disease, haemochromatosis or iron overload conditions, or on regular prescribed medication |
 
-## In the Indian Context
+## In everyday life
 
 **Shilajit is widely available in India, from traditional Ayurvedic pharmacies to general stores to e-commerce, often at a wide range of price points that bears little relationship to actual quality or purity.** A product costing a few hundred rupees and one costing several thousand can carry the same uncertainty about contamination if neither discloses independent lab testing. If joint-family conversations have turned to shilajit as "something for energy, like what your father-in-law takes," it is worth gently separating the traditional, purified Ayurvedic use from the specific, unproven claims now being made about perimenopausal hormones and energy.
 

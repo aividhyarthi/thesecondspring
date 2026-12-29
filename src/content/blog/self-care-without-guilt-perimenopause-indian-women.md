@@ -1,6 +1,6 @@
 ---
-title: "Self-Care Without Guilt: Rest in Perimenopause for Indian Women"
-description: "For many Indian women, resting feels like something you earn only after everyone else's needs are met. Perimenopause asks for more rest, not less. Here is why that guilt exists, and how to give yourself permission anyway."
+title: "Self-Care Without Guilt: Rest in Perimenopause for Women"
+description: "For many women, resting feels like something you earn only after everyone else's needs are met. Perimenopause asks for more rest, not less. Here is why that guilt exists, and how to give yourself permission anyway."
 pubDate: 2026-07-09
 author: "Priya Nair"
 image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
@@ -9,13 +9,13 @@ tags: ["life", "self-care", "community", "mental health"]
 category: "Life with Perimenopause"
 ---
 
-Ask many Indian women what they need during perimenopause, and the honest answer is often simply rest, an afternoon lying down without guilt, an evening that is not spent serving everyone else, a decision made purely because it is good for her. And ask the same women why they do not take it, and the answer is usually some version of: there is no one else to do it, or, it is not really done, or, I would feel too guilty.
+Ask many women what they need during perimenopause, and the honest answer is often simply rest, an afternoon lying down without guilt, an evening that is not spent serving everyone else, a decision made purely because it is good for her. And ask the same women why they do not take it, and the answer is usually some version of: there is no one else to do it, or, it is not really done, or, I would feel too guilty.
 
 This is not a small, individual quirk. It is a pattern shaped by generations, and it collides directly with a stage of life that genuinely requires more rest, not less. Understanding both sides of that collision is the first step to finding a way through it.
 
 ## Why the Guilt Runs So Deep
 
-In many Indian households, a woman's worth has long been quietly tied to how much she does for others, not for herself. Mothers, mothers-in-law, sisters, the women who came before us were rarely shown resting without having earned it through visible labour first. Sitting down in the afternoon can still be read, even wordlessly, as laziness, or as a failure to prioritise the family. Many women absorb this so completely that resting produces genuine anxiety, not relief.
+In many households, a woman's worth has long been quietly tied to how much she does for others, not for herself. Mothers, mothers-in-law, sisters, the women who came before us were rarely shown resting without having earned it through visible labour first. Sitting down in the afternoon can still be read, even wordlessly, as laziness, or as a failure to prioritise the family. Many women absorb this so completely that resting produces genuine anxiety, not relief.
 
 This is not a personal failing. It is a pattern learned across generations of women who were themselves given no other model. Naming it as a pattern, rather than a personal flaw, is often the first real crack in the guilt.
 

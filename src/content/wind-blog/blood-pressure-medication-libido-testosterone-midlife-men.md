@@ -7,7 +7,7 @@ tags: ["libido", "blood pressure", "medication", "testosterone", "andropause"]
 readTime: "9 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man checking his blood pressure at home with a digital monitor on the table beside him"
+imageAlt: "A midlife man checking his blood pressure at home with a digital monitor on the table beside him"
 ---
 
 A man in his early fifties has been on blood pressure tablets for two years, managing the numbers well, when he notices his interest in sex has quietly dropped off. His first thought is andropause, because that's the term he's seen everywhere lately. What he doesn't realise is that certain blood pressure medications are themselves a well-documented cause of reduced libido and erectile difficulty, entirely separate from testosterone. Telling the two apart matters, because the fix is completely different depending on which one is actually happening.

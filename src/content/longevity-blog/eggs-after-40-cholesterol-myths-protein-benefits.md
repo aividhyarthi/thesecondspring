@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=67
 imageAlt: "A plate of boiled eggs and a small bowl of chopped vegetables on a breakfast table"
 ---
 
-Few foods have had as confusing a reputation as the egg. Many Indians over 40 grew up being told to limit egg yolks because of cholesterol, only to now see headlines calling eggs an affordable, high-quality protein source worth eating daily. Both cannot be fully right, and the actual nutrition science sits in a more nuanced place than either extreme.
+Few foods have had as confusing a reputation as the egg. Many people in India over 40 grew up being told to limit egg yolks because of cholesterol, only to now see headlines calling eggs an affordable, high-quality protein source worth eating daily. Both cannot be fully right, and the actual nutrition science sits in a more nuanced place than either extreme.
 
 This article walks through what we now know about eggs, cholesterol, and heart health, how many eggs are reasonable for most people after 40, and when a doctor's input matters more than a general rule.
 
@@ -38,7 +38,7 @@ Not entirely, and this is where nuance matters. A few large cohort studies, part
 
 ## What do eggs actually offer nutritionally?
 
-**Eggs are genuinely nutrient-dense for their cost**, something worth appreciating given how much of Indian nutrition messaging focuses on expensive superfoods. A single egg provides complete protein with all essential amino acids, along with vitamin B12 (a nutrient many Indian adults run low on, particularly those eating mostly vegetarian diets), vitamin D, selenium, and choline, a nutrient involved in brain and liver function that many diets fall short on.
+**Eggs are genuinely nutrient-dense for their cost**, something worth appreciating given how much of nutrition messaging focuses on expensive superfoods. A single egg provides complete protein with all essential amino acids, along with vitamin B12 (a nutrient many adults in India run low on, particularly those eating mostly vegetarian diets), vitamin D, selenium, and choline, a nutrient involved in brain and liver function that many diets fall short on.
 
 For adults after 40, when muscle maintenance becomes more dependent on adequate protein intake, eggs are one of the most affordable ways to add high-quality protein to breakfast or a mid-meal snack, alongside dals, paneer, curd, and other familiar protein sources.
 
@@ -74,7 +74,7 @@ If heart disease runs in your family, the more useful step is not obsessing over
 Egg white is pure protein with no cholesterol, which makes it a reasonable choice for people specifically advised to limit dietary cholesterol. However, the yolk contains most of the vitamins, choline, and healthy fats, so for most healthy people without a specific medical reason to avoid it, eating the whole egg is nutritionally preferable.
 
 **Can eating eggs daily raise blood pressure?**
-Current evidence does not show a meaningful direct link between moderate egg intake and blood pressure for most people. Sodium intake from salt, pickles, and processed foods is a far bigger factor in blood pressure for most Indian diets than eggs themselves.
+Current evidence does not show a meaningful direct link between moderate egg intake and blood pressure for most people. Sodium intake from salt, pickles, and processed foods is a far bigger factor in blood pressure for most diets than eggs themselves.
 
 **Are brown eggs healthier than white eggs?**
 No, shell colour depends on the breed of hen, not nutritional content. The nutritional difference between brown and white eggs is negligible, so choose based on availability and price rather than assuming brown is healthier.

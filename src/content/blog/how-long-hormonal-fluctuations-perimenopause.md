@@ -34,7 +34,7 @@ The pattern looks like this:
 
 ## The Timeline: How Long in Numbers
 
-Perimenopause typically begins between the ages of 40 and 47 in Indian women (average menopause in India is 46–47, compared to 51 in Western populations, meaning the transition starts correspondingly earlier).
+Perimenopause typically begins between the ages of 40 and 47 in women in India (average menopause in India is 46–47, compared to 51 in Western populations, meaning the transition starts correspondingly earlier).
 
 **Typical total duration of hormonal fluctuations:**
 - **Average perimenopause duration:** 4–8 years
@@ -111,7 +111,7 @@ For most women, the most turbulent fluctuation period is approximately **18 mont
 ## An Honest Timeline Summary
 
 <div class="ig">
-  <div class="ig-head">Rough Timeline for an Indian Woman</div>
+  <div class="ig-head">Rough Timeline for a Woman</div>
   <div class="ig-body">
     <div class="ig-row"><span class="ig-fill-muted">Age 40–43</span><span>Subtle changes begin, slightly shorter cycles, premenstrual mood changes, occasional poor sleep. Progesterone declining. Often not yet recognised as perimenopause.</span></div>
     <div class="ig-row"><span class="ig-fill-peach">Age 43–46</span><span>Cycles become irregular. Symptoms more noticeable, hot flashes, significant mood instability, fatigue, brain fog. FSH rising. This is typically the most symptomatic phase.</span></div>

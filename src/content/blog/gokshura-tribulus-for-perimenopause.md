@@ -64,11 +64,11 @@ In most classical and contemporary Ayurvedic formulations, gokshura rarely appea
 | Hormone therapy (systemic) | Low oestrogen and testosterone affecting desire, mood, sleep | Strong for many women, individualised |
 | Addressing fatigue, mood, and relationship factors | Indirect drivers of low libido | Strong, often the biggest lever |
 
-## In the Indian Context
+## In everyday life
 
 **Gokshura is widely sold in India, both as a standalone capsule and as an ingredient inside combination "women's wellness" or "hormone balance" blends, often with little disclosure of the actual Tribulus content per dose.** India's supplement and Ayurvedic product market is loosely regulated, so two products labelled "gokshura" can vary considerably in purity, concentration, and what else has been added to the formulation, and an appealing price point is not a reliable sign of quality.
 
-**If low libido has become a source of tension at home, it can help to say plainly to your husband that this is hormonal and physical, not about him or the relationship**, before reaching for any supplement as a quick fix. Many Indian women find it easier to discuss this kind of symptom through [our community](/community), where others going through the same transition share what has actually helped them, or to start the conversation with a gynaecologist using [our free symptom check](/quiz) as a starting point for what to raise.
+**If low libido has become a source of tension at home, it can help to say plainly to your husband that this is hormonal and physical, not about him or the relationship**, before reaching for any supplement as a quick fix. Many women in India find it easier to discuss this kind of symptom through [our community](/community), where others going through the same transition share what has actually helped them, or to start the conversation with a gynaecologist using [our free symptom check](/quiz) as a starting point for what to raise.
 
 ## Frequently Asked Questions
 

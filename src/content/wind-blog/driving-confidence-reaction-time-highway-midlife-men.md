@@ -7,7 +7,7 @@ tags: ["reaction time", "driving", "confidence", "testosterone", "andropause", "
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man gripping the steering wheel while driving on a highway at dusk"
+imageAlt: "A midlife man gripping the steering wheel while driving on a highway at dusk"
 ---
 
 Rajeev, 48, used to enjoy long highway drives, weekend trips to visit family, solo road trips he took without much thought. Lately, he's noticed he grips the wheel tighter in fast-moving traffic, feels more rattled by aggressive overtaking, and starts to fatigue after two hours in a way he never used to. He hasn't had an accident or a health scare, nothing has technically "happened." He's just quietly become a more cautious, less confident driver, and he's not entirely sure why.

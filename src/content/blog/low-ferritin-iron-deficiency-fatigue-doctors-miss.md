@@ -11,7 +11,7 @@ imageAlt: "A tired woman resting her head on her hand at a desk"
 
 "Your blood test is normal, it's probably just perimenopause." It's a sentence a lot of exhausted women hear, and sometimes it's true. But sometimes the blood test that came back "normal" only checked haemoglobin, not ferritin, and those are not the same thing. A woman can have perfectly normal haemoglobin and still be running on empty iron stores, tired in a way that no amount of sleep fixes.
 
-Given how common heavy periods are in perimenopause, and how common iron deficiency already is among Indian women generally, this is one of the more fixable causes of fatigue that gets missed simply because the right test was never ordered.
+Given how common heavy periods are in perimenopause, and how common iron deficiency already is among women in India generally, this is one of the more fixable causes of fatigue that gets missed simply because the right test was never ordered.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -70,13 +70,13 @@ Given how common heavy periods are in perimenopause, and how common iron deficie
 | Below 20 ng/mL | Depleted iron stores | Usually warrants dietary changes plus supplementation |
 | Below 10 to 12 ng/mL | Often associated with iron-deficiency symptoms even without anaemia | Should be addressed with a doctor's guidance |
 
-## In the Indian context
+## In everyday life
 
-Iron deficiency is already widespread among Indian women even outside perimenopause, national health survey data has repeatedly shown a large share of women of reproductive age have some degree of iron deficiency or anaemia, often linked to diet, earlier pregnancies, and heavy periods that were never properly evaluated. Perimenopause adds a second wave of risk on top of an already-common baseline.
+Iron deficiency is already widespread among women in India even outside perimenopause, national health survey data has repeatedly shown a large share of women of reproductive age have some degree of iron deficiency or anaemia, often linked to diet, earlier pregnancies, and heavy periods that were never properly evaluated. Perimenopause adds a second wave of risk on top of an already-common baseline.
 
-A ferritin test is inexpensive and widely available, typically costing around ₹400 to ₹900 at most diagnostic labs and hospitals across Indian cities, and can often be added on to a routine blood panel with a single extra request. If your doctor has only ordered a CBC, it is reasonable to specifically ask, "can we also check my ferritin," particularly if your periods have gotten heavier.
+A ferritin test is inexpensive and widely available, typically costing around ₹400 to ₹900 at most diagnostic labs and hospitals across cities, and can often be added on to a routine blood panel with a single extra request. If your doctor has only ordered a CBC, it is reasonable to specifically ask, "can we also check my ferritin," particularly if your periods have gotten heavier.
 
-Dietary iron sources accessible in most Indian kitchens include dark leafy greens like spinach and methi, jaggery, dates, pumpkin seeds, and lean meat or fish where eaten, paired with a source of vitamin C (amla, citrus, tomatoes) to improve absorption, while tea or coffee close to meals can reduce iron absorption and is worth spacing out. For confirmed deficiency, doctors commonly prescribe iron supplementation for a few months with a repeat ferritin test to confirm levels have recovered.
+Dietary iron sources accessible in most kitchens include dark leafy greens like spinach and methi, jaggery, dates, pumpkin seeds, and lean meat or fish where eaten, paired with a source of vitamin C (amla, citrus, tomatoes) to improve absorption, while tea or coffee close to meals can reduce iron absorption and is worth spacing out. For confirmed deficiency, doctors commonly prescribe iron supplementation for a few months with a repeat ferritin test to confirm levels have recovered.
 
 ## Frequently Asked Questions
 

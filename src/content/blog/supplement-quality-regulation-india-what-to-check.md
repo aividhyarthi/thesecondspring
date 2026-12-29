@@ -47,7 +47,7 @@ This is not a small concern. Unlike prescription medicines, supplements in India
 
 **This gap shows up in real, documented ways.** Independent testing of supplements, both globally and in India, has repeatedly found products where the actual content does not match the label, sometimes containing less of the active ingredient than claimed, sometimes more, and occasionally containing contaminants, fillers, or undisclosed ingredients not listed at all. Herbal and "proprietary blend" products are particularly prone to this, partly because blends make it harder for a consumer (or even a lab) to verify individual ingredient amounts.
 
-**None of this means every supplement on an Indian shelf is unsafe or fraudulent.** Many reputable manufacturers do maintain good quality control well above the regulatory minimum. But the point is that the licence to sell does not, by itself, tell you which category a given product falls into.
+**None of this means every supplement on a shelf is unsafe or fraudulent.** Many reputable manufacturers do maintain good quality control well above the regulatory minimum. But the point is that the licence to sell does not, by itself, tell you which category a given product falls into.
 
 ## What an FSSAI Licence Number Actually Tells You (and Doesn't)
 
@@ -77,7 +77,7 @@ This is not a small concern. Unlike prescription medicines, supplements in India
 | Health claims made | Should be measured, not miraculous | "Cures," "reverses," "balances hormones instantly" |
 | Where you're buying it | Established pharmacy or manufacturer reduces counterfeit risk | Unverified online seller or social media DM |
 
-## In the Indian Context
+## In everyday life
 
 **The supplement market in India has grown very fast, and enforcement has not always kept pace with the volume of new products entering the market, particularly online.** Social media advertising, WhatsApp forwards, and influencer endorsements have become major channels for supplement sales, and the products promoted this way are not necessarily held to a higher standard than what you would find on a pharmacy shelf, sometimes the opposite.
 
@@ -90,7 +90,7 @@ This is not a small concern. Unlike prescription medicines, supplements in India
 **Does FSSAI approval mean a supplement is proven to work?**
 No. FSSAI licensing confirms the product meets basic food-safety and labelling requirements as a food category product, not that its health claims have been scientifically proven. Efficacy and licensing are two separate questions.
 
-**Are imported supplements automatically better regulated than Indian ones?**
+**Are imported supplements automatically better regulated than ones?**
 Not necessarily. Regulatory standards vary by country of origin, and an imported product sold through an unverified reseller may have unclear supply-chain quality control regardless of where it was manufactured. The same checks (licence details, ingredient transparency, reputable seller) apply either way.
 
 **Should I stop taking a supplement I have already been using?**

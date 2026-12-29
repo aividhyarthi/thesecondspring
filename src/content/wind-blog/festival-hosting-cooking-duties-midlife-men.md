@@ -7,12 +7,12 @@ tags: ["festival hosting", "family duties", "fatigue", "stress", "testosterone",
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man cooking festival food in the kitchen while preparing to host family"
+imageAlt: "A midlife man cooking festival food in the kitchen while preparing to host family"
 ---
 
 For years, Diwali at Anand's house meant his mother ran the kitchen and his father supervised the guest list. Now his parents are older and live with him, and somewhere in the last few years, without anyone formally deciding it, the hosting duty quietly became his: the sweets order, the puja arrangements, standing over a stove for hours the night before, greeting forty relatives the next day while running on four hours of sleep. He used to enjoy festivals. Now he mostly wants them to be over.
 
-This shift, where a man who grew up watching his parents host now finds himself doing the hosting, is common in Indian joint families as the older generation ages or a man becomes the head of household. What's less talked about is that this handover often lands right in the decade when a man's own energy, sleep, and recovery capacity are already changing.
+This shift, where a man who grew up watching his parents host now finds himself doing the hosting, is common in joint families as the older generation ages or a man becomes the head of household. What's less talked about is that this handover often lands right in the decade when a man's own energy, sleep, and recovery capacity are already changing.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -28,7 +28,7 @@ This shift, where a man who grew up watching his parents host now finds himself 
 
 ## Why does hosting duty land on men specifically, and why now?
 
-**In many Indian households, festival hosting responsibility follows a fairly predictable generational handover.** As parents age, become less physically able to manage a full day of cooking and guests, or pass away, the responsibility for organising and executing the festival often moves to the eldest son or the son living with them, sometimes shared with a wife, sometimes not. This transition tends to happen in a man's 40s or 50s, the same period when testosterone is gradually declining and recovery from physical exertion and sleep disruption takes longer than it used to.
+**In many households, festival hosting responsibility follows a fairly predictable generational handover.** As parents age, become less physically able to manage a full day of cooking and guests, or pass away, the responsibility for organising and executing the festival often moves to the eldest son or the son living with them, sometimes shared with a wife, sometimes not. This transition tends to happen in a man's 40s or 50s, the same period when testosterone is gradually declining and recovery from physical exertion and sleep disruption takes longer than it used to.
 
 **The mismatch is timing, not fairness.** The load itself, cooking for extended hours, standing for a full day, managing guests, isn't inherently harder than it would have been at 30. What's changed is the body doing it.
 

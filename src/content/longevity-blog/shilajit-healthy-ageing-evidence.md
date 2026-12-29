@@ -16,7 +16,7 @@ That combination, ancient tradition plus a booming modern market, is exactly whe
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Shilajit is a mineral-rich substance used in Ayurveda as a rejuvenative tonic, and small modern studies suggest possible benefits for fatigue and certain hormone markers, but the evidence base is still thin, short-term, and far from conclusive. The bigger real-world concern for Indian buyers is purity: shilajit sold without proper testing can carry heavy metals, and it should never be used to self-treat a diagnosed condition.</p>
+<p>Shilajit is a mineral-rich substance used in Ayurveda as a rejuvenative tonic, and small modern studies suggest possible benefits for fatigue and certain hormone markers, but the evidence base is still thin, short-term, and far from conclusive. The bigger real-world concern for buyers is purity: shilajit sold without proper testing can carry heavy metals, and it should never be used to self-treat a diagnosed condition.</p>
 <ul>
 <li>Shilajit's traditional use is as a general tonic, not a treatment for any specific disease</li>
 <li>Human research is limited to small, short trials, mostly on fatigue and testosterone markers</li>
@@ -30,7 +30,7 @@ That combination, ancient tradition plus a booming modern market, is exactly whe
 
 **Shilajit forms over long periods in high-altitude rock formations, largely in the Himalayas, from the slow decomposition of plant matter compressed under mineral-rich rock.** The result is a tar-like substance containing humic and fulvic acids, along with trace minerals and a compound called dibenzo-alpha-pyrones. In classical Ayurvedic texts, it is classified as a rasayana, a category of substances believed to support vitality, resilience, and healthy ageing when used over time, generally alongside diet, routine, and other lifestyle practices, not as a standalone cure.
 
-Today's commercial shilajit is almost never gathered directly from a rock face. Most of what reaches Indian shelves is processed, purified, and standardised to some degree, though the extent of that processing varies enormously between brands and is not something a buyer can judge from the label alone.
+Today's commercial shilajit is almost never gathered directly from a rock face. Most of what reaches shelves is processed, purified, and standardised to some degree, though the extent of that processing varies enormously between brands and is not something a buyer can judge from the label alone.
 
 ## What does current research actually show?
 

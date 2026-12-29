@@ -55,7 +55,7 @@ You are at the sub-registrar's office for your father's property transfer, or si
 | Power of attorney documents | Usually notarised with photo ID verification alongside the signature | Notarisation appointment with ID in hand, signature itself rarely disputed |
 | Routine cheque signing or everyday banking | Rarely compared closely unless the amount is unusually large | Little to worry about day to day |
 
-**In the Indian context**, sub-registrar offices and banks vary quite a bit in how strictly they enforce a signature match, with some relying heavily on Aadhaar-linked verification now instead, which has reduced how much weight a handwritten signature carries on its own in many transactions. Still, older property records and certain bank-held accounts, especially those opened decades ago, can still rely on a physical specimen signature comparison, so it is worth asking directly what a specific office or branch requires before your appointment rather than assuming.
+**In everyday life**, sub-registrar offices and banks vary quite a bit in how strictly they enforce a signature match, with some relying heavily on Aadhaar-linked verification now instead, which has reduced how much weight a handwritten signature carries on its own in many transactions. Still, older property records and certain bank-held accounts, especially those opened decades ago, can still rely on a physical specimen signature comparison, so it is worth asking directly what a specific office or branch requires before your appointment rather than assuming.
 
 ## What to Do If a Mismatch Is Actually Flagged
 
@@ -67,9 +67,9 @@ You are at the sub-registrar's office for your father's property transfer, or si
 
 **Update your specimen signature going forward, so this does not recur at every future transaction.** Once you have been through the process once, use the same appointment to formally update your signature on file with that bank or office, so the next document does not trigger the same question again.
 
-## In the Indian Context
+## In everyday life
 
-Many Indian families are navigating property transfers and inheritance paperwork at exactly the life stage when a parent has passed or is ageing, which often lands squarely in a daughter or daughter-in-law's 40s, the same years perimenopause is most active. If brain fog is also making the paperwork itself (the forms, the sequence of offices, the documents needed) feel overwhelming, our piece on filing a health insurance claim in perimenopause covers similar territory on managing bureaucratic tasks when your cognitive bandwidth is lower than it used to be, and the same strategies, writing checklists in advance, asking a family member to double-check forms, scheduling appointments for your clearer hours of the day, apply well here too.
+Many families are navigating property transfers and inheritance paperwork at exactly the life stage when a parent has passed or is ageing, which often lands squarely in a daughter or daughter-in-law's 40s, the same years perimenopause is most active. If brain fog is also making the paperwork itself (the forms, the sequence of offices, the documents needed) feel overwhelming, our piece on filing a health insurance claim in perimenopause covers similar territory on managing bureaucratic tasks when your cognitive bandwidth is lower than it used to be, and the same strategies, writing checklists in advance, asking a family member to double-check forms, scheduling appointments for your clearer hours of the day, apply well here too.
 
 ## Frequently Asked Questions
 

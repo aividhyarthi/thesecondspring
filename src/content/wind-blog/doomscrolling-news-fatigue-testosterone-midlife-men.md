@@ -7,7 +7,7 @@ tags: ["doomscrolling", "news fatigue", "mood", "cortisol", "screen habits", "te
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man scrolling his phone late at night with a tense expression, lit by the screen glow"
+imageAlt: "A midlife man scrolling his phone late at night with a tense expression, lit by the screen glow"
 ---
 
 Deepak, 48, used to read the morning paper over chai and move on with his day. Now he finds himself lying in bed at midnight, scrolling through one grim headline after another, a market crash, a conflict overseas, a local crime story, unable to stop and unable to shake the low, heavy feeling it leaves behind. He isn't more politically engaged than he was a decade ago. If anything, he reads less analysis and more raw headlines, and somehow feels worse for it. If bad news hits harder and lingers longer than it used to, there's a real physiological reason, not just a worse news cycle.

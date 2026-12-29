@@ -65,9 +65,9 @@ This is the question that frustrates people most, because the honest answer is l
 
 **A physiotherapist can also teach specific stretches and, in some cases, use techniques that help maintain whatever range of motion is still available while the underlying process runs its course.** In more stubborn cases, a doctor may suggest a corticosteroid injection into the joint, which can meaningfully reduce pain and sometimes shorten the freezing stage, though it does not reliably speed up the thawing phase itself. A small number of genuinely resistant cases are referred for a procedure to manually stretch the capsule under anaesthesia, or occasionally for surgery, but most people never need to go that far.
 
-## Why do Indian daily habits matter here?
+## Why do daily habits matter here?
 
-**Many everyday Indian movements quietly demand a fuller shoulder range than people realise, until frozen shoulder takes that range away.** Reaching back to tie a sari blouse, lifting a heavy steel vessel off a high kitchen shelf, or the overhead reach needed for certain pujas can all become suddenly, strikingly difficult, often before someone even registers how limited the shoulder has become. This is frequently how people first notice something is wrong, not through pain at rest, but through a specific task that abruptly stops being possible.
+**Many everyday movements quietly demand a fuller shoulder range than people realise, until frozen shoulder takes that range away.** Reaching back to tie a sari blouse, lifting a heavy steel vessel off a high kitchen shelf, or the overhead reach needed for certain pujas can all become suddenly, strikingly difficult, often before someone even registers how limited the shoulder has become. This is frequently how people first notice something is wrong, not through pain at rest, but through a specific task that abruptly stops being possible.
 
 **If you have diabetes, raising blood sugar awareness with your doctor alongside treating the shoulder is genuinely worthwhile**, since poorly controlled blood sugar is associated with both a higher risk of frozen shoulder and sometimes a slower recovery from it. This is one of several reasons doctors increasingly treat shoulder stiffness and metabolic health as connected rather than separate concerns.
 

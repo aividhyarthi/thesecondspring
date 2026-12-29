@@ -6,10 +6,10 @@ author: "Divya Krishnan"
 tags: ["weight gain", "belly fat", "GLP-1", "treatment"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman in consultation with her doctor, reviewing a prescription"
+imageAlt: "Woman in consultation with her doctor, reviewing a prescription"
 ---
 
-Perimenopausal weight gain, especially the shift toward belly fat, is one of the most frustrating and least controllable symptoms of this transition. In the last few years, GLP-1 receptor agonist medications, originally developed for diabetes and now widely prescribed for weight management, have become part of that conversation, including in Indian clinics.
+Perimenopausal weight gain, especially the shift toward belly fat, is one of the most frustrating and least controllable symptoms of this transition. In the last few years, GLP-1 receptor agonist medications, originally developed for diabetes and now widely prescribed for weight management, have become part of that conversation, including in clinics.
 
 This is not a recommendation to start one. It's an explanation of what these medications actually do, how they relate to perimenopausal weight gain specifically, and what's worth understanding before that conversation with your gynaecologist or physician.
 
@@ -39,7 +39,7 @@ This is the important distinction. GLP-1 medications reduce appetite and improve
 
 For some women, this means GLP-1 medication and hormone replacement therapy (HRT) are discussed together, since HRT addresses the hormonal drivers directly while a GLP-1 medication addresses appetite and insulin resistance. For others, lifestyle measures, particularly strength training to preserve muscle mass, remain the more appropriate first step before adding medication at all. This is a decision to make with a doctor who understands both your metabolic picture and your hormonal one, not in isolation.
 
-**In the Indian context**: Access to these medications in India has expanded significantly, but so has informal, unsupervised use, sometimes obtained without a proper medical evaluation. Given the muscle loss, nutrient needs, and hormonal complexity already at play in perimenopause, starting one of these medications without medical supervision carries real risk, including excessive muscle loss on top of what perimenopause is already causing.
+**In everyday life**: Access to these medications in India has expanded significantly, but so has informal, unsupervised use, sometimes obtained without a proper medical evaluation. Given the muscle loss, nutrient needs, and hormonal complexity already at play in perimenopause, starting one of these medications without medical supervision carries real risk, including excessive muscle loss on top of what perimenopause is already causing.
 
 ## What to Ask Before Starting
 

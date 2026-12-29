@@ -7,10 +7,10 @@ tags: ["homeopathy", "health advocacy", "andropause", "testosterone", "midlife h
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man discussing his treatment options with a doctor across a desk"
+imageAlt: "A midlife man discussing his treatment options with a doctor across a desk"
 ---
 
-A friend mentions a homeopathic doctor who "fixed his energy levels completely." A neighbourhood clinic advertises treatment for "hormonal weakness" in bold letters outside. For a lot of midlife Indian men quietly dealing with fatigue, low libido, or a general sense of being less than they used to be, these local recommendations feel more approachable than booking an endocrinologist appointment and talking about blood tests.
+A friend mentions a homeopathic doctor who "fixed his energy levels completely." A neighbourhood clinic advertises treatment for "hormonal weakness" in bold letters outside. For a lot of midlife men in India quietly dealing with fatigue, low libido, or a general sense of being less than they used to be, these local recommendations feel more approachable than booking an endocrinologist appointment and talking about blood tests.
 
 The problem is that homeopathy in India exists on a spectrum, from registered practitioners who have completed a recognised degree and practice within clear ethical limits, to unregistered individuals operating informally with no accountability at all. This article is not about whether homeopathy works for andropause symptoms, a question this site has already covered elsewhere with the current state of the evidence. It is about a narrower, practical question: if you do choose to see a homeopathic practitioner, how do you tell a properly qualified one from someone who isn't, and what should make you walk out the door.
 

@@ -7,7 +7,7 @@ tags: ["family communication", "mood", "andropause", "testosterone", "midlife he
 readTime: "6 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian father having a quiet conversation with his adult son"
+imageAlt: "A middle-aged father having a quiet conversation with his adult son"
 ---
 
 An adult daughter notices her father has stopped joining the family's weekend walk, always with a vague excuse about his knees. An adult son, now living independently, senses something off in phone calls that have become shorter and flatter than they used to be. Neither knows what is actually going on, and their father has no idea how to explain it without sounding like he is complaining, or worse, admitting weakness.
@@ -26,9 +26,9 @@ Andropause and testosterone decline do not just affect a man's body, they can af
 </ul>
 </div>
 
-## Why does this conversation feel so hard for Indian fathers specifically?
+## Why does this conversation feel so hard for fathers specifically?
 
-**In many Indian families, the father has spent decades as the steady, providing figure, and admitting to a hormonal or emotional struggle can feel like undoing that role in front of his own children.** This is different from talking to a spouse, where there is an existing intimacy around health and body changes. With adult children, even close ones, there is often an unspoken script that a father does not burden his children with his own vulnerabilities.
+**In many families, the father has spent decades as the steady, providing figure, and admitting to a hormonal or emotional struggle can feel like undoing that role in front of his own children.** This is different from talking to a spouse, where there is an existing intimacy around health and body changes. With adult children, even close ones, there is often an unspoken script that a father does not burden his children with his own vulnerabilities.
 
 **Generational and cultural habits reinforce this further.** Many men in their 50s and 60s grew up watching their own fathers never discuss health or emotional struggles openly, and reproducing that silence feels normal, even automatic, rather than a deliberate choice.
 

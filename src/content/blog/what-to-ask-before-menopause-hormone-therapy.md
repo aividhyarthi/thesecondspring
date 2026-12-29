@@ -49,7 +49,7 @@ MenoMEC is a US-focused expert consensus framework. It is not a randomised clini
 
 The framework may help clinicians organise complex decisions, but its recommendations should not be treated as automatically applicable to India. Drug availability, approvals, costs, local guidance and access to specialist care can differ.
 
-India already has its own 2026 menopause clinical practice guidance from the Indian Menopause Society. Indian women should ask their treating clinician how local guidance and their personal health history apply to the options being discussed.
+India already has its own 2026 menopause clinical practice guidance from the Indian Menopause Society. Women should ask their treating clinician how local guidance and their personal health history apply to the options being discussed.
 
 ## A treatment conversation should include the woman's priorities
 
@@ -67,9 +67,9 @@ The best appointment is not one in which a woman is handed a universal answer. I
 
 ## Frequently asked questions
 
-### Is MenoMEC an official Indian treatment guideline?
+### Is MenoMEC an official treatment guideline?
 
-No. The paper describes a US-focused expert consensus framework. It should not replace Indian clinical guidance or a consultation with a qualified clinician.
+No. The paper describes a US-focused expert consensus framework. It should not replace clinical guidance or a consultation with a qualified clinician.
 
 ### Does the paper say hormone therapy is always the first choice?
 

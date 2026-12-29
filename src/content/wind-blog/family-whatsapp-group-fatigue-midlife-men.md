@@ -7,7 +7,7 @@ tags: ["family communication", "digital fatigue", "stress", "cortisol", "testost
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man looking at his phone with a tired expression, multiple chat notifications visible"
+imageAlt: "A midlife man looking at his phone with a tired expression, multiple chat notifications visible"
 ---
 
 Vikram, 49, has four family WhatsApp groups he cannot leave without a small crisis: the immediate family one, the extended cousins' one, the one his wife's side runs, and the building residents' association. Between them, his phone buzzes fifty, sometimes a hundred times a day, good morning images, forwarded health advice, festival wishes, a cousin's opinion on a political story. None of it is urgent. All of it, somehow, adds up. If a group chat that used to feel like harmless background noise now leaves you irritated or drained by evening, you're not imagining the shift, and you're not alone in noticing it.
@@ -49,7 +49,7 @@ The groups haven't necessarily gotten noisier. Your capacity to absorb the noise
 
 ## Is it okay to mute a family group without causing offence?
 
-Yes, and in most Indian families this is more normal than it feels in the moment.
+Yes, and in most families this is more normal than it feels in the moment.
 
 **Muting notifications is a technical setting, not a statement about how much you value the relationship, and very few people check whether you've muted a group.** What actually damages relationships is disappearing from conversations entirely or snapping at people when you do respond, both of which are more likely when you're perpetually overstimulated, not less.
 
@@ -80,7 +80,7 @@ No. Muting only stops notifications, it doesn't remove you from the group or hid
 Falling testosterone and accumulated life stress in midlife are both linked to a lower tolerance for constant background interruption for many men. It's a real physiological shift, not a character change or a sign you care less about family.
 
 **Should I just leave the group instead of muting it?**
-Leaving is a bigger step that can cause real hurt in Indian joint-family contexts, and it's rarely necessary. Muting notifications while staying a member usually solves the actual problem, which is the interruption, not the membership itself.
+Leaving is a bigger step that can cause real hurt in joint-family contexts, and it's rarely necessary. Muting notifications while staying a member usually solves the actual problem, which is the interruption, not the membership itself.
 
 **When should digital fatigue be brought up with a doctor?**
 If irritability from notifications is part of a wider pattern with persistent low mood, fatigue, poor sleep, or reduced interest in daily life, it's worth discussing the full picture with your doctor, since it may point to something beyond simple screen fatigue.

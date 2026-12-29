@@ -28,7 +28,7 @@ This guide breaks down what a testosterone report actually contains, which numbe
 
 ## What is actually being measured?
 
-**Total testosterone** is the headline number on most Indian lab reports, measuring every form of testosterone in your blood, both the biologically active portion and the portion bound to proteins and effectively locked away. It's useful as a first screen, but it doesn't tell the whole story.
+**Total testosterone** is the headline number on most lab reports, measuring every form of testosterone in your blood, both the biologically active portion and the portion bound to proteins and effectively locked away. It's useful as a first screen, but it doesn't tell the whole story.
 
 **Free testosterone** measures only the unbound, active fraction, the part your cells can actually use. It's usually requested separately, sometimes calculated using a protein called sex hormone-binding globulin (SHBG). For men who are overweight, diabetic, or on certain medications, SHBG shifts enough that total testosterone alone can be misleading.
 
@@ -51,7 +51,7 @@ Reference ranges vary slightly between labs, but the table below gives a general
 | Below 300 ng/dL, one test | Low, needs confirmation | Repeat morning test 2 to 4 weeks later |
 | Below 300 ng/dL, confirmed twice | Consistent with LOH | Full workup: free testosterone, LH, FSH, symptom review |
 
-**A single low result rarely settles anything.** Indian endocrine society guidelines, in line with most international bodies, recommend confirming a low reading with a second morning sample before any conversation about treatment even begins. This is one of the most common places men get confused, either panicking over a single number or dismissing a genuinely low result because "the lab said it's borderline normal."
+**A single low result rarely settles anything.** endocrine society guidelines, in line with most international bodies, recommend confirming a low reading with a second morning sample before any conversation about treatment even begins. This is one of the most common places men get confused, either panicking over a single number or dismissing a genuinely low result because "the lab said it's borderline normal."
 
 <div class="ig">
 <div class="ig-head">READING YOUR REPORT IN THREE STEPS</div>
@@ -66,7 +66,7 @@ Reference ranges vary slightly between labs, but the table below gives a general
 
 **Reference ranges are built from a broad population, not from you specifically.** A man who was naturally at the higher end of normal in his 30s can drop to a technically "normal" but personally much lower number by his late 40s, and feel the difference in energy, libido, and recovery from exercise even though the lab flags nothing.
 
-**Cost is also a real factor for many Indian men.** A basic total testosterone test at a diagnostic chain typically runs a few hundred to around a thousand rupees, while a fuller panel with free testosterone, SHBG, LH, and FSH can run several thousand. It's worth asking your doctor which specific tests are actually necessary rather than requesting every panel available.
+**Cost is also a real factor for many men.** A basic total testosterone test at a diagnostic chain typically runs a few hundred to around a thousand rupees, while a fuller panel with free testosterone, SHBG, LH, and FSH can run several thousand. It's worth asking your doctor which specific tests are actually necessary rather than requesting every panel available.
 
 ## What should you do with the report once you have it?
 

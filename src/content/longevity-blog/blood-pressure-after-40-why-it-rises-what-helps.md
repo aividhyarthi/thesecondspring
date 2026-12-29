@@ -19,7 +19,7 @@ That quiet rise is one of the most common and most overlooked parts of ageing, a
 <p>Blood pressure tends to rise after 40 because arteries gradually stiffen and the kidneys and hormonal systems that regulate fluid balance become less efficient. It can often be brought down meaningfully through reduced salt intake, regular movement, weight management, better sleep, and stress reduction, with medication added when lifestyle changes are not enough. Because it causes no symptoms until it is already doing damage, regular checking matters more than how you feel on any given day.</p>
 <ul>
 <li>A reading of 130/80 mmHg or higher is now generally considered elevated by most current guidelines</li>
-<li>Salt is the single biggest dietary lever for most Indian diets, largely hidden in pickles, papad, and packaged snacks</li>
+<li>Salt is the single biggest dietary lever for most diets, largely hidden in pickles, papad, and packaged snacks</li>
 <li>Thirty minutes of brisk walking most days can lower blood pressure meaningfully within weeks</li>
 <li>Home monitoring, done correctly, is often more reliable than a single clinic reading</li>
 <li>Untreated high blood pressure is a leading, preventable risk factor for stroke and heart disease in India</li>
@@ -40,7 +40,7 @@ Family history matters a great deal here. If one or both parents developed high 
 
 ## What do the numbers on your blood pressure report actually mean?
 
-A blood pressure reading has two numbers: systolic (the pressure when your heart beats) over diastolic (the pressure between beats). Most current clinical guidelines, including those widely used by Indian cardiologists, use broadly similar categories.
+A blood pressure reading has two numbers: systolic (the pressure when your heart beats) over diastolic (the pressure between beats). Most current clinical guidelines, including those widely used by cardiologists, use broadly similar categories.
 
 | Category | Systolic (mmHg) | Diastolic (mmHg) | What it generally means |
 |---|---|---|---|
@@ -54,7 +54,7 @@ A blood pressure reading has two numbers: systolic (the pressure when your heart
 
 ## Does salt really matter as much as everyone says?
 
-**For most Indian diets, yes, and it is often hidden.** Pickles, papad, namkeen, instant noodles, packaged sauces, and even bread can carry a surprising amount of sodium. The World Health Organization recommends under 5 grams of salt a day, roughly a teaspoon, and most urban Indian diets run well above that. Cutting back gradually, rather than all at once, tends to be easier to sustain and still produces a measurable drop in blood pressure within a few weeks for many people.
+**For most diets, yes, and it is often hidden.** Pickles, papad, namkeen, instant noodles, packaged sauces, and even bread can carry a surprising amount of sodium. The World Health Organization recommends under 5 grams of salt a day, roughly a teaspoon, and most urban diets run well above that. Cutting back gradually, rather than all at once, tends to be easier to sustain and still produces a measurable drop in blood pressure within a few weeks for many people.
 
 **Potassium-rich foods help balance things out.** Bananas, coconut water, leafy greens, and pulses support the body's sodium-potassium balance and are a genuinely useful addition alongside cutting salt, not a replacement for it.
 

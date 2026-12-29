@@ -6,7 +6,7 @@ author: "Meera Pillai"
 tags: ["sleep", "symptoms", "natural remedies", "lifestyle", "fatigue"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1544027993-37dbfe43562a?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman awake and reflective in the early morning hours"
+imageAlt: "Woman awake and reflective in the early morning hours"
 ---
 
 Knowing why you wake at 3am doesn't automatically fix it, and by the time you're actually lying there awake, the last thing you need is a lecture on cortisol and progesterone. What you need is something to do, right now, in the dark, and a plan for the daytime that actually reduces how often this happens. This is the practical half of that conversation.
@@ -77,13 +77,13 @@ The honest truth is that no single fix works for everyone, because the wake-up i
 | Magnesium supplement | ₹200 to ₹600/month | General sleep quality | 2 to 4 weeks |
 | Hormone therapy (doctor-prescribed) | Varies, discuss with your doctor | Progesterone or oestrogen-driven patterns | 2 to 6 weeks |
 
-## In the Indian context
+## In everyday life
 
 Cooling a bedroom well through summer months can be genuinely expensive across much of India, and running an air conditioner all night isn't financially realistic for every household. Where that's the case, a simple table fan directed at the bed, breathable cotton bedsheets, and keeping curtains closed during the day to reduce heat buildup are lower-cost ways to get some of the same benefit.
 
 Joint family living can also make it harder to control your own sleep environment or timing, particularly if household routines, television, or other family members' schedules run later. Where possible, it's worth having a direct, unapologetic conversation with your household about needing a quieter, darker environment after a certain hour, framed as a health need rather than a preference.
 
-If you do want to explore hormone therapy for this, a gynaecologist experienced in menopause care (searchable through hospital menopause clinics in most larger Indian cities) will be better placed to tailor a prescription than a general physician less familiar with the specifics.
+If you do want to explore hormone therapy for this, a gynaecologist experienced in menopause care (searchable through hospital menopause clinics in most larger cities) will be better placed to tailor a prescription than a general physician less familiar with the specifics.
 
 ## Frequently Asked Questions
 

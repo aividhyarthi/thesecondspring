@@ -7,7 +7,7 @@ tags: ["night sweats", "hot flashes", "temperature regulation", "testosterone", 
 readTime: "6 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man waking at night and pushing off the blanket, feeling overheated"
+imageAlt: "A midlife man waking at night and pushing off the blanket, feeling overheated"
 ---
 
 You wake up at 3am with the sheets damp and the fan already on full speed, wondering if it's just the weather. Or you're in a meeting, feeling a sudden wave of heat rise up your neck and face for no obvious reason, while everyone else in the room looks perfectly comfortable. If this has been happening more often lately, you might have quietly assumed it's just poor sleep or stress. For some midlife men, though, it's a genuine hot flash, a symptom most people associate only with women's menopause, and one that's rarely discussed as part of andropause even though it's real.

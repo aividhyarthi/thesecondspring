@@ -1,5 +1,5 @@
 ---
-title: "Vaccinations After 40: The Shots Doctors Recommend That Most Indians Skip"
+title: "Vaccinations After 40: The Shots Doctors Recommend That Most people in India Skip"
 description: "Vaccination isn't just for children. Several vaccines meaningfully reduce the risk of serious illness after midlife, yet awareness and uptake remain low in India."
 pubDate: 2026-09-15T04:16:52Z
 author: "Kavita Menon"
@@ -10,13 +10,13 @@ image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=67
 imageAlt: "A healthcare worker preparing a vaccine dose in a clinic setting"
 ---
 
-If you're like most Indian adults, your vaccination card ended somewhere around school, maybe a tetanus shot after a cut, and more recently, a COVID-19 vaccine. Beyond that, vaccination probably isn't something you think about, and your doctor may not routinely bring it up either. That's a gap worth closing. As the immune system changes with age, several vaccines that are standard practice for older adults in many countries remain underused in India, not because they don't work here, but because adult immunisation simply isn't part of our healthcare culture yet.
+If you're like most adults in India, your vaccination card ended somewhere around school, maybe a tetanus shot after a cut, and more recently, a COVID-19 vaccine. Beyond that, vaccination probably isn't something you think about, and your doctor may not routinely bring it up either. That's a gap worth closing. As the immune system changes with age, several vaccines that are standard practice for older adults in many countries remain underused in India, not because they don't work here, but because adult immunisation simply isn't part of our healthcare culture yet.
 
-This article covers which vaccines are actually recommended after 40, 50, and 60, why they matter more as you age, and how to think about cost and access in the Indian context.
+This article covers which vaccines are actually recommended after 40, 50, and 60, why they matter more as you age, and how to think about cost and access in everyday life.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Yes, several vaccines are specifically recommended for adults over 40, and more after 50 and 60, because ageing weakens immune defences against certain infections. The most relevant for Indian adults are the annual influenza shot, the pneumococcal vaccine, the shingles (herpes zoster) vaccine, a tetanus-diphtheria booster every ten years, and staying current with COVID-19 boosters as advised. Talk to your doctor about which apply to you based on age and existing health conditions.</p>
+<p>Yes, several vaccines are specifically recommended for adults over 40, and more after 50 and 60, because ageing weakens immune defences against certain infections. The most relevant for adults in India are the annual influenza shot, the pneumococcal vaccine, the shingles (herpes zoster) vaccine, a tetanus-diphtheria booster every ten years, and staying current with COVID-19 boosters as advised. Talk to your doctor about which apply to you based on age and existing health conditions.</p>
 <ul>
 <li>Immune response weakens gradually with age, a process called immunosenescence</li>
 <li>Influenza and pneumonia are leading causes of hospitalisation and death in older adults worldwide, including India</li>
@@ -45,7 +45,7 @@ Recommendations vary slightly by individual health status, but broadly, doctors 
 
 Your doctor can help you work out which of these you're missing based on your age, medical history, and any records you have from childhood.
 
-## Why do so few Indian adults get vaccinated after childhood?
+## Why do so few adults get vaccinated after childhood?
 
 **There are a few overlapping reasons, and none of them are that the vaccines don't work here.** Adult immunisation isn't built into routine healthcare visits the way it is in some countries, so unless a patient specifically asks, it often doesn't come up. Cost is a real factor too: some of these vaccines, particularly the shingles vaccine, can be expensive out of pocket and aren't always covered by insurance or government schemes. There's also a lingering cultural assumption that vaccines are a childhood matter, something you complete and move on from. And frankly, many doctors in general practice haven't been trained to routinely screen for and recommend adult vaccines the way paediatricians are trained to track childhood schedules.
 

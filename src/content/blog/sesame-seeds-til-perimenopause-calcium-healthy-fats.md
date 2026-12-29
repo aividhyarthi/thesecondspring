@@ -1,15 +1,15 @@
 ---
 title: "Sesame Seeds (Til) for Perimenopause: Calcium, Healthy Fats, and What the Evidence Actually Shows"
-description: "Til, or sesame seeds, are a staple of Indian winters and festival sweets, and they also happen to be one of the richest plant sources of calcium. Here is what the evidence says about til for perimenopausal bone health, hormones, and skin."
+description: "Til, or sesame seeds, are a staple of winters and festival sweets, and they also happen to be one of the richest plant sources of calcium. Here is what the evidence says about til for perimenopausal bone health, hormones, and skin."
 pubDate: 2026-10-08T04:17:14Z
 author: "Priya Nair"
 tags: ["natural remedies", "nutrition", "bone health", "diet", "india"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A bowl of sesame seeds (til) and sesame-based Indian sweets, representing a food source of calcium and healthy fats"
+imageAlt: "A bowl of sesame seeds (til) and sesame-based sweets, representing a food source of calcium and healthy fats"
 ---
 
-Every Indian winter, sesame seeds show up everywhere: in til gud ladoos, in chikki, sprinkled over jaggery at Makar Sankranti and Pongal, pressed into the gingelly oil used across South Indian kitchens. It is such a familiar, old-fashioned ingredient that it rarely gets talked about the way flaxseed or fenugreek do in modern nutrition conversations. That is a bit of a missed opportunity, because sesame, or til, is genuinely one of the richest plant sources of calcium most Indian women already have in their kitchens, at a stage of life when bone health starts to matter more than it used to.
+Every winter, sesame seeds show up everywhere: in til gud ladoos, in chikki, sprinkled over jaggery at Makar Sankranti and Pongal, pressed into the gingelly oil used across South Indian kitchens. It is such a familiar, old-fashioned ingredient that it rarely gets talked about the way flaxseed or fenugreek do in modern nutrition conversations. That is a bit of a missed opportunity, because sesame, or til, is genuinely one of the richest plant sources of calcium most women in India already have in their kitchens, at a stage of life when bone health starts to matter more than it used to.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -17,7 +17,7 @@ Every Indian winter, sesame seeds show up everywhere: in til gud ladoos, in chik
 <ul>
 <li>Til is one of the calcium-richest seeds available, especially the unhulled (whole, darker) variety</li>
 <li>Also provides magnesium, healthy fats, and sesamin, a lignan with mild phytoestrogenic activity</li>
-<li>Traditional Indian use, in ladoos, chikki, and gingelly oil, already incorporates it seasonally and regularly</li>
+<li>Traditional use, in ladoos, chikki, and gingelly oil, already incorporates it seasonally and regularly</li>
 <li>Evidence for a direct effect on hot flashes or mood is limited to small studies, not large clinical trials</li>
 <li>Best eaten as food alongside other calcium sources, not as a replacement for calcium testing or supplementation if your doctor recommends it</li>
 </ul>
@@ -35,7 +35,7 @@ Every Indian winter, sesame seeds show up everywhere: in til gud ladoos, in chik
 
 ## What Makes Til Nutritionally Useful in Perimenopause?
 
-**Sesame seeds are unusually calcium-dense for a plant food, with the unhulled, darker variety containing considerably more calcium per gram than hulled white sesame or most other seeds.** Alongside calcium, til provides magnesium, zinc, healthy monounsaturated and polyunsaturated fats, and a reasonable amount of plant protein for such a small seed. This combination matters specifically in perimenopause, when declining oestrogen accelerates bone density loss, and when magnesium deficiency is already common enough among Indian women to be worth actively correcting through diet.
+**Sesame seeds are unusually calcium-dense for a plant food, with the unhulled, darker variety containing considerably more calcium per gram than hulled white sesame or most other seeds.** Alongside calcium, til provides magnesium, zinc, healthy monounsaturated and polyunsaturated fats, and a reasonable amount of plant protein for such a small seed. This combination matters specifically in perimenopause, when declining oestrogen accelerates bone density loss, and when magnesium deficiency is already common enough among women in India to be worth actively correcting through diet.
 
 **Til also contains lignans, specifically sesamin, a plant compound with mild phytoestrogenic activity**, similar in concept to the lignans found in flaxseed, though less extensively studied specifically for menopausal symptoms. The theory is that these compounds can weakly interact with oestrogen receptors in the body, potentially offering a gentle buffering effect as the body's own oestrogen declines, though this remains a modest, partial mechanism rather than a proven treatment pathway.
 
@@ -51,9 +51,9 @@ Every Indian winter, sesame seeds show up everywhere: in til gud ladoos, in chik
 
 **It is worth being mindful of the calorie density, particularly with sweetened preparations like til gud ladoos, which combine seeds with jaggery and often ghee.** These are a legitimate, traditional, and reasonably healthy seasonal treat in moderate amounts, but they are not the same as eating plain sesame seeds for their nutritional content, and relying on sweets as your main source risks adding more sugar than the calcium benefit justifies.
 
-## In the Indian Context
+## In everyday life
 
-**Sesame seeds and gingelly oil are inexpensive and already part of most Indian kitchens, typically costing well under ₹100 for enough seeds to last several weeks**, which makes this one of the more accessible nutrition changes available compared to supplements or specialty foods. Many households already eat til seasonally around Makar Sankranti and Pongal; the opportunity is simply eating it more consistently through the year rather than only in winter.
+**Sesame seeds and gingelly oil are inexpensive and already part of most kitchens, typically costing well under ₹100 for enough seeds to last several weeks**, which makes this one of the more accessible nutrition changes available compared to supplements or specialty foods. Many households already eat til seasonally around Makar Sankranti and Pongal; the opportunity is simply eating it more consistently through the year rather than only in winter.
 
 **If a bone density scan (DEXA) or blood test has flagged low calcium or vitamin D, food sources like til are a helpful addition but are unlikely to be sufficient on their own to correct a significant deficiency**, and your doctor may still recommend supplementation. Dietary changes and supplements are not an either-or choice; they work best discussed together with your doctor, especially once you are past 40 and bone density becomes a more active consideration.
 

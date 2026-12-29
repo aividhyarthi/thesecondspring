@@ -37,9 +37,9 @@ A consistent sleep and wake time, a comfortable and quiet bedroom, daylight expo
 
 These habits are not a treatment for every sleep disorder. Persistent insomnia or severe daytime sleepiness may need proper assessment and evidence-based treatment.
 
-## The Indian context
+## Everyday life
 
-Older adults in Indian households may share rooms, manage chronic pain or wake early for family responsibilities. Shift work, heat, noise and late-evening screen use can also affect sleep. Advice should account for these realities rather than assuming everyone can follow an identical routine.
+Older adults in households may share rooms, manage chronic pain or wake early for family responsibilities. Shift work, heat, noise and late-evening screen use can also affect sleep. Advice should account for these realities rather than assuming everyone can follow an identical routine.
 
 ## The takeaway
 

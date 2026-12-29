@@ -1,5 +1,5 @@
 ---
-title: "Long Commutes and Traffic Stress: The Hidden Cortisol Tax on Indian Men's Testosterone"
+title: "Long Commutes and Traffic Stress: The Hidden Cortisol Tax on Men's Testosterone"
 description: "Two to three hours a day stuck in traffic isn't just a scheduling headache. For midlife men, chronic commute stress can quietly add up to real hormonal cost."
 pubDate: 2026-09-15T10:16:58Z
 author: "Rohan Kapoor"
@@ -7,7 +7,7 @@ tags: ["commuting", "traffic stress", "cortisol", "testosterone", "andropause", 
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man stuck in heavy traffic during his daily commute"
+imageAlt: "A midlife man stuck in heavy traffic during his daily commute"
 ---
 
 Suresh, 49, spends close to three hours a day commuting between his home on the outskirts of Bengaluru and his office in the city centre. By the time he's home in the evening, he's too drained to exercise, too irritable to have a real conversation with his kids, and too wired to fall asleep easily. He assumed this was just what a long commute does to anyone. What he hasn't considered is that the daily stress of traffic, sustained over years, has a measurable hormonal cost, one that compounds everything else happening to his body in midlife.
@@ -19,7 +19,7 @@ Suresh, 49, spends close to three hours a day commuting between his home on the 
 <li>Sitting in traffic activates the same stress response as other chronic stressors, even though it feels "normal"</li>
 <li>Long commutes eat directly into the time men would otherwise use for sleep, exercise, or unwinding</li>
 <li>Road rage and traffic anxiety are measurable stress spikes, not just personality quirks</li>
-<li>Two to three hours of daily commuting is common in Indian metros and rarely gets addressed as a health issue</li>
+<li>Two to three hours of daily commuting is common in metros and rarely gets addressed as a health issue</li>
 <li>Small structural changes to commute time and routine can meaningfully reduce the hormonal cost</li>
 </ul>
 </div>
@@ -83,7 +83,7 @@ Yes. Even without changing the commute itself, protecting sleep, moving exercise
 **Should I bring up my commute when discussing fatigue or low testosterone with my doctor?**
 Yes, it's genuinely useful context. Mentioning a long or stressful commute helps your doctor understand your overall stress and lifestyle picture, which matters for interpreting symptoms and deciding what, if anything, needs testing or treatment.
 
-A punishing commute is so normalised in Indian city life that it rarely gets named as a health issue at all. But for a midlife man already managing declining energy and hormonal change, it's one of the few daily stressors that's at least partly within his power to adjust, and worth treating that way.
+A punishing commute is so normalised in city life that it rarely gets named as a health issue at all. But for a midlife man already managing declining energy and hormonal change, it's one of the few daily stressors that's at least partly within his power to adjust, and worth treating that way.
 
 ---
 

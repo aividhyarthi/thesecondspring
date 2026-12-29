@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["mental health", "relationships", "identity", "stress"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman standing calmly and firmly, representing learning to set boundaries during perimenopause"
+imageAlt: "Woman standing calmly and firmly, representing learning to set boundaries during perimenopause"
 ---
 
 For years, saying yes was simply how things got done: yes to hosting, yes to one more responsibility at work, yes to the relative who needed a favour, yes to being the one everyone could depend on. Then, somewhere in your forties, the usual yes starts costing more than it used to. A single overcommitted week leaves you flattened for days rather than just tired. You snap at a request you would once have agreed to without a second thought, and then feel guilty for snapping. If you have noticed your tolerance for saying yes shrinking right around the same time other perimenopause symptoms showed up, that is not a coincidence, and it does not make you selfish.
@@ -17,7 +17,7 @@ For years, saying yes was simply how things got done: yes to hosting, yes to one
 <ul>
 <li>Fatigue, sleep disruption, and mood changes in perimenopause genuinely reduce your bandwidth for extra demands</li>
 <li>Guilt about saying no is common but does not mean the no is wrong</li>
-<li>Indian women often carry an especially heavy, decades-long load of unspoken obligation to manage alongside this</li>
+<li>women often carry an especially heavy, decades-long load of unspoken obligation to manage alongside this</li>
 <li>Boundaries can be set clearly and kindly, without a dramatic confrontation</li>
 <li>Persistent resentment or exhaustion despite trying to set limits is worth discussing with your doctor</li>
 </ul>
@@ -55,11 +55,11 @@ For years, saying yes was simply how things got done: yes to hosting, yes to one
 
 **It also helps to separate the relationship from the specific request.** You can say no to hosting this particular gathering while remaining just as warm and present with the people asking, which is a distinction worth saying out loud if family seems confused by a new, firmer tone: "I love you, I'm just not able to do X right now," rather than letting them assume the no is about the relationship itself.
 
-## In the Indian Context
+## In everyday life
 
-**For many Indian women, the expectation to be endlessly available sits on top of specific, named roles: the good bahu who manages the household, the dependable eldest daughter, the colleague who never says no to extra work**, a pressure our piece on being the eldest daughter-in-law in perimenopause looks at directly. These roles often come with an unspoken assumption that saying no reflects poorly not just on you but on your whole family's reputation, which makes boundary-setting feel higher stakes than it might elsewhere.
+**For many women, the expectation to be endlessly available sits on top of specific, named roles: the good bahu who manages the household, the dependable eldest daughter, the colleague who never says no to extra work**, a pressure our piece on being the eldest daughter-in-law in perimenopause looks at directly. These roles often come with an unspoken assumption that saying no reflects poorly not just on you but on your whole family's reputation, which makes boundary-setting feel higher stakes than it might elsewhere.
 
-**A boundary does not have to be framed as a rejection of family duty to land well.** Framing it around your health, "my doctor has told me I need more rest right now," tends to be received with less resistance in many Indian families than an unexplained personal preference, even if the underlying reason is simply that you have decided to protect your own capacity. If pushback from family feels like a recurring, exhausting pattern rather than a one-off, [our community](/community) has other women discussing exactly this tension between family expectation and personal limits.
+**A boundary does not have to be framed as a rejection of family duty to land well.** Framing it around your health, "my doctor has told me I need more rest right now," tends to be received with less resistance in many families than an unexplained personal preference, even if the underlying reason is simply that you have decided to protect your own capacity. If pushback from family feels like a recurring, exhausting pattern rather than a one-off, [our community](/community) has other women discussing exactly this tension between family expectation and personal limits.
 
 | Old pattern | New, sustainable pattern |
 |---|---|
@@ -78,7 +78,7 @@ For years, saying yes was simply how things got done: yes to hosting, yes to one
 Yes, this is a common pattern in perimenopause, driven by reduced energy reserves, hormonal changes affecting stress tolerance, and for many women, a genuine shift in priorities. It is not a sign that something is wrong with you.
 
 **How do I set a boundary with family without a big fight?**
-A short, calm, repeated answer usually works better than a long justification. Framing the limit around rest or health, rather than an open-ended personal preference, is often received more easily in many Indian family settings.
+A short, calm, repeated answer usually works better than a long justification. Framing the limit around rest or health, rather than an open-ended personal preference, is often received more easily in many family settings.
 
 **Why do I feel so guilty after saying no, even when I know it's reasonable?**
 Guilt here usually reflects years of conditioning about being endlessly available, not an accurate signal that your decision was wrong. It typically fades faster than you expect once the new boundary becomes familiar to the people around you.

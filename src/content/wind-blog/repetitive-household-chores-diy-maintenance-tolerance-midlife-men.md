@@ -7,7 +7,7 @@ tags: ["household chores", "DIY maintenance", "patience", "fatigue", "testostero
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man fixing a household fixture with tools"
+imageAlt: "A middle-aged man fixing a household fixture with tools"
 ---
 
 It's not the big renovation weekend that gets to most men in their 40s and 50s. It's the same leaking tap you've fixed twice this year, the same fuse that trips every monsoon, the same shelf that needs re-screwing every few months. One-off physical strain is easier to accept than the slow erosion of patience that comes with doing the same small maintenance task over and over, and noticing you have less tolerance for it than you used to.
@@ -65,7 +65,7 @@ This is a genuinely different problem from a single big renovation project: it's
 
 **Batching and scheduling beat reacting.** Rather than fixing things as they break, setting a fixed monthly or quarterly slot for household maintenance (a Sunday morning, say) turns an unpredictable irritant into a planned, contained task, which reduces the mental load considerably even before you pick up a tool.
 
-**Delegating some tasks isn't a failure.** In many Indian households, a monthly arrangement with a local electrician, plumber, or handyman for routine small fixes is affordable and takes the recurring low-grade burden off you entirely, freeing your own effort for the tasks you actually want to do yourself.
+**Delegating some tasks isn't a failure.** In many households, a monthly arrangement with a local electrician, plumber, or handyman for routine small fixes is affordable and takes the recurring low-grade burden off you entirely, freeing your own effort for the tasks you actually want to do yourself.
 
 **Spacing festival-season maintenance out earlier helps more than any single trick.** Starting the pre-Diwali fix-up list in early October rather than the week before the festival avoids the worst of the clustering effect described above.
 

@@ -20,7 +20,7 @@ Kapikachhu, the Sanskrit name for *Mucuna pruriens* or velvet bean, has a long h
 <li>Traditional use: nervous system support, "vitality," and mood, not a treatment for hormonal imbalance itself</li>
 <li>Strongest modern evidence: Parkinson's disease (L-dopa content) and male sperm parameters, not perimenopause</li>
 <li>Contains natural L-dopa, which can interact with Parkinson's medication, some blood pressure drugs, and certain psychiatric medications</li>
-<li>No standard dose exists; products vary widely in strength and purity in the Indian market</li>
+<li>No standard dose exists; products vary widely in strength and purity in the market</li>
 <li>Always tell your doctor before starting it, particularly if you are on hormone therapy or antidepressants</li>
 </ul>
 </div>
@@ -65,7 +65,7 @@ This is the part that gets lost in wellness content, so it is worth being direct
 
 **If you are on hormone therapy**, there is no established dangerous interaction documented, but "not established" is different from "proven safe." Given how thin the direct evidence is for perimenopausal use at all, the honest position is that this combination simply has not been studied properly.
 
-## In the Indian Context: Quality and Access
+## In everyday life: Quality and Access
 
 Kapikachhu is widely available in India, sold loose at Ayurvedic pharmacies, as capsules, and increasingly as part of "hormone support" or "women's vitality" supplement blends online. This wide availability is exactly where caution matters most.
 

@@ -30,7 +30,7 @@ This piece looks at why that happens, which foods tend to be the usual suspects,
 
 **Digestive capacity isn't fixed for life; it gradually shifts with age, and several changes tend to happen around the same time in midlife.** Lactase, the enzyme that breaks down milk sugar, can decline further after your 30s and 40s even in people who tolerated dairy fine for decades. Stomach acid production can also reduce gradually with age, affecting how efficiently protein and certain nutrients are broken down.
 
-**Your gut microbiome also shifts with age,** and changes in that bacterial balance can affect how well you tolerate certain carbohydrates found in wheat, onion, garlic, and legumes, foods that make up a large share of typical Indian cooking.
+**Your gut microbiome also shifts with age,** and changes in that bacterial balance can affect how well you tolerate certain carbohydrates found in wheat, onion, garlic, and legumes, foods that make up a large share of typical cooking.
 
 ### Lactose intolerance: the most common new arrival
 

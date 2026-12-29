@@ -55,7 +55,7 @@ If the television, the children talking over each other, and your mother-in-law'
 
 ## Managing It in a Joint-Family or Shared Home
 
-**In the Indian context**, the practical difficulty is often not understanding the need but finding the physical space for it. Many women share a home with in-laws, children, and sometimes extended family, where a closed door can be read as rudeness or distance rather than a reasonable request. Naming the need directly, "I'm not upset, I just need a few quiet minutes," tends to reduce misunderstanding more than silently withdrawing and letting family guess at the reason.
+**In everyday life**, the practical difficulty is often not understanding the need but finding the physical space for it. Many women share a home with in-laws, children, and sometimes extended family, where a closed door can be read as rudeness or distance rather than a reasonable request. Naming the need directly, "I'm not upset, I just need a few quiet minutes," tends to reduce misunderstanding more than silently withdrawing and letting family guess at the reason.
 
 **Negotiating small, specific windows works better than asking for a vague amount of space.** A fixed early-morning half hour before the household wakes, or the bathroom becoming a genuinely off-limits quiet zone for fifteen minutes, gives family a concrete boundary to respect rather than an open-ended request they may not know how to honour.
 

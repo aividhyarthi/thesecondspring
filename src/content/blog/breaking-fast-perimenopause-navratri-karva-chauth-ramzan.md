@@ -6,7 +6,7 @@ author: "Ananya Rao"
 tags: ["life", "fasting", "festivals", "blood sugar", "India"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A festive Indian meal being served at sunset, representing breaking a religious fast during perimenopause"
+imageAlt: "A festive meal being served at sunset, representing breaking a religious fast during perimenopause"
 ---
 
 You've made it through the fast, whether it's a Navratri day of fruits and singhare ka atta, a Karva Chauth without water since sunrise, or a Ramzan roza broken at iftar. And then, instead of the relief you used to feel, the meal itself becomes the hard part: a sudden wave of bloating, a blood sugar crash an hour later, a headache, or an exhaustion so heavy you want to lie down mid-conversation. If breaking your fast has started feeling worse than the fasting itself, perimenopause is very likely part of why, and there are real, practical ways to make that first meal gentler on your body.
@@ -56,9 +56,9 @@ You've made it through the fast, whether it's a Navratri day of fruits and singh
 | Ramzan roza (dry fast) | Dates and water at iftar, then a full meal | Dates and water first, wait 15-20 minutes, keep the main meal lighter on fried items than tradition often defaults to |
 | Any extended dry fast | Any rich or sweet-heavy meal | Add protein and fibre alongside festive dishes to blunt the blood sugar spike |
 
-## In the Indian Context
+## In everyday life
 
-**Fasting is deeply tied to faith, family, and identity for many Indian women, and this isn't about telling anyone to stop.** It's about recognising that a body in perimenopause may need small adjustments to how a fast is broken, not whether it's observed at all, and that making those adjustments isn't a failure of devotion or willpower. **If you have diabetes, prediabetes, or are on medication that affects blood sugar, hormone therapy included, talk to your doctor before fasting, and again about how to break it safely**, since some conditions genuinely change what a safe approach looks like. **In joint families, it can also help to say plainly that you're eating the "light first, then thali" approach this year**, rather than quietly changing your plate and fielding questions about it mid-meal.
+**Fasting is deeply tied to faith, family, and identity for many women, and this isn't about telling anyone to stop.** It's about recognising that a body in perimenopause may need small adjustments to how a fast is broken, not whether it's observed at all, and that making those adjustments isn't a failure of devotion or willpower. **If you have diabetes, prediabetes, or are on medication that affects blood sugar, hormone therapy included, talk to your doctor before fasting, and again about how to break it safely**, since some conditions genuinely change what a safe approach looks like. **In joint families, it can also help to say plainly that you're eating the "light first, then thali" approach this year**, rather than quietly changing your plate and fielding questions about it mid-meal.
 
 <div class="ig">
 <div class="ig-head">A Gentler Way to Break a Fast</div>

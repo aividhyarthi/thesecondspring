@@ -50,7 +50,7 @@ In perimenopause, ovulation still occurs — irregularly, unpredictably, but it 
 
 This catches many women completely off guard. The combination of irregular periods and perimenopause symptoms creates a perception that fertility is over, when biologically, it is merely declining. A positive pregnancy test in perimenopause is more likely to be a real pregnancy than a hormonal false positive.
 
-Indian women reach menopause at an average age of 46–47. Women in their early-to-mid 40s in perimenopause are often still ovulating. Pregnancy rates in women aged 40–44 are low but not zero, and without contraception, conception is possible.
+Women in India reach menopause at an average age of 46–47. Women in their early-to-mid 40s in perimenopause are often still ovulating. Pregnancy rates in women aged 40–44 are low but not zero, and without contraception, conception is possible.
 
 **If you get a positive home pregnancy test in your 40s, treat it as a real pregnancy until a doctor confirms otherwise.**
 

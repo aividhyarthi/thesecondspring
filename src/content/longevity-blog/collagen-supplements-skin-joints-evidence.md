@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1748159998082-075b29862fb2?w=1200&h=67
 imageAlt: "Close-up of hands showing healthy skin texture in natural light"
 ---
 
-Collagen powders, sachets, and flavoured drinks have moved from niche wellness stores into mainstream Indian pharmacies and e-commerce carts within a few years, usually promising firmer skin and pain-free joints in a matter of weeks. The science behind collagen supplementation is more nuanced than either the marketing or the sceptics suggest, and it is worth understanding what actually happens when you swallow it.
+Collagen powders, sachets, and flavoured drinks have moved from niche wellness stores into mainstream pharmacies and e-commerce carts within a few years, usually promising firmer skin and pain-free joints in a matter of weeks. The science behind collagen supplementation is more nuanced than either the marketing or the sceptics suggest, and it is worth understanding what actually happens when you swallow it.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>

@@ -75,7 +75,7 @@ If ADHD seems possible, whether new or lifelong and only now becoming unmanageab
 
 If perimenopause seems more likely, a gynaecologist can talk through hormone therapy and its effect on cognitive symptoms, alongside ruling out thyroid problems, iron deficiency, and sleep disorders, all of which can also cause fog and are frequently overlooked.
 
-**In the Indian context**, adult ADHD assessment is still a relatively young field within Indian psychiatry, and many women in their forties have never had the chance to be evaluated for it, since it was barely discussed when they were at school. Do not assume you are "too old" to explore an ADHD diagnosis now; a proper assessment can be genuinely clarifying, and in cities with dedicated adult ADHD clinics, wait times are often shorter than people expect.
+**In everyday life**, adult ADHD assessment is still a relatively young field within psychiatry, and many women in their forties have never had the chance to be evaluated for it, since it was barely discussed when they were at school. Do not assume you are "too old" to explore an ADHD diagnosis now; a proper assessment can be genuinely clarifying, and in cities with dedicated adult ADHD clinics, wait times are often shorter than people expect.
 
 It is also worth saying plainly: you do not have to choose one explanation and hope it is the right one. Many women benefit from working with both a gynaecologist and a psychiatrist at the same time, treating the hormonal piece and the attentional piece as two separate, equally real threads rather than competing theories.
 

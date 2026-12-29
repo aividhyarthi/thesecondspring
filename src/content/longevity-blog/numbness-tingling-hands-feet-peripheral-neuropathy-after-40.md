@@ -12,13 +12,13 @@ imageAlt: "Close-up of a person's hands resting on a table, fingers slightly spr
 
 Almost everyone has had a foot or hand "fall asleep" after sitting awkwardly. That kind of brief, positional tingling is normal and harmless. But when numbness, tingling, or a burning or prickling sensation in the hands or feet starts showing up regularly after 40, without an obvious cause like sitting cross-legged too long, it deserves a closer look. It is one of the more common reasons people in their 40s, 50s, and 60s end up at a doctor's clinic, and in India specifically, it is very often connected to a condition many people do not realise they have.
 
-This article covers what peripheral neuropathy actually is, the most common causes in Indian adults after 40, which symptoms genuinely need urgent attention, and what helps once a cause is identified.
+This article covers what peripheral neuropathy actually is, the most common causes in adults in India after 40, which symptoms genuinely need urgent attention, and what helps once a cause is identified.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
 <p>Recurring numbness or tingling in the hands or feet after 40 is often caused by peripheral nerve irritation or damage, and in India the single most common underlying cause is diabetes, whether already diagnosed or not yet detected. Other frequent causes include vitamin B12 deficiency, thyroid problems, nerve compression, and certain medications. It is worth getting checked by a doctor rather than ignoring it, since catching the cause early usually means better outcomes.</p>
 <ul>
-<li>Diabetes is the leading cause of peripheral neuropathy in Indian adults over 40</li>
+<li>Diabetes is the leading cause of peripheral neuropathy in adults in India over 40</li>
 <li>Vitamin B12 deficiency is common and easily missed, especially in vegetarians and those on certain medications</li>
 <li>Sudden onset, one-sided symptoms, or weakness are red flags that need urgent evaluation</li>
 <li>A doctor typically starts with blood sugar, B12, and thyroid tests, which are inexpensive and widely available</li>
@@ -81,7 +81,7 @@ It depends heavily on the cause and how early it is caught. Vitamin deficiency-r
 It is better to get a blood test first. Knowing your actual B12 level, and ruling out diabetes and thyroid issues at the same time, gives your doctor a much clearer picture than guessing, and the right dose of supplementation (if needed) depends on how deficient you actually are.
 
 **Does this always mean I have diabetes?**
-Not always, but it is common enough in Indian adults over 40 that most doctors will check blood sugar as a first step regardless of whether you have been diagnosed before. Many people discover prediabetes or diabetes this way.
+Not always, but it is common enough in adults in India over 40 that most doctors will check blood sugar as a first step regardless of whether you have been diagnosed before. Many people discover prediabetes or diabetes this way.
 
 Numbness and tingling are easy to brush off, especially when they come and go. But in your 40s and beyond, recurring symptoms in your hands or feet are worth a conversation with your doctor, not because it is always serious, but because the most common causes are genuinely manageable once correctly identified.
 

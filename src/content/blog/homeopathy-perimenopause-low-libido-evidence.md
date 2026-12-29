@@ -71,7 +71,7 @@ This is where the picture becomes clear and consistent with homeopathy's evidenc
 </div>
 </div>
 
-**In the Indian context**, low libido is a topic many women feel they cannot raise at all, with a doctor, a homeopath, or a husband, given how little open conversation around women's sexual health exists in most households. A homeopathic consultation in India typically costs ₹300 to ₹800, which can feel like a more approachable first step than a gynaecology visit for some women, but it should ideally be a supplement to, not a substitute for, that medical conversation, especially if pain, dryness, or a sudden, significant change in desire is part of what you are experiencing. If you are not ready for an in-person conversation yet, reading through others' experiences in our /community space can be a useful first step toward feeling less alone with it before you do.
+**In everyday life**, low libido is a topic many women feel they cannot raise at all, with a doctor, a homeopath, or a husband, given how little open conversation around women's sexual health exists in most households. A homeopathic consultation in India typically costs ₹300 to ₹800, which can feel like a more approachable first step than a gynaecology visit for some women, but it should ideally be a supplement to, not a substitute for, that medical conversation, especially if pain, dryness, or a sudden, significant change in desire is part of what you are experiencing. If you are not ready for an in-person conversation yet, reading through others' experiences in our /community space can be a useful first step toward feeling less alone with it before you do.
 
 | Approach | Addresses hormonal cause | Addresses physical pain/dryness | Evidence base |
 |---|---|---|---|

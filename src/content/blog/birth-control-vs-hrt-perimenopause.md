@@ -79,9 +79,9 @@ Perimenopause is exactly the window where these two purposes overlap most awkwar
 | Main goal | Cycle control and contraception | Hot flashes, sleep, mood, long-term symptom relief |
 | Age | Generally under 50 | Often past 50, or confirmed menopause |
 
-## In the Indian Context
+## In everyday life
 
-Many Indian women in their 40s have never used hormonal birth control at all, often relying on barrier methods, IUDs, or sterilisation earlier in life, so the idea of starting a hormonal pill now, purely for perimenopause symptom management or cycle control, can feel unfamiliar or even a little uncomfortable to raise. It's a completely legitimate option to ask a gynaecologist about directly, and increasingly common. Cost is also a real factor: combined pills are generally inexpensive and widely available, often a few hundred rupees a month, while hormone therapy formulations vary more widely in price depending on the delivery method. Both are worth discussing openly with a gynaecologist rather than defaulting to whichever your mother or sister-in-law happened to use, since your own risk factors and goals may differ from theirs.
+Many women in India in their 40s have never used hormonal birth control at all, often relying on barrier methods, IUDs, or sterilisation earlier in life, so the idea of starting a hormonal pill now, purely for perimenopause symptom management or cycle control, can feel unfamiliar or even a little uncomfortable to raise. It's a completely legitimate option to ask a gynaecologist about directly, and increasingly common. Cost is also a real factor: combined pills are generally inexpensive and widely available, often a few hundred rupees a month, while hormone therapy formulations vary more widely in price depending on the delivery method. Both are worth discussing openly with a gynaecologist rather than defaulting to whichever your mother or sister-in-law happened to use, since your own risk factors and goals may differ from theirs.
 
 ## Frequently Asked Questions
 

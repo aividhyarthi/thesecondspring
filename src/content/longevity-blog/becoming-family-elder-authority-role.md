@@ -22,7 +22,7 @@ This shift can feel good, being trusted and respected is genuinely meaningful, b
 <li>The shift often happens gradually and can catch people off guard emotionally</li>
 <li>Saying "I don't know" or "let me think about it" is a healthy, not weak, response to constant requests for guidance</li>
 <li>Setting boundaries around advice-giving protects your own energy and relationships</li>
-<li>This transition affects men and women differently in many Indian families, and both deserve attention</li>
+<li>This transition affects men and women differently in many families, and both deserve attention</li>
 </ul>
 </div>
 
@@ -42,7 +42,7 @@ This shift can feel good, being trusted and respected is genuinely meaningful, b
 
 **There can be a real sense of loss alongside the gain.** Becoming the one who is looked after by others, rather than the one being looked after, means giving up a kind of freedom, the freedom to be uncertain, to be cared for, to not have the answer. This is rarely spoken about openly, but it is a legitimate and common feeling, not a sign of ingratitude for the trust placed in you.
 
-**The role can also fall unevenly.** In many Indian families, the burden of being the emotional or logistical "go-to" person tends to fall more heavily on women, particularly around caregiving, hosting, and managing family relationships, while formal authority in financial or legal matters is more often assumed to sit with men. Both patterns bring their own pressures, and neither should be assumed automatically rather than actively discussed within the family.
+**The role can also fall unevenly.** In many families, the burden of being the emotional or logistical "go-to" person tends to fall more heavily on women, particularly around caregiving, hosting, and managing family relationships, while formal authority in financial or legal matters is more often assumed to sit with men. Both patterns bring their own pressures, and neither should be assumed automatically rather than actively discussed within the family.
 
 | Aspect of the elder role | The upside | The pressure it can bring |
 |---|---|---|
@@ -80,7 +80,7 @@ Research on ageing does link a strong sense of purpose, including from valued fa
 **How do I set boundaries without seeming like I am rejecting my family?**
 Being honest and specific helps: saying you need time to think, or that a particular decision is not yours to make, is different from withdrawing from the family altogether. Most families respond well to clear, kind boundaries, even if it takes some adjustment at first.
 
-**Is this transition different for men and women in Indian families?**
+**Is this transition different for men and women in families?**
 Often, yes. Women frequently carry more of the emotional, caregiving, and hosting load, while men are more often assumed to hold financial or formal authority, though this varies widely by family. Recognising and discussing this openly within the family, rather than assuming it, helps distribute the pressure more fairly.
 
 Being looked up to by family and community is one of midlife's genuine rewards, and it is worth acknowledging that it comes with real weight too. Carrying it well means accepting the parts that bring you purpose, being honest about the parts that exhaust you, and making sure you still have people you can lean on yourself.

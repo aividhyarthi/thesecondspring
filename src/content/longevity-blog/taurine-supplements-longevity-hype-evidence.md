@@ -30,7 +30,7 @@ Is there anything here beyond another supplement-cycle headline? This article lo
 
 **Taurine is an amino-sulfonic acid found in high concentrations in the heart, retina, skeletal muscle, and brain.** Unlike many amino acids, it is not used to build proteins directly. Instead, it plays supporting roles: helping regulate calcium flow in heart and muscle cells, contributing to bile acid formation for fat digestion, supporting retinal function, and acting as a mild antioxidant inside cells. The body synthesises some taurine on its own from other amino acids, and the rest typically comes from animal foods such as fish, meat, eggs, and dairy.
 
-This matters for an Indian audience specifically: plant foods contain very little taurine, so vegetarians and vegans tend to have lower dietary intake than meat-eaters. This is not automatically a problem, since the body can make some taurine endogenously, but it is a relevant detail when evaluating supplement marketing aimed at "boosting" levels.
+This matters for an audience specifically: plant foods contain very little taurine, so vegetarians and vegans tend to have lower dietary intake than meat-eaters. This is not automatically a problem, since the body can make some taurine endogenously, but it is a relevant detail when evaluating supplement marketing aimed at "boosting" levels.
 
 ## What did the 2023 study actually show?
 

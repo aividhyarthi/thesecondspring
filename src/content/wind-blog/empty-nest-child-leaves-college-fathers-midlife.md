@@ -1,13 +1,13 @@
 ---
 title: "When Your Child Leaves for College: Empty Nest Syndrome in Midlife Fathers"
-description: "The house goes quiet when a child leaves for college or a hostel, and many Indian fathers are caught off guard by how much it affects them, right as testosterone decline is already reshaping mood and identity."
+description: "The house goes quiet when a child leaves for college or a hostel, and many fathers are caught off guard by how much it affects them, right as testosterone decline is already reshaping mood and identity."
 pubDate: 2026-09-28T02:17:43Z
 author: "Arjun Mehta"
 tags: ["empty nest", "fatherhood", "identity", "mood", "testosterone", "andropause", "midlife health"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian father standing in his son's empty bedroom after he has left for college"
+imageAlt: "A midlife father standing in his son's empty bedroom after he has left for college"
 ---
 
 The drop happens on a Sunday afternoon. You've just come back from helping your daughter move into her hostel room, or watched your son wheel his suitcase through airport security for a university abroad, and the car ride home is quieter than you expected. By evening, the house feels different in a way that's hard to name, too quiet, too tidy, too still. Mothers are usually expected to feel this. Fathers are rarely asked how they're doing, and many don't have the language for it even when they notice something has shifted.
@@ -28,7 +28,7 @@ This article looks at why a child leaving home lands so hard on midlife fathers 
 
 ## Why does this hit fathers harder than they expect?
 
-**Fatherhood in many Indian households is built around a structure, not just affection**, school runs, exam pressure, cricket practice, dinner-table debates about careers. When a child leaves, that structure disappears overnight, and a man who expressed most of his care through logistics and problem-solving can suddenly feel like he has no role left to play, even though the relationship itself hasn't ended.
+**Fatherhood in many households is built around a structure, not just affection**, school runs, exam pressure, cricket practice, dinner-table debates about careers. When a child leaves, that structure disappears overnight, and a man who expressed most of his care through logistics and problem-solving can suddenly feel like he has no role left to play, even though the relationship itself hasn't ended.
 
 **Men are rarely asked directly how they're coping.** Relatives, neighbours, and even spouses often check in on the mother first, assuming fathers are less affected or better equipped to handle it quietly. That assumption isn't necessarily true, and it means many fathers process a genuine loss without anyone noticing they're struggling at all.
 
@@ -87,7 +87,7 @@ No. Coping styles differ, and fathers often have less social permission to expre
 **How much contact with my child is healthy after they leave?**
 Regular, predictable contact, a weekly call or message check-in, tends to work better for both sides than frequent, anxious reaching out. If you notice you're calling out of your own discomfort rather than genuine connection, that's worth naming to yourself as part of your own adjustment, not your child's need.
 
-The quiet after a child leaves is real, and for many Indian fathers it lands at exactly the point where hormonal changes are already reshaping mood and energy. Naming it, reconnecting with your spouse, and giving the new stage of life real structure make the transition far more manageable than waiting for it to simply pass.
+The quiet after a child leaves is real, and for many fathers it lands at exactly the point where hormonal changes are already reshaping mood and energy. Naming it, reconnecting with your spouse, and giving the new stage of life real structure make the transition far more manageable than waiting for it to simply pass.
 
 ---
 

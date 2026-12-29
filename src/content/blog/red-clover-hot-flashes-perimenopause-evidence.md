@@ -59,7 +59,7 @@ Scroll through any supplement aisle or app promising relief from hot flashes, an
 
 **Anyone with a personal or strong family history of hormone-sensitive cancer, such as certain breast cancers, should discuss red clover with their doctor before use**, given its oestrogen-like activity, even though that activity is weak compared with the body's own oestrogen. The same caution applies if you are already on hormone therapy, since combining two oestrogen-acting approaches without medical oversight is not something to do on your own judgement. It can also interact with blood-thinning medication, so this is worth flagging specifically if you take any.
 
-## In the Indian context: a loosely regulated shelf, and the price of "natural"
+## In everyday life: a loosely regulated shelf, and the price of "natural"
 
 Red clover supplements sold in India, whether imported or locally manufactured, fall under the same loosely regulated category as most herbal and phytoestrogen products: labels are not independently verified the way a prescription medicine's would be, so the actual isoflavone content of what you buy may not match what the label claims. Prices vary widely too, and a higher price does not reliably mean better quality or a more rigorously tested product. If you decide to try it, buying from a manufacturer that publishes third-party testing, and telling your gynaecologist you are taking it, matters more than which specific brand name is on the bottle.
 

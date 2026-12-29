@@ -30,7 +30,7 @@ This isn't about villainising sugar entirely. It's about understanding a specifi
 
 **The short version**: when you eat a lot of refined sugar and refined carbohydrates over years, your cells gradually become less responsive to insulin, the hormone that moves sugar out of your blood and into your cells. Your pancreas compensates by pumping out more insulin. This state, insulin resistance, doesn't just affect blood sugar. It affects the cells in your testes that produce testosterone (Leydig cells), and it promotes the kind of fat storage that further suppresses testosterone.
 
-Research consistently finds that men with type 2 diabetes or insulin resistance have lower average testosterone levels than men with normal insulin sensitivity, and the effect tends to be more pronounced the longer insulin resistance has been present. It's not a minor statistical association, it shows up across large population studies from multiple countries, including data from Indian cohorts where rates of insulin resistance are notably high even in people who aren't overweight by Western standards.
+Research consistently finds that men with type 2 diabetes or insulin resistance have lower average testosterone levels than men with normal insulin sensitivity, and the effect tends to be more pronounced the longer insulin resistance has been present. It's not a minor statistical association, it shows up across large population studies from multiple countries, including data from cohorts where rates of insulin resistance are notably high even in people who aren't overweight by Western standards.
 
 ### Why does belly fat make this worse?
 
@@ -40,7 +40,7 @@ Research consistently finds that men with type 2 diabetes or insulin resistance 
 
 **Your metabolic buffer shrinks with age.** In your 20s and 30s, your body can often absorb years of sugary tea, fried snacks, and skipped exercise without visible consequence. Muscle mass, which is your body's biggest sink for absorbing blood sugar, naturally declines from your late 30s onward if you're not actively strength training. Less muscle means less capacity to clear glucose, so the same diet that was "fine" at 30 starts showing up as borderline sugar and stubborn weight gain at 45 or 50.
 
-**Indian dietary patterns add a specific risk.** A diet built around refined rice, maida-based snacks, sweetened tea multiple times a day, and festival sweets delivers a steady drip of refined carbohydrate that, combined with often lower baseline muscle mass, makes South Asian men particularly prone to insulin resistance at a younger age and lower body weight than global averages would predict. This is well documented in Indian diabetes research and is one reason doctors here often screen for insulin resistance earlier than international guidelines suggest.
+**Dietary patterns add a specific risk.** A diet built around refined rice, maida-based snacks, sweetened tea multiple times a day, and festival sweets delivers a steady drip of refined carbohydrate that, combined with often lower baseline muscle mass, makes South Asian men particularly prone to insulin resistance at a younger age and lower body weight than global averages would predict. This is well documented in diabetes research and is one reason doctors here often screen for insulin resistance earlier than international guidelines suggest.
 
 <div class="ig">
 <div class="ig-head">THE SUGAR-TESTOSTERONE LOOP</div>
@@ -55,7 +55,7 @@ Research consistently finds that men with type 2 diabetes or insulin resistance 
 
 **Cutting added sugar is the highest-leverage single change.** This doesn't mean eliminating all carbohydrate, rice and roti are not the enemy here. It means specifically reducing sugary drinks, sweetened tea and coffee, packaged snacks, and sweets eaten as a daily habit rather than an occasion. Studies on sugar-sweetened beverages in particular show a strong, dose-dependent link to insulin resistance independent of total calorie intake.
 
-**Fibre and protein slow the sugar spike.** Meals that pair carbohydrate with fibre (vegetables, whole grains, legumes) and protein produce a gentler rise in blood sugar than the same carbohydrate eaten alone. This is a well-established principle in glycaemic management and applies directly to typical Indian meals: dal with rice manages blood sugar better than rice alone, for instance.
+**Fibre and protein slow the sugar spike.** Meals that pair carbohydrate with fibre (vegetables, whole grains, legumes) and protein produce a gentler rise in blood sugar than the same carbohydrate eaten alone. This is a well-established principle in glycaemic management and applies directly to typical meals: dal with rice manages blood sugar better than rice alone, for instance.
 
 **Movement, especially resistance training, directly improves insulin sensitivity.** Muscle tissue is where a large share of blood sugar gets absorbed after a meal. Building and maintaining muscle mass through strength training gives your body more capacity to handle carbohydrate without a prolonged insulin spike, and this effect is well supported by research independent of weight loss.
 
@@ -71,7 +71,7 @@ Research consistently finds that men with type 2 diabetes or insulin resistance 
 
 ## What should a checkup actually look for?
 
-Ask your doctor for a fasting glucose or HbA1c test alongside a morning testosterone test if you're experiencing fatigue, weight gain around the middle, or reduced muscle tone. These tests together tell a more complete story than either alone. Many Indian labs bundle these into a standard metabolic panel, and the cost is usually modest compared to what's learned from it.
+Ask your doctor for a fasting glucose or HbA1c test alongside a morning testosterone test if you're experiencing fatigue, weight gain around the middle, or reduced muscle tone. These tests together tell a more complete story than either alone. Many labs bundle these into a standard metabolic panel, and the cost is usually modest compared to what's learned from it.
 
 ## Frequently Asked Questions
 
@@ -82,7 +82,7 @@ For many men with insulin resistance, reducing sugar and improving blood sugar c
 Both, and they interact. Sugar directly contributes to insulin resistance, which independently affects testosterone-producing cells. Sugar also promotes fat storage, particularly visceral fat, which separately lowers testosterone through increased estrogen conversion. You don't need to isolate which mechanism matters most to benefit from addressing both.
 
 **Does this mean I should avoid rice and roti completely?**
-No. Whole staple carbohydrates eaten in reasonable portions alongside protein, fibre, and vegetables are not the primary driver here, refined sugar, sweetened beverages, and heavily processed snacks are. An Indian diet built around dal, vegetables, and moderate rice or roti portions is very different metabolically from one built around bakery snacks and sweetened chai several times a day.
+No. Whole staple carbohydrates eaten in reasonable portions alongside protein, fibre, and vegetables are not the primary driver here, refined sugar, sweetened beverages, and heavily processed snacks are. A diet built around dal, vegetables, and moderate rice or roti portions is very different metabolically from one built around bakery snacks and sweetened chai several times a day.
 
 **How do I know if I have insulin resistance without a diagnosis yet?**
 Fatigue after meals, difficulty losing belly fat despite effort, skin tags or darkened skin at the neck or armpits (acanthosis nigricans), and a family history of type 2 diabetes are common signals worth raising with your doctor. A fasting insulin or HbA1c test is the definitive way to check, self-diagnosis from symptoms alone isn't reliable.

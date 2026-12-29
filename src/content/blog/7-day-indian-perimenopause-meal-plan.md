@@ -1,15 +1,15 @@
 ---
-title: "A 7-Day Indian Perimenopause Meal Plan"
-description: "A simple, realistic week of Indian meals built to support you through perimenopause — steady blood sugar, protect your bones, ease symptoms, and keep it all familiar and vegetarian-friendly. Use it as a flexible template, not a rulebook."
+title: "A 7-Day Perimenopause Meal Plan"
+description: "A simple, realistic week of meals built to support you through perimenopause — steady blood sugar, protect your bones, ease symptoms, and keep it all familiar and vegetarian-friendly. Use it as a flexible template, not a rulebook."
 pubDate: 2026-07-08
 author: "Meera Pillai"
 image: "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A balanced Indian thali suited to perimenopause nutrition"
+imageAlt: "A balanced thali suited to perimenopause nutrition"
 tags: ["natural remedies", "diet", "nutrition", "lifestyle"]
 category: "Natural Remedies"
 ---
 
-Eating well is one of the most powerful, side-effect-free things you can do in perimenopause. But general advice like "eat more protein and calcium" can be hard to put into practice at a real Indian dining table. So here is a simple, realistic week of familiar meals built around the things a perimenopausal body needs most: steady blood sugar, plenty of protein, generous calcium for bones, gentle phytoestrogens, and fibre.
+Eating well is one of the most powerful, side-effect-free things you can do in perimenopause. But general advice like "eat more protein and calcium" can be hard to put into practice at a real dining table. So here is a simple, realistic week of familiar meals built around the things a perimenopausal body needs most: steady blood sugar, plenty of protein, generous calcium for bones, gentle phytoestrogens, and fibre.
 
 Treat this as a flexible template, not a strict rulebook. Swap dishes to suit your region, your taste, and what is in your kitchen. It is mostly vegetarian, with easy non-vegetarian swaps noted.
 

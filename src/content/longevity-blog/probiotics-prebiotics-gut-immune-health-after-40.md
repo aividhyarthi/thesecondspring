@@ -32,7 +32,7 @@ This article separates what probiotics and prebiotics are, what current evidence
 
 **Prebiotics, by contrast, are not living organisms at all. They are types of fibre that the body cannot digest but that beneficial gut bacteria can use as fuel.** Found in foods like onions, garlic, bananas, oats, and many legumes, prebiotics essentially feed the beneficial bacteria already living in your gut, rather than introducing new ones.
 
-**The two work together, which is why some products combine both and call themselves "synbiotics."** In practice, a fibre-rich Indian diet already provides a reasonable amount of prebiotic fuel, which is one reason traditional fermented foods tend to work well alongside everyday staples like dal and vegetables.
+**The two work together, which is why some products combine both and call themselves "synbiotics."** In practice, a fibre-rich diet already provides a reasonable amount of prebiotic fuel, which is one reason traditional fermented foods tend to work well alongside everyday staples like dal and vegetables.
 
 ## What does the evidence actually say about gut health benefits?
 
@@ -55,7 +55,7 @@ This article separates what probiotics and prebiotics are, what current evidence
 
 **Home-set curd contains live bacterial cultures and is a genuinely good, evidence-supported source of beneficial bacteria, alongside protein and calcium.** It is not identical to a specific, clinically studied probiotic strain used in a particular trial, since the exact bacterial composition of homemade curd varies, but as a daily habit within a fibre-rich diet, it contributes meaningfully to gut health without needing anything extra.
 
-**Other traditional fermented foods, including certain pickles, idli and dosa batter, and some regional preparations, can add further variety to the fermented foods in a typical Indian diet.** Combined with onions, garlic, legumes, and whole grains for prebiotic fibre, a fairly ordinary Indian meal pattern already does a reasonable job of supporting gut bacteria without any capsule involved.
+**Other traditional fermented foods, including certain pickles, idli and dosa batter, and some regional preparations, can add further variety to the fermented foods in a typical diet.** Combined with onions, garlic, legumes, and whole grains for prebiotic fibre, a fairly ordinary meal pattern already does a reasonable job of supporting gut bacteria without any capsule involved.
 
 <div class="ig">
 <div class="ig-head">BUILDING GUT SUPPORT INTO EVERYDAY MEALS</div>
@@ -86,7 +86,7 @@ There is a biologically plausible link between gut bacteria and immune function,
 This is worth discussing with your doctor, since certain specific probiotic strains do have reasonable evidence for reducing antibiotic-associated digestive upset. Timing also matters, as probiotics are often taken a few hours apart from the antibiotic dose itself.
 
 **Are prebiotic supplements necessary, or is food enough?**
-For most people eating a reasonably varied Indian diet with legumes, whole grains, and vegetables, food already provides a meaningful amount of prebiotic fibre, and a separate supplement is rarely necessary. It becomes more relevant only if your overall fibre intake is genuinely low.
+For most people eating a reasonably varied diet with legumes, whole grains, and vegetables, food already provides a meaningful amount of prebiotic fibre, and a separate supplement is rarely necessary. It becomes more relevant only if your overall fibre intake is genuinely low.
 
 Probiotics and prebiotics are a genuinely interesting area of ongoing research, not a settled wellness category with a single clear answer. For most people after 40, traditional fermented foods and a fibre-rich diet remain the most evidence-backed, lowest-risk way to support gut health, with a targeted supplement reserved for specific situations and discussed with your doctor first.
 

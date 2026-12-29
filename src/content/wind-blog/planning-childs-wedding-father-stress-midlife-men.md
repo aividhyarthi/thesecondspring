@@ -10,13 +10,13 @@ image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=67
 imageAlt: "Wedding decorations and marigold flowers being arranged in a hall"
 ---
 
-By the time his daughter's engagement is announced, a father in his 50s has already started a mental spreadsheet: venue deposits, the guest list from both sides, which relative will be offended if not invited to the sangeet, and how the numbers will actually add up. Somewhere underneath the joy of the occasion, a quieter strain builds, one that shows up as sleepless nights, a short temper, and symptoms of andropause that seem to flare at exactly the wrong time. This is a largely unspoken part of midlife for many Indian fathers, and it deserves to be said out loud.
+By the time his daughter's engagement is announced, a father in his 50s has already started a mental spreadsheet: venue deposits, the guest list from both sides, which relative will be offended if not invited to the sangeet, and how the numbers will actually add up. Somewhere underneath the joy of the occasion, a quieter strain builds, one that shows up as sleepless nights, a short temper, and symptoms of andropause that seem to flare at exactly the wrong time. This is a largely unspoken part of midlife for many fathers, and it deserves to be said out loud.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
 <p>Planning a child's wedding is a months-long, high-stakes stressor that combines financial pressure, sleep disruption, and emotional weight, and it can noticeably worsen fatigue, irritability, and sleep in men already managing age-related testosterone decline. Setting a realistic budget early, delegating decisions, and protecting your sleep through the planning months are the most effective ways to come through it with your health, and your marriage, intact.</p>
 <ul>
-<li>Indian weddings have grown significantly in scale and cost, adding financial strain many fathers do not discuss openly</li>
+<li>weddings have grown significantly in scale and cost, adding financial strain many fathers do not discuss openly</li>
 <li>Months of disrupted sleep and back-to-back events can measurably worsen existing andropause symptoms</li>
 <li>Setting a firm budget early protects both your finances and your peace of mind</li>
 <li>Delegating tasks and setting boundaries with relatives is not disrespectful, it is necessary</li>
@@ -25,13 +25,13 @@ By the time his daughter's engagement is announced, a father in his 50s has alre
 
 ## Why your child's wedding can be more draining than your own was
 
-**The scale of Indian weddings has grown considerably over the past two decades, and a wedding today often spans several separate events: a mehendi, a haldi, a sangeet, the main ceremony, and a reception, often across two or three days and sometimes two cities.** Where your own wedding may have been a single day with a smaller guest list, planning your child's wedding today frequently means coordinating vendors, caterers, and relatives across multiple functions, each with its own logistics and its own late night.
+**The scale of weddings has grown considerably over the past two decades, and a wedding today often spans several separate events: a mehendi, a haldi, a sangeet, the main ceremony, and a reception, often across two or three days and sometimes two cities.** Where your own wedding may have been a single day with a smaller guest list, planning your child's wedding today frequently means coordinating vendors, caterers, and relatives across multiple functions, each with its own logistics and its own late night.
 
 **There is also a particular emotional weight to this specific event that other family occasions do not carry in quite the same way.** For many fathers, their child's wedding feels like a final major duty of active parenthood, carrying an unspoken pressure to get it right, to be seen providing well, and to balance the wishes of two families without conflict. That pressure sits on top of the physical demands of the planning itself.
 
 ## The financial pressure most fathers don't say out loud
 
-**Wedding costs for a mid-sized urban Indian wedding commonly run into several lakhs of rupees once venue, catering, decor, and clothing are added up, and costs can climb much higher depending on the city and the families' expectations.** Many fathers quietly dip into retirement savings, take on loans, or feel pressure to match or exceed what a sibling's or neighbour's wedding looked like, even when it strains the household budget.
+**Wedding costs for a mid-sized urban wedding commonly run into several lakhs of rupees once venue, catering, decor, and clothing are added up, and costs can climb much higher depending on the city and the families' expectations.** Many fathers quietly dip into retirement savings, take on loans, or feel pressure to match or exceed what a sibling's or neighbour's wedding looked like, even when it strains the household budget.
 
 **Setting a hard number early, ideally in a frank conversation with your spouse and, where possible, the other family, protects you from decisions made in the moment that are hard to walk back later.** A short consultation with a financial advisor before major bookings, specifically about which expenses can be adjusted without cutting into retirement security, is a sensible step many fathers skip simply because there is no time carved out for it amid the planning.
 

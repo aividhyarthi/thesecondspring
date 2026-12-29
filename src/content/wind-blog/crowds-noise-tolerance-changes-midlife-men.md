@@ -36,7 +36,7 @@ This isn't about becoming antisocial or losing your edge. It's a common, under-d
 
 **Sleep is a major hidden factor.** Many midlife men experience fragmented sleep, whether from sleep apnoea, night waking, or general lighter sleep as testosterone declines. Poor sleep directly reduces your brain's capacity to filter and prioritise sensory input the next day, which is why a loud market or a chaotic family gathering feels far more taxing after a bad night's sleep than after a good one. If your noise tolerance seems to track closely with how well you slept the night before, sleep is likely the bigger lever to pull, alongside any hormonal factors.
 
-## What does this look like in daily Indian life?
+## What does this look like in daily life?
 
 **Weddings and festivals are the most common trigger men mention.** Multi-day wedding functions with loud music, bright lights, constant socialising, and little downtime are a genuinely heavy sensory load, and men in their late 40s and 50s often describe needing recovery time afterward in a way they didn't in their 30s. This is not a sign of antisocial behaviour or weakness, it's a predictable response to sustained sensory and social demand on a system with less buffer.
 

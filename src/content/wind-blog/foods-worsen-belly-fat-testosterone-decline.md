@@ -7,7 +7,7 @@ tags: ["belly fat", "nutrition", "insulin resistance", "diet", "testosterone", "
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A table with fried snacks, sugary tea, and processed food next to a plate of fresh vegetables, contrast in an Indian home kitchen"
+imageAlt: "A table with fried snacks, sugary tea, and processed food next to a plate of fresh vegetables, contrast in a home kitchen"
 ---
 
 Vikram noticed the same thing a lot of men notice somewhere around 45: the belt needed a new hole, but the scale barely moved. His weight was roughly what it had been five years earlier, yet his waist had grown and his energy had dropped. What he hadn't connected was that certain daily habits, the sugary tea three or four times a day, the fried snacks from the office canteen, the second and third roti out of habit rather than hunger, were feeding a cycle where visceral belly fat and declining testosterone reinforce each other.
@@ -34,7 +34,7 @@ This isn't about any single "bad" food causing the problem. It's about patterns 
 
 ## Which everyday foods actually feed this cycle?
 
-**Sugar-sweetened drinks and sweets are the single biggest contributor for most Indian men, mainly because they're consumed so frequently without registering as a "meal."** Sweetened tea and coffee multiple times a day, soft drinks, packaged juices, and traditional sweets at every family gathering add up to a steady stream of refined sugar that keeps insulin elevated throughout the day.
+**Sugar-sweetened drinks and sweets are the single biggest contributor for most men, mainly because they're consumed so frequently without registering as a "meal."** Sweetened tea and coffee multiple times a day, soft drinks, packaged juices, and traditional sweets at every family gathering add up to a steady stream of refined sugar that keeps insulin elevated throughout the day.
 
 **Deep-fried and ultra-processed snacks are the second major offender.** Samosas, pakoras, chips, and packaged namkeen are typically cooked in reused oils that can contain trans fats, and they're calorie-dense in a way that's easy to overeat without feeling full, since fried, salty food overrides normal satiety signals for many people.
 
@@ -83,7 +83,7 @@ No, ghee in moderate, traditional amounts is not the concern here; it's actually
 Insulin sensitivity can start improving within weeks of dietary change, but measurable shifts in waist circumference and testosterone typically take a few months of consistent change, not days or weeks.
 
 **Should I get my blood sugar checked if I have belly fat and low energy?**
-Yes, a fasting blood sugar or HbA1c test is a reasonable ask alongside a testosterone test, since diabetes and prediabetes are common, often silent, and closely linked to both visceral fat and low testosterone in Indian men.
+Yes, a fasting blood sugar or HbA1c test is a reasonable ask alongside a testosterone test, since diabetes and prediabetes are common, often silent, and closely linked to both visceral fat and low testosterone in men in India.
 
 The link between certain foods and the belly fat and testosterone cycle isn't about willpower or one bad meal, it's about which patterns run on autopilot in your daily routine. Shifting the defaults, even gradually, is where the real change happens.
 

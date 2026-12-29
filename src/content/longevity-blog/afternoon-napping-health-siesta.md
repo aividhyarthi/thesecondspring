@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=67
 imageAlt: "A person resting peacefully on a sofa in soft afternoon light"
 ---
 
-In many Indian homes, especially in smaller towns and among retirees, the after-lunch nap is simply part of the day, as automatic as the meal itself. Shops shutter for a couple of hours in the afternoon heat across large parts of the country, a practice older than any modern conversation about sleep hygiene. And yet napping has picked up a mixed reputation in health circles: some research links regular long naps to higher heart disease risk, while other research finds a short nap genuinely helpful for alertness, mood, and even memory.
+In many homes, especially in smaller towns and among retirees, the after-lunch nap is simply part of the day, as automatic as the meal itself. Shops shutter for a couple of hours in the afternoon heat across large parts of the country, a practice older than any modern conversation about sleep hygiene. And yet napping has picked up a mixed reputation in health circles: some research links regular long naps to higher heart disease risk, while other research finds a short nap genuinely helpful for alertness, mood, and even memory.
 
 So which is it? The honest answer is that duration, timing, and the reason you're napping in the first place all matter more than the simple fact of lying down in the afternoon. Here's what the evidence actually supports.
 
@@ -79,7 +79,7 @@ A short nap can partially offset the effects of one poor night's sleep on alertn
 **Is there a best time of day to nap?**
 Early-to-mid afternoon, roughly between 1 and 3 p.m. for most schedules, tends to align with the natural post-lunch dip in alertness without interfering much with night-time sleep. Napping later in the evening is more likely to delay your bedtime and disrupt your regular sleep schedule.
 
-The afternoon nap, done well, is one of the rare health habits that Indian tradition and modern sleep science genuinely agree on. The trick is simply keeping it short and early, and treating a sudden new need for long naps as useful information about your health rather than something to just sleep through.
+The afternoon nap, done well, is one of the rare health habits that tradition and modern sleep science genuinely agree on. The trick is simply keeping it short and early, and treating a sudden new need for long naps as useful information about your health rather than something to just sleep through.
 
 ---
 

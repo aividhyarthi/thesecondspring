@@ -1,13 +1,13 @@
 ---
 title: "Attending a Wedding Without Your Family: Why Solo Events Hit Differently After 40"
-description: "Flying alone to a relative's wedding while your spouse and kids stay home for school or work is common in Indian families. Here's why these solo trips can feel unexpectedly hard in midlife, and how to get through them well."
+description: "Flying alone to a relative's wedding while your spouse and kids stay home for school or work is common in families. Here's why these solo trips can feel unexpectedly hard in midlife, and how to get through them well."
 pubDate: 2026-09-27T06:17:25Z
 author: "Arjun Mehta"
 tags: ["weddings", "family events", "loneliness", "social isolation", "testosterone", "andropause", "midlife health"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man sitting alone at a wedding reception table while celebrations happen around him"
+imageAlt: "A midlife man sitting alone at a wedding reception table while celebrations happen around him"
 ---
 
 Prakash, 51, flew alone to his cousin's wedding in another city because his wife couldn't take leave and his kids had exams. The functions themselves were fine, the food was good, the relatives were warm. It was the evenings back at the hotel room, and the drive to the airport afterward, that felt heavier than he expected. Nobody to debrief the day with, nobody to laugh with about which uncle said what. If a wedding you attended without your family left you quieter and more drained than the event itself explains, that reaction is more common in midlife than most men admit out loud.

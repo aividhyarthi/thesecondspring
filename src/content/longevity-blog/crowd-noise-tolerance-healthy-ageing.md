@@ -7,7 +7,7 @@ tags: ["sensory health", "healthy ageing", "longevity", "stress management", "fa
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A crowded, busy Indian street scene with traffic and people, representing everyday sensory load"
+imageAlt: "A crowded, busy street scene with traffic and people, representing everyday sensory load"
 ---
 
 Notice that a crowded wedding hall or a busy market leaves you far more drained than it used to, even though nothing about the event itself seems more demanding? You are not imagining it, and you are not simply "getting old and cranky." There is a real, measurable shift in how the ageing brain filters sound and visual clutter, and understanding it can make crowded, noisy settings genuinely more manageable rather than something to dread or avoid.
@@ -57,7 +57,7 @@ Notice that a crowded wedding hall or a busy market leaves you far more drained 
 
 **Positioning matters more than most people realise.** Choosing a seat or standing spot with your back to a wall rather than in the middle of a room, staying a little further from speakers and the loudest cluster of guests, and facing the person you are speaking with directly all reduce the filtering work your brain has to do. **Timing your arrival and departure deliberately also helps**, arriving before a hall fills up, or planning to step outside for a few quiet minutes partway through a long function, gives your attention some genuine recovery time rather than pushing through several hours without a break.
 
-**Being upfront with family is worth doing, and rarely lands badly.** Saying plainly that you find very loud, crowded settings tiring now and would like a quieter corner, or a chance to greet people in smaller groups rather than all at once, is a reasonable request, not a sign of antisocial behaviour or ageing badly. Most Indian families, once this is explained plainly rather than left unspoken, adjust without much fuss, since nearly everyone eventually experiences some version of this shift themselves.
+**Being upfront with family is worth doing, and rarely lands badly.** Saying plainly that you find very loud, crowded settings tiring now and would like a quieter corner, or a chance to greet people in smaller groups rather than all at once, is a reasonable request, not a sign of antisocial behaviour or ageing badly. Most families, once this is explained plainly rather than left unspoken, adjust without much fuss, since nearly everyone eventually experiences some version of this shift themselves.
 
 ## When is increased noise or crowd sensitivity worth mentioning to a doctor?
 

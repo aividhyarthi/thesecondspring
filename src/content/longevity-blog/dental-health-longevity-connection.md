@@ -63,9 +63,9 @@ Ask most people in their 40s what they are doing for their long-term health, and
 | Blood sugar review with your doctor | Annually, or as advised | Diabetes and gum disease affect each other |
 | Addressing dry mouth | As needed | Reduces decay risk from reduced saliva |
 
-## Is there a role for traditional Indian oral care practices?
+## Is there a role for traditional oral care practices?
 
-**Traditional practices like oil pulling and using a neem twig (datun) have a long history in Indian households, and some preliminary research suggests certain plant-based rinses may help reduce bacterial load in the mouth.** These practices can be a reasonable, low-cost addition to daily oral hygiene for people who find them workable, but they are best treated as complementary to, not a replacement for, brushing, flossing, and regular professional dental care. If you are drawn to a more structured Ayurvedic approach to oral health, a qualified Ayurvedic practitioner can offer guidance suited to your specific situation, rather than relying on generic advice found online.
+**Traditional practices like oil pulling and using a neem twig (datun) have a long history in households, and some preliminary research suggests certain plant-based rinses may help reduce bacterial load in the mouth.** These practices can be a reasonable, low-cost addition to daily oral hygiene for people who find them workable, but they are best treated as complementary to, not a replacement for, brushing, flossing, and regular professional dental care. If you are drawn to a more structured Ayurvedic approach to oral health, a qualified Ayurvedic practitioner can offer guidance suited to your specific situation, rather than relying on generic advice found online.
 
 ## Frequently Asked Questions
 

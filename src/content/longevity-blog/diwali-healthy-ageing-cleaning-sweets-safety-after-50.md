@@ -53,7 +53,7 @@ Diwali is one of the most physically and logistically demanding festivals of the
 
 ## Is Diwali smoke and air quality a genuine health concern?
 
-**Yes, for many Indian cities, the combination of firecracker smoke and already elevated air pollution on Diwali night can push air quality to genuinely unhealthy levels for a night or two.** This matters especially if you have any respiratory condition, such as asthma or chronic bronchitis, or a heart condition, since poor air quality can aggravate both. Checking your city's air quality index on the day, keeping windows closed during the peak hours of firecracker activity, and using an air purifier if you have one are all sensible, practical steps rather than overreactions.
+**Yes, for many cities, the combination of firecracker smoke and already elevated air pollution on Diwali night can push air quality to genuinely unhealthy levels for a night or two.** This matters especially if you have any respiratory condition, such as asthma or chronic bronchitis, or a heart condition, since poor air quality can aggravate both. Checking your city's air quality index on the day, keeping windows closed during the peak hours of firecracker activity, and using an air purifier if you have one are all sensible, practical steps rather than overreactions.
 
 | Diwali activity | Main risk after 50 | Simple precaution |
 |---|---|---|

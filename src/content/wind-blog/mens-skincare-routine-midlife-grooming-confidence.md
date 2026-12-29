@@ -1,16 +1,16 @@
 ---
-title: "Why More Indian Men Are Starting a Skincare Routine in Midlife, and What Actually Helps"
-description: "A growing number of Indian men in their 40s and 50s are quietly picking up a moisturiser and sunscreen for the first time. Here's why midlife is when skin changes become noticeable, and what a simple routine actually needs."
+title: "Why More Men Are Starting a Skincare Routine in Midlife, and What Actually Helps"
+description: "A growing number of men in India in their 40s and 50s are quietly picking up a moisturiser and sunscreen for the first time. Here's why midlife is when skin changes become noticeable, and what a simple routine actually needs."
 pubDate: 2026-10-19T10:18:22Z
 author: "Rohan Kapoor"
 tags: ["skin health", "grooming", "ageing", "andropause", "confidence", "midlife health"]
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man looking in the bathroom mirror while applying moisturiser"
+imageAlt: "A midlife man looking in the bathroom mirror while applying moisturiser"
 ---
 
-Arvind, 46, borrowed his wife's moisturiser for months before finally buying his own, a little embarrassed to be seen with it at the billing counter. What pushed him over the line wasn't vanity exactly, it was noticing in a video call screenshot that his skin looked duller and drier than he remembered, and feeling oddly bothered by it. He's part of a quiet but real shift: more Indian men in midlife are starting a basic skincare routine for the first time, often without quite admitting to anyone why.
+Arvind, 46, borrowed his wife's moisturiser for months before finally buying his own, a little embarrassed to be seen with it at the billing counter. What pushed him over the line wasn't vanity exactly, it was noticing in a video call screenshot that his skin looked duller and drier than he remembered, and feeling oddly bothered by it. He's part of a quiet but real shift: more men in midlife are starting a basic skincare routine for the first time, often without quite admitting to anyone why.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -26,7 +26,7 @@ Arvind, 46, borrowed his wife's moisturiser for months before finally buying his
 
 ## Why is skin suddenly on a midlife man's radar at all?
 
-For most of adult life, skin simply isn't something many Indian men think about beyond soap and the occasional sunscreen before a beach trip. **That changes in midlife for a straightforward physiological reason: skin genuinely becomes drier, thinner, and slower to bounce back from sun exposure and minor damage as you age**, a shift driven by a combination of declining collagen production, reduced oil-gland activity, and for men specifically, a hormonal contribution from declining testosterone, which is linked to thinner and less resilient skin. Video calls, being more common than ever, have also made a lot of men newly aware of how their skin looks under unflattering lighting, which is a less biological but very real trigger for starting a routine.
+For most of adult life, skin simply isn't something many men think about beyond soap and the occasional sunscreen before a beach trip. **That changes in midlife for a straightforward physiological reason: skin genuinely becomes drier, thinner, and slower to bounce back from sun exposure and minor damage as you age**, a shift driven by a combination of declining collagen production, reduced oil-gland activity, and for men specifically, a hormonal contribution from declining testosterone, which is linked to thinner and less resilient skin. Video calls, being more common than ever, have also made a lot of men newly aware of how their skin looks under unflattering lighting, which is a less biological but very real trigger for starting a routine.
 
 ### It isn't really about vanity
 
@@ -34,7 +34,7 @@ For most of adult life, skin simply isn't something many Indian men think about 
 
 ## What does the research actually say helps, versus what's marketing?
 
-This is where it's worth being direct, because skincare marketing is full of elaborate routines with limited evidence behind most of the individual steps. **The strongest, most consistently evidence-backed intervention for visible skin ageing, by a wide margin, is daily sun protection**, since cumulative ultraviolet exposure is the single biggest driver of wrinkling, pigmentation changes, and loss of skin elasticity over the decades, more so than almost anything else. Given how much sun exposure most Indian men get simply from daily commuting and outdoor time, this single step matters more here than it does in less sunny climates.
+This is where it's worth being direct, because skincare marketing is full of elaborate routines with limited evidence behind most of the individual steps. **The strongest, most consistently evidence-backed intervention for visible skin ageing, by a wide margin, is daily sun protection**, since cumulative ultraviolet exposure is the single biggest driver of wrinkling, pigmentation changes, and loss of skin elasticity over the decades, more so than almost anything else. Given how much sun exposure most men in India get simply from daily commuting and outdoor time, this single step matters more here than it does in less sunny climates.
 
 ### What else has real support
 
@@ -66,7 +66,7 @@ This is where it's worth being direct, because skincare marketing is full of ela
 
 ### A note on cost and access
 
-**A basic routine doesn't need to be expensive**: a simple sunscreen, a mild cleanser, and an ordinary moisturiser from any pharmacy cover the essentials, and dermatologist consultations are available at a wide range of price points across most Indian cities, including through public hospital dermatology departments for men managing costs carefully. The barrier for most men isn't affordability, it's simply not having thought of skin as something worth a few minutes of daily attention.
+**A basic routine doesn't need to be expensive**: a simple sunscreen, a mild cleanser, and an ordinary moisturiser from any pharmacy cover the essentials, and dermatologist consultations are available at a wide range of price points across most cities, including through public hospital dermatology departments for men managing costs carefully. The barrier for most men isn't affordability, it's simply not having thought of skin as something worth a few minutes of daily attention.
 
 ## Frequently Asked Questions
 

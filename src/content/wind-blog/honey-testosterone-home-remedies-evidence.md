@@ -44,7 +44,7 @@ Garlic itself has far better evidence for cardiovascular benefit than for testos
 
 ## Who should be cautious with regular honey intake
 
-**Diabetics and prediabetics** need to treat honey the same way they would any other sugar, since it raises blood glucose in a broadly similar way to table sugar, despite its reputation as a "natural" alternative. **Men managing belly fat or insulin resistance**, a combination increasingly common in Indian men past 40, should be mindful of how much honey they are adding daily, particularly if it is on top of an already sugar-heavy diet. A doctor or dietitian can help work out what amount, if any, fits a particular man's blood sugar goals.
+**Diabetics and prediabetics** need to treat honey the same way they would any other sugar, since it raises blood glucose in a broadly similar way to table sugar, despite its reputation as a "natural" alternative. **Men managing belly fat or insulin resistance**, a combination increasingly common in men in India past 40, should be mindful of how much honey they are adding daily, particularly if it is on top of an already sugar-heavy diet. A doctor or dietitian can help work out what amount, if any, fits a particular man's blood sugar goals.
 
 | Claim | What tradition says | What evidence actually shows |
 |---|---|---|
@@ -73,7 +73,7 @@ Garlic itself has far better evidence for cardiovascular benefit than for testos
 
 **Should I stop a honey-based home remedy before starting testosterone treatment?** Honey itself is unlikely to meaningfully interact with testosterone treatment, but it is still worth mentioning any regular home remedy to the doctor managing treatment, particularly if it affects blood sugar control or is part of a larger mix of ingredients.
 
-Honey has a genuine, well-earned place in Indian kitchens and in a few specific traditional remedies, but testosterone support is not one of the claims the evidence actually backs. A man noticing real fatigue, low libido, or other andropause symptoms is better served by a proper conversation with his doctor than by another spoonful before bed.
+Honey has a genuine, well-earned place in kitchens and in a few specific traditional remedies, but testosterone support is not one of the claims the evidence actually backs. A man noticing real fatigue, low libido, or other andropause symptoms is better served by a proper conversation with his doctor than by another spoonful before bed.
 
 ---
 

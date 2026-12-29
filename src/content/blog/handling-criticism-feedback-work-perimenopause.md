@@ -55,11 +55,11 @@ A manager points out a minor error in your report, phrased mildly, the kind of c
 
 **Writing down your actual response before saying it out loud, even just a few bullet points, can help separate the emotional charge from the substance of what you actually want to say**, so that when you do respond, it reflects your considered judgement rather than the heat of the initial reaction.
 
-## In the Indian Context
+## In everyday life
 
-**Indian workplace culture often places a high premium on composure, particularly for senior or visibly professional women, which can make an intense reaction to feedback feel like a double failure, both the reaction itself and being seen having it.** It helps to remember that a moment of visible emotion, a flushed face, briefly unsteady voice, rarely registers to colleagues with the significance it carries for you internally; most people are focused on their own tasks and unlikely to dwell on it the way you will.
+**Workplace culture often places a high premium on composure, particularly for senior or visibly professional women, which can make an intense reaction to feedback feel like a double failure, both the reaction itself and being seen having it.** It helps to remember that a moment of visible emotion, a flushed face, briefly unsteady voice, rarely registers to colleagues with the significance it carries for you internally; most people are focused on their own tasks and unlikely to dwell on it the way you will.
 
-**Hierarchical workplace structures common in many Indian organisations mean feedback often comes from someone senior, in a setting where pushing back or asking for time to process can feel risky.** A polite, brief request, "may I take a day to reflect on this and follow up," is a professional norm in most contexts and unlikely to be read as defiance, even in more traditional workplace cultures.
+**Hierarchical workplace structures common in many organisations mean feedback often comes from someone senior, in a setting where pushing back or asking for time to process can feel risky.** A polite, brief request, "may I take a day to reflect on this and follow up," is a professional norm in most contexts and unlikely to be read as defiance, even in more traditional workplace cultures.
 
 **If reactions to feedback are affecting your work relationships or your own confidence significantly, and this pattern is showing up alongside other perimenopause symptoms, it is worth mentioning to a doctor or gynaecologist as part of your overall picture.** Treatment options, including hormone therapy, can help stabilise mood and emotional regulation for many women, and connecting with others navigating similar work situations through a space like /community can also help you feel less alone in it.
 

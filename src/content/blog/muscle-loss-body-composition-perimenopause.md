@@ -6,7 +6,7 @@ author: "Ananya Rao"
 tags: ["symptoms", "muscle aches", "lifestyle", "exercise", "weight"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1518310383802-640c2de311b2?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman doing strength training exercise during perimenopause"
+imageAlt: "Woman doing strength training exercise during perimenopause"
 ---
 
 The jar lid that used to twist open easily now needs both hands and a moment of effort. The stairs feel steeper than they should. Clothes fit differently in the middle even when the number on the scale hasn't moved much at all. This isn't in your head, and it isn't simply "getting older" in some vague, unspecified way. It's a real, measurable shift in body composition, less muscle, more fat, and fat that has moved somewhere new, and it's one of the more physically consequential changes of perimenopause that gets far less attention than hot flashes or mood swings.
@@ -19,7 +19,7 @@ The jar lid that used to twist open easily now needs both hands and a moment of 
 <li>Fat tends to redistribute toward the abdomen as oestrogen declines</li>
 <li>The scale can stay the same while body composition shifts significantly underneath</li>
 <li>Cardio alone doesn't preserve muscle the way resistance training does</li>
-<li>Protein needs typically increase at this life stage, often beyond what a standard Indian diet provides by default</li>
+<li>Protein needs typically increase at this life stage, often beyond what a standard diet provides by default</li>
 </ul>
 </div>
 
@@ -63,7 +63,7 @@ The jar lid that used to twist open easily now needs both hands and a moment of 
 
 **Resistance training, two to three times a week, is the single most evidence-backed intervention.** This doesn't require a gym membership; bodyweight exercises, resistance bands, and household-object weights can all provide a meaningful training stimulus, particularly for someone starting from a lower baseline.
 
-**Protein intake typically needs to increase**, both to support muscle repair and because the body becomes somewhat less efficient at using dietary protein for muscle synthesis with age. Many standard Indian diets, particularly vegetarian ones, are lower in protein than what's now recommended at this life stage, making a deliberate effort worthwhile.
+**Protein intake typically needs to increase**, both to support muscle repair and because the body becomes somewhat less efficient at using dietary protein for muscle synthesis with age. Many standard diets, particularly vegetarian ones, are lower in protein than what's now recommended at this life stage, making a deliberate effort worthwhile.
 
 **Adequate calcium and vitamin D also matter alongside muscle**, since bone density is falling in parallel with muscle mass during this transition, and the two are connected: stronger muscles support and stress bone in ways that help maintain density too.
 
@@ -74,13 +74,13 @@ The jar lid that used to twist open easily now needs both hands and a moment of 
 | Resting metabolism slowing | Less muscle mass burns fewer calories at rest | Preserving muscle mass through strength training |
 | Bone density declining | Falls in parallel with oestrogen and muscle loss | Weight-bearing exercise, calcium, vitamin D, doctor-guided screening |
 
-## In the Indian context
+## In everyday life
 
-Protein intake is a genuine gap for many Indian diets, particularly vegetarian ones built heavily around rice, wheat, and lentils in modest portions. Increasing protein doesn't have to mean expensive supplements: dals, paneer, curd, eggs where eaten, sprouts, and soy-based foods can meaningfully raise daily protein intake when portions are deliberately increased, alongside protein-rich snacks like roasted chana or peanuts instead of purely carbohydrate-based ones.
+Protein intake is a genuine gap for many diets, particularly vegetarian ones built heavily around rice, wheat, and lentils in modest portions. Increasing protein doesn't have to mean expensive supplements: dals, paneer, curd, eggs where eaten, sprouts, and soy-based foods can meaningfully raise daily protein intake when portions are deliberately increased, alongside protein-rich snacks like roasted chana or peanuts instead of purely carbohydrate-based ones.
 
-Access to gyms and structured strength training remains uneven across Indian cities and towns, and safety or comfort concerns can also be a real barrier for women exercising in mixed public spaces. Resistance bands, bodyweight routines, and women-only gym sections or timings (increasingly available in many cities) are practical starting points that don't require a large investment.
+Access to gyms and structured strength training remains uneven across cities and towns, and safety or comfort concerns can also be a real barrier for women exercising in mixed public spaces. Resistance bands, bodyweight routines, and women-only gym sections or timings (increasingly available in many cities) are practical starting points that don't require a large investment.
 
-A basic bone density (DEXA) scan, often costing roughly ₹1,500 to ₹3,500 in most Indian cities, is worth discussing with your doctor if you're noticing significant strength loss or have other risk factors, since bone and muscle changes in perimenopause tend to track together.
+A basic bone density (DEXA) scan, often costing roughly ₹1,500 to ₹3,500 in most cities, is worth discussing with your doctor if you're noticing significant strength loss or have other risk factors, since bone and muscle changes in perimenopause tend to track together.
 
 ## Frequently Asked Questions
 

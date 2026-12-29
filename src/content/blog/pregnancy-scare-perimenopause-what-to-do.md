@@ -6,7 +6,7 @@ author: "Divya Krishnan"
 tags: ["pregnancy", "fertility", "contraception", "anxiety", "understanding"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman holding a pregnancy test box, unsure what to do next during a perimenopause pregnancy scare"
+imageAlt: "Woman holding a pregnancy test box, unsure what to do next during a perimenopause pregnancy scare"
 ---
 
 Your period is two weeks late. You have been putting it down to perimenopause for months, irregular cycles are the whole point of this phase, but this time something feels different: tender breasts, unusual nausea, a strange metallic taste. You take a test out of pure anxiety, half expecting a clear negative to confirm what you already believed. Instead, a second line appears, faint or not, and the room tilts a little. If this has just happened to you, or you are worried it might, this is a practical, calm guide to what to actually do next, medically and emotionally, in the hours and days right after a pregnancy scare in your 40s.
@@ -42,7 +42,7 @@ Your period is two weeks late. You have been putting it down to perimenopause fo
 
 **Symptoms overlap almost perfectly.** Fatigue, nausea, breast tenderness, mood swings, and a missed or unusual period are markers of early pregnancy and also textbook perimenopause symptoms. There is no way to distinguish them by feel alone, which is exactly why a scare feels so disorienting: your body is not giving you a clean signal either way.
 
-**Contraception habits often lapse first.** Many Indian women, or their partners, quietly stop using contraception once periods become irregular, assuming reduced fertility means no fertility. This assumption, more than any single biological event, is the leading cause of pregnancy scares (and unintended pregnancies) in this age group.
+**Contraception habits often lapse first.** Many women, or their partners, quietly stop using contraception once periods become irregular, assuming reduced fertility means no fertility. This assumption, more than any single biological event, is the leading cause of pregnancy scares (and unintended pregnancies) in this age group.
 
 **A previous scare or loss makes each new one heavier.** If you have been through this before, whether it resolved as a false alarm, a pregnancy you carried, or a pregnancy loss, the emotional weight of a new scare compounds. That reaction is not overreacting; it reflects real prior experience.
 
@@ -84,11 +84,11 @@ A pregnancy scare tends to land on both people in a relationship as fear, but it
 
 Reach out the same day, not "when you get a chance," if any of the following apply: a positive test alongside sharp or one-sided pelvic pain, any amount of bleeding with a positive test, a positive test and you are on any regular medication your doctor has not cleared for possible pregnancy, or you simply cannot get clarity from home testing after a few days and the not-knowing is affecting your sleep or functioning. None of these need you to have it figured out first; that is what the appointment is for.
 
-## In the Indian Context
+## In everyday life
 
-Many Indian women in their 40s describe a specific kind of quiet embarrassment around a pregnancy scare at this age, a sense that they "should have known better" or that friends and family would find it faintly ridiculous rather than genuinely frightening. It is neither. It is a predictable consequence of biology that most women are simply never told about clearly: that irregular periods are not the same as infertility, and that contraception needs to continue until a doctor has confirmed menopause, not until periods "seem to have stopped."
+Many women in India in their 40s describe a specific kind of quiet embarrassment around a pregnancy scare at this age, a sense that they "should have known better" or that friends and family would find it faintly ridiculous rather than genuinely frightening. It is neither. It is a predictable consequence of biology that most women are simply never told about clearly: that irregular periods are not the same as infertility, and that contraception needs to continue until a doctor has confirmed menopause, not until periods "seem to have stopped."
 
-Diagnostic labs in most Indian cities and towns now offer walk-in blood hCG testing without a prescription, typically same-day, and results are usually available within a few hours, which is faster and more decisive than most women expect. If cost is a concern, government hospitals and many diagnostic chains offer this test at a modest price (commonly in the ₹200 to ₹500 range, though it varies by city and lab), well within reach for a same-day answer rather than days of uncertainty. If you would like a structured way to understand where you are in this transition more generally, [our free symptom check](/quiz) can help you make sense of your cycle pattern, and [our community](/community) is a place where other women who have been through exactly this moment share how they handled it.
+Diagnostic labs in most cities and towns now offer walk-in blood hCG testing without a prescription, typically same-day, and results are usually available within a few hours, which is faster and more decisive than most women expect. If cost is a concern, government hospitals and many diagnostic chains offer this test at a modest price (commonly in the ₹200 to ₹500 range, though it varies by city and lab), well within reach for a same-day answer rather than days of uncertainty. If you would like a structured way to understand where you are in this transition more generally, [our free symptom check](/quiz) can help you make sense of your cycle pattern, and [our community](/community) is a place where other women who have been through exactly this moment share how they handled it.
 
 ## Frequently Asked Questions
 

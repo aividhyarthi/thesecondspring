@@ -8,7 +8,7 @@ tags: ["anovulation", "hormones", "perimenopause", "ovulation"]
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1558017487-06bf9f82613a?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman looking thoughtful while reviewing health information on a tablet"
+imageAlt: "Woman looking thoughtful while reviewing health information on a tablet"
 ---
 
 You still get your period. It might be irregular, heavier than it used to be, or arrive at unexpected times, but it comes. So surely you're still ovulating?
@@ -52,7 +52,7 @@ Anovulation does reduce fertility significantly, but it does not eliminate the p
 > "I was 44 and my periods were coming every 21 days and getting heavier every time. My doctor kept telling me my AMH levels were fine and I was 'definitely still ovulating.' But no one told me that an AMH test tells you about egg reserve, not whether you actually ovulated this month. I found out about anovulation from a women's health article and finally had a conversation with a gynaecologist who actually understood what was happening."
 > Priya, 46, Pune
 
-## The Indian Context: A Diagnosis Frequently Missed
+## Everyday life: A Diagnosis Frequently Missed
 
 In India, anovulation during perimenopause is almost never discussed with patients. Many women are reassured that because they are "still getting periods," everything must be functioning normally.
 
@@ -68,7 +68,7 @@ If anovulation is causing significant symptoms (particularly heavy bleeding) the
 - **The levonorgestrel IUD (LNG-IUS)**: A hormonal intrauterine system that releases a small amount of levonorgestrel locally into the uterus. It dramatically reduces heavy bleeding and is one of the most effective treatments available. It is available in India at many gynaecology clinics.
 - **Hormonal treatment for perimenopause**: Full HRT that includes both oestrogen and progesterone can address the underlying hormonal fluctuations.
 
-It is also worth having thyroid function checked, hypothyroidism is common in Indian women and can mimic or worsen anovulatory patterns.
+It is also worth having thyroid function checked, hypothyroidism is common in women and can mimic or worsen anovulatory patterns.
 
 ## Key Takeaways
 

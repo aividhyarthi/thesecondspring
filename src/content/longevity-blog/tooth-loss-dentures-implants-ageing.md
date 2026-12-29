@@ -26,7 +26,7 @@ A missing back molar rarely feels urgent. It does not hurt, the gap is not very 
 
 ## Why do people lose teeth as they age in the first place?
 
-**Gum disease is the single biggest cause of tooth loss in adults, more so than cavities for most people past midlife.** When periodontal disease is left untreated for years, it gradually destroys the bone and connective tissue that hold a tooth in place, eventually causing the tooth to loosen and, without treatment, to be lost. **Decades of wear, old fillings and crowns reaching the end of their life, and untreated decay contribute too**, and the combined effect is that by their 60s and 70s, a meaningful proportion of Indian adults are living with at least one missing tooth, often several, frequently without having sought replacement.
+**Gum disease is the single biggest cause of tooth loss in adults, more so than cavities for most people past midlife.** When periodontal disease is left untreated for years, it gradually destroys the bone and connective tissue that hold a tooth in place, eventually causing the tooth to loosen and, without treatment, to be lost. **Decades of wear, old fillings and crowns reaching the end of their life, and untreated decay contribute too**, and the combined effect is that by their 60s and 70s, a meaningful proportion of adults in India are living with at least one missing tooth, often several, frequently without having sought replacement.
 
 ## Does losing "just one tooth" really matter that much?
 

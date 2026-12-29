@@ -7,7 +7,7 @@ tags: ["andropause", "ageing", "testosterone", "late-onset hypogonadism", "midli
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "An Indian man in his fifties looking thoughtfully out a window"
+imageAlt: "A man in his fifties looking thoughtfully out a window"
 ---
 
 A 43 year old who notices he is slower to recover after a weekend cricket match is dealing with a different reality than a 61 year old managing joint stiffness and a changed relationship with his own body. Both can be experiencing andropause related changes, but the symptoms and the right response are not identical.
@@ -71,7 +71,7 @@ Andropause is not a single event like the sharper hormonal drop-off some women e
 
 **In your 50s, it becomes more important to actually test rather than guess.** This is the decade where symptoms are concrete enough that a man deserves a real conversation with a doctor and a blood test, not just reassurance to "manage stress better." If levels are genuinely low and symptoms are significant, testosterone replacement therapy (TRT) becomes a reasonable topic to discuss, alongside its risks and monitoring requirements.
 
-**In your 60s, coordination with other specialists matters.** A urologist may weigh in on prostate health, a cardiologist on heart risk, and treatment decisions get made as part of a bigger picture rather than in isolation. Indian families often have an adult child involved in these appointments by this stage, and that support can genuinely help.
+**In your 60s, coordination with other specialists matters.** A urologist may weigh in on prostate health, a cardiologist on heart risk, and treatment decisions get made as part of a bigger picture rather than in isolation. Families often have an adult child involved in these appointments by this stage, and that support can genuinely help.
 
 **Cost is a real factor at every stage in India.** A basic testosterone panel can run from a few hundred to around two thousand rupees depending on the city and lab, while ongoing TRT monitoring adds recurring costs worth discussing openly with your doctor before starting treatment.
 

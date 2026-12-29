@@ -7,7 +7,7 @@ tags: ["nutrition", "sensory health", "healthy ageing", "longevity", "preventive
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1742281257707-0c7f7e5ca9c6?w=1200&h=675&fit=crop&q=80"
-imageAlt: "An older adult tasting food while cooking in an Indian kitchen"
+imageAlt: "An older adult tasting food while cooking in a kitchen"
 ---
 
 If your mother's dal suddenly tastes less vivid than you remember it, or you find yourself reaching for the salt shaker more often than you used to, you are noticing something real. Taste perception changes gradually with age, and while it rarely gets the attention that vision or hearing changes do, it has a genuine effect on appetite, nutrition, and even the pleasure of eating, which matters a great deal for long-term health.
@@ -54,7 +54,7 @@ Gradual, mild changes in taste intensity over years are a normal and expected pa
 
 ## What actually helps restore flavour without relying on extra salt or sugar?
 
-**Lean on aromatic spices and herbs rather than salt.** Indian cooking has a natural advantage here: ingredients like ginger, garlic, curry leaves, coriander, mint, black pepper, and a well-tempered tadka add genuine complexity and aroma to a dish without needing extra salt to make it taste satisfying. Increasing these, rather than the salt shaker, is a simple and effective adjustment.
+**Lean on aromatic spices and herbs rather than salt.** cooking has a natural advantage here: ingredients like ginger, garlic, curry leaves, coriander, mint, black pepper, and a well-tempered tadka add genuine complexity and aroma to a dish without needing extra salt to make it taste satisfying. Increasing these, rather than the salt shaker, is a simple and effective adjustment.
 
 **Pay attention to texture and temperature, not just seasoning.** A varied texture (a crunchy topping on a soft dal, a contrast of textures in a thali) and serving food at the right temperature (many aroma compounds are more perceptible when food is warm rather than lukewarm) both meaningfully improve how satisfying a meal feels, independent of how much salt or sugar it contains.
 

@@ -3,9 +3,9 @@
    Loaded by every layout; deliberately overrides the old per-template styles
    so the site reads as one considered publication, not three templates. */
 :root {
-  --ts-paper: #FBF6EF;
+  --ts-paper: #FFFFFF;
   --ts-paper-2: #F5F5F5;
-  --ts-ink: #2A2320;
+  --ts-ink: #14212E;
   --ts-ink-soft: #555555;
   --ts-line: #DDDDDD;
   --ts-her: #111111;      /* clay / kumkum */

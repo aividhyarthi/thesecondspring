@@ -9,7 +9,7 @@ image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=67
 imageAlt: "A woman pausing amid Diwali decorations and cleaning supplies at home, representing the fatigue of preparing the house for Diwali during perimenopause"
 ---
 
-The mithai and kitchen marathon get their own kind of dread, and the crowded markets get theirs, but there's a third Diwali task that quietly exhausts a lot of women in perimenopause and rarely gets its own conversation: getting the actual house ready. The deep clean that starts weeks before, the diyas and lights and rangoli, and then the day itself, door open all afternoon, a steady stream of visitors expecting tea, sweets, and a house that looks its festive best. None of it is optional in most Indian households, and all of it lands differently when your energy, patience, and temperature regulation have all shifted at once.
+The mithai and kitchen marathon get their own kind of dread, and the crowded markets get theirs, but there's a third Diwali task that quietly exhausts a lot of women in perimenopause and rarely gets its own conversation: getting the actual house ready. The deep clean that starts weeks before, the diyas and lights and rangoli, and then the day itself, door open all afternoon, a steady stream of visitors expecting tea, sweets, and a house that looks its festive best. None of it is optional in most households, and all of it lands differently when your energy, patience, and temperature regulation have all shifted at once.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -51,7 +51,7 @@ The mithai and kitchen marathon get their own kind of dread, and the crowded mar
 
 **Scaling back one specific element is more sustainable than trying to power through everything at the same intensity as previous years.** That might mean shortening the open-house window, asking one or two family members to co-host so the door and refreshments aren't solely your responsibility, or simplifying the sweets to bought rather than homemade this year without treating it as a failure. Most guests remember the warmth of a visit far more than the complexity of the spread, a scaled-back but calm hosting experience usually lands better than an exhausted, snappish one built on an unsustainable standard.
 
-## In the Indian Context
+## In everyday life
 
 **Diwali home preparation carries real social weight, a house that isn't cleaned, lit, and ready by the day itself can draw comment from visiting relatives**, which makes it harder to simply opt out of the standard than it might sound from the outside. **The eldest woman of the household, or the primary homemaker, is usually assumed to be managing all three layers, cleaning, decorating, and hosting, without much acknowledgment of the load that represents**, especially in a joint family where visiting relatives expect a consistent standard year after year. **It's a reasonable and increasingly common adjustment to say directly to family, "I need help with the cleaning this year," or "let's keep the open house to a shorter window,"** rather than absorbing the full load silently and arriving at the festival itself already depleted. **If Diwali-season fatigue is compounding an already difficult stretch of perimenopause symptoms**, it's worth mentioning to your gynaecologist as part of your overall picture, since festival-season strain is a real, recognised trigger for symptom flares, not something separate from your medical care.
 

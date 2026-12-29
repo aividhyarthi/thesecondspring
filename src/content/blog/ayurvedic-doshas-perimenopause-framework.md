@@ -1,15 +1,15 @@
 ---
 title: "Ayurvedic Doshas and Perimenopause: Does the Framework Hold Up?"
-description: "Vata, pitta, and kapha are often invoked to explain perimenopause symptoms in Indian households. Here is what the dosha framework actually claims, and how it holds up against what we know hormonally."
+description: "Vata, pitta, and kapha are often invoked to explain perimenopause symptoms in households. Here is what the dosha framework actually claims, and how it holds up against what we know hormonally."
 pubDate: 2026-09-22T02:17:29Z
 author: "Kavita Menon"
 tags: ["natural remedies", "ayurveda", "india", "stress"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman in a calm morning setting, representing Ayurvedic wellness practices during perimenopause"
+imageAlt: "Woman in a calm morning setting, representing Ayurvedic wellness practices during perimenopause"
 ---
 
-If you have grown up around Ayurveda, even casually, you have probably heard perimenopause described in the language of doshas long before you heard the word "oestrogen." An aunt might say your vata is "aggravated," explaining the sleeplessness and anxiety. A practitioner might tell you your pitta is "high," pointing to the hot flashes and irritability. It is a familiar vocabulary in many Indian homes, and it can feel more intuitive than a hormone panel. But does the dosha framework actually map onto what is happening in your body during perimenopause, or is it doing something else entirely?
+If you have grown up around Ayurveda, even casually, you have probably heard perimenopause described in the language of doshas long before you heard the word "oestrogen." An aunt might say your vata is "aggravated," explaining the sleeplessness and anxiety. A practitioner might tell you your pitta is "high," pointing to the hot flashes and irritability. It is a familiar vocabulary in many homes, and it can feel more intuitive than a hormone panel. But does the dosha framework actually map onto what is happening in your body during perimenopause, or is it doing something else entirely?
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -60,13 +60,13 @@ If you have grown up around Ayurveda, even casually, you have probably heard per
 
 ## Should You Use the Framework at All?
 
-**If the dosha language helps you organise self-care, structure your day, and feel more oriented in a confusing transition, there is no strong reason to abandon it, provided you hold it as a lifestyle lens, not a diagnostic one.** Many Indian women find it genuinely comforting, familiar, and useful for building routine, especially when a family member or trusted practitioner uses it to guide practical suggestions like sleep timing, warm food, and oil massage.
+**If the dosha language helps you organise self-care, structure your day, and feel more oriented in a confusing transition, there is no strong reason to abandon it, provided you hold it as a lifestyle lens, not a diagnostic one.** Many women find it genuinely comforting, familiar, and useful for building routine, especially when a family member or trusted practitioner uses it to guide practical suggestions like sleep timing, warm food, and oil massage.
 
 **Where it becomes a problem is if it delays or replaces appropriate medical evaluation.** If you are having heavy or irregular bleeding, disruptive hot flashes, or mood symptoms significant enough to affect your daily functioning, "balancing vata" is not a substitute for seeing a gynaecologist and understanding what is hormonally happening, and potentially discussing evidence-based treatment like hormone therapy alongside any lifestyle approach you choose.
 
-## In the Indian Context
+## In everyday life
 
-**Dosha language is deeply woven into everyday Indian conversation about health, often used loosely by family members who are not trained Ayurvedic practitioners themselves.** "Your vata is high" can mean anything from a genuinely considered observation to a casual guess, so it is worth distinguishing between a qualified, BAMS-trained Ayurvedic practitioner's individualised assessment and a relative's well-meaning generalisation, since the two carry very different weight.
+**Dosha language is deeply woven into everyday conversation about health, often used loosely by family members who are not trained Ayurvedic practitioners themselves.** "Your vata is high" can mean anything from a genuinely considered observation to a casual guess, so it is worth distinguishing between a qualified, BAMS-trained Ayurvedic practitioner's individualised assessment and a relative's well-meaning generalisation, since the two carry very different weight.
 
 **Many women in India end up navigating both systems simultaneously, an Ayurvedic practitioner and a gynaecologist, sometimes without either fully knowing what the other has recommended.** Telling both practitioners what the other has suggested, particularly around herbs or supplements, matters for safety, since interactions between Ayurvedic preparations and prescribed medication, including hormone therapy, are not always well studied.
 
@@ -83,7 +83,7 @@ No. Dosha assessment is not a diagnostic tool for perimenopause staging. Blood t
 **Is it wrong to use Ayurvedic dosha-based advice alongside hormone therapy?**
 Not inherently, but you should tell both your gynaecologist and any Ayurvedic practitioner about everything you are taking or doing, since some herbal recommendations can interact with medication, and neither professional can advise you safely without the full picture.
 
-**Why do so many Indian women find the dosha framework helpful even without scientific proof?**
+**Why do so many women find the dosha framework helpful even without scientific proof?**
 It offers a familiar, culturally resonant vocabulary and a structured way to think about routine, food, and self-care, which can genuinely support wellbeing even when the underlying theory has not been validated the way hormonal science has. Comfort and usefulness are not the same claim as biological proof, and it is fine to value the framework for the former.
 
 **Should I ask my doctor about doshas during a consultation?**

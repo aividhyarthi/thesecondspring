@@ -60,9 +60,9 @@ Anger that arrives out of nowhere, over something small, and burns far hotter th
 | Lifestyle measures (sleep, exercise, stress reduction) | Reasonable supporting evidence, helps manage intensity | A sensible addition regardless of other treatment choices |
 | Homeopathy | No strong clinical trial evidence specific to this symptom | Can be tried alongside medical care, never as a replacement |
 
-## In the Indian Context
+## In everyday life
 
-**Many Indian families have longstanding trust in homeopathy, and a homeopathic consultation is often less expensive and quicker to access than a mental health or gynaecology appointment, particularly outside major cities**, which is a genuine and understandable reason it is often tried first. The practical adjustment worth making is sequencing: raising this symptom with your doctor or gynaecologist first, or alongside, rather than only after homeopathy, means you also have access to the options with stronger direct evidence from the start.
+**Many families have longstanding trust in homeopathy, and a homeopathic consultation is often less expensive and quicker to access than a mental health or gynaecology appointment, particularly outside major cities**, which is a genuine and understandable reason it is often tried first. The practical adjustment worth making is sequencing: raising this symptom with your doctor or gynaecologist first, or alongside, rather than only after homeopathy, means you also have access to the options with stronger direct evidence from the start.
 
 **If anger has started affecting your marriage, your relationship with your children, or your standing at work, that impact is worth naming clearly to your doctor rather than managing alone or minimising as "just stress."** [Our free symptom check](/quiz) can help you put this and other symptoms into words for that conversation, and [our community](/community) is a space where many women share how they have navigated this particular symptom, including what combination of approaches has actually helped them.
 

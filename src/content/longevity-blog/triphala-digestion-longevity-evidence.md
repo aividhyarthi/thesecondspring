@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1775433205046-86e060feff06?w=1200&h=67
 imageAlt: "Dried herbal fruit powders used in traditional Ayurvedic preparations, arranged on a wooden surface"
 ---
 
-Few Ayurvedic formulations are as widely recognised in Indian households as triphala. Many people grew up with an older relative keeping a jar of it in the kitchen, taken as a nightly ritual "for digestion" without much further explanation. It has also, in recent years, attracted genuine scientific interest, not just traditional use, which makes it a useful case study in where Ayurveda and modern evidence actually meet, and where they still diverge.
+Few Ayurvedic formulations are as widely recognised in households as triphala. Many people grew up with an older relative keeping a jar of it in the kitchen, taken as a nightly ritual "for digestion" without much further explanation. It has also, in recent years, attracted genuine scientific interest, not just traditional use, which makes it a useful case study in where Ayurveda and modern evidence actually meet, and where they still diverge.
 
 This article looks at what triphala is, what traditional Ayurvedic texts say about it, what current research actually supports, and how to think about using it sensibly within a modern healthcare approach rather than as a replacement for one.
 
@@ -28,9 +28,9 @@ This article looks at what triphala is, what traditional Ayurvedic texts say abo
 
 ## What exactly is triphala, and where does it come from?
 
-**Triphala literally means "three fruits" in Sanskrit, referring to a powdered blend of amla, bibhitaki, and haritaki, three dried fruits native to the Indian subcontinent.** It has a long history in classical Ayurvedic texts, where it is described as a rasayana, a rejuvenating formulation believed to support overall vitality, with digestion as one of its most consistently described uses.
+**Triphala literally means "three fruits" in Sanskrit, referring to a powdered blend of amla, bibhitaki, and haritaki, three dried fruits native to the subcontinent.** It has a long history in classical Ayurvedic texts, where it is described as a rasayana, a rejuvenating formulation believed to support overall vitality, with digestion as one of its most consistently described uses.
 
-**Traditionally, it is taken as a fine powder mixed with warm water, often at night before bed, with the stated aim of supporting regular, comfortable bowel movement by the next morning.** This nightly ritual use is probably the most familiar form for many Indian households, though triphala also appears in other classical preparations and combinations.
+**Traditionally, it is taken as a fine powder mixed with warm water, often at night before bed, with the stated aim of supporting regular, comfortable bowel movement by the next morning.** This nightly ritual use is probably the most familiar form for many households, though triphala also appears in other classical preparations and combinations.
 
 ## What does Ayurveda say triphala actually does?
 

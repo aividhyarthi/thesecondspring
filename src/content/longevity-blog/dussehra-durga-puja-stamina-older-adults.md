@@ -43,7 +43,7 @@ This isn't about doing less. It's about spreading the same enjoyment across the 
 
 ## Managing the crowds: what about immersion processions and crushes?
 
-**Durga Puja immersion processions are among the densest crowd situations in the Indian festival calendar, and the slow pace of a procession means you can be standing in a packed crowd for far longer than you'd expect.** For anyone with a heart condition, breathing difficulty, or balance concerns, watching the immersion from a slight distance, or choosing a quieter ghat and a later time slot once the initial rush has passed, is a reasonable and genuinely sensible adjustment, not something to feel you're missing out on.
+**Durga Puja immersion processions are among the densest crowd situations in the festival calendar, and the slow pace of a procession means you can be standing in a packed crowd for far longer than you'd expect.** For anyone with a heart condition, breathing difficulty, or balance concerns, watching the immersion from a slight distance, or choosing a quieter ghat and a later time slot once the initial rush has passed, is a reasonable and genuinely sensible adjustment, not something to feel you're missing out on.
 
 **Footwear matters more than it gets credit for.** Festive footwear, especially heeled sandals, is a common cause of twisted ankles and blisters during long evenings of standing and walking on uneven pandal routes. A comfortable, closed, flat shoe that still looks presentable is worth prioritising over a purely decorative choice.
 

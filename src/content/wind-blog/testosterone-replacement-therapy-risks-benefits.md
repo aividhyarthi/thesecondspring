@@ -7,7 +7,7 @@ tags: ["testosterone replacement therapy", "TRT", "andropause", "late-onset hypo
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Middle-aged Indian man in conversation with his doctor in a consultation room"
+imageAlt: "Middle-aged man in conversation with his doctor in a consultation room"
 ---
 
 Somewhere between the WhatsApp forwards promising a "hormone fix" and the doctor who dismisses every complaint as "normal ageing," there's an actual, evidence-based answer about testosterone replacement therapy (TRT). It isn't a miracle, and it isn't nothing. It's a real medical treatment with real benefits for the right patient, and real risks that deserve a straight explanation rather than either extreme.
@@ -54,7 +54,7 @@ For men who genuinely have LOH, TRT has reasonably strong evidence behind severa
 
 This is the part that gets skipped in marketing material and overstated in alarmist WhatsApp forwards alike. The honest middle ground looks like this:
 
-**Fertility suppression is a genuine and common effect.** TRT signals the brain to reduce its own hormone production, which shrinks the testes and lowers sperm production. This matters significantly for a man who still wants biological children, a conversation many Indian men in joint families with expectations around a second child don't think to raise until it's too late.
+**Fertility suppression is a genuine and common effect.** TRT signals the brain to reduce its own hormone production, which shrinks the testes and lowers sperm production. This matters significantly for a man who still wants biological children, a conversation many men in joint families with expectations around a second child don't think to raise until it's too late.
 
 **Elevated red blood cell count (polycythemia) is a monitored risk.** Testosterone can thicken the blood, raising the risk of clots if left unchecked, which is why regular blood tests are required throughout treatment, not just before starting.
 

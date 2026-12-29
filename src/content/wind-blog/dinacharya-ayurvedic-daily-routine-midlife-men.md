@@ -7,7 +7,7 @@ tags: ["Ayurveda", "dinacharya", "daily routine", "sleep", "energy", "testostero
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man on a calm morning walk outdoors at sunrise"
+imageAlt: "A midlife man on a calm morning walk outdoors at sunrise"
 ---
 
 A common pattern in midlife is a day with no real shape: waking late and rushed, skipping breakfast or eating it at the desk, working through irregular meal times, and going to bed long after the body is actually ready to sleep. Ayurveda has a specific concept for the opposite of this, dinacharya, a structured daily routine built around the body's natural rhythms, and it is getting renewed attention from men looking for something to steady their energy that does not involve a pill or a procedure.
@@ -54,7 +54,7 @@ A common pattern in midlife is a day with no real shape: waking late and rushed,
 </div>
 </div>
 
-## Is it realistic for a working Indian man to actually follow?
+## Is it realistic for a working man to actually follow?
 
 **A rigid, textbook version of dinacharya, including pre-dawn waking and formal oil massage every day, is not realistic for most men balancing a full-time job, a commute, and family responsibilities, and it does not need to be followed that strictly to get the likely benefit.** The parts with the strongest supporting evidence, sleep consistency, morning activity, and regular meal timing, are also the most achievable for someone with a conventional work schedule, and they can be adopted gradually rather than all at once.
 

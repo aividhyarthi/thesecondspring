@@ -7,7 +7,7 @@ tags: ["decision fatigue", "brain fog", "cognitive load", "testosterone", "andro
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man staring at a restaurant menu, looking overwhelmed by the number of choices"
+imageAlt: "A midlife man staring at a restaurant menu, looking overwhelmed by the number of choices"
 ---
 
 Sanjay, 47, noticed it first at a restaurant: he stared at a menu he'd have ordered from without a thought a few years earlier, and simply couldn't decide. It wasn't the menu, it was everything that day, what shirt to wear, which email to answer first, whether to take the highway or the service road. By evening he felt like he'd run a marathon of choices, none of them individually hard, all of them somehow exhausting. If ordinary daily decisions have started to feel heavier than they should, you're describing something real, not just a bad week.

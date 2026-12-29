@@ -3,11 +3,11 @@ title: "Why Spicy and Oily Food Hits Harder After 40: What Changes in Digestion,
 description: "The same plate of chole bhature or a fiery curry that never bothered you at 25 can leave you bloated, refluxy, or wide awake at 2am after 40. Here is what actually changes in digestion, and how to keep enjoying the food you love."
 pubDate: 2026-09-23T02:17:42Z
 author: "Priya Nair"
-tags: ["digestive health", "nutrition", "Indian diet", "healthy ageing", "longevity"]
+tags: ["digestive health", "nutrition", "Diet", "healthy ageing", "longevity"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1775433205046-86e060feff06?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Vendor selling colorful traditional spices and cooking oils at an Indian market"
+imageAlt: "Vendor selling colorful traditional spices and cooking oils at a market"
 ---
 
 There is a particular kind of betrayal in eating the exact same plate of pani puri or mutton curry you have eaten for thirty years, and getting punished for it at midnight with heartburn, bloating, or a stomach that simply refuses to settle. Most people assume they have just become "sensitive" with age, or blame a specific dish. What is actually happening is a genuine, well-documented shift in how the digestive system handles fat and spice as it gets older, and understanding it makes the discomfort far easier to manage without giving up the food itself.
@@ -50,9 +50,9 @@ There is a particular kind of betrayal in eating the exact same plate of pani pu
 | Reduced bile efficiency | Oily food harder to digest, more discomfort | Moderating fried food, not eliminating all fat |
 | Shifting gut microbiome | Variable bloating and tolerance | Regular curd, fibre-rich foods, staying hydrated |
 
-## Does this mean giving up spicy, oily Indian food altogether?
+## Does this mean giving up spicy, oily food altogether?
 
-**Not at all, and for most people that would be an unnecessary sacrifice.** The goal is adjusting how and when you eat rich food, not eliminating it, since spice and healthy cooking fats also carry genuine nutritional and cultural value. **Smaller portions of a rich dish, eaten earlier in the day rather than right before bed, digest far more comfortably than the same dish eaten late at night in a large quantity.** Pairing a heavy meal with curd, a glass of buttermilk (chaas), or a small serving of jeera or ajwain water, traditional Indian digestive aids with some genuine supportive evidence for gas and bloating, can meaningfully ease the load without changing the meal itself.
+**Not at all, and for most people that would be an unnecessary sacrifice.** The goal is adjusting how and when you eat rich food, not eliminating it, since spice and healthy cooking fats also carry genuine nutritional and cultural value. **Smaller portions of a rich dish, eaten earlier in the day rather than right before bed, digest far more comfortably than the same dish eaten late at night in a large quantity.** Pairing a heavy meal with curd, a glass of buttermilk (chaas), or a small serving of jeera or ajwain water, traditional digestive aids with some genuine supportive evidence for gas and bloating, can meaningfully ease the load without changing the meal itself.
 
 <div class="ig">
 <div class="ig-head">SIGNALS YOUR GUT IS SENDING</div>
@@ -81,7 +81,7 @@ Some people find probiotic-rich foods like curd genuinely helpful for bloating, 
 **Is it normal to need to eat dinner earlier as I get older?**
 Many people find that eating dinner at least two to three hours before lying down significantly reduces reflux and next-morning discomfort, which lines up with how gastric emptying slows with age. It is a reasonable, low-cost habit to try if late, heavy dinners have started disagreeing with you.
 
-None of this means resigning yourself to bland food for the rest of your life. A slightly more thoughtful approach to portion size, timing, and pairing lets most people keep enjoying the spicy, oily food that is such a central part of Indian eating, just on terms their digestion after 40 can actually keep up with.
+None of this means resigning yourself to bland food for the rest of your life. A slightly more thoughtful approach to portion size, timing, and pairing lets most people keep enjoying the spicy, oily food that is such a central part of eating, just on terms their digestion after 40 can actually keep up with.
 
 ---
 

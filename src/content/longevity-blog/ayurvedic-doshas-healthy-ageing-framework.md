@@ -1,6 +1,6 @@
 ---
 title: "Ayurvedic Doshas and Healthy Ageing: Does the Framework Hold Up?"
-description: "Vata, pitta, and kapha shape how many Indians think about their bodies and ageing. Here is what the dosha framework actually claims, and how it holds up against modern evidence."
+description: "Vata, pitta, and kapha shape how many people in India think about their bodies and ageing. Here is what the dosha framework actually claims, and how it holds up against modern evidence."
 pubDate: 2026-09-19T11:08:00Z
 author: "Rajesh Kumar"
 tags: ["Ayurveda", "healthy ageing", "longevity", "traditional practices", "preventive health"]
@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1775433205046-86e060feff06?w=1200&h=67
 imageAlt: "Ayurvedic herbs, oils, and wooden implements arranged on a table"
 ---
 
-"You're a pitta type, that's why you get so irritable in summer." "My joints ache more now, my vata must be increasing with age." If you grew up in an Indian household, chances are you have heard the language of doshas used to explain everything from digestion to temperament to why grandparents seem to feel the cold more than they used to. Vata, pitta, and kapha form one of Ayurveda's most recognisable ideas, and specifically claim that ageing itself follows a predictable dosha pattern. Does that framework actually hold up when you look closely at it?
+"You're a pitta type, that's why you get so irritable in summer." "My joints ache more now, my vata must be increasing with age." If you grew up in a household, chances are you have heard the language of doshas used to explain everything from digestion to temperament to why grandparents seem to feel the cold more than they used to. Vata, pitta, and kapha form one of Ayurveda's most recognisable ideas, and specifically claim that ageing itself follows a predictable dosha pattern. Does that framework actually hold up when you look closely at it?
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>

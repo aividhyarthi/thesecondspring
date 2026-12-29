@@ -9,7 +9,7 @@ image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&h=67
 imageAlt: "Dried herbs and a mortar and pestle, representing traditional Ayurvedic preparations like shankhpushpi"
 ---
 
-Somewhere between the third time you forget why you walked into the kitchen and the night you lie awake replaying a conversation from 2014, a lot of Indian women end up back at the same family medicine cabinet shelf, looking for the small bottle of shankhpushpi syrup that an older relative once swore by for "mental tiredness." It is one of Ayurveda's oldest and most widely recommended herbs for the mind, sold everywhere from neighbourhood pharmacies to large Ayurvedic chains, usually pitched at students before exams and, later in life, at anyone whose memory and calm seem to be slipping. Whether it has anything to offer the specific, hormonally driven brain fog and anxiety of perimenopause is a separate question from its long tradition of use.
+Somewhere between the third time you forget why you walked into the kitchen and the night you lie awake replaying a conversation from 2014, a lot of women in India end up back at the same family medicine cabinet shelf, looking for the small bottle of shankhpushpi syrup that an older relative once swore by for "mental tiredness." It is one of Ayurveda's oldest and most widely recommended herbs for the mind, sold everywhere from neighbourhood pharmacies to large Ayurvedic chains, usually pitched at students before exams and, later in life, at anyone whose memory and calm seem to be slipping. Whether it has anything to offer the specific, hormonally driven brain fog and anxiety of perimenopause is a separate question from its long tradition of use.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -52,7 +52,7 @@ Somewhere between the third time you forget why you walked into the kitchen and 
 
 **Other common contributors deserve a look before assuming it is "just" perimenopause.** Thyroid dysfunction, poor sleep, iron deficiency, and anxiety or depression unrelated to hormones can all worsen cognitive symptoms and are worth ruling out with your doctor, especially if brain fog or anxiety is affecting your work or daily functioning significantly.
 
-## In the Indian context
+## In everyday life
 
 **Shankhpushpi syrup is inexpensive and widely available, often ₹100 to ₹250 for a bottle, which makes it an easy, low-commitment first step for many families before considering anything else.** Because of the species-identity issue mentioned earlier, buying from an established Ayurvedic pharmacy or brand with transparent sourcing, rather than an unbranded product, at least improves your odds of a genuine, consistent formulation, though it will not guarantee a clinical effect.
 

@@ -1,34 +1,34 @@
 ---
-title: "Fibre and Gut Health for Longevity: How Much Indian Adults Actually Need"
-description: "Most Indian adults eat well under the fibre their gut and metabolism actually need, even on a traditionally plant-heavy diet. Here is the realistic daily target, and how to close the gap with food first."
+title: "Fibre and Gut Health for Longevity: How Much Adults Actually Need"
+description: "Most adults eat well under the fibre their gut and metabolism actually need, even on a traditionally plant-heavy diet. Here is the realistic daily target, and how to close the gap with food first."
 pubDate: 2026-10-02T02:18:45Z
 author: "Priya Nair"
-tags: ["fibre", "gut health", "nutrition", "Indian diet", "digestive health"]
+tags: ["fibre", "gut health", "nutrition", "Diet", "digestive health"]
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1742281257707-0c7f7e5ca9c6?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Whole grains, lentils, and fresh vegetables arranged on a kitchen counter, representing high-fibre Indian foods"
+imageAlt: "Whole grains, lentils, and fresh vegetables arranged on a kitchen counter, representing high-fibre foods"
 ---
 
-A diet built around dal, vegetables, and whole grains sounds like it should deliver plenty of fibre without anyone trying very hard. In practice, a lot of Indian adults fall well short of what their gut actually needs, largely because refined atta, polished rice, and fruit juice have quietly replaced some of the fibre-rich staples an older generation ate without thinking about it. The gap matters more after 40, when gut transit slows, blood sugar control gets less forgiving, and cholesterol tends to creep upward.
+A diet built around dal, vegetables, and whole grains sounds like it should deliver plenty of fibre without anyone trying very hard. In practice, a lot of adults fall well short of what their gut actually needs, largely because refined atta, polished rice, and fruit juice have quietly replaced some of the fibre-rich staples an older generation ate without thinking about it. The gap matters more after 40, when gut transit slows, blood sugar control gets less forgiving, and cholesterol tends to creep upward.
 
 This isn't a case for extreme dietary overhaul or counting grams at every meal. It's a case for knowing what a realistic target actually looks like, and which everyday swaps close most of the gap without turning your kitchen upside down.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Most Indian adults need around 25 to 35 grams of fibre a day, and surveys suggest the typical intake is closer to half that. Whole grains instead of refined ones, keeping the skin on fruits and vegetables, and adding one extra serving of legumes most days usually closes the gap without any special products.</p>
+<p>Most adults in India need around 25 to 35 grams of fibre a day, and surveys suggest the typical intake is closer to half that. Whole grains instead of refined ones, keeping the skin on fruits and vegetables, and adding one extra serving of legumes most days usually closes the gap without any special products.</p>
 <ul>
 <li>Adult daily fibre targets run roughly 25-30 grams for women and 30-35 grams for men</li>
-<li>Refined atta, polished rice, and fruit juice are the biggest quiet sources of lost fibre in a typical urban Indian diet</li>
+<li>Refined atta, polished rice, and fruit juice are the biggest quiet sources of lost fibre in a typical urban diet</li>
 <li>Increasing fibre gradually, with enough water alongside it, avoids the bloating that puts people off</li>
 <li>Fibre supports gut bacteria diversity, steadier blood sugar, and lower cholesterol, three things that matter more after 40</li>
 <li>Whole foods are generally a better first step than a fibre supplement, which should be a backup, not the default</li>
 </ul>
 </div>
 
-## How much fibre do Indian adults over 40 actually need?
+## How much fibre do adults in India over 40 actually need?
 
-**Most nutrition guidelines put the adult target at roughly 25 to 30 grams a day for women and 30 to 35 grams for men**, and several Indian dietary surveys suggest actual average intake sits closer to 15 to 20 grams, sometimes lower in urban households that eat more refined grains and processed snacks. That gap of 10 to 15 grams doesn't sound dramatic, but it is large enough to show up in measurable ways: slower gut transit, less stable blood sugar after meals, and a cholesterol profile that drifts in the wrong direction over years.
+**Most nutrition guidelines put the adult target at roughly 25 to 30 grams a day for women and 30 to 35 grams for men**, and several dietary surveys suggest actual average intake sits closer to 15 to 20 grams, sometimes lower in urban households that eat more refined grains and processed snacks. That gap of 10 to 15 grams doesn't sound dramatic, but it is large enough to show up in measurable ways: slower gut transit, less stable blood sugar after meals, and a cholesterol profile that drifts in the wrong direction over years.
 
 **The shift from whole grains to refined ones is the single biggest reason the gap exists.** A chapati made from whole wheat atta with the bran intact carries meaningfully more fibre than one made from refined maida, and polished white rice has had much of its fibre-rich husk and bran removed compared with brown or hand-pounded rice. Neither food is "bad," but the refined versions quietly cost a household real fibre over a week of meals.
 
@@ -38,7 +38,7 @@ This isn't a case for extreme dietary overhaul or counting grams at every meal. 
 
 **Fibre is also one of the more reliable, low-cost ways to manage cholesterol.** Soluble fibre in particular binds to cholesterol-containing bile acids in the gut and helps remove them from the body, nudging LDL cholesterol down over months of consistent intake. This is not a replacement for medication if your doctor has prescribed it, but it is a genuinely useful complement.
 
-## Which everyday Indian foods already give you a head start?
+## Which everyday foods already give you a head start?
 
 | Food | Approximate fibre per serving | Easy way to include it |
 |---|---|---|
@@ -51,7 +51,7 @@ This isn't a case for extreme dietary overhaul or counting grams at every meal. 
 
 ## Is a fibre supplement a shortcut worth taking?
 
-**Food-first is still the better starting point for most people, since whole foods bring fibre alongside vitamins, minerals, and plant compounds that a supplement alone cannot replicate.** That said, psyllium husk (commonly known by its Hindi name, isabgol) has a long traditional use in Indian households for digestive regularity, and it does have reasonable evidence behind it as a soluble fibre source. It can be a sensible bridge for someone who genuinely cannot close the gap through diet alone, but it works best alongside food changes, not instead of them, and plenty of water is essential whenever fibre intake goes up quickly.
+**Food-first is still the better starting point for most people, since whole foods bring fibre alongside vitamins, minerals, and plant compounds that a supplement alone cannot replicate.** That said, psyllium husk (commonly known by its Hindi name, isabgol) has a long traditional use in households for digestive regularity, and it does have reasonable evidence behind it as a soluble fibre source. It can be a sensible bridge for someone who genuinely cannot close the gap through diet alone, but it works best alongside food changes, not instead of them, and plenty of water is essential whenever fibre intake goes up quickly.
 
 <div class="ig">
 <div class="ig-head">PRACTICAL WAYS TO ADD FIBRE WITHOUT OVERHAULING YOUR DIET</div>

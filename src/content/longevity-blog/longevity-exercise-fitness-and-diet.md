@@ -37,7 +37,7 @@ Start with activity that fits your health and daily routine. Walking is accessib
 
 Strength activity is also important as people age because preserving muscle supports mobility and everyday function. People who are inactive, older, living with chronic illness or recovering from an injury may need to build activity gradually with professional guidance.
 
-Air quality, heat, safe walking spaces, work hours and mobility can affect what is realistic in different Indian cities and villages. A sustainable routine is more useful than chasing a step target that does not fit someone's circumstances.
+Air quality, heat, safe walking spaces, work hours and mobility can affect what is realistic in different cities and villages. A sustainable routine is more useful than chasing a step target that does not fit someone's circumstances.
 
 ## The takeaway
 

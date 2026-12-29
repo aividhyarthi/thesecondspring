@@ -9,7 +9,7 @@ image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&h=67
 imageAlt: "Fresh aloe vera leaves and gel alongside traditional Ayurvedic preparation tools"
 ---
 
-If there is one plant almost every Indian household has had on a balcony or windowsill at some point, it is aloe vera, kumari in Ayurveda, meaning "young woman," a name tied to its long traditional association with women's health. It gets cut open for sunburn, blended into juice for "detox," and recommended by well-meaning relatives for everything from irregular periods to dry skin to constipation. Perimenopause tends to bring several of these concerns up at once, which is often exactly when kumari gets reached for again. What it can actually do, and where the evidence runs out, is worth separating clearly.
+If there is one plant almost every household has had on a balcony or windowsill at some point, it is aloe vera, kumari in Ayurveda, meaning "young woman," a name tied to its long traditional association with women's health. It gets cut open for sunburn, blended into juice for "detox," and recommended by well-meaning relatives for everything from irregular periods to dry skin to constipation. Perimenopause tends to bring several of these concerns up at once, which is often exactly when kumari gets reached for again. What it can actually do, and where the evidence runs out, is worth separating clearly.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -48,11 +48,11 @@ If there is one plant almost every Indian household has had on a balcony or wind
 
 ## The Safety Question: Why Oral Use Needs More Caution
 
-**The laxative effect of aloe latex is strong, and this is the part of the plant most likely to cause real problems with casual, regular use.** Overuse of aloe latex has been linked to electrolyte imbalances, dependence on laxative effect for normal bowel movement, and in rare but documented cases, liver strain with prolonged high-dose oral use. Properly processed aloe vera juice, with the latex removed, carries a lower but not zero version of this risk, and quality in the Indian market for such juices and capsules varies considerably since supplements are not regulated with the same rigour as medicines.
+**The laxative effect of aloe latex is strong, and this is the part of the plant most likely to cause real problems with casual, regular use.** Overuse of aloe latex has been linked to electrolyte imbalances, dependence on laxative effect for normal bowel movement, and in rare but documented cases, liver strain with prolonged high-dose oral use. Properly processed aloe vera juice, with the latex removed, carries a lower but not zero version of this risk, and quality in the market for such juices and capsules varies considerably since supplements are not regulated with the same rigour as medicines.
 
 **Aloe vera can also lower blood sugar, which matters if you are on medication for diabetes**, since combining the two can push levels lower than intended without careful monitoring. It is also not advisable during pregnancy, due to its traditional and some evidence-based association with uterine stimulation, and should be avoided in anyone with active heavy menstrual bleeding without a doctor's specific guidance.
 
-## In the Indian Context
+## In everyday life
 
 **Growing aloe vera at home is common, cheap, and generally low-risk for topical use**, which is likely the most reasonable way to keep it in your routine: a fresh-cut leaf, gel scraped out and applied directly to dry skin or minor burns, rather than a commercial juice or capsule of uncertain concentration and purity. If you are considering an oral aloe product, mention it to your doctor, particularly if you are also on hormone therapy, blood pressure medication, or diabetes medication, since India's loosely regulated supplement market means product strength and purity can vary meaningfully between brands.
 

@@ -131,9 +131,9 @@ Mindfulness-Based Cognitive Therapy (MBCT) specifically targets emotional reacti
 
 ---
 
-## The Indian context
+## Everyday life
 
-In Indian households, perimenopausal mood instability carries particular social weight. Women are expected to manage household, family, and often professional demands while presenting as emotionally stable. Mood swings are frequently attributed to "stress" or personal failings rather than a recognised medical phenomenon. This creates an additional layer of shame and isolation that worsens the experience.
+In households, perimenopausal mood instability carries particular social weight. Women are expected to manage household, family, and often professional demands while presenting as emotionally stable. Mood swings are frequently attributed to "stress" or personal failings rather than a recognised medical phenomenon. This creates an additional layer of shame and isolation that worsens the experience.
 
 Naming this clearly — that perimenopausal mood swings have a biological cause, are common, and are not a personality deficit — is itself a meaningful intervention. Sharing this with a partner, family member, or trusted friend changes how the swings are received and reduces the secondary distress of feeling misunderstood.
 

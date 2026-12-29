@@ -79,7 +79,7 @@ Often, yes, which is exactly why undivided property is a common source of long-r
 Yes. An unregistered gift deed for immovable property generally has little to no legal standing in India, and registration at the sub-registrar's office, along with applicable stamp duty, is what makes the transfer legally enforceable.
 
 **Should NRIs (non-resident family members) handle property documentation differently?**
-Often yes, since cross-border inheritance can involve additional tax and legal considerations in both countries. If your heirs include someone living abroad, it's worth asking a lawyer familiar with both the Indian side and the relevant foreign jurisdiction before finalising documents.
+Often yes, since cross-border inheritance can involve additional tax and legal considerations in both countries. If your heirs include someone living abroad, it's worth asking a lawyer familiar with both the side and the relevant foreign jurisdiction before finalising documents.
 
 Property disputes rarely start with bad intentions. They start with documents nobody updated and conversations nobody had. Taking an afternoon now to locate your title deed, confirm your mutation records are current, and have an honest conversation with your family is one of the more protective things you can do for the people you care about.
 

@@ -15,7 +15,7 @@ Try to remember the last time someone outside your own head used your actual fir
 <p class="tldr-label">Quick Answer</p>
 <p>Perimenopause often brings a broader identity disorientation, questions about who you are outside your roles, and this can make it suddenly painful to notice how completely you've been renamed "Mumma" or "Aunty" by the people and world around you. This reaction is common and meaningful, not oversensitive, and small, deliberate acts of reclaiming your name and identity genuinely help.</p>
 <ul>
-<li>Being renamed by relational roles (Mumma, Aunty, someone's wife) is common in Indian family and social life, and often goes unnoticed for years</li>
+<li>Being renamed by relational roles (Mumma, Aunty, someone's wife) is common in family and social life, and often goes unnoticed for years</li>
 <li>Perimenopause's broader identity shift can suddenly make this erasure feel painful in a way it didn't before</li>
 <li>"Aunty" as a term carries a loaded cultural weight in India tied to ageing and invisibility, which compounds the feeling</li>
 <li>Small, deliberate acts, correcting people, using your name in new spaces, help rebuild a sense of individual identity</li>
@@ -37,7 +37,7 @@ Try to remember the last time someone outside your own head used your actual fir
 
 ## Why Does Being Called "Aunty" Bother Me So Much Now?
 
-**Because it isn't really about the word itself, it's about what the word carries.** "Aunty" in Indian public life is rarely used as a warm, individual term, it's a catch-all for a certain age and a certain kind of invisibility, applied the moment a woman crosses some unspoken threshold, regardless of who she actually is. Being newly sensitive to it in perimenopause isn't vanity or denial about ageing, it's a reasonable reaction to being folded into a category instead of being seen as yourself, at a moment when you're already working hard to hold onto a clear sense of who you are.
+**Because it isn't really about the word itself, it's about what the word carries.** "Aunty" in public life is rarely used as a warm, individual term, it's a catch-all for a certain age and a certain kind of invisibility, applied the moment a woman crosses some unspoken threshold, regardless of who she actually is. Being newly sensitive to it in perimenopause isn't vanity or denial about ageing, it's a reasonable reaction to being folded into a category instead of being seen as yourself, at a moment when you're already working hard to hold onto a clear sense of who you are.
 
 ## Is This Different From Just "Not Feeling Like Myself"?
 
@@ -51,9 +51,9 @@ Try to remember the last time someone outside your own head used your actual fir
 
 **Small, low-stakes corrections add up.** Gently telling a new acquaintance, a delivery person, or a younger relative your actual name, rather than letting "Aunty" or "Mumma" stand unchallenged, is a small act that rebuilds a habit of being addressed individually. **Introducing yourself by your own name first, in new or semi-formal settings**, before anyone assigns you a relational title, changes the default more than you'd expect. **Having at least one space where you are known only by your name**, a hobby class, a professional context, an old friend group, a support community, gives your individual identity somewhere to exist without competing against your family roles at all.
 
-## In the Indian Context
+## In everyday life
 
-**This experience is extremely common and rarely spoken about directly, which can make it feel isolating even though it isn't unusual at all.** Many Indian women go decades being addressed almost entirely through relational titles, wife, mother, daughter-in-law, aunty, without it ever being framed as something worth noticing, let alone naming. **If you have daughters or nieces, this is also a useful moment to notice how you address other women too**, a small habit that ripples further than it seems. `/community` connects you with other Indian women who describe this exact experience, often with real relief at finding it isn't just them, and `/guide` has more on identity and selfhood through this stage of life more broadly.
+**This experience is extremely common and rarely spoken about directly, which can make it feel isolating even though it isn't unusual at all.** Many women go decades being addressed almost entirely through relational titles, wife, mother, daughter-in-law, aunty, without it ever being framed as something worth noticing, let alone naming. **If you have daughters or nieces, this is also a useful moment to notice how you address other women too**, a small habit that ripples further than it seems. `/community` connects you with other women who describe this exact experience, often with real relief at finding it isn't just them, and `/guide` has more on identity and selfhood through this stage of life more broadly.
 
 <div class="ig">
 <div class="ig-head">Small Ways to Reclaim Your Name</div>

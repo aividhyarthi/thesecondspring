@@ -1,6 +1,6 @@
 ---
 title: "Walnuts (Akhrot) for Perimenopause: Omega-3s, Brain Health, and What the Evidence Shows"
-description: "Walnuts are an easy, widely available Indian pantry staple with a genuinely strong nutrition profile for perimenopause. Here is what the evidence actually shows for mood, brain fog, heart health, and where the hype outpaces the research."
+description: "Walnuts are an easy, widely available pantry staple with a genuinely strong nutrition profile for perimenopause. Here is what the evidence actually shows for mood, brain fog, heart health, and where the hype outpaces the research."
 pubDate: 2026-10-26T16:43:13Z
 author: "Priya Nair"
 tags: ["natural remedies", "nutrition", "omega-3", "brain fog", "india"]
@@ -13,7 +13,7 @@ A small bowl of walnuts, akhrot, was probably already on your kitchen shelf, lon
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Walnuts are one of the richest plant sources of alpha-linolenic acid (ALA), a type of omega-3 fat, and have reasonable evidence supporting heart health and some evidence for mood benefits, though the perimenopause-specific research is thin. A small daily handful is a low-risk, genuinely nutrient-dense addition to an Indian diet, but it is not a substitute for medical evaluation of persistent brain fog, low mood, or hot flashes.</p>
+<p>Walnuts are one of the richest plant sources of alpha-linolenic acid (ALA), a type of omega-3 fat, and have reasonable evidence supporting heart health and some evidence for mood benefits, though the perimenopause-specific research is thin. A small daily handful is a low-risk, genuinely nutrient-dense addition to a diet, but it is not a substitute for medical evaluation of persistent brain fog, low mood, or hot flashes.</p>
 <ul>
 <li>Walnuts are the richest common nut source of plant-based omega-3 (ALA), though this converts to the more active EPA/DHA forms only in small amounts in the body</li>
 <li>Reasonable evidence exists for cardiovascular benefits, including cholesterol and blood vessel health</li>
@@ -55,7 +55,7 @@ A small bowl of walnuts, akhrot, was probably already on your kitchen shelf, lon
 
 **Walnuts are calorie-dense**, so if you're also navigating perimenopausal weight changes, it's worth being mindful of portion rather than eating straight from an open packet, which is easy to do without noticing.
 
-## In the Indian Context
+## In everyday life
 
 Walnuts (akhrot) are widely available across India, sold loose, packaged, or as part of festive dry-fruit gift boxes, and are a familiar part of many regional diets already, particularly in parts of North India and Kashmir where they're grown locally.
 
@@ -68,7 +68,7 @@ Walnuts (akhrot) are widely available across India, sold loose, packaged, or as 
 <div class="ig-body">
 <div class="ig-row">
 <span class="ig-fill-green">Fatty fish (salmon, mackerel, sardines)</span>
-<span>Direct source of EPA/DHA, strongest evidence base for heart and mood, less commonly eaten daily in many Indian diets</span>
+<span>Direct source of EPA/DHA, strongest evidence base for heart and mood, less commonly eaten daily in many diets</span>
 </div>
 <div class="ig-row">
 <span class="ig-fill-peach">Walnuts</span>

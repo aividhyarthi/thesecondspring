@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1775433205046-86e060feff06?w=1200&h=67
 imageAlt: "Ayurvedic oils, herbs, and a traditional massage setup in a wellness centre"
 ---
 
-Panchakarma retreats, often a week or more of structured Ayurvedic treatments at a dedicated centre, have become a popular midlife ritual for Indians and international visitors alike, marketed around words like rejuvenation, detoxification, and resetting the body. Some of this draws on a genuinely old and structured tradition within classical Ayurveda. Some of it has been reshaped considerably by the modern wellness-tourism industry.
+Panchakarma retreats, often a week or more of structured Ayurvedic treatments at a dedicated centre, have become a popular midlife ritual for people in India and international visitors alike, marketed around words like rejuvenation, detoxification, and resetting the body. Some of this draws on a genuinely old and structured tradition within classical Ayurveda. Some of it has been reshaped considerably by the modern wellness-tourism industry.
 
 This article looks at what panchakarma actually is in classical Ayurvedic terms, what a typical programme involves, what current evidence exists (and does not), and what matters practically if you are considering booking one for yourself or an older family member.
 
@@ -34,7 +34,7 @@ This article looks at what panchakarma actually is in classical Ayurvedic terms,
 
 ## What does a modern panchakarma retreat typically involve?
 
-**Most retreats marketed to urban Indian and international clients today offer a modified, gentler version centred on daily oil massage (abhyanga), steam treatments, herbal preparations, a simplified and often vegetarian diet, and some combination of the classical procedures, usually virechana or basti, adapted for a general wellness audience rather than specific disease treatment.** Programmes commonly run anywhere from a few days to three or four weeks, with cost varying enormously depending on the centre, from a few thousand rupees a day at simpler ashram-style settings to considerably more at upscale wellness resorts.
+**Most retreats marketed to urban and international clients today offer a modified, gentler version centred on daily oil massage (abhyanga), steam treatments, herbal preparations, a simplified and often vegetarian diet, and some combination of the classical procedures, usually virechana or basti, adapted for a general wellness audience rather than specific disease treatment.** Programmes commonly run anywhere from a few days to three or four weeks, with cost varying enormously depending on the centre, from a few thousand rupees a day at simpler ashram-style settings to considerably more at upscale wellness resorts.
 
 ### What panchakarma retreats are not
 

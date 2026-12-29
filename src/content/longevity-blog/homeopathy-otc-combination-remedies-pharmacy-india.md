@@ -1,6 +1,6 @@
 ---
 title: "Over-the-Counter Combination Homeopathic Remedies: What They Are, and What to Check Before You Buy"
-description: "Indian pharmacies stock many homeopathic combination remedies for joint pain, stress, and immunity sold without prescription. Here is what they actually are, and what the evidence says."
+description: "Pharmacies stock many homeopathic combination remedies for joint pain, stress, and immunity sold without prescription. Here is what they actually are, and what the evidence says."
 pubDate: 2026-10-20T02:00:00Z
 author: "Sanjay Verma"
 tags: ["homeopathy", "self-medication", "healthy ageing", "India"]
@@ -34,7 +34,7 @@ This article looks at what OTC combination remedies actually are, why they are s
 
 Classical, individualised homeopathy (the approach most homeopathic doctors are trained in and the one covered in our earlier piece on what a homeopathy consultation actually involves) starts from the idea that one specific, highly diluted remedy should be matched to one person's particular pattern of symptoms, temperament, and history. An OTC combination product skips that matching step entirely. It bundles several commonly used remedies together so that, in theory, whichever one might apply to you is somewhere in the bottle. Many homeopathic practitioners themselves view combination products as a commercial compromise rather than homeopathy practised as intended, which is worth knowing if you assumed the two were the same thing.
 
-## Why are these products so common in Indian pharmacies?
+## Why are these products so common in pharmacies?
 
 **Cost and accessibility are the biggest drivers.** A bottle of combination drops typically costs a fraction of what an equivalent allopathic supplement or a homeopathic doctor's consultation fee would run to, often somewhere in the range of ₹100 to ₹300 depending on the brand and pack size. India also has a long-standing cultural familiarity with homeopathy as a "gentle," low-risk first option, built up over generations, and that familiarity extends naturally to pharmacy-shelf products that don't require a visit to a practitioner at all.
 
@@ -50,7 +50,7 @@ This is the part worth being honest about. **Robust, independent clinical trial 
 
 | What to check | Why it matters |
 |---|---|
-| Manufacturing licence number on the label | Confirms the product is made by a licensed homeopathic pharmacy under Indian drug regulations |
+| Manufacturing licence number on the label | Confirms the product is made by a licensed homeopathic pharmacy under drug regulations |
 | Batch number and manufacturing or expiry date | Basic quality control that any genuine pharmaceutical product should carry |
 | List of ingredients and their potencies | Lets you or your doctor see exactly what is in the bottle, not just a vague symptom claim |
 | Claims on the packaging | Be cautious of any product claiming to "cure," "reverse," or "treat" a named disease rather than support general wellbeing |

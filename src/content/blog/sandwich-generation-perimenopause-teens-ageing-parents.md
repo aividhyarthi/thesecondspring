@@ -6,10 +6,10 @@ author: "Meera Pillai"
 tags: ["working women", "community", "fatigue", "mental health"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1509927083803-4bd519298ac4?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman balancing care for her teenage children and ageing parents during perimenopause"
+imageAlt: "Woman balancing care for her teenage children and ageing parents during perimenopause"
 ---
 
-Your mother needs a ride to her cardiologist appointment on Thursday. Your teenager needs help figuring out board exam applications by the weekend. Somewhere in between, you are supposed to be managing your own body, which has started doing things you do not fully recognise: the sleepless nights, the sudden rage, the days you cannot remember what you walked into a room for. If you are in your 40s or early 50s and find yourself the load-bearing wall between two generations who both genuinely need you, while your own hormones are quietly falling apart in the background, this is exactly the stage many Indian women describe as the hardest few years of their lives, and it deserves to be named plainly.
+Your mother needs a ride to her cardiologist appointment on Thursday. Your teenager needs help figuring out board exam applications by the weekend. Somewhere in between, you are supposed to be managing your own body, which has started doing things you do not fully recognise: the sleepless nights, the sudden rage, the days you cannot remember what you walked into a room for. If you are in your 40s or early 50s and find yourself the load-bearing wall between two generations who both genuinely need you, while your own hormones are quietly falling apart in the background, this is exactly the stage many women in India describe as the hardest few years of their lives, and it deserves to be named plainly.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -69,7 +69,7 @@ Women in this stage describe forgetting their own doctor's appointment because a
 | Some time weekly for yourself | No unscheduled time in weeks |
 | Perimenopause symptoms present but manageable | Symptoms worsening and unaddressed |
 
-## In the Indian Context
+## In everyday life
 
 The sandwich generation squeeze is especially intense in India, where the cultural expectation that a daughter or daughter-in-law personally manages both an ageing parent's care and a teenager's needs remains strong, even in households where paid help or shared caregiving would be genuinely feasible. Many women describe a specific guilt around asking siblings, particularly brothers, to share elder care equally, and a separate guilt around admitting a teenager's exam season is adding to their stress when "it's just exams, everyone goes through it" is the common response. It is worth saying plainly: asking for a fairer division of caregiving labour, from your spouse, your siblings, or paid help, is not a failure of duty, it is what allows you to sustain care for both generations over the years this stage typically lasts, rather than burning out partway through it. If the exhaustion of this period is compounding your perimenopause symptoms, [our free symptom check](/quiz) can help you understand what is hormonal and what needs a different kind of support, and [our community](/community) has other women navigating this exact stage.
 

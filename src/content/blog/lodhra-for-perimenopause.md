@@ -63,7 +63,7 @@ If you have mentioned erratic, heavier, or unpredictable periods to an Ayurvedic
 
 **Perimenopausal bleeding that is unusually heavy, prolonged, or happens after sex or between periods always deserves a medical evaluation**, because the same irregularity that perimenopause naturally causes can occasionally mask fibroids, polyps, thyroid dysfunction, or, less commonly, something that needs earlier treatment. An Ayurvedic practitioner recommending lodhra as part of your care is not a replacement for this evaluation; ideally, it happens after a doctor has already looked at what is going on, not as a way to avoid that appointment.
 
-## In the Indian context: practitioner-led use, and an unregulated retail shelf
+## In everyday life: practitioner-led use, and an unregulated retail shelf
 
 Lodhra is usually encountered through an in-person Ayurvedic consultation in India, prescribed as part of a personalised formulation rather than bought off a pharmacy shelf as a standalone capsule, though standalone lodhra powders and tablets are increasingly available online and in some stores. That retail version sits in the same loosely regulated supplement and herbal product space as most Ayurvedic preparations in India, where purity, actual herb content, and dosing consistency between brands are not guaranteed the way a prescription medication's would be. If you are exploring lodhra, working with a registered, qualified Ayurvedic practitioner (someone with a recognised BAMS degree or equivalent) rather than self-dosing from a retail product gives you a far better chance of an appropriately formulated, correctly dosed preparation, and gives you someone to flag side effects or interactions to.
 

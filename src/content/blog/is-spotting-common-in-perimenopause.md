@@ -144,9 +144,9 @@ Not all spotting during perimenopause is simply anovulatory. A gynaecologist wil
 
 ---
 
-## The Indian context
+## Everyday life
 
-In many Indian households, heavy or irregular periods are normalised across generations — assumed to be hereditary, or "just how things are." Women frequently delay seeking help for significant bleeding changes for years. This is a problem because some causes of abnormal perimenopausal bleeding — while usually benign — are much more easily managed when identified early.
+In many households, heavy or irregular periods are normalised across generations — assumed to be hereditary, or "just how things are." Women frequently delay seeking help for significant bleeding changes for years. This is a problem because some causes of abnormal perimenopausal bleeding — while usually benign — are much more easily managed when identified early.
 
 If your periods have changed significantly in your 40s, a pelvic ultrasound and a conversation with a gynaecologist is a straightforward and entirely appropriate response. It is not an overreaction. It is exactly what the symptoms warrant.
 

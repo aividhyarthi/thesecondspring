@@ -19,7 +19,7 @@ A disagreement comes up over something small, perhaps money, or a decision about
 <li>Going quiet during a disagreement is not automatically a problem, brief space to cool down is healthy for most couples</li>
 <li>A consistent pattern of shutting your partner out, called stonewalling, is one of the strongest predictors of marital dissatisfaction in relationship research</li>
 <li>Fatigue, irritability, and reduced stress tolerance linked to lower testosterone can make withdrawal more likely, not an excuse for it</li>
-<li>Many Indian men were raised in households where emotional expression, especially under stress, was actively discouraged, which shapes this pattern further</li>
+<li>Many men were raised in households where emotional expression, especially under stress, was actively discouraged, which shapes this pattern further</li>
 <li>Naming the pattern out loud to your spouse, and learning to ask for a specific, time-limited pause rather than disappearing indefinitely, genuinely helps</li>
 </ul>
 </div>
@@ -34,7 +34,7 @@ A disagreement comes up over something small, perhaps money, or a decision about
 
 ### The upbringing factor many men don't name out loud
 
-**Many Indian men were raised in households where showing frustration, sadness, or vulnerability, especially to elders, was treated as inappropriate or weak, and where a father's silence during conflict was simply the model available to copy.** That upbringing does not disappear with age; if anything, under stress, the oldest, most practiced coping pattern tends to resurface first. Recognising that the habit was learned, often before you had any say in it, can make it easier to actively choose something different now rather than treating it as simply your fixed personality.
+**Many men were raised in households where showing frustration, sadness, or vulnerability, especially to elders, was treated as inappropriate or weak, and where a father's silence during conflict was simply the model available to copy.** That upbringing does not disappear with age; if anything, under stress, the oldest, most practiced coping pattern tends to resurface first. Recognising that the habit was learned, often before you had any say in it, can make it easier to actively choose something different now rather than treating it as simply your fixed personality.
 
 ## What does withdrawal actually cost a marriage over time?
 

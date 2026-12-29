@@ -62,9 +62,9 @@ Most of the trials showing measurable cognitive and stress benefits use eight we
 | A few times a week, irregular | Weak evidence for lasting change | Common in practice, limited benefit |
 | Years of daily practice | Basis for brain-structure findings | Realistic mainly for dedicated practitioners |
 
-## Does this connect to Indian meditative traditions like dhyana?
+## Does this connect to meditative traditions like dhyana?
 
-India has a long tradition of seated meditation, dhyana, as part of yogic practice, predating the modern secular "mindfulness" movement by many centuries. Much of the scientific research on meditation, including some of the foundational studies on brain structure, drew directly on techniques adapted from these traditions, often studied in experienced practitioners from Indian and Tibetan meditation lineages. If you already have access to a teacher or tradition through a temple, ashram, or family practice, there is no need to switch to a secular app-based version to get the benefits studied in this research. What seems to matter for the outcomes researchers measure is the practice itself and its consistency, not the specific tradition or vocabulary used to teach it.
+India has a long tradition of seated meditation, dhyana, as part of yogic practice, predating the modern secular "mindfulness" movement by many centuries. Much of the scientific research on meditation, including some of the foundational studies on brain structure, drew directly on techniques adapted from these traditions, often studied in experienced practitioners from and Tibetan meditation lineages. If you already have access to a teacher or tradition through a temple, ashram, or family practice, there is no need to switch to a secular app-based version to get the benefits studied in this research. What seems to matter for the outcomes researchers measure is the practice itself and its consistency, not the specific tradition or vocabulary used to teach it.
 
 ## Frequently Asked Questions
 

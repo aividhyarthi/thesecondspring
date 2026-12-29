@@ -56,13 +56,13 @@ A consultation can be more useful when the woman is clear about what she wants h
 
 These are conversation prompts, not a self-selection checklist. A clinician needs to assess individual suitability.
 
-## Why this matters for Indian women
+## Why this matters for women
 
 In India, some women may seek help primarily for irregular periods or heavy bleeding, while hot flashes, sleep problems or mood changes remain unmentioned. Others may assume that once periods become irregular, pregnancy is no longer possible.
 
 A consultation should make room for both reproductive and menopause-related concerns. It should also consider local clinical guidance, medicine availability, cost and the woman's medical history.
 
-The 2026 toolkit was published in a US journal and is a clinical perspective. Its suggestions should not be presented as Indian national guidance. Indian clinicians should interpret the ideas alongside the Indian Menopause Society's 2026 clinical practice guidance and other relevant local recommendations.
+The 2026 toolkit was published in a US journal and is a clinical perspective. Its suggestions should not be presented as national guidance. Clinicians should interpret the ideas alongside the Indian Menopause Society's 2026 clinical practice guidance and other relevant local recommendations.
 
 ## One more point: irregular bleeding needs attention
 

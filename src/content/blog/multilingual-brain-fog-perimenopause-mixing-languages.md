@@ -1,6 +1,6 @@
 ---
 title: "Why You Keep Mixing Up Your Languages: Perimenopause and Multilingual Brain Fog"
-description: "Reaching for a Hindi word mid-English sentence, or losing a word in your mother tongue entirely. For multilingual Indian women, perimenopause brain fog has a specific, confusing extra layer."
+description: "Reaching for a Hindi word mid-English sentence, or losing a word in your mother tongue entirely. For multilingual women, perimenopause brain fog has a specific, confusing extra layer."
 pubDate: 2026-10-09T10:18:00Z
 author: "Priya Nair"
 tags: ["brain fog", "symptoms", "cognitive", "india"]
@@ -18,7 +18,7 @@ You're mid-sentence with your colleague in English when the word simply isn't th
 <li>Multilingual brains actively suppress unused languages, a process that takes more cognitive effort under brain fog</li>
 <li>Unintended code-switching and "losing" a word in both languages are both documented brain fog patterns</li>
 <li>This is distinct from simply forgetting a word, it reflects retrieval and inhibition difficulty, not vocabulary loss</li>
-<li>It's especially noticeable for Indian women who routinely switch between English, Hindi, and a regional language in daily life</li>
+<li>It's especially noticeable for women who routinely switch between English, Hindi, and a regional language in daily life</li>
 <li>Simple strategies, pausing instead of forcing a word, and sticking to one language per conversation where possible, genuinely help</li>
 </ul>
 </div>
@@ -54,7 +54,7 @@ You're mid-sentence with your colleague in English when the word simply isn't th
 
 **Build in a small pause before you start speaking when you know you're switching languages, rather than launching straight in.** Even a second or two gives the inhibition system a moment to reset, which can meaningfully reduce the chance of the wrong word surfacing first.
 
-**Where it's genuinely possible, try to stick to one language for the length of a single conversation, rather than switching mid-sentence by habit.** This isn't always realistic, plenty of Indian conversations naturally blend languages, but on days when brain fog feels heavier, consciously choosing one language for a particular exchange can reduce the cognitive load of constant switching.
+**Where it's genuinely possible, try to stick to one language for the length of a single conversation, rather than switching mid-sentence by habit.** This isn't always realistic, plenty of conversations naturally blend languages, but on days when brain fog feels heavier, consciously choosing one language for a particular exchange can reduce the cognitive load of constant switching.
 
 **Give yourself permission to pause mid-sentence rather than forcing through.** Saying "give me a second" or simply pausing to let the word arrive, in whichever language it shows up, tends to work better than pushing through with a guess or apologising repeatedly, which can actually increase the pressure and make the word harder to retrieve.
 
@@ -64,9 +64,9 @@ You're mid-sentence with your colleague in English when the word simply isn't th
 | Losing the word in both languages at once | Inhibition effort itself using up available working memory | Pause, let the word arrive in whichever language it does; avoid forcing speech |
 | Noticeably worse by end of day or after many context switches | Executive function depleted by cumulative language-switching demand | Fewer back-to-back rapid switches where possible; short breaks between conversations in different languages |
 
-## In the Indian Context
+## In everyday life
 
-**Most urban Indian women move between at least two, often three, languages in a single day, English at work, a regional language at home, Hindi with extended family or in public, without consciously registering how much cognitive work that constant switching actually requires.** Perimenopause brain fog makes that normally invisible effort suddenly visible and effortful, which is often what makes the experience feel so specifically unsettling: a skill you've had your entire adult life without thinking about it stops feeling automatic.
+**Most urban women move between at least two, often three, languages in a single day, English at work, a regional language at home, Hindi with extended family or in public, without consciously registering how much cognitive work that constant switching actually requires.** Perimenopause brain fog makes that normally invisible effort suddenly visible and effortful, which is often what makes the experience feel so specifically unsettling: a skill you've had your entire adult life without thinking about it stops feeling automatic.
 
 **If you work in a bilingual or trilingual office environment, it's worth naming this specifically to a trusted colleague rather than assuming they'll interpret a mixed-up word as confusion about the actual content of what you're saying.** "I sometimes reach for the wrong language when I'm tired, bear with me" tends to land better, and gets you more grace, than silently struggling and worrying it looks like you don't know what you're talking about.
 

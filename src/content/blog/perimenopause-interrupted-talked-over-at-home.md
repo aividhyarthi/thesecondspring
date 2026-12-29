@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["mental health", "mood", "family", "confidence"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman in a tense family conversation at home, representing the frustration of being interrupted or talked over during perimenopause"
+imageAlt: "Woman in a tense family conversation at home, representing the frustration of being interrupted or talked over during perimenopause"
 ---
 
 Your mother-in-law finishes your sentence for you at the dinner table, again. Your husband talks over you the moment you pause to find a word, assuming you've lost your point rather than simply paused. Your teenager cuts in mid-explanation because you're taking "too long" to get there. None of this is new behaviour from them, exactly, but your reaction to it is new, and it can be startling: a flash of genuine rage where you used to feel mild irritation at most. This is a real perimenopause pattern with its own specific mechanism, distinct from general public speaking anxiety or a broader loss of confidence, and it's worth understanding why home, of all places, is often where it shows up hardest.
@@ -63,11 +63,11 @@ Your mother-in-law finishes your sentence for you at the dinner table, again. Yo
 | In-law talks over you at family gatherings | Established family hierarchy dynamics | Pick your moments; address the pattern privately rather than publicly |
 | Interruption during brain fog, mid-word-search | Genuine cognitive cost, not just social friction | A brief pause before responding, rather than reacting from the frustration spike |
 
-**In the Indian context**, household hierarchy often means older relatives or a spouse are used to speaking with more unquestioned authority at the table, and gently naming a pattern of being talked over can feel like it risks disrupting family harmony. It usually doesn't, in practice: a calm, specific request, made once and repeated consistently rather than raised only when you're already furious, is generally received far better than the confrontation many women fear it will become.
+**In everyday life**, household hierarchy often means older relatives or a spouse are used to speaking with more unquestioned authority at the table, and gently naming a pattern of being talked over can feel like it risks disrupting family harmony. It usually doesn't, in practice: a calm, specific request, made once and repeated consistently rather than raised only when you're already furious, is generally received far better than the confrontation many women fear it will become.
 
 ## When It's More Than Interruption
 
-If irritability at home has become near-constant, not tied to any specific trigger, or is genuinely straining your closest relationships, it's worth discussing with your doctor as part of a broader perimenopause symptom picture rather than treating it purely as a communication issue to solve alone. Mood symptoms in perimenopause are real and treatable, sometimes with hormone therapy, sometimes with other approaches, and getting them addressed properly often does more for these daily friction points than any single communication strategy can on its own. The `/community` space on this site also has other women's honest accounts of renegotiating being heard within Indian joint-family dynamics, which can be a useful gut check on what's reasonable to ask for.
+If irritability at home has become near-constant, not tied to any specific trigger, or is genuinely straining your closest relationships, it's worth discussing with your doctor as part of a broader perimenopause symptom picture rather than treating it purely as a communication issue to solve alone. Mood symptoms in perimenopause are real and treatable, sometimes with hormone therapy, sometimes with other approaches, and getting them addressed properly often does more for these daily friction points than any single communication strategy can on its own. The `/community` space on this site also has other women's honest accounts of renegotiating being heard within joint-family dynamics, which can be a useful gut check on what's reasonable to ask for.
 
 ## Frequently Asked Questions
 

@@ -38,7 +38,7 @@ This article explains what gout actually is, why it tends to appear in midlife s
 
 ### What tends to trigger a flare
 
-A single attack is often set off by a specific event rather than happening out of nowhere. Common triggers include a heavy meal of red meat or organ meat, a night of beer or whisky, sudden dehydration, or even a crash diet or extended fast. This last point matters in an Indian context: men observing extended religious fasts, especially with limited fluid intake, sometimes trigger a flare because dehydration concentrates uric acid in the blood, even though they are eating less overall.
+A single attack is often set off by a specific event rather than happening out of nowhere. Common triggers include a heavy meal of red meat or organ meat, a night of beer or whisky, sudden dehydration, or even a crash diet or extended fast. This last point matters: men observing extended religious fasts, especially with limited fluid intake, sometimes trigger a flare because dehydration concentrates uric acid in the blood, even though they are eating less overall.
 
 ## Does testosterone have anything to do with gout?
 

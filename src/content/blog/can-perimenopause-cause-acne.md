@@ -44,21 +44,21 @@ The location and character of hormonal acne are distinctive, and different from 
 
 **Location:** Hormonal acne in perimenopause tends to cluster in the lower third of the face, jawline, chin, lower cheeks, and neck. This is a characteristic androgen-driven pattern that reflects the distribution of androgen-sensitive sebaceous glands in the skin.
 
-**Character:** The spots are typically deep and cystic, they form beneath the skin rather than at the surface. They are often painful or tender to touch before they become visible. They take longer to resolve than surface spots and are more likely to leave marks or post-inflammatory hyperpigmentation (which is more prominent on Indian skin tones).
+**Character:** The spots are typically deep and cystic, they form beneath the skin rather than at the surface. They are often painful or tender to touch before they become visible. They take longer to resolve than surface spots and are more likely to leave marks or post-inflammatory hyperpigmentation (which is more prominent on skin tones).
 
 **Hormonal pattern:** Many women notice acne flaring cyclically, worsening in the week before a period (when progesterone is dominant and oestrogen is falling) and improving after. In perimenopause, when cycles become irregular, this pattern becomes harder to predict.
 
 This is different from fungal acne (which tends to appear on the forehead and chest and involves uniform small bumps), milia (small white cysts without inflammation), or rosacea (which involves diffuse redness and flushing). If you are unsure which you are dealing with, a dermatologist can clarify.
 
-## The Indian Context: Why This Matters Here
+## Everyday life: Why This Matters Here
 
 In India, a woman in her 40s with acne is typically told to change her face wash, avoid oily food, or "take stress." The hormonal basis of perimenopausal acne is rarely acknowledged or addressed.
 
 This has real consequences. Women endure months or years of breakouts, often trying ineffective or even harmful remedies (harsh scrubs, steaming, repeated extraction) when prescription treatments are available that could resolve the problem systematically.
 
-Post-inflammatory hyperpigmentation (dark marks left after spots heal) is more pronounced and longer-lasting on darker skin tones. This means the cosmetic impact of hormonal acne is often greater for Indian women, and the window for early intervention matters more.
+Post-inflammatory hyperpigmentation (dark marks left after spots heal) is more pronounced and longer-lasting on darker skin tones. This means the cosmetic impact of hormonal acne is often greater for women, and the window for early intervention matters more.
 
-The high Indian sun exposure makes daily SPF use non-negotiable, particularly if you are using active skincare ingredients (retinoids, azelaic acid, vitamin C) that can increase photosensitivity or need UV protection to prevent pigmentation.
+The high sun exposure makes daily SPF use non-negotiable, particularly if you are using active skincare ingredients (retinoids, azelaic acid, vitamin C) that can increase photosensitivity or need UV protection to prevent pigmentation.
 
 If your skin is affecting your confidence or quality of life, that is a legitimate medical concern worth pursuing, not vanity. [Take our free symptom check](/quiz) to understand your pattern, or see how other women have found support in [our community](/community).
 
@@ -70,11 +70,11 @@ These are applied directly to the skin and are appropriate for mild to moderate 
 
 **Retinoids (adapalene, tretinoin):** Vitamin A derivatives that increase cell turnover, unclog pores, reduce inflammation, and (over time) reduce post-inflammatory pigmentation. Adapalene is available over the counter in India by its generic name. Tretinoin requires a prescription and is more potent. Start low, use at night, and always use SPF in the morning. Retinoids take 8–12 weeks to show significant benefit.
 
-**Azelaic acid:** Anti-inflammatory and mild anti-comedogenic. Well-tolerated on Indian skin tones and has the added benefit of fading post-inflammatory hyperpigmentation. Available in serums and gels at most Indian pharmacies. Can be used morning or night.
+**Azelaic acid:** Anti-inflammatory and mild anti-comedogenic. Well-tolerated on skin tones and has the added benefit of fading post-inflammatory hyperpigmentation. Available in serums and gels at most pharmacies. Can be used morning or night.
 
 **Benzoyl peroxide:** Effective against acne bacteria. Available in washes and gels. Useful for active inflamed spots. Note that it bleaches fabric, avoid contact with dark clothing or pillowcases.
 
-**Niacinamide:** Anti-inflammatory, pore-minimising, and helps with pigmentation. A gentle addition that works well alongside other actives. Widely available in Indian skincare ranges.
+**Niacinamide:** Anti-inflammatory, pore-minimising, and helps with pigmentation. A gentle addition that works well alongside other actives. Widely available in skincare ranges.
 
 ### Oral Treatments
 
@@ -99,7 +99,7 @@ HRT is not prescribed solely for acne, but if you are considering it for other s
 **Morning:**
 1. Gentle, low-pH cleanser (avoid harsh foaming cleansers that strip the skin barrier)
 2. Azelaic acid or niacinamide serum
-3. Non-comedogenic moisturiser (look for labels saying "non-comedogenic" or "oil-free", widely available in Indian pharmacies)
+3. Non-comedogenic moisturiser (look for labels saying "non-comedogenic" or "oil-free", widely available in pharmacies)
 4. SPF 30 or higher, this is non-negotiable in India. Look for non-comedogenic, gel-based formulations if regular sunscreen feels heavy
 
 **Evening:**

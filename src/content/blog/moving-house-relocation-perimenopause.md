@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["life", "stress", "brain fog", "sleep", "community"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman having a conversation with family members at home, representing the upheaval of a house move during perimenopause"
+imageAlt: "Woman having a conversation with family members at home, representing the upheaval of a house move during perimenopause"
 ---
 
 Moving house is exhausting under the best circumstances: the decisions, the packing, the paperwork, the goodbye to a familiar kitchen and a familiar view. Doing it while your hormones are also in flux adds a layer most people don't talk about. The brain fog that makes it hard to keep track of which box has what, the hot flashes that hit while you are lifting furniture in a closed-up house, the disrupted sleep that gets worse, not better, once your routine and your bedroom itself change. If a move has landed in the middle of your perimenopause and you feel like you are coping with two upheavals at once, you are not overreacting.
@@ -71,7 +71,7 @@ Women describe losing track of which box holds essential items despite careful l
 | Emotional weight of leaving a home | Heightened emotional sensitivity in perimenopause | Allow yourself to grieve the space, even a good move |
 | Post-move exhaustion | Recovery takes longer than it used to | Build in real rest time after moving day, not just during |
 
-## In the Indian Context
+## In everyday life
 
 Moves in India often come bundled with additional layers, an ancestral home, a joint family's opinions on the new locality, vaastu considerations, a housewarming or griha pravesh to plan on top of the logistics, and sometimes a move that is not fully your own choice but tied to a spouse's job, in-laws' preferences, or family circumstances. Navigating all of that while also managing perimenopause symptoms is genuinely a lot, and it is fair to name that out loud rather than pushing through silently. If the combined stress of a move is affecting your sleep, mood, or physical symptoms significantly, [our free symptom check](/quiz) can help you see the full picture, and [our community](/community) has other women who have been through exactly this kind of overlapping upheaval.
 

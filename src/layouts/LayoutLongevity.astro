@@ -1,4 +1,5 @@
 ---
+import WithRail from '../components/WithRail.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import { THEME } from '../lib/sections';
@@ -106,7 +107,7 @@ const jsonLd = JSON.stringify(jsonLdGraph).replace(/</g, '\\u003c');
     <SiteHeader section="long" />
 
     <main>
-      <slot />
+      <WithRail section="long"><slot /></WithRail>
     </main>
 
     <SiteFooter />

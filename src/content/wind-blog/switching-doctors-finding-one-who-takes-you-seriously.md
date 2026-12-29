@@ -7,7 +7,7 @@ tags: ["health advocacy", "doctor visit", "second opinion", "testosterone", "and
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man researching a new doctor on his phone while sitting in a clinic waiting room"
+imageAlt: "A midlife man researching a new doctor on his phone while sitting in a clinic waiting room"
 ---
 
 Rajesh, 51, had seen the same family doctor for nineteen years, the same one who'd treated his father before him. When he finally worked up the nerve to mention his fatigue, his flat mood, and a libido that had all but vanished, the response was a pat on the shoulder and "this happens at your age, nothing to worry about." He left without a single test ordered. It took him another year, and a chance conversation with a colleague, before he considered that the problem might not be his symptoms at all, but the doctor he'd never questioned switching.

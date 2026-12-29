@@ -7,7 +7,7 @@ tags: ["gynecomastia", "testosterone", "andropause", "body changes", "hormonal h
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man looking at his reflection while getting dressed"
+imageAlt: "A midlife man looking at his reflection while getting dressed"
 ---
 
 A man changing shirts in a fitting room notices something he had not quite registered before: a softness or slight swelling behind the nipple that was not there a few years ago. He pulls his shirt on quickly and tries not to think about it, half-convinced he imagined it, half-afraid he did not. Breast tissue changes in men are more common than most men realise, and they are rarely discussed openly, which leaves many men quietly worrying in private rather than getting a straightforward answer.

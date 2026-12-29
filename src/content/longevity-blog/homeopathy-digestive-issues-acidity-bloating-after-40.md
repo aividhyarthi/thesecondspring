@@ -1,6 +1,6 @@
 ---
 title: "Homeopathy for Digestive Issues After 40: Acidity, Bloating, and IBS-Like Symptoms, Examined"
-description: "Many Indians reach for homeopathic remedies when acidity, bloating, or IBS-like symptoms flare up after 40. Here is what people actually try, and what the evidence situation looks like."
+description: "Many people in India reach for homeopathic remedies when acidity, bloating, or IBS-like symptoms flare up after 40. Here is what people actually try, and what the evidence situation looks like."
 pubDate: 2026-10-18T02:17:48Z
 author: "Sanjay Verma"
 tags: ["homeopathy", "digestive health", "gut health", "evidence-based medicine", "healthy ageing"]
@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1742281257707-0c7f7e5ca9c6?w=1200&h=67
 imageAlt: "Small glass vials of homeopathic remedies arranged on a wooden table"
 ---
 
-Acidity after a heavy meal, bloating that makes your waistband feel tighter by evening, a stomach that seems to react to foods it never used to mind, these complaints become far more common after 40. For many Indian households, a homeopathic remedy is often the first thing reached for before, alongside, or instead of a trip to the doctor. This article looks honestly at what people commonly try for digestive complaints through homeopathy, and what the evidence situation actually is.
+Acidity after a heavy meal, bloating that makes your waistband feel tighter by evening, a stomach that seems to react to foods it never used to mind, these complaints become far more common after 40. For many households, a homeopathic remedy is often the first thing reached for before, alongside, or instead of a trip to the doctor. This article looks honestly at what people commonly try for digestive complaints through homeopathy, and what the evidence situation actually is.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -24,7 +24,7 @@ Acidity after a heavy meal, bloating that makes your waistband feel tighter by e
 </ul>
 </div>
 
-## What digestive complaints do Indians commonly take to a homeopath?
+## What digestive complaints do people in India commonly take to a homeopath?
 
 **The pattern shows up repeatedly in clinical surveys and practice data**: acidity and a burning sensation after meals, bloating and excess gas, irregular bowel habits that swing between loose motions and constipation, and a general sense of "weak digestion" that worsens with stress or rich, oily festive food. Many of these fit loosely under what doctors would call functional dyspepsia or irritable bowel syndrome (IBS), conditions where tests often come back normal but symptoms are real and recurring.
 

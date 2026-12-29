@@ -1,0 +1,18 @@
+---
+import SideRail from './SideRail.astro';
+import type { SectionKey } from '../lib/sections';
+interface Props { section?: SectionKey }
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+// Home pages, surveys and articles (which have their own side column) are left as they are.
+const skip = ['/', '/spring', '/wind', '/longevity'].includes(path)
+  || path.startsWith('/survey') || path.startsWith('/studio')
+  || /^(\/wind|\/longevity)?\/blog\/(?!category(\/|$))[^/]+$/.test(path);
+const site = ['/about', '/articles', '/contact', '/privacy', '/terms', '/team'];
+const section: SectionKey = path.startsWith('/wind') ? 'his' : path.startsWith('/longevity') ? 'long' : site.includes(path) ? 'site' : (Astro.props.section ?? 'her');
+---
+{skip ? <slot /> : (
+  <div class="with-rail">
+    <div class="rail-main"><slot /></div>
+    <SideRail section={section} />
+  </div>
+)}

@@ -59,7 +59,7 @@ Sudden, unusually rapid hair growth anywhere on the body, especially combined wi
 
 ### A simple grooming routine
 
-A short routine covers most men's needs: trim visible ear hair with a dedicated trimmer monthly or as needed, trim nose hair every one to two weeks with the same tool or nasal-specific scissors, and check eyebrow hair for stray long strands during your regular beard or haircut routine. Salons and barbershops across Indian cities increasingly offer this as a standard add-on during a haircut, which is a comfortable option if doing it yourself feels awkward.
+A short routine covers most men's needs: trim visible ear hair with a dedicated trimmer monthly or as needed, trim nose hair every one to two weeks with the same tool or nasal-specific scissors, and check eyebrow hair for stray long strands during your regular beard or haircut routine. Salons and barbershops across cities increasingly offer this as a standard add-on during a haircut, which is a comfortable option if doing it yourself feels awkward.
 
 | Method | How it works | Risk level | Notes |
 |---|---|---|---|

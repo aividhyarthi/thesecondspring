@@ -50,7 +50,7 @@ Somewhere in a hormone-balance supplement blend you were considering, or in a we
 
 ## Do You Even Need to Supplement It?
 
-**Most people get adequate boron from food** without trying to. It is naturally present in fruits (particularly raisins, prunes, and dried fruits), nuts, legumes, and leafy green vegetables, several of which are already common in a typical Indian diet. True dietary boron deficiency is not a well-documented clinical problem in the way, say, iron or vitamin D deficiency is.
+**Most people get adequate boron from food** without trying to. It is naturally present in fruits (particularly raisins, prunes, and dried fruits), nuts, legumes, and leafy green vegetables, several of which are already common in a typical diet. True dietary boron deficiency is not a well-documented clinical problem in the way, say, iron or vitamin D deficiency is.
 
 **This matters practically**: if you are already eating a reasonably varied diet, there is unlikely to be a gap that a boron supplement is uniquely positioned to fill, whatever a product label promises.
 
@@ -60,7 +60,7 @@ Somewhere in a hormone-balance supplement blend you were considering, or in a we
 
 **It can also interact** with how your body processes certain other minerals, and there is no well-studied data on its interaction with hormone therapy specifically, which again means "not studied" rather than "known to be safe together."
 
-## In the Indian Context
+## In everyday life
 
 **India's supplement market is loosely regulated** compared to pharmaceutical products, which means the actual boron content, purity, and quality control of a given capsule can vary considerably between brands, and label claims are not independently verified the way a prescription medication's would be. A supplement marketed as a "complete hormone balance" blend containing boron alongside half a dozen other ingredients makes it even harder to know what you are actually taking in what amount.
 
@@ -87,7 +87,7 @@ There is no solid clinical trial evidence supporting this. If hot flashes are si
 **Is boron the same as borax or boric acid?**
 Chemically related, but supplement-grade boron compounds (such as sodium borate or calcium fructoborate used in studies) are formulated and dosed very differently from household borax or boric acid, which are not meant for ingestion. This distinction matters for safety and is a good reason to avoid any non-supplement source.
 
-**Do I need a boron supplement if I eat a normal Indian diet?**
+**Do I need a boron supplement if I eat a normal diet?**
 Most people with a varied diet including fruits, legumes, and vegetables are unlikely to be boron-deficient. There is no established clinical case for most women to supplement it specifically.
 
 **Is it safe to take boron alongside HRT?**

@@ -63,9 +63,9 @@ Only indirectly. **The underlying capacity to learn new things does not disappea
 </div>
 </div>
 
-## Does this look different in Indian families specifically?
+## Does this look different in families specifically?
 
-Often, yes. **Indian family structures frequently bring three or even four generations into regular contact**, whether living together or meeting often, which offers more natural opportunity for cross-generational engagement than in more dispersed family setups. At the same time, rapid social and technological change in India over the last two decades has widened the gap in some respects, particularly around digital habits, English-language slang, and shifting social norms around careers, relationships, and gender roles.
+Often, yes. **Family structures frequently bring three or even four generations into regular contact**, whether living together or meeting often, which offers more natural opportunity for cross-generational engagement than in more dispersed family setups. At the same time, rapid social and technological change in India over the last two decades has widened the gap in some respects, particularly around digital habits, English-language slang, and shifting social norms around careers, relationships, and gender roles.
 
 **Being the one to ask rather than assume** works particularly well here. Asking a grandchild to show you a new app, or a younger colleague to explain an unfamiliar workplace tool, is a low-effort, high-reward way to both learn something genuinely useful and strengthen the relationship, rather than letting assumptions about "how things are now" go unchecked and create distance.
 

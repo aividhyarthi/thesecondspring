@@ -17,7 +17,7 @@ A burning sensation that climbs up from the chest after a heavy dinner used to b
 <p>Acid reflux and GERD become more common after 40 because the valve between the food pipe and stomach weakens, digestion slows, and weight tends to redistribute toward the abdomen, all of which make it easier for stomach acid to travel upward. It usually responds well to a combination of meal timing, specific food and posture changes, and, when needed, short courses of medication under a doctor's guidance.</p>
 <ul>
 <li>The muscular valve that keeps stomach acid down weakens gradually with age</li>
-<li>Late, large, or spicy and oily dinners are a major trigger in Indian eating patterns</li>
+<li>Late, large, or spicy and oily dinners are a major trigger in eating patterns</li>
 <li>Lying flat soon after eating is one of the most fixable causes of nighttime symptoms</li>
 <li>Frequent reflux that doesn't improve with simple changes needs a doctor's evaluation, not indefinite self-medication</li>
 <li>Chest burning accompanied by pain spreading to the arm or jaw, sweating, or breathlessness needs emergency care, call 112</li>
@@ -30,9 +30,9 @@ A burning sensation that climbs up from the chest after a heavy dinner used to b
 
 Several other age-related changes compound this. Stomach emptying can slow slightly, meaning food and acid sit longer than before. Weight gain, especially around the abdomen, increases pressure on the stomach, pushing contents upward. And certain medications commonly started in midlife, including some blood pressure drugs, pain relievers, and calcium channel blockers, can relax that same valve further as a side effect.
 
-### The Indian dinner pattern problem
+### The dinner pattern problem
 
-**Late, large, and spice- or oil-heavy dinners, a common pattern in many Indian households, are a near-perfect recipe for nighttime reflux.** Eating a substantial meal within two to three hours of lying down gives the stomach little time to empty before gravity stops helping. Add in chilli, excess oil, and fried snacks, all of which relax the valve and slow digestion, and the combination explains why so many people report reflux specifically after dinner rather than after breakfast or lunch.
+**Late, large, and spice- or oil-heavy dinners, a common pattern in many households, are a near-perfect recipe for nighttime reflux.** Eating a substantial meal within two to three hours of lying down gives the stomach little time to empty before gravity stops helping. Add in chilli, excess oil, and fried snacks, all of which relax the valve and slow digestion, and the combination explains why so many people report reflux specifically after dinner rather than after breakfast or lunch.
 
 ## What actually helps, beyond avoiding spicy food?
 

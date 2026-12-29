@@ -76,9 +76,9 @@ Loneliness rarely gets listed alongside hot flashes and irregular periods, but f
 
 **Seek out people who already understand.** Connecting with other women going through the same transition removes the burden of explaining yourself from scratch, and can feel like a relief compared to maintaining friendships that require more translation.
 
-## In the Indian context
+## In everyday life
 
-Indian women in their forties are frequently the emotional and logistical centre of a joint family: managing ageing in-laws, children's academics, household coordination, and often a full-time job, all at once. Friendship, the kind that exists outside family obligation, is often the first thing to be quietly deprioritised, not because it doesn't matter, but because it's the one relationship with no built-in expectation attached to it.
+Women in their forties are frequently the emotional and logistical centre of a joint family: managing ageing in-laws, children's academics, household coordination, and often a full-time job, all at once. Friendship, the kind that exists outside family obligation, is often the first thing to be quietly deprioritised, not because it doesn't matter, but because it's the one relationship with no built-in expectation attached to it.
 
 There's also a cultural undercurrent that frames socialising as slightly indulgent once you're a mother and a homemaker deep into midlife, "kitty parties" dismissed as frivolous even as they serve a genuine emotional function. Reclaiming even a small, regular space for friendship, a monthly call, a WhatsApp group that isn't just family logistics, an hour at the park, is not indulgent, it's a real piece of managing this stage of life well.
 

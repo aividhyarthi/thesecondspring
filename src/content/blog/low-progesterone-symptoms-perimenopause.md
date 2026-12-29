@@ -4,7 +4,7 @@ description: "Progesterone is the first hormone to fall in perimenopause, and it
 pubDate: 2026-05-27
 author: "Divya Krishnan"
 image: "https://images.unsplash.com/photo-1544027993-37dbfe43562a?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman awake and reflective in the early morning hours, representing the sleep disruption of low progesterone"
+imageAlt: "Woman awake and reflective in the early morning hours, representing the sleep disruption of low progesterone"
 tags: ["progesterone", "symptoms", "hormones", "sleep", "perimenopause"]
 readTime: "8 min read"
 ---
@@ -176,7 +176,7 @@ Important: FSH and oestradiol tests tell you about oestrogen levels, not progest
 
 ## Why Is Low Progesterone Rarely Discussed in India?
 
-Indian gynaecology focuses primarily on oestrogen as the key perimenopausal hormone, because hot flashes, the culturally visible symbol of menopause, are driven by oestrogen decline. Progesterone's role in the earlier, subtler phase of perimenopause (sleep, mood, cycle regulation) is rarely explained to patients.
+Gynaecology focuses primarily on oestrogen as the key perimenopausal hormone, because hot flashes, the culturally visible symbol of menopause, are driven by oestrogen decline. Progesterone's role in the earlier, subtler phase of perimenopause (sleep, mood, cycle regulation) is rarely explained to patients.
 
 The Day 21 progesterone test is almost never ordered unless fertility is being investigated. Women come in with heavy periods, poor sleep, and anxiety, and leave with thyroid tests and referrals to psychiatrists, when the problem is hormonal and the solution is relatively straightforward.
 
@@ -186,7 +186,7 @@ The Day 21 progesterone test is almost never ordered unless fertility is being i
 
 Lifestyle approaches that support progesterone production:
 
-- **Stress reduction**: Cortisol and progesterone compete at the cellular level. Chronic high cortisol (very common among Indian women in their 40s managing work and family simultaneously) directly suppresses progesterone production. Yoga, pranayama, and deliberate rest are genuinely helpful.
+- **Stress reduction**: Cortisol and progesterone compete at the cellular level. Chronic high cortisol (very common among women in India in their 40s managing work and family simultaneously) directly suppresses progesterone production. Yoga, pranayama, and deliberate rest are genuinely helpful.
 - **Avoiding over-exercise**: Excessive exercise raises cortisol. Moderate exercise is beneficial; very high training volumes are not.
 - **Sleep prioritisation**: Sleep supports the hormonal regulation needed for adequate progesterone production.
 - **Reducing alcohol**: Alcohol disrupts progesterone metabolism and worsens sleep quality.

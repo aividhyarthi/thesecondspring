@@ -66,11 +66,11 @@ Vaginal dryness and urinary symptoms are among the perimenopausal changes women 
 | New urinary urgency or frequency | Hormonal tissue change, or a separate bladder issue | Medical evaluation to rule out infection or other cause |
 | Recurrent urinary tract infections | Thinned tissue allowing easier bacterial entry | Proper diagnosis and treatment each time; do not rely on remedies alone |
 
-## In the Indian Context
+## In everyday life
 
-**Vaginal dryness and urinary symptoms are especially under-discussed in Indian households, where even raising the topic with a gynaecologist can feel awkward, and many women instead mention only vague "irritation" or avoid the subject with their doctor entirely.** A homeopath's consultation, often conducted at length and sometimes within a trusted family relationship built over years, can feel like an easier first step, which is understandable, but it should not become the only step if symptoms are affecting your comfort, your sex life, or recurring as infections.
+**Vaginal dryness and urinary symptoms are especially under-discussed in households, where even raising the topic with a gynaecologist can feel awkward, and many women instead mention only vague "irritation" or avoid the subject with their doctor entirely.** A homeopath's consultation, often conducted at length and sometimes within a trusted family relationship built over years, can feel like an easier first step, which is understandable, but it should not become the only step if symptoms are affecting your comfort, your sex life, or recurring as infections.
 
-**If you are already consulting a homeopath for these symptoms, it is important to mention this to your gynaecologist too**, so your full picture of symptoms and treatments is visible to whoever is managing your care. [Our free symptom check](/quiz) can help you put clear language to what you are experiencing before that appointment, and [our community](/community) has candid discussions from other Indian women who have navigated exactly this conversation with their doctors.
+**If you are already consulting a homeopath for these symptoms, it is important to mention this to your gynaecologist too**, so your full picture of symptoms and treatments is visible to whoever is managing your care. [Our free symptom check](/quiz) can help you put clear language to what you are experiencing before that appointment, and [our community](/community) has candid discussions from other women in India who have navigated exactly this conversation with their doctors.
 
 ## Frequently Asked Questions
 

@@ -23,7 +23,7 @@ The transition ends when you reach **menopause**, defined as 12 consecutive mont
 
 ## When Does Perimenopause Start?
 
-In India, menopause occurs slightly earlier than in Western populations, on average around age 46–47, compared to 51–52 in Europe and North America. This means perimenopause typically begins in the **early-to-mid 40s** for most Indian women, though it can start as early as the late 30s.
+In India, menopause occurs slightly earlier than in Western populations, on average around age 46–47, compared to 51–52 in Europe and North America. This means perimenopause typically begins in the **early-to-mid 40s** for most women in India, though it can start as early as the late 30s.
 
 Factors that influence when perimenopause begins:
 - **Genetics**, the strongest predictor. When your mother and maternal aunts went through menopause is often a reliable guide to your own timeline.
@@ -126,7 +126,7 @@ If you're trying to work out where you are in the process, read [what perimenopa
 ## Frequently Asked Questions
 
 **What is the average age perimenopause ends in India?**
-Indian women reach menopause (the end of perimenopause) around age 46-47 on average, a few years earlier than the 51-52 average in Western countries. Perimenopause itself typically lasts 4 to 8 years before that.
+Women in India reach menopause (the end of perimenopause) around age 46-47 on average, a few years earlier than the 51-52 average in Western countries. Perimenopause itself typically lasts 4 to 8 years before that.
 
 **Can perimenopause last less than 2 years?**
 Yes, some women move through the transition in as few as 2 years, while others take 10 to 12. Both ends of that range are medically normal, duration doesn't predict how intense the symptoms will be.

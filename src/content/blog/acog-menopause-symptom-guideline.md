@@ -1,6 +1,6 @@
 ---
 title: "ACOG Publishes New Guideline on Menopause Symptoms: What Women Should Know"
-description: "ACOG's November 2026 guideline updates care for menopause-related hot flashes, sleep and mood symptoms. Understand its scope and relevance for Indian women."
+description: "ACOG's November 2026 guideline updates care for menopause-related hot flashes, sleep and mood symptoms. Understand its scope and relevance for women."
 pubDate: 2026-11-19T04:00:00Z
 updatedDate: 2026-11-25T08:30:00Z
 author: "Meera Pillai"
@@ -44,7 +44,7 @@ These are guideline recommendations, not instructions for an individual reader t
 4. What benefits should I expect, and what side effects should I watch for?
 5. When should we review the treatment?
 
-The guideline comes from a US professional organisation, so Indian clinicians generally interpret it alongside Indian Menopause Society guidance and local prescribing practice.
+The guideline comes from a US professional organisation, so clinicians generally interpret it alongside Indian Menopause Society guidance and local prescribing practice.
 
 ## Does this mean every woman should take hormone therapy?
 
@@ -60,9 +60,9 @@ Perimenopause is the transition before menopause. Hormone levels can fluctuate, 
 
 A guideline that addresses symptoms across the menopause transition can help make clinical conversations more structured. It may also help women understand that menopause care is not limited to managing periods or hot flashes.
 
-## What should Indian women take away?
+## What should women take away?
 
-The ACOG guideline is an American clinical document, not an Indian government guideline. Its recommendations should not automatically be treated as local policy. However, it offers a useful reference point for understanding how evidence-based menopause care is being discussed internationally.
+The ACOG guideline is an American clinical document, not a government guideline. Its recommendations should not automatically be treated as local policy. However, it offers a useful reference point for understanding how evidence-based menopause care is being discussed internationally.
 
 For women in India, the practical step is to record the symptoms that are affecting everyday life, when they occur, how they affect sleep or work, and any relevant medical history. Take those notes to a gynaecologist or another qualified healthcare professional. Ask what may be related to perimenopause, what else should be ruled out and which options are appropriate in your circumstances. Our overview of [hormonal and non-hormonal symptom treatments](/blog/hormonal-symptom-treatments-perimenopause) can help you prepare your questions.
 
@@ -84,8 +84,8 @@ ACOG Clinical Practice Guideline No. 13, published in the November 2026 issue of
 **Does the guideline say every woman should take hormone therapy?**
 No. Hormone therapy can be an effective option for some women with troublesome symptoms, but it is not suitable for everyone. The decision depends on the benefits, possible risks, timing, type of treatment and personal medical history, and should be made with a qualified clinician. Non-hormonal approaches and treatments also exist.
 
-**Is this an Indian guideline?**
-No. It is an American clinical document, not an Indian government guideline, so it should not automatically be treated as local policy. It is a useful reference for how evidence-based menopause care is being discussed internationally. Women in India can note their symptoms and take them to a gynaecologist to ask which options suit their circumstances.
+**Is this a guideline?**
+No. It is an American clinical document, not a government guideline, so it should not automatically be treated as local policy. It is a useful reference for how evidence-based menopause care is being discussed internationally. Women in India can note their symptoms and take them to a gynaecologist to ask which options suit their circumstances.
 
 ## Sources
 

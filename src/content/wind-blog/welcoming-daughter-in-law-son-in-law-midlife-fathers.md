@@ -7,7 +7,7 @@ tags: ["family dynamics", "daughter-in-law", "son-in-law", "identity", "mood", "
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A simple home-cooked Indian meal on a family dining table"
+imageAlt: "A simple home-cooked meal on a family dining table"
 ---
 
 A father who spent decades as the unquestioned head of his household suddenly finds himself thinking twice before walking into his son's room, now shared with a daughter-in-law he's still getting to know. The wedding is done, the joy is real, and yet something in the house feels quietly different, meals are timed around someone else's preferences now, decisions that used to be automatic require a beat of consideration first. Welcoming a new daughter-in-law or son-in-law is a happy milestone, but it's also a genuine household and identity shift, and for midlife men already navigating andropause, that shift can land harder than anyone expects.

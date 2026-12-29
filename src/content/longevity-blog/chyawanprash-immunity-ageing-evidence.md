@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1775433205046-86e060feff06?w=1200&h=67
 imageAlt: "A spoon of dark herbal jam-like preparation beside traditional ingredients"
 ---
 
-For most Indians, chyawanprash is not an unfamiliar word discovered in adulthood. It is a spoonful handed to you as a child every winter morning, often with a glass of warm milk, long before anyone explained what was actually in it. As an adult past 40, with a sharper eye for what actually works, it is worth asking: what is this preparation actually made of, and does it genuinely do what tradition claims?
+For most people in India, chyawanprash is not an unfamiliar word discovered in adulthood. It is a spoonful handed to you as a child every winter morning, often with a glass of warm milk, long before anyone explained what was actually in it. As an adult past 40, with a sharper eye for what actually works, it is worth asking: what is this preparation actually made of, and does it genuinely do what tradition claims?
 
 This article looks at chyawanprash's traditional formulation and reasoning, what current research can and cannot say about it, and how to think about it sensibly as part of a daily routine after 40.
 

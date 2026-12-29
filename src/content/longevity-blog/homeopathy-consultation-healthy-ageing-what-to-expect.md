@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1748159998082-075b29862fb2?w=1200&h=67
 imageAlt: "A consultation room with medical books and a notepad, representing a healthcare visit"
 ---
 
-Many Indian families have a homeopathic doctor they consult alongside, or sometimes instead of, a modern-medicine physician, particularly for ongoing, low-grade concerns that come with ageing: joint stiffness, disrupted sleep, low energy, or general vitality. Yet most people have never actually sat through a first homeopathy consultation and do not know what to expect walking in, which can make the experience feel unfamiliar compared to a typical doctor's visit.
+Many families have a homeopathic doctor they consult alongside, or sometimes instead of, a modern-medicine physician, particularly for ongoing, low-grade concerns that come with ageing: joint stiffness, disrupted sleep, low energy, or general vitality. Yet most people have never actually sat through a first homeopathy consultation and do not know what to expect walking in, which can make the experience feel unfamiliar compared to a typical doctor's visit.
 
 This article walks through what a typical homeopathy consultation for an ageing-related concern actually involves, how it differs from a standard medical appointment, and what is reasonable to expect, and not expect, from the process.
 
@@ -65,7 +65,7 @@ This article walks through what a typical homeopathy consultation for an ageing-
 
 ## Is it reasonable to consult a homeopathic doctor alongside your regular doctor?
 
-**Many Indian families do exactly this, particularly for ongoing, low-grade concerns like general fatigue, minor joint discomfort, or disrupted sleep, where the risk of a delay in proper diagnosis is lower than it would be for a new or serious symptom.** Approached this way, as a complementary, not competing, source of care, and kept fully transparent with your regular doctor about what you are trying, this is a reasonable personal choice many people make without obvious harm, beyond the cost and time involved.
+**Many families do exactly this, particularly for ongoing, low-grade concerns like general fatigue, minor joint discomfort, or disrupted sleep, where the risk of a delay in proper diagnosis is lower than it would be for a new or serious symptom.** Approached this way, as a complementary, not competing, source of care, and kept fully transparent with your regular doctor about what you are trying, this is a reasonable personal choice many people make without obvious harm, beyond the cost and time involved.
 
 **The genuine risk lies in delaying necessary medical evaluation for something that needs it, or in a practitioner, homeopathic or otherwise, discouraging continuation of essential medical treatment.** Being upfront with both practitioners about everything you are doing, including any homeopathic remedies and all prescribed medication, is simple, free, and the single most useful thing you can do to keep yourself safe either way.
 

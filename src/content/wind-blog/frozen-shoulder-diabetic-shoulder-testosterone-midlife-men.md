@@ -67,7 +67,7 @@ This article explains what frozen shoulder actually is, why it is so strongly li
 
 **For the minority of cases that don't respond to conservative treatment, procedures like hydrodilatation (stretching the capsule with fluid injection) or, rarely, surgery to release the tightened capsule are options.** These are not first-line treatments and are usually reserved for cases that have not improved after several months of physiotherapy and other conservative care.
 
-**The practical takeaway for midlife men is simple: don't tough out shoulder stiffness for months hoping it resolves on its own.** Indian men, culturally conditioned to push through pain quietly, often delay seeing a doctor until the shoulder is severely restricted, by which point the freezing phase has already done most of its damage. Early assessment, ideally within the first few weeks of stiffness, gives you the best shot at a shorter, less disruptive course.
+**The practical takeaway for midlife men is simple: don't tough out shoulder stiffness for months hoping it resolves on its own.** men, culturally conditioned to push through pain quietly, often delay seeing a doctor until the shoulder is severely restricted, by which point the freezing phase has already done most of its damage. Early assessment, ideally within the first few weeks of stiffness, gives you the best shot at a shorter, less disruptive course.
 
 ## Frequently Asked Questions
 

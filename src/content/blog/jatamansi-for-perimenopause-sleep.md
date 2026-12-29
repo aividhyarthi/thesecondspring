@@ -9,7 +9,7 @@ image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=67
 imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
-Somewhere around the third week of waking at 2am and lying there doing mental arithmetic about how many hours of sleep remain, most women start asking around. In many Indian households, that question eventually reaches someone who mentions jatamansi, a root used in Ayurveda for centuries specifically for sleep and the nervous system, long before "perimenopause" was a word anyone used for it. The herb has a loyal following and a genuinely calming reputation. What it does not have, yet, is the kind of large clinical trial evidence that would let a doctor prescribe it the way they might a sleep medication. Here is what jatamansi actually is, what it is traditionally used for, and where the evidence currently stands.
+Somewhere around the third week of waking at 2am and lying there doing mental arithmetic about how many hours of sleep remain, most women start asking around. In many households, that question eventually reaches someone who mentions jatamansi, a root used in Ayurveda for centuries specifically for sleep and the nervous system, long before "perimenopause" was a word anyone used for it. The herb has a loyal following and a genuinely calming reputation. What it does not have, yet, is the kind of large clinical trial evidence that would let a doctor prescribe it the way they might a sleep medication. Here is what jatamansi actually is, what it is traditionally used for, and where the evidence currently stands.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -53,7 +53,7 @@ Somewhere around the third week of waking at 2am and lying there doing mental ar
 
 **India's herbal and Ayurvedic supplement market is loosely regulated**, meaning purity, actual herb content, and dose can vary considerably between brands and products, and "natural" does not automatically mean consistent or risk-free. If you are considering jatamansi, a qualified Ayurvedic practitioner (BAMS-qualified) can advise on an appropriate source and amount, and your doctor or gynaecologist should know you are using it, particularly if you are also on hormone therapy, an antidepressant, or a prescribed sleep aid.
 
-## In the Indian Context
+## In everyday life
 
 **Jatamansi powder and capsules are widely available in Ayurvedic pharmacies and increasingly online, usually priced in the range of ₹150 to ₹400 for a month's supply**, which makes it an accessible option for many households compared to some supplements. That accessibility is also why caution matters: easy availability without a prescription does not mean every woman's sleep trouble will respond the same way, or that it is the right first step before addressing more immediate contributors like hot flashes or anxiety.
 

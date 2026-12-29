@@ -1,6 +1,6 @@
 ---
 title: "Polypharmacy After 50: Why Taking More Medicines Is Not Automatically Safer"
-description: "Many Indians over 50 take five or more regular medications, often prescribed by different doctors who never speak to each other. Here is why that carries real risk, and how a medication review actually works."
+description: "Many people in India over 50 take five or more regular medications, often prescribed by different doctors who never speak to each other. Here is why that carries real risk, and how a medication review actually works."
 pubDate: 2026-09-19T10:16:00Z
 author: "Kavita Menon"
 tags: ["polypharmacy", "medication safety", "preventive health", "longevity", "healthy ageing"]
@@ -27,7 +27,7 @@ This pattern, called polypharmacy, is common and often necessary, but it carries
 
 ## Why does taking multiple medications become more common after 50?
 
-**It is a fairly natural consequence of managing several chronic conditions at once, which becomes more common with age.** Someone with high blood pressure, type 2 diabetes, and elevated cholesterol, a combination increasingly common among Indian adults over 50, may reasonably be on three or four medications for these conditions alone, before adding anything for joint pain, thyroid function, acid reflux, or sleep. **Each individual medication is often genuinely appropriate and evidence-based for its specific purpose**, so polypharmacy itself is not automatically a mistake or a sign of poor care. The concern is what happens when the full list is never reviewed together as a whole.
+**It is a fairly natural consequence of managing several chronic conditions at once, which becomes more common with age.** Someone with high blood pressure, type 2 diabetes, and elevated cholesterol, a combination increasingly common among adults in India over 50, may reasonably be on three or four medications for these conditions alone, before adding anything for joint pain, thyroid function, acid reflux, or sleep. **Each individual medication is often genuinely appropriate and evidence-based for its specific purpose**, so polypharmacy itself is not automatically a mistake or a sign of poor care. The concern is what happens when the full list is never reviewed together as a whole.
 
 **Fragmented healthcare access makes this genuinely more likely in India than in systems with a single coordinating doctor.** It is common to see a cardiologist for blood pressure, an endocrinologist for diabetes and thyroid, an orthopaedist for joint pain, and perhaps a general physician for everything else, often without any of them having a complete picture of what the others have prescribed. Pharmacies that dispense medication without requiring a prescription for many drug categories add a further layer of risk, since it becomes easy to accumulate medications, including over-the-counter pain relievers or supplements, that no single doctor is tracking.
 

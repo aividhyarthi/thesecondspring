@@ -49,7 +49,7 @@ Researchers need longitudinal studies and intervention trials to understand whic
 
 ## What should women in India take from this research?
 
-The study was global, but it does not provide a specific Indian estimate or establish that the same associations apply equally across every population. Indian women also differ in diet, activity patterns, healthcare access, body composition and the age at which they experience the menopause transition. Local studies are needed.
+The study was global, but it does not provide a specific estimate or establish that the same associations apply equally across every population. Women also differ in diet, activity patterns, healthcare access, body composition and the age at which they experience the menopause transition. Local studies are needed.
 
 For an individual woman, the useful next step is a whole-health conversation rather than a weight-only conversation. Depending on her history, a clinician may discuss blood pressure, blood glucose, cholesterol, sleep, mood, physical activity, menstrual changes and other symptoms.
 

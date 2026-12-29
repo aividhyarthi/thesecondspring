@@ -62,7 +62,7 @@ The breast tenderness that used to show up predictably for a few days before you
 
 **Yes, always**, even though homeopathic remedies are generally considered to carry a low risk of direct interaction with conventional medication, given how dilute they typically are. The reason to disclose is less about a specific drug interaction and more about giving your doctor the full picture: if you are managing a symptom partly through homeopathy, they can track whether it is genuinely improving, or whether it is masking something that needs a closer look, and they can advise you honestly rather than you feeling you need to hide it.
 
-## In the Indian Context
+## In everyday life
 
 **Homeopathic clinics and pharmacies are widely accessible across India**, often more so in smaller towns than specialist gynaecological care, which is part of why so many women turn to them first for a symptom like this. Consultation costs are also typically modest, often in the range of a few hundred rupees, compared to a specialist gynaecologist visit, which can understandably make it feel like the easier first step.
 

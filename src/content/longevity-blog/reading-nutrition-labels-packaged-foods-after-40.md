@@ -1,5 +1,5 @@
 ---
-title: "Reading Nutrition Labels on Packaged Indian Foods After 40: Sugar, Salt, and Hidden Ingredients"
+title: "Reading Nutrition Labels on Packaged Foods After 40: Sugar, Salt, and Hidden Ingredients"
 description: "Packaged food labels in India are easy to glance past and easy to misread. Here is how to actually decode sugar, salt, and ultra-processed ingredients, and why it matters more after 40."
 pubDate: 2026-10-09T06:00:00Z
 author: "Priya Nair"
@@ -42,7 +42,7 @@ This article walks through how to actually read a packaged food label sold in In
 
 **The nutrition table itself is usually given per 100 grams or per serving, and it is worth noticing which one you are looking at**, since a package quoting "per serving" values for a snack with four servings inside can make the numbers look smaller than what you will likely eat in one sitting.
 
-- **Added sugar** is the number to watch for anyone managing blood sugar, weight, or simply trying to reduce overall intake; Indian labelling increasingly separates "added sugar" from "total sugar," and the added figure is the more meaningful one for packaged snacks and beverages
+- **Added sugar** is the number to watch for anyone managing blood sugar, weight, or simply trying to reduce overall intake; labelling increasingly separates "added sugar" from "total sugar," and the added figure is the more meaningful one for packaged snacks and beverages
 - **Sodium** is listed in milligrams and adds up fast across namkeen, papad, instant noodles, ready-to-eat curries, and sauces; a single serving of some packaged snacks can account for a third or more of a reasonable daily total
 - **Total fat and saturated fat** matter together with the ingredient list, since "vegetable oil" could mean several different oils with quite different effects on heart health
 - **Fibre and protein** are genuinely useful numbers to compare between similar products, since higher fibre generally means a more filling, less blood-sugar-spiking option
@@ -58,7 +58,7 @@ This article walks through how to actually read a packaged food label sold in In
 
 ## What are the common label traps worth knowing about?
 
-**"No added sugar" is one of the most misread claims on Indian packaging.** It genuinely means no table sugar was added during manufacturing, but it does not account for naturally high-sugar ingredients like concentrated fruit juice, dates, or honey used as a sweetener, which can still push total sugar content fairly high. The total sugar figure in the nutrition table is the more honest number to compare.
+**"No added sugar" is one of the most misread claims on packaging.** It genuinely means no table sugar was added during manufacturing, but it does not account for naturally high-sugar ingredients like concentrated fruit juice, dates, or honey used as a sweetener, which can still push total sugar content fairly high. The total sugar figure in the nutrition table is the more honest number to compare.
 
 **Multiple names for sugar scattered through a long ingredient list can also obscure how much sugar a product actually contains overall**, since sucrose, glucose syrup, fructose, and fruit concentrate are all forms of sugar that, added together, might rank much higher than any single one would suggest on its own.
 
@@ -79,10 +79,10 @@ Not realistically, and that would make grocery shopping unmanageable. It is more
 Not automatically. Many packaged staples, like plain dals, whole grains, and frozen vegetables, are perfectly reasonable choices. The concern is mainly with ultra-processed snacks, sauces, and ready-to-eat meals high in added sugar, sodium, and refined carbohydrate, consumed as a regular daily pattern rather than occasionally.
 
 **Why do some labels list sugar in grams and others in teaspoons?**
-Indian labelling requirements have been evolving, and not all brands present information identically yet. If a label only gives grams, roughly four grams of sugar is equivalent to one teaspoon, which can make the number easier to picture in everyday terms.
+Labelling requirements have been evolving, and not all brands present information identically yet. If a label only gives grams, roughly four grams of sugar is equivalent to one teaspoon, which can make the number easier to picture in everyday terms.
 
 **Should I avoid anything with preservatives listed on the label?**
-Not necessarily. Many preservatives permitted in Indian packaged foods are considered safe at the approved levels used, and they serve a genuine purpose in preventing spoilage. The bigger concern for most people after 40 is usually added sugar and sodium content, not the presence of a preservative by itself.
+Not necessarily. Many preservatives permitted in packaged foods are considered safe at the approved levels used, and they serve a genuine purpose in preventing spoilage. The bigger concern for most people after 40 is usually added sugar and sodium content, not the presence of a preservative by itself.
 
 Reading a food label properly takes perhaps thirty extra seconds once you know what to look for, which is a small price for the clearer picture it gives you about what is actually going into a daily habit. After 40, with more at stake in how your body handles sugar, salt, and fat, that half-minute spent at the shelf is a genuinely useful one to build into how you shop.
 

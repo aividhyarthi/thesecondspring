@@ -1,0 +1,29 @@
+---
+// Right-hand column shown beside inner pages. Below 1100px it moves under the page.
+import { getCollection } from 'astro:content';
+import { THEME, type SectionKey } from '../lib/sections';
+interface Props { section: SectionKey }
+const { section } = Astro.props;
+const CFG = {
+  site: { col: 'blog', base: '/blog', check: null, survey: null, links: [['Women', '/spring'], ['Men', '/wind'], ['40+', '/longevity'], ['All articles', '/articles']] },
+  her:  { col: 'blog', base: '/blog', check: '/quiz', survey: '/survey/women', links: [['Symptom library', '/guide/symptoms'], ['Talk to your doctor', '/guide/talk-to-doctor'], ['Myths & facts', '/myths'], ['Questions & answers', '/guide/faqs']] },
+  his:  { col: 'wind-blog', base: '/wind/blog', check: '/wind/quiz', survey: '/survey/men', links: [['Energy', '/wind/guide/energy'], ['Muscle', '/wind/guide/muscle'], ['Sleep', '/wind/guide/sleep'], ['Myths & facts', '/wind/myths']] },
+  long: { col: 'longevity-blog', base: '/longevity/blog', check: null, survey: '/survey/40-plus', links: [['Food', '/longevity/guide/food'], ['Movement', '/longevity/guide/movement'], ['Sleep', '/longevity/guide/sleep-rhythm'], ['Myths & facts', '/longevity/myths']] },
+} as const;
+const c = CFG[section];
+const path = Astro.url.pathname;
+const recent = (await getCollection(c.col as 'blog'))
+  .filter((p) => p.data.pubDate <= new Date())
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 4);
+---
+<aside class="rail" aria-label="More on this site" style={`--accent:${THEME[section].color};--tint:${THEME[section].tint}`}>
+  {c.check && c.check !== path.replace(/\/$/, '') && (
+    <div class="box tint"><h2>Symptom check</h2><p>2 minutes. Shows whether your symptoms fit a pattern.</p><a class="go" href={c.check}>Start the check</a></div>
+  )}
+  {c.survey && (
+    <div class="box"><h2>1-minute survey</h2><p>Tell us what bothers you and get matching articles.</p><a class="go line" href={c.survey}>Take the survey</a></div>
+  )}
+  <div class="box"><h2>Helpful pages</h2><ul>{c.links.map(([t, h]) => <li><a href={h}>{t}</a></li>)}</ul></div>
+  <div class="box"><h2>Recent articles</h2><ul>{recent.map((p) => <li><a href={`${c.base}/${p.slug}`}>{p.data.title}</a></li>)}</ul></div>
+</aside>

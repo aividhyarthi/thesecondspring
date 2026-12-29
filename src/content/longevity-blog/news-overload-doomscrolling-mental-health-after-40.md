@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1758272422634-e8ed8e252a14?w=1200&h=67
 imageAlt: "A person sitting at home looking at a phone screen with a worried expression"
 ---
 
-Walk into many Indian homes after 6pm and you will find a television tuned to a news channel, volume up, running in the background through dinner and well into the night. Add to that a phone buzzing with WhatsApp forwards, family group chats sharing alarming health claims and political outrage in equal measure, and a habit of scrolling news apps right before sleep, and you have a daily information diet that would have been unthinkable a generation ago. After 40, when stress already tends to sit more heavily in the body, it is worth asking honestly what this habit is actually doing to you.
+Walk into many homes after 6pm and you will find a television tuned to a news channel, volume up, running in the background through dinner and well into the night. Add to that a phone buzzing with WhatsApp forwards, family group chats sharing alarming health claims and political outrage in equal measure, and a habit of scrolling news apps right before sleep, and you have a daily information diet that would have been unthinkable a generation ago. After 40, when stress already tends to sit more heavily in the body, it is worth asking honestly what this habit is actually doing to you.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -18,7 +18,7 @@ Walk into many Indian homes after 6pm and you will find a television tuned to a 
 <ul>
 <li>Doomscrolling keeps the body's stress response mildly activated for hours at a time, even without any direct threat</li>
 <li>Older television-watching habits (news on as background noise for hours) compound rather than replace newer habits like phone scrolling</li>
-<li>WhatsApp forwards, especially unverified health and political content, are a significant and under-discussed source of anxiety in Indian households</li>
+<li>WhatsApp forwards, especially unverified health and political content, are a significant and under-discussed source of anxiety in households</li>
 <li>Sleep is one of the most consistently affected areas, since many people check news or messages right up to bedtime</li>
 <li>Structured news check-ins, rather than total avoidance, tend to work better than an all-or-nothing approach</li>
 </ul>
@@ -34,11 +34,11 @@ Walk into many Indian homes after 6pm and you will find a television tuned to a 
 
 **Midlife often comes with a genuinely heavier real-world load already**, ageing parents, career pressures, financial responsibilities, and sometimes early signs of health concerns in yourself or your spouse. Layering a steady stream of external threat, political instability, crime stories, health scares, onto an already full stress bucket leaves less room to absorb it, and the body's baseline stress hormones may already be running somewhat higher than in your twenties, when recovery from a stressful news cycle was simply faster.
 
-**There is also a generational pattern in how older Indians often consume news, worth naming honestly.** Many households have a television tuned to a news channel for hours as background, a habit formed over decades, and this now runs alongside, rather than instead of, newer habits like phone-based scrolling and WhatsApp forwards. The combination means some people in their 40s, 50s, and beyond are absorbing more hours of news-adjacent content daily than almost any generation before them, often without fully registering how much that adds up to.
+**There is also a generational pattern in how older people in India often consume news, worth naming honestly.** Many households have a television tuned to a news channel for hours as background, a habit formed over decades, and this now runs alongside, rather than instead of, newer habits like phone-based scrolling and WhatsApp forwards. The combination means some people in their 40s, 50s, and beyond are absorbing more hours of news-adjacent content daily than almost any generation before them, often without fully registering how much that adds up to.
 
 ### What about WhatsApp forwards specifically?
 
-**Family and neighbourhood WhatsApp groups deserve particular attention, since they are a uniquely Indian amplifier of anxiety that general discussions of "social media and mental health" often miss.** Forwards about health scares, often unverified or outright false, travel through these groups rapidly, frequently landing in the hands of people least equipped to fact-check them, and generating real anxiety about personal health or safety based on nothing more than a message forwarded a dozen times. Political content follows a similar pattern. **Being part of several active family groups while also following television news and personal social media can mean encountering the same alarming theme from three or four directions in a single day**, each reinforcing the others.
+**Family and neighbourhood WhatsApp groups deserve particular attention, since they are a uniquely amplifier of anxiety that general discussions of "social media and mental health" often miss.** Forwards about health scares, often unverified or outright false, travel through these groups rapidly, frequently landing in the hands of people least equipped to fact-check them, and generating real anxiety about personal health or safety based on nothing more than a message forwarded a dozen times. Political content follows a similar pattern. **Being part of several active family groups while also following television news and personal social media can mean encountering the same alarming theme from three or four directions in a single day**, each reinforcing the others.
 
 ## What does this actually do to sleep and mood?
 

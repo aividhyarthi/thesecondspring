@@ -1,6 +1,6 @@
 ---
 title: "Why Coffee Hits Differently After 40: Caffeine Sensitivity and Testosterone"
-description: "Many Indian men notice their morning coffee keeps them wired longer or leaves them jittery after 40. Here's what changes in caffeine metabolism, sleep, and testosterone have to do with it."
+description: "Many men in India notice their morning coffee keeps them wired longer or leaves them jittery after 40. Here's what changes in caffeine metabolism, sleep, and testosterone have to do with it."
 pubDate: 2026-09-18T02:16:17Z
 author: "Rajesh Kumar"
 tags: ["caffeine", "sleep", "cortisol", "testosterone", "andropause", "midlife health"]
@@ -60,7 +60,7 @@ There is no single number that fits every man, since body weight, genetics, medi
 | Cut-off time for last caffeine | Typical effect on sleep after 40 | Practical note |
 |---|---|---|
 | Before 12 pm | Minimal impact for most men | Safest window if you're sensitive |
-| 12 pm to 2 pm | Usually fine for moderate drinkers | Standard advice for most Indian office routines |
+| 12 pm to 2 pm | Usually fine for moderate drinkers | Standard advice for most office routines |
 | 2 pm to 5 pm | Noticeable impact for sensitive men | Common source of unexplained insomnia |
 | After 5 pm | High risk of disrupted deep sleep | Worth eliminating for two weeks as a test |
 
@@ -68,7 +68,7 @@ There is no single number that fits every man, since body weight, genetics, medi
 
 ## What about chai, and what about energy drinks?
 
-Chai typically contains less caffeine per cup than filter coffee, but the volume Indian households often drink through the day (five, six, sometimes more small cups) can add up to a meaningful total that people underestimate because no single cup feels strong. **Energy drinks are a different category entirely**: they combine high caffeine doses with sugar and sometimes other stimulants, and are best avoided altogether once you're noticing cardiovascular symptoms in midlife.
+Chai typically contains less caffeine per cup than filter coffee, but the volume households often drink through the day (five, six, sometimes more small cups) can add up to a meaningful total that people underestimate because no single cup feels strong. **Energy drinks are a different category entirely**: they combine high caffeine doses with sugar and sometimes other stimulants, and are best avoided altogether once you're noticing cardiovascular symptoms in midlife.
 
 If you are on any medication for blood pressure, anxiety, or a heart condition, caffeine's effects can interact in ways worth discussing with your doctor rather than adjusting alone.
 

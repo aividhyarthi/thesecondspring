@@ -1,6 +1,6 @@
 ---
 title: "Your Screening Checklist for Perimenopause: Mammograms, Pap Smears, and More"
-description: "Perimenopause is exactly the right time to get proactive about screening tests, mammograms, pap smears, bone density, and heart health checks. Here is a clear, practical checklist for Indian women in their 40s and 50s."
+description: "Perimenopause is exactly the right time to get proactive about screening tests, mammograms, pap smears, bone density, and heart health checks. Here is a clear, practical checklist for women in India in their 40s and 50s."
 pubDate: 2026-07-12
 author: "Kavita Menon"
 image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200&h=675&fit=crop&q=80"
@@ -47,7 +47,7 @@ As oestrogen falls, your risk profile for several conditions genuinely shifts, b
 
 **Dental check-up.** Regular dental visits matter, partly because hormonal changes can affect gum health and oral tissue, as covered in our guide to oral symptoms in perimenopause.
 
-**Skin check.** Given the significant time many Indian women spend in the sun over a lifetime, a periodic skin check for any new or changing moles or spots is a sensible, simple addition, particularly if you have not had one before.
+**Skin check.** Given the significant time many women spend in the sun over a lifetime, a periodic skin check for any new or changing moles or spots is a sensible, simple addition, particularly if you have not had one before.
 
 ## Making It Manageable
 

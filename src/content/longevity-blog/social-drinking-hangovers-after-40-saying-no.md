@@ -42,14 +42,14 @@ Not necessarily, but **most people who feel better the next day are not drinking
 | Habit | What it does | Easy to do at a wedding or party? |
 |---|---|---|
 | One glass of water between drinks | Slows pace, reduces total intake, eases next-day dehydration | Yes, easy to do while holding a conversation |
-| Eating before and during drinking | Slows alcohol absorption into the bloodstream | Yes, most Indian celebrations have food available throughout |
+| Eating before and during drinking | Slows alcohol absorption into the bloodstream | Yes, most celebrations have food available throughout |
 | Choosing a lower-alcohol option occasionally | Reduces total alcohol consumed while still holding a drink | Yes, mocktails and lighter options are increasingly common at events |
 | Setting a personal stopping point in advance | Removes the in-the-moment pressure to keep pace with others | Yes, easiest when decided before you arrive |
 | Skipping the "hair of the dog" habit the next morning | Avoids delaying recovery further | Yes, requires no social navigation at all |
 
-## How do you say no gracefully at an Indian wedding or family function?
+## How do you say no gracefully at a wedding or family function?
 
-This is often the harder part, not the biology. **Social pressure to keep drinking, especially at Indian weddings and long multi-day family functions, can feel harder to navigate than the alcohol itself.** A few approaches tend to work without making a scene: holding a drink even if you are sipping slowly rather than declining outright, arriving with a plan for how many events you will drink at across a multi-day wedding rather than deciding fresh each night, and using a simple, low-drama line like "I am pacing myself tonight" rather than a long explanation. Most people, especially those your own age, understand this instinctively once you have said it once.
+This is often the harder part, not the biology. **Social pressure to keep drinking, especially at weddings and long multi-day family functions, can feel harder to navigate than the alcohol itself.** A few approaches tend to work without making a scene: holding a drink even if you are sipping slowly rather than declining outright, arriving with a plan for how many events you will drink at across a multi-day wedding rather than deciding fresh each night, and using a simple, low-drama line like "I am pacing myself tonight" rather than a long explanation. Most people, especially those your own age, understand this instinctively once you have said it once.
 
 <div class="ig">
 <div class="ig-head">WHAT CHANGES AFTER 40</div>

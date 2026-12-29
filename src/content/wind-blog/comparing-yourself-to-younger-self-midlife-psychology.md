@@ -27,7 +27,7 @@ A man in his late 40s racks the same barbell weight he used to warm up with at 2
 
 For many men, physical capability has quietly doubled as a marker of identity since adolescence: how much you can lift, how far you can run, how you look without a shirt on. **When that capability changes, even gradually, it can feel less like ageing and more like losing a part of who you are.** This is different from vanity. It is often tied to a man's sense of usefulness, attractiveness, and control, all at once, which is why a slower 5K time or a softer midsection can trigger a disproportionate emotional reaction.
 
-Add to this that Indian men in joint family and professional settings are frequently the ones expected to appear strong and dependable, for parents, spouse, and children alike, and the pressure to quietly "still have it" becomes its own weight to carry.
+Add to this that men in joint family and professional settings are frequently the ones expected to appear strong and dependable, for parents, spouse, and children alike, and the pressure to quietly "still have it" becomes its own weight to carry.
 
 ## Is some of this decline actually normal?
 

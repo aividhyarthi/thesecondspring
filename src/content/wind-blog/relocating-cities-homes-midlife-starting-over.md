@@ -62,7 +62,7 @@ Most of what men feel after a relocation is a normal, temporary stress response 
 
 ## Does this affect men differently than women in a joint-family setup?
 
-In many Indian households, a relocation decision is made around the primary earner's job, and the emotional cost to that man himself often goes unacknowledged, even by the man himself. **He is expected to manage the logistics, reassure the family, and simply adjust, without much space to admit the move is hard on him too.** This can mean the stress goes unspoken for months, expressed instead as irritability or withdrawal that confuses everyone at home, including him.
+In many households, a relocation decision is made around the primary earner's job, and the emotional cost to that man himself often goes unacknowledged, even by the man himself. **He is expected to manage the logistics, reassure the family, and simply adjust, without much space to admit the move is hard on him too.** This can mean the stress goes unspoken for months, expressed instead as irritability or withdrawal that confuses everyone at home, including him.
 
 If you're the one who decided or was assigned the move, it's worth naming out loud to your spouse or a close friend that the transition is genuinely difficult, not a weakness to hide. This alone often reduces the isolation that makes the stress worse.
 

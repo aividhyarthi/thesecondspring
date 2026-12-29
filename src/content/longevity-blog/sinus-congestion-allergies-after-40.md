@@ -16,7 +16,7 @@ This article looks at why chronic sinus congestion and allergy symptoms genuinel
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Sinus congestion and allergy symptoms can genuinely intensify after 40 due to a mix of cumulative exposure to pollutants and allergens, a nasal lining that becomes more reactive over time, and, in many Indian cities, worsening outdoor air quality itself. Nasal saline rinses, identifying and reducing exposure to specific triggers, and appropriately used doctor-recommended treatments are the approaches with real evidence behind them. Persistent decongestant nasal sprays used beyond a few days can actually make congestion worse, which is a common and avoidable trap.</p>
+<p>Sinus congestion and allergy symptoms can genuinely intensify after 40 due to a mix of cumulative exposure to pollutants and allergens, a nasal lining that becomes more reactive over time, and, in many cities, worsening outdoor air quality itself. Nasal saline rinses, identifying and reducing exposure to specific triggers, and appropriately used doctor-recommended treatments are the approaches with real evidence behind them. Persistent decongestant nasal sprays used beyond a few days can actually make congestion worse, which is a common and avoidable trap.</p>
 <ul>
 <li>Nasal tissue can become more reactive to irritants and allergens with age and repeated exposure</li>
 <li>India's urban air quality is a genuine, measurable contributor, not just a vague background concern</li>
@@ -34,7 +34,7 @@ This article looks at why chronic sinus congestion and allergy symptoms genuinel
 
 ### How much of this is actually about India's air quality?
 
-**For many people in Indian cities, a meaningful part of the answer is simply cumulative exposure to genuinely poor air quality**, which has measurably worsened in several major cities over recent decades. Fine particulate matter, vehicle exhaust, construction dust, and seasonal crop-burning smoke are all documented irritants to the nasal lining and sinuses, and years of daily exposure add up in a way that often becomes more noticeable in midlife, after the body's compensatory capacity has had decades to gradually wear down.
+**For many people in cities, a meaningful part of the answer is simply cumulative exposure to genuinely poor air quality**, which has measurably worsened in several major cities over recent decades. Fine particulate matter, vehicle exhaust, construction dust, and seasonal crop-burning smoke are all documented irritants to the nasal lining and sinuses, and years of daily exposure add up in a way that often becomes more noticeable in midlife, after the body's compensatory capacity has had decades to gradually wear down.
 
 **This does not mean congestion after 40 is purely a pollution story**, since genuine allergies to dust mites, mould, pollen, and pet dander remain common contributors at any age, and cumulative air pollution exposure often sits alongside, rather than instead of, a true underlying allergy.
 

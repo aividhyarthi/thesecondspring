@@ -30,6 +30,6 @@ These tests can diagnose or rule out the most common alternative and overlapping
 
 If blood tests come back within normal range and you have irregular periods, sleep disruption, mood changes, and/or hot flashes, perimenopause becomes the most likely explanation. The conditions can also coexist: hypothyroidism is more common in women during perimenopause, and treating both may be necessary for full improvement.
 
-Vitamin D deficiency and iron deficiency are so common in Indian women in their 40s that treating them is often warranted even when test values are technically "within range" but low within that range. Discuss the specific numbers — not just "normal" or "abnormal" — with your doctor.
+Vitamin D deficiency and iron deficiency are so common in women in India in their 40s that treating them is often warranted even when test values are technically "within range" but low within that range. Discuss the specific numbers — not just "normal" or "abnormal" — with your doctor.
 
 Our symptom quiz [/quiz] can also help you map your specific symptom pattern and give you a clearer picture to bring to your medical appointment.

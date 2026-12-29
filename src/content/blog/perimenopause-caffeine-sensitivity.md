@@ -69,9 +69,9 @@ Women describe a single morning coffee now causing a fluttery, anxious feeling w
 | Feeling fine until suddenly jittery | Cumulative caffeine plus heightened nervous system reactivity | Track total daily intake, including tea and chocolate |
 | New palpitations after coffee | Caffeine amplifying hormonal heart sensitivity | Reduce dose; see a doctor if palpitations are frequent or severe |
 
-## In the Indian Context
+## In everyday life
 
-Chai culture makes this a particularly tricky adjustment for many Indian women, since a cup of tea is often less a beverage and more a social ritual, offered to guests, shared with in-laws, part of the rhythm of the day at work and at home. Quietly cutting back can feel like declining hospitality or drawing attention in a way you would rather avoid. A simple, low-drama workaround many women use is asking for a smaller cup, switching to a lighter brew or half-caffeinated version at home, or having a herbal or decaffeinated version after a certain hour while still participating in the ritual itself. If jitteriness, anxiety, or sleep disruption feel like they are affecting your daily functioning, [our free symptom check](/quiz) can help you understand the wider hormonal picture, and [our guide](/guide) has more on lifestyle adjustments that genuinely help during this stage.
+Chai culture makes this a particularly tricky adjustment for many women, since a cup of tea is often less a beverage and more a social ritual, offered to guests, shared with in-laws, part of the rhythm of the day at work and at home. Quietly cutting back can feel like declining hospitality or drawing attention in a way you would rather avoid. A simple, low-drama workaround many women use is asking for a smaller cup, switching to a lighter brew or half-caffeinated version at home, or having a herbal or decaffeinated version after a certain hour while still participating in the ritual itself. If jitteriness, anxiety, or sleep disruption feel like they are affecting your daily functioning, [our free symptom check](/quiz) can help you understand the wider hormonal picture, and [our guide](/guide) has more on lifestyle adjustments that genuinely help during this stage.
 
 ## Frequently Asked Questions
 

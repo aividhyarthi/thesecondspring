@@ -7,7 +7,7 @@ tags: ["temperature regulation", "cold sensitivity", "circulation", "testosteron
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man wrapped in a shawl, looking cold indoors despite others in the room seeming comfortable"
+imageAlt: "A midlife man wrapped in a shawl, looking cold indoors despite others in the room seeming comfortable"
 ---
 
 Most conversations about andropause and temperature focus on the opposite problem, sudden hot flashes and night sweats. But plenty of midlife men report the reverse: they're the one asking to turn the office air conditioning down, keeping a jacket at their desk in October, or noticing their hands and feet stay cold long after everyone else has warmed up. If heat isn't your issue and cold is, you're not imagining it, and it deserves the same honest explanation.

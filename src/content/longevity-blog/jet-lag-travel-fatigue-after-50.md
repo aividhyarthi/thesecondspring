@@ -1,6 +1,6 @@
 ---
 title: "Jet Lag After 50: Why Travel Hits Harder as You Age, and How to Recover Faster"
-description: "Jet lag and travel fatigue tend to feel worse and last longer after 50, especially for the many Indian families travelling frequently to visit children abroad. Here is why that happens and what actually speeds up recovery."
+description: "Jet lag and travel fatigue tend to feel worse and last longer after 50, especially for the many families travelling frequently to visit children abroad. Here is why that happens and what actually speeds up recovery."
 pubDate: 2026-09-13T06:18:07Z
 author: "Ananya Rao"
 tags: ["sleep", "travel health", "circadian rhythm", "longevity", "healthy ageing"]
@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=67
 imageAlt: "A traveller walking through an airport terminal with a suitcase"
 ---
 
-If a long-haul flight used to mean a rough day or two before you felt normal again, and now it means the better part of a week, you are not imagining things. Recovering from jet lag genuinely does take longer as you get older, and this matters more than it used to for a very Indian reason: a large number of parents in their 50s, 60s, and beyond now travel frequently, often long-haul, to visit children who have settled abroad.
+If a long-haul flight used to mean a rough day or two before you felt normal again, and now it means the better part of a week, you are not imagining things. Recovering from jet lag genuinely does take longer as you get older, and this matters more than it used to for a very reason: a large number of parents in their 50s, 60s, and beyond now travel frequently, often long-haul, to visit children who have settled abroad.
 
 Understanding why jet lag hits harder with age, and what actually helps versus what is folk wisdom with no real effect, can turn a trip that used to derail an entire week into one that costs you a day or two at most.
 

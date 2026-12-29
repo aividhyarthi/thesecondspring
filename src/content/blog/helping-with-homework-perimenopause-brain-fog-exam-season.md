@@ -47,7 +47,7 @@ You used to be able to help with homework without a second thought, now you find
 
 **Honesty, kept simple and age-appropriate, works better than pretending nothing's happening.** Something like, "My brain is having a slow day, it happens sometimes as you get older, let's figure this out together instead of me just telling you," is accurate and reassuring. It avoids both extremes, performing effortless competence you don't currently have, and over-explaining perimenopause in a way that worries a child unnecessarily. Most children are more understanding of a parent's honest "I need a minute" than of a sudden, unexplained burst of frustration, which is often what actually happens when the struggle goes unnamed.
 
-## In the Indian Context
+## In everyday life
 
 **Board exam pressure in India, CBSE, ICSE, and state boards alike, often falls disproportionately on mothers to manage, track, and support, on top of everything else perimenopause is already asking of your attention and patience.** It's entirely reasonable to involve your spouse, an older child, or extended family more deliberately during exam season rather than defaulting to doing it all yourself because that's simply how it's always been divided. If tuition classes are financially workable, even a modest investment, often a few hundred rupees per session depending on the subject and city, can meaningfully reduce the daily cognitive load on you during the toughest exam months. If brain fog is significantly affecting your daily functioning, not just occasionally but consistently, it's worth raising with your doctor, since ruling out thyroid changes, poor sleep, or iron deficiency alongside the hormonal picture is a reasonable step.
 

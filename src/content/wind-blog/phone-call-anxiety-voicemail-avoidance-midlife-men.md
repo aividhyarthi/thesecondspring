@@ -7,7 +7,7 @@ tags: ["phone anxiety", "communication", "social anxiety", "cortisol", "testoste
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man staring at his phone screen as it rings, hesitating to answer"
+imageAlt: "A midlife man staring at his phone screen as it rings, hesitating to answer"
 ---
 
 Ashok, 51, used to pick up every call on the first ring, part of running a small business where missing a call meant missing an order. These days, an unknown number lights up his screen and his first instinct is to let it go to voicemail, even for calls he knows he'll need to return eventually. He tells himself he's just busy. But he's noticed the same hesitation with his brother, his accountant, even his son, a small flicker of dread before he answers that has nothing to do with being occupied. If the phone ringing has started to feel like a small ordeal rather than routine, you're far from the only midlife man noticing it.

@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=67
 imageAlt: "An older couple preparing for a festival together at home"
 ---
 
-Karwa Chauth has traditionally been a day when wives fast from sunrise to moonrise, without food or water, for their husband's long life and wellbeing. In recent years, a visible shift has taken hold in many Indian households: husbands fasting alongside their wives too, in a gesture of solidarity sometimes called reciprocal fasting. For couples in their 40s, 50s, and beyond, often managing blood pressure, diabetes, or other conditions that were not a concern in their twenties, this raises a genuinely practical question beyond the sentiment: is a full waterless fast actually safe at this stage of life, for either partner?
+Karwa Chauth has traditionally been a day when wives fast from sunrise to moonrise, without food or water, for their husband's long life and wellbeing. In recent years, a visible shift has taken hold in many households: husbands fasting alongside their wives too, in a gesture of solidarity sometimes called reciprocal fasting. For couples in their 40s, 50s, and beyond, often managing blood pressure, diabetes, or other conditions that were not a concern in their twenties, this raises a genuinely practical question beyond the sentiment: is a full waterless fast actually safe at this stage of life, for either partner?
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>

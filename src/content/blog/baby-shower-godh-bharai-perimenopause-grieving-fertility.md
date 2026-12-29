@@ -73,11 +73,11 @@ You buy the gift, you show up on time, you genuinely want to be there for her. A
 | Avoiding all such occasions altogether | A sign the feeling needs direct attention, not just avoidance |
 | Grief alongside other persistent depressive symptoms | Raise with your doctor, perimenopausal mood changes may need their own treatment |
 
-## In the Indian Context
+## In everyday life
 
 **Godh bharai, baby showers, and the broader culture of extended-family celebration around pregnancy mean these occasions are frequent and often difficult to avoid without comment, since skipping a close relative's or colleague's celebration can itself become a topic of conversation in a joint family or tight-knit community.** This makes the practical coping strategies above especially relevant, since quietly managing your attendance rather than avoiding these events altogether is often the more sustainable path.
 
-**If a relative or friend asks why you seem quiet or teary at such an occasion, it is entirely reasonable to simply say you are feeling a bit emotional and leave it there, without needing to explain the full layered reason, particularly in settings where conversations about fertility, perimenopause, or emotional health are not always easy to have openly.** If this grief is part of a broader struggle with the idea that your fertility window has closed, you may find [our earlier piece on grieving your fertility](/blog/nobody-told-me-id-have-to-grieve-my-fertility) useful alongside this one, and [our community](/community) includes many Indian women who have navigated exactly this kind of occasion-specific grief.
+**If a relative or friend asks why you seem quiet or teary at such an occasion, it is entirely reasonable to simply say you are feeling a bit emotional and leave it there, without needing to explain the full layered reason, particularly in settings where conversations about fertility, perimenopause, or emotional health are not always easy to have openly.** If this grief is part of a broader struggle with the idea that your fertility window has closed, you may find [our earlier piece on grieving your fertility](/blog/nobody-told-me-id-have-to-grieve-my-fertility) useful alongside this one, and [our community](/community) includes many women in India who have navigated exactly this kind of occasion-specific grief.
 
 ## Frequently Asked Questions
 

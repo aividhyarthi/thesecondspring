@@ -1,16 +1,16 @@
 ---
-title: "Indian Diet During Perimenopause, What to Eat More Of and What to Cut Back"
-description: "The Indian kitchen already has much of what perimenopause needs, phytoestrogens in dal, calcium in til and ragi, anti-inflammatory turmeric and ginger. Here's how to use it intentionally."
+title: "Diet During Perimenopause, What to Eat More Of and What to Cut Back"
+description: "The kitchen already has much of what perimenopause needs, phytoestrogens in dal, calcium in til and ragi, anti-inflammatory turmeric and ginger. Here's how to use it intentionally."
 pubDate: 2026-06-03
 author: "Meera Pillai"
 tags: ["lifestyle", "perimenopause", "diet", "nutrition", "India"]
 image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Colourful array of Indian spices, lentils, and vegetables, nourishing foods for perimenopause"
+imageAlt: "Colourful array of spices, lentils, and vegetables, nourishing foods for perimenopause"
 ---
 
-Every second article about perimenopause diet is written for a Western audience, talking about soy milk, edamame, flaxseed crackers, and salmon. Useful perhaps, but not quite what the average Indian woman has in her kitchen or on her plate.
+Every second article about perimenopause diet is written for a Western audience, talking about soy milk, edamame, flaxseed crackers, and salmon. Useful perhaps, but not quite what the average woman in India has in her kitchen or on her plate.
 
-The good news is that the traditional Indian diet is extraordinarily well-suited to supporting perimenopause, if you know what to lean into and what to quietly pull back. This article is written for the woman eating dal-roti at lunch, having two cups of chai before noon, and wondering whether her way of eating is helping or hurting the symptoms she is experiencing.
+The good news is that the traditional diet is extraordinarily well-suited to supporting perimenopause, if you know what to lean into and what to quietly pull back. This article is written for the woman eating dal-roti at lunch, having two cups of chai before noon, and wondering whether her way of eating is helping or hurting the symptoms she is experiencing.
 
 ---
 
@@ -37,7 +37,7 @@ None of this means a radical overhaul. It means intentional adjustments to what 
     <div class="ig-row"><span class="ig-fill-green">Ragi (finger millet)</span><span>One of the best plant sources of calcium, better per 100g than milk. Ragi roti, ragi dosa, ragi porridge. Particularly important for vegetarian women who are not getting calcium from dairy.</span></div>
     <div class="ig-row"><span class="ig-fill-green">Til (sesame seeds)</span><span>Remarkably calcium-dense, a tablespoon of white sesame in your sabzi or chutney adds meaningful calcium. Til ladoos, chutney, garnishes all count.</span></div>
     <div class="ig-row"><span class="ig-fill-green">Leafy greens</span><span>Palak, methi, sarson, rich in calcium, magnesium, iron, and folate. The iron is particularly important if periods are heavy during perimenopause. Eat with a source of vitamin C (lemon) to improve iron absorption.</span></div>
-    <div class="ig-row"><span class="ig-fill-green">Turmeric and black pepper</span><span>Curcumin (the active compound in turmeric) has well-studied anti-inflammatory effects. Black pepper increases its absorption by up to 2000%. The traditional combination of haldi and kaali mirch in Indian cooking is genuinely therapeutic.</span></div>
+    <div class="ig-row"><span class="ig-fill-green">Turmeric and black pepper</span><span>Curcumin (the active compound in turmeric) has well-studied anti-inflammatory effects. Black pepper increases its absorption by up to 2000%. The traditional combination of haldi and kaali mirch in cooking is genuinely therapeutic.</span></div>
     <div class="ig-row"><span class="ig-fill-green">Ginger</span><span>Anti-inflammatory, helps with nausea (which some perimenopausal women experience), improves digestion. Fresh ginger in chai, adrak in sabzi, keep using it.</span></div>
     <div class="ig-row"><span class="ig-fill-green">Flaxseed (alsi)</span><span>The richest dietary source of lignans, a type of phytoestrogen. One tablespoon ground flaxseed per day in atta, raita, or chutney is a meaningful addition. Must be ground to be absorbed.</span></div>
     <div class="ig-row"><span class="ig-fill-peach">Walnuts and almonds</span><span>Rich in omega-3 fats (walnuts particularly), which reduce joint inflammation. A small handful daily. Soaked almonds in the morning is a habit worth keeping.</span></div>
@@ -55,7 +55,7 @@ Phytoestrogens are plant compounds that bind weakly to oestrogen receptors. They
 The research is mixed but largely reassuring: in women without oestrogen-receptor-positive breast cancer, dietary phytoestrogens at food-level amounts (not high-dose supplements) appear safe and modestly helpful for hot flashes and other symptoms.
 
 <div class="ig">
-  <div class="ig-head">Phytoestrogen Content in Common Indian Foods</div>
+  <div class="ig-head">Phytoestrogen Content in Common Foods</div>
   <div class="ig-body">
     <div class="ig-row"><span class="ig-fill-green">Soya (highest)</span><span>Tofu, soya milk, soya chunks, edamame, 25–100 mg isoflavones per serving</span></div>
     <div class="ig-row"><span class="ig-fill-green">Flaxseed (alsi)</span><span>1 tablespoon ground = very high lignan content. The richest non-soya source.</span></div>
@@ -70,14 +70,14 @@ The research is mixed but largely reassuring: in women without oestrogen-recepto
 
 ## Calcium and Vitamin D, The Bone Emergency
 
-Indian women face a particular challenge here. The average Indian diet, even a good one, is often low in readily absorbable calcium. And despite India's sunshine, vitamin D deficiency is astonishingly common, estimated at 50–90% of the population depending on the region.
+Women face a particular challenge here. The average diet, even a good one, is often low in readily absorbable calcium. And despite India's sunshine, vitamin D deficiency is astonishingly common, estimated at 50–90% of the population depending on the region.
 
-Without adequate calcium and vitamin D, perimenopause becomes the beginning of a steep bone-density decline that leads to osteoporosis, a major cause of fractures and disability in older Indian women.
+Without adequate calcium and vitamin D, perimenopause becomes the beginning of a steep bone-density decline that leads to osteoporosis, a major cause of fractures and disability in older women.
 
 **Calcium targets during perimenopause:** approximately 1000–1200 mg per day
 **Vitamin D target:** blood level above 30 ng/mL (get it checked)
 
-**Practical calcium sources in Indian food:**
+**Practical calcium sources in food:**
 - 1 cup dahi (curd): ~300 mg
 - 1 cup milk: ~300 mg
 - 1 tablespoon til (sesame): ~88 mg
@@ -85,7 +85,7 @@ Without adequate calcium and vitamin D, perimenopause becomes the beginning of a
 - 1 cup cooked palak: ~245 mg
 - 30g almonds: ~75 mg
 
-If you are not reaching 1000 mg from food, a calcium supplement is reasonable, discuss with your doctor. Vitamin D almost certainly needs supplementation for most Indian women, sunlight alone is rarely sufficient, particularly in urban environments.
+If you are not reaching 1000 mg from food, a calcium supplement is reasonable, discuss with your doctor. Vitamin D almost certainly needs supplementation for most women, sunlight alone is rarely sufficient, particularly in urban environments.
 
 ---
 
@@ -98,7 +98,7 @@ If you are not reaching 1000 mg from food, a calcium supplement is reasonable, d
     <div class="ig-row"><span class="ig-fill-peach">Added sugar</span><span>Mithai, sweetened drinks, packaged snacks, sugar drives inflammation, disrupts sleep, and contributes to weight gain around the abdomen. This does not mean no mithai ever, but daily sugar is worth reducing.</span></div>
     <div class="ig-row"><span class="ig-fill-peach">Excess chai and coffee</span><span>Caffeine can trigger hot flashes in women who are sensitive to it. It also disrupts sleep (which is already compromised in perimenopause) and increases urinary urgency. Two cups of chai per day is reasonable for most women; more than that, or chai close to bedtime, is worth reconsidering.</span></div>
     <div class="ig-row"><span class="ig-fill-peach">Spicy food (sometimes)</span><span>For women experiencing hot flashes, very spicy food (especially at dinner) can trigger or worsen them. This is individual, pay attention to whether your symptoms worsen after a particularly spicy meal.</span></div>
-    <div class="ig-row"><span class="ig-fill-muted">Alcohol</span><span>Even small amounts of alcohol worsen hot flashes, disrupt sleep, and increase breast cancer risk. Indian women on the whole drink less than Western women, but if you do drink, this is a meaningful time to cut back.</span></div>
+    <div class="ig-row"><span class="ig-fill-muted">Alcohol</span><span>Even small amounts of alcohol worsen hot flashes, disrupt sleep, and increase breast cancer risk. Women in India on the whole drink less than Western women, but if you do drink, this is a meaningful time to cut back.</span></div>
     <div class="ig-row"><span class="ig-fill-muted">Ultra-processed foods</span><span>Packaged namkeen, instant noodles, biscuits, chips, these contain refined oils, salt, and additives that worsen inflammation and provide almost nothing nutritionally.</span></div>
     <div class="ig-row"><span class="ig-fill-muted">Excess salt</span><span>High sodium increases calcium excretion in urine, worsening the bone-protection challenge. Many packaged foods and restaurant meals are high in sodium.</span></div>
   </div>
@@ -106,7 +106,7 @@ If you are not reaching 1000 mg from food, a calcium supplement is reasonable, d
 
 ---
 
-## A Day of Eating Well During Perimenopause, Indian Version
+## A Day of Eating Well During Perimenopause, Version
 
 This is illustrative, not prescriptive:
 
@@ -138,8 +138,8 @@ Avoid high-dose phytoestrogen supplements without medical guidance. Food sources
 
 ## The Honest Picture
 
-You do not need to overhaul your entire way of eating. The Indian diet (dal, roti, sabzi, dahi) is fundamentally sound for perimenopause when you lean into the right things and pull back gently on others. Small, consistent changes over time are far more effective than dramatic short-term restrictions.
+You do not need to overhaul your entire way of eating. The diet (dal, roti, sabzi, dahi) is fundamentally sound for perimenopause when you lean into the right things and pull back gently on others. Small, consistent changes over time are far more effective than dramatic short-term restrictions.
 
-The two most important adjustments for most Indian women: increase calcium (through ragi, til, dahi, milk, or a supplement if needed), and get vitamin D levels checked and corrected. Everything else builds from there.
+The two most important adjustments for most women: increase calcium (through ragi, til, dahi, milk, or a supplement if needed), and get vitamin D levels checked and corrected. Everything else builds from there.
 
 If you would like to talk through your diet and symptoms, [our community](/community) is here.

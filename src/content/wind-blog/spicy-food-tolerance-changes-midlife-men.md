@@ -1,18 +1,18 @@
 ---
 title: "Why You Can't Handle Spicy Food Like You Used To: Acidity, Digestion, and Testosterone in Midlife"
-description: "Many Indian men notice their tolerance for chillies and spice drops sharply after 40. Here's what's actually behind the change, and what's worth mentioning to a doctor."
+description: "Many men in India notice their tolerance for chillies and spice drops sharply after 40. Here's what's actually behind the change, and what's worth mentioning to a doctor."
 pubDate: 2026-09-20T08:17:00Z
 author: "Vikram Iyer"
 tags: ["spicy food", "digestion", "acidity", "gut health", "testosterone", "andropause", "midlife health"]
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A plate of spicy Indian curry with green chillies beside it"
+imageAlt: "A plate of spicy curry with green chillies beside it"
 ---
 
 Deepak used to be the guy at the table who asked for extra green chillies. At 44, the same plate of chicken curry that never bothered him now leaves him with heartburn by 9 pm and a restless night. He hasn't changed his diet, his favourite dishes are the same ones he's eaten his whole life. But his body's response to them clearly has.
 
-This is an extremely common complaint among Indian men in their 40s and 50s, and it's rarely talked about as a midlife health topic even though it fits squarely into the same category as other changes: digestion, metabolism, and hormone-linked shifts that quietly alter how a familiar body handles a familiar meal.
+This is an extremely common complaint among men in India in their 40s and 50s, and it's rarely talked about as a midlife health topic even though it fits squarely into the same category as other changes: digestion, metabolism, and hormone-linked shifts that quietly alter how a familiar body handles a familiar meal.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>

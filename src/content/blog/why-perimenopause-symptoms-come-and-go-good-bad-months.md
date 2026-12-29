@@ -61,11 +61,11 @@ Perimenopause is not a steady slide from "fine" to "symptomatic." It is a fluctu
 | Skipped meals or fasting days | Keep blood sugar steady with regular small meals where fasting isn't required |
 | Illness or infection | Symptoms often settle within a cycle or two after recovery |
 
-## In the Indian context
+## In everyday life
 
 Festival seasons often coincide with rougher symptom stretches for many women, and it is rarely coincidence. Navratri or Karva Chauth fasting, disrupted sleep from late-night gatherings, and the general load of hosting or travelling for family events all stack on top of hormonal fluctuation at once. If a particular festival period consistently feels worse, it is not a sign you are handling things badly, it is a predictable convergence of several known triggers.
 
-Joint family dynamics add another layer: being expected to show up fully functional for guests or in-laws during a genuinely bad hormonal week, with little acknowledgment that anything is different, is a specific kind of pressure many Indian women describe. Naming the pattern to yourself, even privately, and building in small non-negotiable rest windows during known high-risk stretches (post-fasting days, exam season for kids, festival hosting) can soften the worst of it.
+Joint family dynamics add another layer: being expected to show up fully functional for guests or in-laws during a genuinely bad hormonal week, with little acknowledgment that anything is different, is a specific kind of pressure many women describe. Naming the pattern to yourself, even privately, and building in small non-negotiable rest windows during known high-risk stretches (post-fasting days, exam season for kids, festival hosting) can soften the worst of it.
 
 Tracking your symptoms against your cycle for two to three months makes this pattern visible in a way that memory alone doesn't. You can start with a simple check-in at [/quiz](/quiz), or find others describing the same unpredictability at [/community](/community).
 

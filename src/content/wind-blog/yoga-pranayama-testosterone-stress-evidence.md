@@ -7,7 +7,7 @@ tags: ["ayurveda", "yoga", "stress", "cortisol", "testosterone"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man practicing seated breathing exercises on a mat at home in early morning light"
+imageAlt: "A middle-aged man practicing seated breathing exercises on a mat at home in early morning light"
 ---
 
 A man in his late forties mentions to his doctor that he's constantly tired and short-tempered, and instead of jumping straight to a prescription, the doctor suggests he try pranayama for a few weeks first. It can feel almost dismissive, as if stress and breathing exercises couldn't possibly matter next to something as concrete as a hormone. But the science behind that suggestion is more specific than it sounds, and it's worth understanding exactly what yoga and pranayama can and can't do for testosterone before you decide whether to bother.
@@ -42,7 +42,7 @@ Physical postures, particularly slower, held poses rather than fast-paced sequen
 
 ## What does the evidence actually show, and where are the gaps?
 
-It's worth being honest about the size and quality of this evidence base. Most studies are small, often conducted on a few dozen participants over a few weeks or months, and few are specific to Indian men with diagnosed andropause or LOH. That doesn't make the findings useless, but it does mean the claims should stay modest.
+It's worth being honest about the size and quality of this evidence base. Most studies are small, often conducted on a few dozen participants over a few weeks or months, and few are specific to men in India with diagnosed andropause or LOH. That doesn't make the findings useless, but it does mean the claims should stay modest.
 
 | Practice | What small studies suggest | Strength of evidence |
 |---|---|---|
@@ -64,7 +64,7 @@ It's worth being honest about the size and quality of this evidence base. Most s
 
 **No, and this is the point that gets lost in wellness conversations.** If a blood test confirms genuinely low testosterone with symptoms consistent with LOH, breathing exercises and sun salutations will not correct that on their own. Yoga can meaningfully improve how you feel day to day, through better sleep, lower stress, and often better mood, but it is not a treatment for a diagnosed hormonal deficiency. Men sometimes use a good yoga routine as a reason to keep postponing a blood test they're nervous about, and that delay can mean missing other treatable causes of the same symptoms, like thyroid dysfunction or diabetes.
 
-There's also a practical, Indian-household reality here. Finding fifteen quiet minutes before the rest of a joint family wakes up is genuinely harder in some homes than in others, and a man juggling a widowed parent in the next room, young children, and an early commute may simply not have the privacy or energy for a formal practice. That's a legitimate constraint, not a personal failing, and it's one reason doctors frame yoga as a helpful addition rather than a core treatment.
+There's also a practical, household reality here. Finding fifteen quiet minutes before the rest of a joint family wakes up is genuinely harder in some homes than in others, and a man juggling a widowed parent in the next room, young children, and an early commute may simply not have the privacy or energy for a formal practice. That's a legitimate constraint, not a personal failing, and it's one reason doctors frame yoga as a helpful addition rather than a core treatment.
 
 ## How to start without it becoming one more thing you abandon
 

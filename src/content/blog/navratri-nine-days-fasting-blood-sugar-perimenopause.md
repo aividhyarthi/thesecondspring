@@ -64,7 +64,7 @@ A single day of fasting is one thing. Nine days in a row, each one built around 
 | Days 5 to 6 | Cumulative fatigue, irritability, crashes become more noticeable | Consider a lighter or partially modified day if symptoms are significant |
 | Days 7 to 9 | Hardest stretch for many women, blood sugar swings most pronounced | Prioritise rest, hydration, and smaller, more frequent meals |
 
-**In the Indian context**, Navratri carries real spiritual and family significance, and for many women, modifying how strictly they observe it feels like it needs justification, especially if elders in the household are fasting more rigidly. It is worth having this conversation openly rather than silently struggling through day seven: most families and most interpretations of the observance already allow for health-based flexibility, and naming perimenopause as the reason, the same way you would name pregnancy or illness, tends to be understood.
+**In everyday life**, Navratri carries real spiritual and family significance, and for many women, modifying how strictly they observe it feels like it needs justification, especially if elders in the household are fasting more rigidly. It is worth having this conversation openly rather than silently struggling through day seven: most families and most interpretations of the observance already allow for health-based flexibility, and naming perimenopause as the reason, the same way you would name pregnancy or illness, tends to be understood.
 
 ## When to See a Doctor
 

@@ -1,6 +1,6 @@
 ---
 title: "Green Leafy Foods You Should Eat During Perimenopause"
-description: "Palak, methi, sarson, moringa — the green leafy vegetables in an Indian kitchen carry folate, calcium, and plant compounds that genuinely support a perimenopausal body. Here is why green matters, and how to eat more of it without effort."
+description: "Palak, methi, sarson, moringa — the green leafy vegetables in a kitchen carry folate, calcium, and plant compounds that genuinely support a perimenopausal body. Here is why green matters, and how to eat more of it without effort."
 pubDate: 2026-07-15
 author: "Meera Pillai"
 image: "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=1200&h=675&fit=crop&q=80"
@@ -9,7 +9,7 @@ tags: ["natural remedies", "diet", "green vegetables", "bone health", "nutrition
 category: "Natural Remedies"
 ---
 
-Every Indian kitchen already knows its greens, palak, methi, sarson, coriander, moringa, but during perimenopause they earn a more deliberate place on your plate. Their deep colour comes from chlorophyll and a cluster of nutrients and plant compounds that support exactly the systems under pressure at this stage: bones, mood, blood, and heart. This is the first in a short series on eating by colour through perimenopause, starting with the green end of the spectrum.
+Every kitchen already knows its greens, palak, methi, sarson, coriander, moringa, but during perimenopause they earn a more deliberate place on your plate. Their deep colour comes from chlorophyll and a cluster of nutrients and plant compounds that support exactly the systems under pressure at this stage: bones, mood, blood, and heart. This is the first in a short series on eating by colour through perimenopause, starting with the green end of the spectrum.
 
 ## Why Green Matters Right Now
 
@@ -37,7 +37,7 @@ Every Indian kitchen already knows its greens, palak, methi, sarson, coriander, 
 
 **Palak (spinach)** — versatile, iron- and folate-rich, easy to fold into dal, sabzi, or a simple palak paneer.
 
-**Methi (fenugreek leaves)** — slightly bitter, calcium-rich, traditionally used in Indian kitchens through hormonal transitions; methi thepla or methi dal are easy, regular ways in.
+**Methi (fenugreek leaves)** — slightly bitter, calcium-rich, traditionally used in kitchens through hormonal transitions; methi thepla or methi dal are easy, regular ways in.
 
 **Sarson (mustard greens)** — rich in calcium and vitamin K, classically paired with makki di roti, though it works well simply sautéed too.
 
@@ -45,7 +45,7 @@ Every Indian kitchen already knows its greens, palak, methi, sarson, coriander, 
 
 **Coriander and mint** — used generously as garnish rather than a main vegetable, but their frequent, daily use adds up, and both bring genuine nutritional value beyond flavour.
 
-**Cabbage and broccoli** — not leafy in the traditional Indian sense, but part of the same cruciferous family as methi and sarson, worth including for the same reasons.
+**Cabbage and broccoli** — not leafy in the traditional sense, but part of the same cruciferous family as methi and sarson, worth including for the same reasons.
 
 ## How to Eat More Without It Feeling Like a Project
 
@@ -69,7 +69,7 @@ Buying seasonal, local greens, and washing them thoroughly, is a sensible, pract
 
 **Also worth checking** your vitamin D and iron levels with a simple blood test, since greens support but do not replace addressing an existing deficiency, which needs to be identified and, where necessary, treated directly.
 
-Green leafy vegetables are one of the simplest, most accessible ways to support your body through perimenopause, and for most Indian kitchens, the ingredients are already familiar. The habit worth building is not a dramatic overhaul, just a more deliberate, regular place for greens on your plate.
+Green leafy vegetables are one of the simplest, most accessible ways to support your body through perimenopause, and for most kitchens, the ingredients are already familiar. The habit worth building is not a dramatic overhaul, just a more deliberate, regular place for greens on your plate.
 
 ---
 

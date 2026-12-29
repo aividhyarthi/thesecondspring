@@ -70,11 +70,11 @@ This isn't a general pregnancy-risk article. It's specifically about miscarriage
 | Early 40s | Roughly 30 to 40 percent | Chromosomal risk plus anovulatory cycles |
 | Mid-to-late 40s | Above 50 percent in some studies | Chromosomal risk, progesterone insufficiency |
 
-## In the Indian context
+## In everyday life
 
-Miscarriage remains a topic wrapped in silence in many Indian households, often discussed only in hushed tones if at all, and a loss in your 40s can be met with particularly little acknowledgment, sometimes even relief expressed by extended family who saw the pregnancy itself as unexpected or inconvenient. That response can be genuinely painful to sit with, and it doesn't reflect what the loss actually means to the woman experiencing it.
+Miscarriage remains a topic wrapped in silence in many households, often discussed only in hushed tones if at all, and a loss in your 40s can be met with particularly little acknowledgment, sometimes even relief expressed by extended family who saw the pregnancy itself as unexpected or inconvenient. That response can be genuinely painful to sit with, and it doesn't reflect what the loss actually means to the woman experiencing it.
 
-Access to early pregnancy monitoring (a beta-hCG blood test, an early ultrasound) is widely available in Indian cities and increasingly in smaller towns, and it's worth seeking this out promptly if you suspect a pregnancy, both for peace of mind and because early monitoring allows a doctor to intervene, with progesterone support for instance, if there are signs of a struggling but potentially viable pregnancy. If you're navigating the grief of a loss, iCall's mental health helpline (9152987821, Monday to Saturday, 8am to 10pm) offers a confidential space to talk it through, and in a medical emergency, dial 112.
+Access to early pregnancy monitoring (a beta-hCG blood test, an early ultrasound) is widely available in cities and increasingly in smaller towns, and it's worth seeking this out promptly if you suspect a pregnancy, both for peace of mind and because early monitoring allows a doctor to intervene, with progesterone support for instance, if there are signs of a struggling but potentially viable pregnancy. If you're navigating the grief of a loss, iCall's mental health helpline (9152987821, Monday to Saturday, 8am to 10pm) offers a confidential space to talk it through, and in a medical emergency, dial 112.
 
 ## Frequently Asked Questions
 

@@ -7,7 +7,7 @@ tags: ["family communication", "mood", "testosterone", "andropause", "midlife he
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian father having a quiet conversation with his adult son"
+imageAlt: "A middle-aged father having a quiet conversation with his adult son"
 ---
 
 Your teenager slams a door, gives a one-word answer at dinner, or rolls their eyes at a rule you consider completely reasonable, and instead of the patience you remember having with them as a younger child, you feel something closer to irritation flaring up fast and lingering longer than it should. You snap back, regret it within the hour, and wonder what has changed, because you don't remember losing your temper this easily before.

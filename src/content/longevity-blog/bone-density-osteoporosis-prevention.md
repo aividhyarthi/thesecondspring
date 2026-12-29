@@ -40,7 +40,7 @@ A family history of osteoporosis or fractures, a smaller body frame, prolonged u
 
 **Weight-bearing and resistance exercise are the most consistently effective habits, and this is well supported by research.** Bone responds to mechanical stress by strengthening itself, similar to how muscle responds to resistance training. Activities like brisk walking, climbing stairs, dancing, and particularly strength training with weights or resistance bands, all place useful load on bone. Swimming and cycling, while excellent for cardiovascular health, are not weight-bearing in the same way and do not stimulate bone density gains as effectively on their own.
 
-**Calcium and vitamin D remain foundational, but food sources are generally preferable to relying on supplements alone**, since the body regulates calcium absorption from food more naturally. Dairy, ragi, sesame seeds, leafy greens like moringa and amaranth, and legumes are useful calcium sources within Indian dietary patterns. For vitamin D, roughly fifteen to twenty minutes of midday sun exposure on bare arms and legs several times a week, when feasible and weather-appropriate, is a reasonable starting point, though many adults benefit from testing their vitamin D levels and discussing supplementation with a doctor if levels are low.
+**Calcium and vitamin D remain foundational, but food sources are generally preferable to relying on supplements alone**, since the body regulates calcium absorption from food more naturally. Dairy, ragi, sesame seeds, leafy greens like moringa and amaranth, and legumes are useful calcium sources within dietary patterns. For vitamin D, roughly fifteen to twenty minutes of midday sun exposure on bare arms and legs several times a week, when feasible and weather-appropriate, is a reasonable starting point, though many adults benefit from testing their vitamin D levels and discussing supplementation with a doctor if levels are low.
 
 | Habit | Effect on bone density |
 |---|---|
@@ -52,14 +52,14 @@ A family history of osteoporosis or fractures, a smaller body frame, prolonged u
 
 ## When should you actually get a bone density scan?
 
-A DEXA scan, which measures bone mineral density using low-dose X-ray, is the definitive way to know where you stand, rather than guessing from risk factors alone. **General guidance suggests considering a first scan around the time of menopause for women, or earlier if you have significant risk factors, and periodically for men over 65 or younger men with risk factors like low testosterone or long-term steroid use.** These are general starting points, not fixed rules, and your doctor can advise on timing based on your personal and family history. The scan is quick, painless, and widely available at diagnostic centres across most Indian cities.
+A DEXA scan, which measures bone mineral density using low-dose X-ray, is the definitive way to know where you stand, rather than guessing from risk factors alone. **General guidance suggests considering a first scan around the time of menopause for women, or earlier if you have significant risk factors, and periodically for men over 65 or younger men with risk factors like low testosterone or long-term steroid use.** These are general starting points, not fixed rules, and your doctor can advise on timing based on your personal and family history. The scan is quick, painless, and widely available at diagnostic centres across most cities.
 
 <div class="ig">
 <div class="ig-head">BUILDING BONE STRENGTH IN MIDLIFE</div>
 <div class="ig-body">
 <div class="ig-row"><span class="ig-fill-green">Strength train 2 to 3 times a week</span><span>The single most effective habit for stimulating bone density, not just muscle</span></div>
 <div class="ig-row"><span class="ig-fill-green">Get sensible sun exposure and check vitamin D</span><span>Deficiency is widespread across India despite abundant sunlight</span></div>
-<div class="ig-row"><span class="ig-fill-peach">Prioritise calcium-rich food over supplements first</span><span>Ragi, sesame, leafy greens, and dairy fit naturally into Indian meals</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Prioritise calcium-rich food over supplements first</span><span>Ragi, sesame, leafy greens, and dairy fit naturally into meals</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Ask your doctor about a DEXA scan around menopause</span><span>The only reliable way to know your actual bone density, not an assumption</span></div>
 </div>
 </div>

@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=67
 imageAlt: "Fresh pomegranate seeds and a glass of pomegranate juice on a wooden table"
 ---
 
-A man in his late 40s sees a forwarded WhatsApp message claiming pomegranate juice "naturally boosts testosterone by 24 percent" and starts buying a bottle every week from the local juice vendor near his office. The number sounds specific enough to be true, and pomegranate feels like a safe, familiar, Indian-market fruit rather than an exotic supplement. But where does that figure actually come from, and does it hold up?
+A man in his late 40s sees a forwarded WhatsApp message claiming pomegranate juice "naturally boosts testosterone by 24 percent" and starts buying a bottle every week from the local juice vendor near his office. The number sounds specific enough to be true, and pomegranate feels like a safe, familiar, market fruit rather than an exotic supplement. But where does that figure actually come from, and does it hold up?
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -78,7 +78,7 @@ It can be, in small amounts, but the natural sugar content is significant, and w
 **Should I drink pomegranate juice instead of getting a testosterone test?**
 No. Pomegranate juice is not a diagnostic tool or a treatment for low testosterone. If you have symptoms like persistent fatigue, low libido, or mood changes, a morning blood test ordered by your doctor is the only reliable way to know what is actually happening.
 
-Pomegranate earns its place in an Indian midlife man's diet on the strength of its cardiovascular benefits, which is a real and useful reason to keep eating it. The testosterone claim built around it, though, is thinner than the forwarded message suggests, and no fruit, however rich in antioxidants, substitutes for a proper conversation with your doctor about what your fatigue or low libido actually means.
+Pomegranate earns its place in a midlife man's diet on the strength of its cardiovascular benefits, which is a real and useful reason to keep eating it. The testosterone claim built around it, though, is thinner than the forwarded message suggests, and no fruit, however rich in antioxidants, substitutes for a proper conversation with your doctor about what your fatigue or low libido actually means.
 
 ---
 

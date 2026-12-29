@@ -56,7 +56,7 @@ Boron sits closer to the "limited but not dismissible" category rather than eith
 
 ## Is boron deficiency actually common, and does diet already cover it?
 
-**Most people get adequate boron through a varied diet that includes fruits, vegetables, nuts, and legumes, all common in typical Indian eating patterns**, and clinical boron deficiency is not a well-established, widely diagnosed condition the way vitamin D or iron deficiency are. This matters because supplementation tends to show the clearest benefit when it corrects an actual deficiency, which is harder to establish for boron than for more commonly deficient nutrients.
+**Most people get adequate boron through a varied diet that includes fruits, vegetables, nuts, and legumes, all common in typical eating patterns**, and clinical boron deficiency is not a well-established, widely diagnosed condition the way vitamin D or iron deficiency are. This matters because supplementation tends to show the clearest benefit when it corrects an actual deficiency, which is harder to establish for boron than for more commonly deficient nutrients.
 
 This doesn't mean boron supplementation does nothing, but it does mean the usual justification used in marketing (framing it as filling a widespread gap) doesn't hold up as well as it does for something like vitamin D, where deficiency really is common in India due to limited sun exposure and dietary patterns.
 

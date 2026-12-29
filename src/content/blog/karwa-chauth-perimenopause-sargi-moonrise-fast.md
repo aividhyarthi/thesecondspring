@@ -6,7 +6,7 @@ author: "Divya Krishnan"
 tags: ["fasting", "blood sugar", "hot flashes", "india", "festivals"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A festive Indian meal being served at sunset, representing a woman preparing for and breaking her Karwa Chauth fast during perimenopause"
+imageAlt: "A festive meal being served at sunset, representing a woman preparing for and breaking her Karwa Chauth fast during perimenopause"
 ---
 
 Karwa Chauth has always demanded something from the women who observe it: no food, no water, from before sunrise until the moon appears, often fourteen or more hours later. For most of your life you probably managed it the way everyone around you did, maybe with a headache by evening, but manageable. If this year's fast feels harder, with your blood sugar crashing by mid-afternoon or a hot flash arriving at the exact moment you're dressed in your heaviest silk saree waiting for moonrise, perimenopause is very likely part of the reason.
@@ -54,7 +54,7 @@ Karwa Chauth has always demanded something from the women who observe it: no foo
 | Water, buttermilk, coconut water | Builds a hydration reserve before the dry hours begin | Avoid tea or coffee right before the fast starts; caffeine is a mild diuretic |
 | Sweets and fried paranthas | Traditional and fine in moderation | Don't make these the bulk of the plate if you're prone to an afternoon crash |
 
-**In the Indian context**, sargi is often prepared by a mother-in-law or sent by your mother's family, which can make it awkward to simply swap the menu for what works best for your body this year. If that's your situation, it's worth having a gentle, practical conversation in advance, something like asking for a side of curd or nuts alongside the traditional sweets, rather than trying to overhaul the plate entirely. Most families are genuinely glad to adjust once they understand it's about managing a real symptom, not rejecting the tradition.
+**In everyday life**, sargi is often prepared by a mother-in-law or sent by your mother's family, which can make it awkward to simply swap the menu for what works best for your body this year. If that's your situation, it's worth having a gentle, practical conversation in advance, something like asking for a side of curd or nuts alongside the traditional sweets, rather than trying to overhaul the plate entirely. Most families are genuinely glad to adjust once they understand it's about managing a real symptom, not rejecting the tradition.
 
 ## When it's reasonable to modify the fast
 

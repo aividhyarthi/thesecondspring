@@ -69,7 +69,7 @@ This article looks at why thyroid problems become more common after 40, how they
 
 ## What actually helps protect thyroid health?
 
-**Regular screening matters more than any specific diet or lifestyle change**, since thyroid disorders are primarily medical conditions requiring diagnosis and often medication, not something lifestyle changes alone reliably reverse. That said, a few genuinely sensible habits support overall thyroid and metabolic health: adequate iodine intake through iodised salt (standard in most Indian households already), avoiding extreme or crash dieting which can disrupt hormone regulation, managing chronic stress, and not skipping your annual or biennial checkup, which commonly includes a basic thyroid panel after 40.
+**Regular screening matters more than any specific diet or lifestyle change**, since thyroid disorders are primarily medical conditions requiring diagnosis and often medication, not something lifestyle changes alone reliably reverse. That said, a few genuinely sensible habits support overall thyroid and metabolic health: adequate iodine intake through iodised salt (standard in most households already), avoiding extreme or crash dieting which can disrupt hormone regulation, managing chronic stress, and not skipping your annual or biennial checkup, which commonly includes a basic thyroid panel after 40.
 
 **If you are diagnosed with a thyroid condition, consistent medication timing and regular follow-up blood tests matter considerably more than any supplement or dietary trend.** Thyroid hormone replacement, when needed, is one of the more reliably effective and well-understood treatments in medicine, but only when dosing is properly monitored and adjusted over time by your doctor.
 

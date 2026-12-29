@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=67
 imageAlt: "A bottle of herbal giloy (guduchi) tablets beside fresh green stems on a wooden table"
 ---
 
-If you lived in India in 2020 or 2021, you remember giloy. It went from a herb mostly known to Ayurvedic practitioners to a household word, sold as juice, tablets, and raw stems at every chemist and vegetable vendor, all promising stronger immunity against the virus going around. Years later, giloy (also called guduchi, or Tinospora cordifolia) is still a staple in many Indian medicine cabinets, and some men now ask whether it does anything for testosterone too.
+If you lived in India in 2020 or 2021, you remember giloy. It went from a herb mostly known to Ayurvedic practitioners to a household word, sold as juice, tablets, and raw stems at every chemist and vegetable vendor, all promising stronger immunity against the virus going around. Years later, giloy (also called guduchi, or Tinospora cordifolia) is still a staple in many medicine cabinets, and some men now ask whether it does anything for testosterone too.
 
 This piece separates what giloy is genuinely studied for, immune and liver support, from the much thinner and largely unproven claim that it affects testosterone, so you know what you are actually taking it for.
 

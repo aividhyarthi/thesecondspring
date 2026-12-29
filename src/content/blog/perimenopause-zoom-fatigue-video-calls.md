@@ -61,9 +61,9 @@ You join a video call, and within seconds your eyes are not on your colleagues, 
 | Cognitive load | Single task: following the conversation | Dual task: following conversation and monitoring self-image |
 | Control over lighting/appearance | Limited | Significant, if adjusted deliberately |
 
-## In the Indian Context
+## In everyday life
 
-**Video calls have become a fixture of Indian work life across sectors**, from IT and consulting to teaching and client-facing roles, and hybrid and remote arrangements mean many women now spend a genuinely large share of their working week on camera in a way earlier generations never had to navigate. Raising this with a manager can feel awkward in workplace cultures where symptoms are rarely discussed openly, but framing it practically, requesting flexibility to keep camera-on calls shorter, or asking whether audio-only is acceptable for certain internal meetings, is a reasonable, low-drama ask that many managers accommodate without needing a full explanation of why.
+**Video calls have become a fixture of work life across sectors**, from IT and consulting to teaching and client-facing roles, and hybrid and remote arrangements mean many women now spend a genuinely large share of their working week on camera in a way earlier generations never had to navigate. Raising this with a manager can feel awkward in workplace cultures where symptoms are rarely discussed openly, but framing it practically, requesting flexibility to keep camera-on calls shorter, or asking whether audio-only is acceptable for certain internal meetings, is a reasonable, low-drama ask that many managers accommodate without needing a full explanation of why.
 
 **If flushing on calls is frequent enough to genuinely affect your confidence or work performance, it is worth naming as a specific hot flash pattern to your doctor**, since treatment options exist, and a free check on `/quiz` can help clarify whether what you are noticing fits a broader vasomotor symptom pattern worth discussing at your next appointment.
 

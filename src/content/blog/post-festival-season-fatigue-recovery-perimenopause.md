@@ -6,7 +6,7 @@ author: "Ananya Rao"
 tags: ["fatigue", "life", "stress", "sleep", "festivals"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A tired Indian woman sitting amid fading festival decorations the week after Diwali, representing post-festival recovery fatigue in perimenopause"
+imageAlt: "A tired woman sitting amid fading festival decorations the week after Diwali, representing post-festival recovery fatigue in perimenopause"
 ---
 
 The decorations are still up, the last of the guests left a few days ago, and everyone else seems to have quietly returned to normal life. You, meanwhile, are still exhausted in a way that doesn't match how long ago the festival actually ended. In your 20s or 30s, a few late nights and a busy week would cost you a day or two of tiredness. In perimenopause, recovering from an entire festival season, Navratri through Diwali, weeks of cooking, hosting, shopping, and broken sleep, can take noticeably longer, and almost nobody prepares you for how real that lag is.
@@ -64,7 +64,7 @@ The decorations are still up, the last of the guests left a few days ago, and ev
 | Week 2 | Gradual return to baseline for most women | Ease back into routine rather than resuming everything at once |
 | Beyond 2 weeks | Should be improving steadily | If the crash isn't lifting, worth raising with your doctor |
 
-**In the Indian context**, festival season in India is rarely a single day, it is weeks of cooking, cleaning, hosting, travelling to in-laws, and managing a continuous stream of social obligation, often layered on top of a woman's regular work and household responsibilities with little formal acknowledgement that it is, itself, a significant physical undertaking. Treating the post-festival slump as a real recovery need, not a personal failing, is often the first step toward actually getting the rest your body is asking for.
+**In everyday life**, festival season in India is rarely a single day, it is weeks of cooking, cleaning, hosting, travelling to in-laws, and managing a continuous stream of social obligation, often layered on top of a woman's regular work and household responsibilities with little formal acknowledgement that it is, itself, a significant physical undertaking. Treating the post-festival slump as a real recovery need, not a personal failing, is often the first step toward actually getting the rest your body is asking for.
 
 ## When to See a Doctor
 

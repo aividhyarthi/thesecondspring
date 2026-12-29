@@ -74,13 +74,13 @@ Omega-3 fatty acids come up constantly in perimenopause conversations, usually p
 | Algae oil supplement | EPA and DHA directly | Vegetarian source of the marine form, not just ALA |
 | Walnuts, flaxseed, chia | ALA (plant) | Genuinely useful but converts inefficiently to EPA and DHA in the body |
 
-## In the Indian Context
+## In everyday life
 
-**Fish consumption varies enormously across India, both regionally (coastal states versus landlocked ones) and by dietary practice, and a significant proportion of Indian women follow vegetarian diets where fish is simply not on the table.** This makes the "food versus supplement" question genuinely practical rather than theoretical for many readers, not just a preference.
+**Fish consumption varies enormously across India, both regionally (coastal states versus landlocked ones) and by dietary practice, and a significant proportion of women in India follow vegetarian diets where fish is simply not on the table.** This makes the "food versus supplement" question genuinely practical rather than theoretical for many readers, not just a preference.
 
 **For vegetarian women, algae-based omega-3 supplements are increasingly available in India and worth specifically asking a pharmacist about, since most fish oil capsules are, unsurprisingly, not vegetarian.** Checking the label for "algae oil" or a vegetarian certification mark is the way to confirm this.
 
-**Flaxseed (alsi) is inexpensive, widely available across Indian kitchens, and a genuinely useful daily addition regardless of what else you choose**, roasted and ground into a powder to sprinkle over food, though as covered above, it delivers the plant form (ALA) rather than a direct substitute for fish or fish oil.
+**Flaxseed (alsi) is inexpensive, widely available across kitchens, and a genuinely useful daily addition regardless of what else you choose**, roasted and ground into a powder to sprinkle over food, though as covered above, it delivers the plant form (ALA) rather than a direct substitute for fish or fish oil.
 
 ## Frequently Asked Questions
 

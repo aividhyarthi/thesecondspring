@@ -32,76 +32,6 @@ import Layout from '../../layouts/LayoutWind.astro';
     </div>
   </div>
 
-  <!-- ── PRIVACY ── -->
-  <div class="q-screen" id="s-privacy">
-    <div class="q-wrap">
-      <button class="btn-back" id="btn-privacy-back">← Back</button>
-      <div class="prv-top">
-        <div class="prv-icon"></div>
-        <h2 class="prv-h2">Your data, your control</h2>
-        <p class="prv-sub">This quiz is completely private. Here is exactly what we do (and do not) do with any information you share.</p>
-      </div>
-      <div class="prv-cards">
-        <div class="prv-card">
-          <span class="prv-card-icon"></span>
-          <div class="prv-card-body">
-            <p class="prv-card-title">What you choose to share</p>
-            <p class="prv-card-text">If you enter your phone or email, we use it only to send you your personalised result. Nothing else, ever.</p>
-          </div>
-        </div>
-        <div class="prv-card">
-          <span class="prv-card-icon"></span>
-          <div class="prv-card-body">
-            <p class="prv-card-title">What we never collect</p>
-            <p class="prv-card-text">Your quiz answers are never stored or linked to your identity. We cannot see which options you chose.</p>
-          </div>
-        </div>
-        <div class="prv-card">
-          <span class="prv-card-icon"></span>
-          <div class="prv-card-body">
-            <p class="prv-card-title">We never sell your data</p>
-            <p class="prv-card-text">Your information is never sold, rented, or shared with third parties. You can unsubscribe from any message instantly.</p>
-          </div>
-        </div>
-        <div class="prv-card">
-          <span class="prv-card-icon"></span>
-          <div class="prv-card-body">
-            <p class="prv-card-title">Questions about your data?</p>
-            <p class="prv-card-text">Write to us at <strong>thesecondspringofficial@gmail.com</strong> and we will respond within 48 hours.</p>
-          </div>
-        </div>
-      </div>
-      <button class="btn-main" id="btn-privacy-ok">I understand, continue →</button>
-      <button class="btn-ghost" id="btn-privacy-anon">Skip, take quiz without sharing data</button>
-    </div>
-  </div>
-
-  <!-- ── LEAD CAPTURE ── -->
-  <div class="q-screen" id="s-lead">
-    <div class="q-wrap">
-      <button class="btn-back" id="btn-lead-back">← Back</button>
-      <div class="lead-top">
-        <div class="lead-icon"></div>
-        <h2 class="lead-h2">Where should we send your result?</h2>
-        <p class="lead-sub">Get your personalised report on WhatsApp or email, matched to your symptoms.</p>
-      </div>
-      <form id="lead-form" novalidate>
-        <div class="field">
-          <label class="field-label" for="f-phone">WhatsApp / Mobile <span class="field-opt">India +91</span></label>
-          <input class="field-input" type="tel" id="f-phone" placeholder="9876543210" inputmode="numeric" maxlength="10" />
-        </div>
-        <div class="field">
-          <label class="field-label" for="f-email">Email address</label>
-          <input class="field-input" type="email" id="f-email" placeholder="you@example.com" />
-        </div>
-        <p class="lead-err" id="lead-err" style="display:none">Please enter at least your phone or email.</p>
-        <p class="field-note"> We never sell or share your details. Unsubscribe any time.</p>
-        <button type="submit" class="btn-main">Continue to quiz →</button>
-      </form>
-      <button class="btn-ghost" id="btn-skip">Skip, take quiz anonymously</button>
-    </div>
-  </div>
-
   <!-- ── QUESTION ── -->
   <div class="q-screen" id="s-question">
     <div class="q-wrap">
@@ -123,7 +53,7 @@ import Layout from '../../layouts/LayoutWind.astro';
           <span class="meter-emoji" id="meter-emoji"></span>
         </div>
       </div>
-      <p class="q-foot"> Nothing is saved unless you choose to share your contact</p>
+      <p class="q-foot">Your answers stay on your device</p>
     </div>
   </div>
 
@@ -140,7 +70,7 @@ import Layout from '../../layouts/LayoutWind.astro';
             <div class="rm-fill" id="rm-fill"></div>
           </div>
           <div class="rm-labels">
-            <span>Mild</span><span>Moderate</span><span>Likely</span>
+            <span>Mild</span><span>Moderate</span><span>Many</span>
           </div>
         </div>
       </div>
@@ -151,6 +81,20 @@ import Layout from '../../layouts/LayoutWind.astro';
         <div class="res-steps" id="res-steps">
           <p class="res-steps-label">Your personalised next steps</p>
         </div>
+
+                <div class="res-warn">
+          <strong>See a doctor soon, whatever your result, if you have:</strong>
+          <ul><li>Chest pain or breathlessness, especially with exercise or sex</li><li>New erection problems (they can be an early sign of heart disease or diabetes)</li><li>A lump in a testicle or breast, or blood in urine</li><li>Feeling hopeless, or having thoughts of harming yourself (get help immediately)</li></ul>
+        </div>
+
+        <form class="res-save" id="save-form" novalidate>
+          <strong>Want updates from us? (optional)</strong>
+          <label for="s-contact">Email or phone number (with country code)</label>
+          <input class="field-input" id="s-contact" type="text" autocomplete="email" />
+          <label class="res-consent"><input type="checkbox" id="s-ok" /> <span>Save my contact, age group and result so The Second Spring can contact me. <a href="/privacy">Privacy</a></span></label>
+          <button type="submit" class="btn-main">Save</button>
+          <p id="save-msg" role="status"></p>
+        </form>
 
         <a class="btn-main res-cta" id="res-cta" href="/wind/guide">Explore Your Guide →</a>
         <p class="res-lock"> Private · Confidential · No login needed</p>
@@ -171,12 +115,12 @@ import Layout from '../../layouts/LayoutWind.astro';
   <div class="container">
     <div class="seo-intro">
       <h2>What Is This Andropause Quiz?</h2>
-      <p>This free symptom quiz helps Indian men understand whether the changes they are experiencing, low energy, low mood, reduced strength, could be linked to declining testosterone. The quiz takes 2 minutes, asks 10 questions, and gives an instant personalised result.</p>
+      <p>This free symptom quiz helps men understand whether the changes they are experiencing, low energy, low mood, reduced strength, could be linked to declining testosterone. The quiz takes 2 minutes, asks 10 questions, and gives an instant personalised result.</p>
     </div>
     <div class="seo-cards">
       <div class="seo-card"><div class="seo-icon"></div><h3>For Men</h3><p>Testosterone naturally declines by about 1% a year from your 30s or 40s onward. This quiz accounts for how that shows up in daily life, not just lab numbers.</p></div>
       <div class="seo-card"><div class="seo-icon"></div><h3>Symptom-Informed</h3><p>Questions are based on recognised symptom patterns used to evaluate andropause and late-onset hypogonadism (LOH).</p></div>
-      <div class="seo-card"><div class="seo-icon"></div><h3>Completely Private</h3><p>Nothing is saved or shared. No account needed. Answers disappear when you close the tab.</p></div>
+      <div class="seo-card"><div class="seo-icon"></div><h3>Private</h3><p>No account needed. Your answers are not saved. Your result is saved only if you choose to leave your contact details.</p></div>
     </div>
     <div class="seo-faqs">
       <h2>Common Questions</h2>
@@ -223,59 +167,42 @@ function updateMeter() {
 
 const RESULTS = [
   { max:15, emoji:'🟢', level:'Low likelihood right now', meterPct:15, heroGrad:'linear-gradient(135deg,#F5F5F5,#DDDDDD)', badgeColor:'#555555', title:'Your symptoms are mild right now', desc:'Your answers suggest a low likelihood of significant testosterone decline at this stage, but symptoms can evolve, and some changes may still relate to sleep, stress, or other factors. It\'s worth staying aware.', steps:[{i:'💪',t:'Keep up strength training, it directly supports healthy testosterone'},{i:'🌙',t:'Protect your sleep, it\'s the foundation everything else builds on'},{i:'🩺',t:'Mention any new changes to your doctor at your next visit'}] },
-  { max:33, emoji:'🟡', level:'Possible testosterone decline', meterPct:50, heroGrad:'linear-gradient(135deg,#F5F5F5,#DDDDDD)', badgeColor:'#111111', title:'Your symptoms may be linked to testosterone', desc:'Your symptoms align with early andropause, a gradual, common, and treatable shift. This is not weakness or "just getting older", it\'s hormonal, and it deserves proper understanding.', steps:[{i:'🩺',t:'Ask your doctor for a morning total testosterone blood test'},{i:'💪',t:'Strength train and prioritise sleep, both directly support testosterone'},{i:'💬',t:'Talk to us privately about what you\'re experiencing'}] },
-  { max:Infinity, emoji:'🔴', level:'Likely significant decline', meterPct:90, heroGrad:'linear-gradient(135deg,#F5F5F5,#DDDDDD)', badgeColor:'#111111', title:'Your symptoms strongly suggest low testosterone', desc:'Based on your answers, your symptoms strongly suggest low testosterone or late-onset hypogonadism. The good news: this is well understood and very manageable with the right support. Men who seek help early do significantly better.', steps:[{i:'🩺',t:'Get a testosterone blood test as soon as possible'},{i:'💬',t:'Talk to us privately, no judgement, before or after that appointment'},{i:'📋',t:'Ask your doctor about treatment options, including TRT if appropriate'}] },
+  { max:33, emoji:'🟡', level:'Some symptoms', meterPct:50, heroGrad:'linear-gradient(135deg,#F5F5F5,#DDDDDD)', badgeColor:'#111111', title:'Your symptoms may be linked to testosterone', desc:'Your symptoms align with early andropause, a gradual, common, and treatable shift. This is not weakness or "just getting older", it\'s hormonal, and it deserves proper understanding.', steps:[{i:'🩺',t:'Ask your doctor for a morning total testosterone blood test'},{i:'💪',t:'Strength train and prioritise sleep, both directly support testosterone'},{i:'💬',t:'Talk to a doctor about what you\'re experiencing'}] },
+  { max:Infinity, emoji:'🔴', level:'Many symptoms', meterPct:90, heroGrad:'linear-gradient(135deg,#F5F5F5,#DDDDDD)', badgeColor:'#111111', title:'Your symptoms are worth a testosterone test', desc:'You reported many symptoms. Only a blood test and a doctor can tell whether low testosterone is the cause, as sleep problems, diabetes, thyroid disease and depression can look similar. The good news: this is well understood and very manageable with the right support. Men who seek help early do significantly better.', steps:[{i:'🩺',t:'Get a testosterone blood test as soon as possible'},{i:'💬',t:'Note your symptoms down before that appointment'},{i:'📋',t:'Ask your doctor about treatment options, including TRT if appropriate'}] },
 ];
 
 let answers: number[] = [];
 let cur = 0;
 let ageAnswer = '';
+let lastResult = { age: '', score: '', level: '' };
+
+document.getElementById('save-form')!.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const value = (document.getElementById('s-contact') as HTMLInputElement).value.trim();
+  const ok = (document.getElementById('s-ok') as HTMLInputElement).checked;
+  const msg = document.getElementById('save-msg')!;
+  const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+  const isPhone = /^\+?[\d\s()-]{8,20}$/.test(value);
+  if (!isEmail && !isPhone) { msg.textContent = 'Please enter a valid email or phone number.'; return; }
+  if (!ok) { msg.textContent = 'Please tick the box first.'; return; }
+  msg.textContent = 'Saving…';
+  const res = await fetch('/api/collect-lead', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ type: 'updates', section: 'his', email: isEmail ? value : '', phone: isEmail ? '' : value, ...lastResult }) })
+    .then((x) => x.json()).catch(() => ({ ok: false }));
+  msg.textContent = res.ok ? 'Saved. Thank you.' : 'That did not save. Please try again.';
+});
 
 const sIntro    = document.getElementById('s-intro')!;
-const sPrivacy  = document.getElementById('s-privacy')!;
-const sLead     = document.getElementById('s-lead')!;
 const sQuestion = document.getElementById('s-question')!;
 const sResult   = document.getElementById('s-result')!;
 
 function show(el: HTMLElement) {
-  [sIntro, sPrivacy, sLead, sQuestion, sResult].forEach(s => s.classList.remove('active'));
+  [sIntro, sQuestion, sResult].forEach(s => s.classList.remove('active'));
   el.classList.add('active');
   window.scrollTo({top:0,behavior:'smooth'});
 }
 
-document.getElementById('btn-start')!.onclick = () => show(sPrivacy);
-document.getElementById('btn-privacy-back')!.onclick = () => show(sIntro);
-
-document.getElementById('btn-privacy-ok')!.onclick = () => {
-  try {
-    const existing = JSON.parse(sessionStorage.getItem('tss_lead') || '{}');
-    if (existing && (existing.phone || existing.email)) {
-      fetch('/api/collect-lead', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({phone: existing.phone || '', email: existing.email || '', stage:'wind_quiz_start_prefilled',vertical:'wind'}) }).catch(()=>{});
-      startQuiz();
-      return;
-    }
-  } catch(_) {}
-  show(sLead);
-};
-
-document.getElementById('btn-privacy-anon')!.onclick = () => startQuiz();
-document.getElementById('btn-lead-back')!.onclick = () => show(sPrivacy);
-
-document.getElementById('lead-form')!.addEventListener('submit', e => {
-  e.preventDefault();
-  const phone = (document.getElementById('f-phone') as HTMLInputElement).value.trim();
-  const email = (document.getElementById('f-email') as HTMLInputElement).value.trim();
-  const err = document.getElementById('lead-err')!;
-  if (!phone && !email) { err.style.display = 'block'; return; }
-  err.style.display = 'none';
-  try {
-    sessionStorage.setItem('tss_lead', JSON.stringify({phone, email}));
-    fetch('/api/collect-lead', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({phone,email,stage:'wind_quiz_start',vertical:'wind'}) }).catch(()=>{});
-  } catch(_) {}
-  startQuiz();
-});
-
-document.getElementById('btn-skip')!.onclick = () => startQuiz();
+document.getElementById('btn-start')!.onclick = () => startQuiz();
 
 function startQuiz() {
   cur = 0; answers = [];
@@ -285,7 +212,7 @@ function startQuiz() {
 
 document.getElementById('btn-back')!.onclick = () => {
   if (cur > 0) { cur--; answers = answers.slice(0, cur); renderQ(); }
-  else { show(sLead); }
+  else { show(sIntro); }
 };
 
 function renderQ() {
@@ -349,11 +276,8 @@ function showResult() {
     show(sIntro);
   };
 
-  try {
-    const lead = JSON.parse(sessionStorage.getItem('tss_lead') || '{}');
-    if (lead.email || lead.phone) fetch('/api/collect-lead', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({email:lead.email||'',phone:lead.phone||'',age:ageAnswer,score,level:r.level,vertical:'wind'}) }).catch(()=>{});
-    sessionStorage.removeItem('tss_lead');
-  } catch(_) {}
+  lastResult = { age: ageAnswer, score: String(score), level: r.level };
+  (document.getElementById('save-msg') as HTMLElement).textContent = '';
 
   show(sResult);
 }
@@ -361,6 +285,10 @@ function showResult() {
 
 <style is:global>
   /* ── SHELL ── */
+  .res-warn { border: 1.5px solid #B42318; border-radius: 12px; padding: 14px 16px; margin: 0 0 16px; font-size: .92rem; }
+  .res-warn ul { margin: 8px 0 0; padding-left: 18px; }
+  .res-save { display: grid; gap: 10px; background: var(--tint); border-radius: 14px; padding: 18px; margin-bottom: 16px; }
+  .res-consent { display: flex; gap: 10px; align-items: flex-start; font-size: .85rem; }
   .quiz-shell {
     background: var(--bg);
     min-height: calc(100vh - var(--nav-h, 68px));

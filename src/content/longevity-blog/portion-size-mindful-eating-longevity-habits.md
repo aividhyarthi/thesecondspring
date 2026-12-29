@@ -1,6 +1,6 @@
 ---
 title: "Portion Size and Mindful Eating for Longevity: Practical Habits, Not Rigid Rules"
-description: "You do not need a food scale or a strict diet to eat the right amount. Here is what actually helps Indian adults manage portion size and eat more mindfully after 40."
+description: "You do not need a food scale or a strict diet to eat the right amount. Here is what actually helps adults in India manage portion size and eat more mindfully after 40."
 pubDate: 2026-10-05T09:00:00Z
 author: "Priya Nair"
 tags: ["nutrition", "mindful eating", "weight management", "longevity", "healthy ageing"]
@@ -12,7 +12,7 @@ imageAlt: "A thali with modest, well-balanced portions of dal, vegetables, and r
 
 Most conversations about eating well after 40 focus on what to eat: more fibre, less sugar, the right cooking oil. Far fewer focus on how much, and how, which matters just as much once metabolism slows and the body's calorie needs quietly shift downward. The good news is that managing portion size does not require a kitchen scale, a calorie-counting app, or giving up the foods you have always loved.
 
-This article looks at why portion size becomes more relevant after 40, what mindful eating actually means beyond the wellness buzzword it has become, and practical ways to apply both inside a typical Indian kitchen and dining table, without turning every meal into an exercise in restriction.
+This article looks at why portion size becomes more relevant after 40, what mindful eating actually means beyond the wellness buzzword it has become, and practical ways to apply both inside a typical kitchen and dining table, without turning every meal into an exercise in restriction.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -21,7 +21,7 @@ This article looks at why portion size becomes more relevant after 40, what mind
 <li>Resting metabolism declines gradually with age, so the same portions can add up differently after 40</li>
 <li>Eating slowly and without screens helps your brain register fullness before you overeat</li>
 <li>Hand-based portion guides are a practical, no-equipment way to right-size meals</li>
-<li>The traditional Indian thali format already has useful portion logic built into it</li>
+<li>The traditional thali format already has useful portion logic built into it</li>
 <li>Mindful eating is about awareness, not deprivation, and works better sustained over years than strict diets do</li>
 </ul>
 </div>
@@ -44,11 +44,11 @@ Mindful eating has become a wellness marketing phrase, but underneath the brandi
 
 **Eating in front of a television, phone, or laptop makes it noticeably easier to overeat, simply because your attention is elsewhere while you eat.** Research on distracted eating consistently finds that people eat more, and enjoy it less, when their attention is split. Even one meal a day eaten without a screen, paying real attention to taste and texture, can make a difference over time.
 
-## Is the traditional Indian thali already portion-balanced?
+## Is the traditional thali already portion-balanced?
 
 **In many ways, yes, though it depends heavily on how it is actually served.** A classical thali format, small portions of dal, vegetables, a modest amount of rice or roti, some curd, and a small sweet or pickle, has built-in variety and a relatively self-limiting structure compared to a single large bowl of one dense food. The problem in practice is often not the format but the portions within it: oversized rice servings, multiple refills of roti, and fried snacks eaten alongside the main meal rather than as an occasional treat.
 
-**Using your own hand as a rough, equipment-free portion guide works reasonably well across most meal formats, Indian or otherwise, and travels with you anywhere.**
+**Using your own hand as a rough, equipment-free portion guide works reasonably well across most meal formats, or otherwise, and travels with you anywhere.**
 
 | Food group | Rough hand-based guide | Why it works |
 |---|---|---|

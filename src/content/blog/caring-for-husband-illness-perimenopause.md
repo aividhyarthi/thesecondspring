@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["life", "relationships", "fatigue", "stress", "india"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1509927083803-4bd519298ac4?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman sitting beside a hospital bed holding her husband's hand, representing spousal caregiving during illness"
+imageAlt: "Woman sitting beside a hospital bed holding her husband's hand, representing spousal caregiving during illness"
 ---
 
 Your husband's surgery was scheduled for a Tuesday, and you spent the three nights before it wide awake at 3am anyway, not from a hot flash this time but from genuine fear, and you couldn't tell which one it actually was. Now you're the one filling prescriptions, fielding relatives' calls, managing his follow-up appointments, and trying to look composed in front of his mother, all while your own body is doing its own unpredictable thing in the background. Caregiving for a sick spouse is hard for anyone. Doing it while you're also navigating your own perimenopause, with its fatigue, brain fog, and mood swings, is a specific kind of double duty that rarely gets named directly.
@@ -51,7 +51,7 @@ Your husband's surgery was scheduled for a Tuesday, and you spent the three nigh
 
 **Vague requests for support tend to produce vague responses.** Asking "can someone help" often results in everyone assuming someone else will step in. Naming a specific task to a specific person, "can you handle the Thursday pharmacy pickup," "can you sit with him on Friday afternoon so I can go to my own appointment," gets a far higher rate of actual follow-through, because it removes ambiguity about whose job it is.
 
-**In many Indian joint-family setups, there is genuine willingness to help that simply hasn't been organised into clear roles yet.** A short, practical conversation, even a shared list on the family WhatsApp group of what needs doing and by when, can convert general goodwill into real relief, rather than leaving you as the default person for everything simply because you didn't ask anyone specifically.
+**In many joint-family setups, there is genuine willingness to help that simply hasn't been organised into clear roles yet.** A short, practical conversation, even a shared list on the family WhatsApp group of what needs doing and by when, can convert general goodwill into real relief, rather than leaving you as the default person for everything simply because you didn't ask anyone specifically.
 
 ## Is It Selfish to Still Need Your Own Doctor Visit Right Now?
 
@@ -66,11 +66,11 @@ Your husband's surgery was scheduled for a Tuesday, and you spent the three nigh
 | Getting family to actually help | Vague requests default back to you | Specific, named tasks assigned to specific people |
 | Maintaining your own medical care | Guilt about prioritising yourself | Reframing your appointment as part of sustaining the caregiving, not a competing demand |
 
-## In the Indian Context
+## In everyday life
 
-**The expectation that a wife manages her husband's illness largely alone, even within a large joint family, remains strong in many Indian households, often unspoken rather than stated outright.** Extended family may be present and caring, but still default to you for the hour-to-hour decisions and physical tasks unless roles are explicitly divided. Naming this pattern to yourself, and gently but clearly redistributing specific tasks, isn't a betrayal of duty, it's what makes sustained caregiving actually possible without you collapsing partway through his recovery.
+**The expectation that a wife manages her husband's illness largely alone, even within a large joint family, remains strong in many households, often unspoken rather than stated outright.** Extended family may be present and caring, but still default to you for the hour-to-hour decisions and physical tasks unless roles are explicitly divided. Naming this pattern to yourself, and gently but clearly redistributing specific tasks, isn't a betrayal of duty, it's what makes sustained caregiving actually possible without you collapsing partway through his recovery.
 
-**If his illness involves a hospital stay, Indian hospital systems often expect a family attendant to be present for much of the day, which can mean long hours away from your own routines, meals, and rest.** Pack your own basics, water, a snack, a fan if heat triggers your flashes, the way you'd pack for him, and don't treat your own comfort during those hours as an afterthought.
+**If his illness involves a hospital stay, hospital systems often expect a family attendant to be present for much of the day, which can mean long hours away from your own routines, meals, and rest.** Pack your own basics, water, a snack, a fan if heat triggers your flashes, the way you'd pack for him, and don't treat your own comfort during those hours as an afterthought.
 
 ## Frequently Asked Questions
 

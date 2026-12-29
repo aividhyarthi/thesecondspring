@@ -7,7 +7,7 @@ tags: ["gut health", "bloating", "digestion", "testosterone", "andropause", "mid
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man holding his stomach after a meal, looking uncomfortable"
+imageAlt: "A midlife man holding his stomach after a meal, looking uncomfortable"
 ---
 
 Vikram, 46, used to eat whatever he wanted, whenever he wanted, without a second thought. These days, the same plate of rajma-chawal that never bothered him leaves him bloated and uncomfortable for hours. He's cut down on chai, started avoiding onion and garlic at dinner, and still feels like his stomach has a mind of its own. He assumes it's just "getting older," and in a broad sense he's right, but the specific mechanics of why digestion changes in midlife men are more connected to hormones than most men realise.
@@ -70,7 +70,7 @@ This matters because it means fixing bloating purely through food elimination, c
 
 ## When is bloating something more than a midlife nuisance?
 
-Most bloating in midlife men is uncomfortable but not dangerous. **But certain patterns deserve a doctor's attention rather than home management**, including bloating that's severe or constant rather than occasional, unexplained weight loss alongside digestive symptoms, blood in stool, persistent changes in bowel habits, or bloating accompanied by significant fatigue that doesn't fit your usual pattern. These symptoms can occasionally point to something unrelated to hormonal ageing altogether, and Indian men in particular are known to delay gastrointestinal evaluation out of a mix of embarrassment and simply assuming symptoms are "nothing." A doctor can rule out other causes and, where relevant, also check whether testosterone levels are worth testing given digestive symptoms rarely travel alone in midlife.
+Most bloating in midlife men is uncomfortable but not dangerous. **But certain patterns deserve a doctor's attention rather than home management**, including bloating that's severe or constant rather than occasional, unexplained weight loss alongside digestive symptoms, blood in stool, persistent changes in bowel habits, or bloating accompanied by significant fatigue that doesn't fit your usual pattern. These symptoms can occasionally point to something unrelated to hormonal ageing altogether, and men in particular are known to delay gastrointestinal evaluation out of a mix of embarrassment and simply assuming symptoms are "nothing." A doctor can rule out other causes and, where relevant, also check whether testosterone levels are worth testing given digestive symptoms rarely travel alone in midlife.
 
 ## Frequently Asked Questions
 

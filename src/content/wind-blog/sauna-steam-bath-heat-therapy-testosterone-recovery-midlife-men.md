@@ -26,7 +26,7 @@ A man in his mid-50s joins a gym with a new steam room and sauna, partly for rec
 
 ## Why are saunas suddenly a midlife wellness trend?
 
-**Saunas and steam rooms have existed for centuries, but their current popularity among midlife men owes a lot to wellness podcasts and fitness influencers who frame heat exposure as a longevity and hormone-optimisation practice.** For a man anxious about declining energy and the vague symptoms of andropause, a sauna session feels like a controlled way to "do something," distinct from the slower uncertainty of medical testing. In Indian cities, this usually means a gym steam room or sauna cabin rather than the traditional Finnish wood-heated sauna the original research is based on, a distinction worth keeping in mind.
+**Saunas and steam rooms have existed for centuries, but their current popularity among midlife men owes a lot to wellness podcasts and fitness influencers who frame heat exposure as a longevity and hormone-optimisation practice.** For a man anxious about declining energy and the vague symptoms of andropause, a sauna session feels like a controlled way to "do something," distinct from the slower uncertainty of medical testing. In cities, this usually means a gym steam room or sauna cabin rather than the traditional Finnish wood-heated sauna the original research is based on, a distinction worth keeping in mind.
 
 ## Does regular sauna use actually raise testosterone?
 
@@ -55,7 +55,7 @@ Heat exposure before bed is also associated with improved sleep onset for some p
 
 ## Who should be cautious with sauna or steam bath use?
 
-**Heat exposure places real, measurable stress on the cardiovascular system**, raising heart rate and causing blood vessels to dilate, which is generally well tolerated by healthy people but can be risky for men with uncontrolled high blood pressure, heart disease, or arrhythmia. Dehydration is also a practical, avoidable risk, especially in a hot Indian climate where a man may already be running a fluid deficit before he even steps into a steam room.
+**Heat exposure places real, measurable stress on the cardiovascular system**, raising heart rate and causing blood vessels to dilate, which is generally well tolerated by healthy people but can be risky for men with uncontrolled high blood pressure, heart disease, or arrhythmia. Dehydration is also a practical, avoidable risk, especially in a hot climate where a man may already be running a fluid deficit before he even steps into a steam room.
 
 | Who you are | What to do |
 |---|---|

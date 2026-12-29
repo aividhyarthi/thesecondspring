@@ -53,7 +53,7 @@ Notice what is missing from that list: testosterone is not a standard part of th
 
 ## Why does this process bring up so much anxiety?
 
-**Buying life insurance is, by design, an exercise in planning for your own death, and the medical exam makes that abstract fact uncomfortably concrete.** For many Indian men who are the primary earners in a joint family structure, this process also carries real financial weight: the exam results directly affect premium cost, which affects what the family can actually afford to insure against. It is a reasonable moment to feel a spike of health anxiety, and that reaction does not mean anything is wrong with you beyond the circumstances.
+**Buying life insurance is, by design, an exercise in planning for your own death, and the medical exam makes that abstract fact uncomfortably concrete.** For many men who are the primary earners in a joint family structure, this process also carries real financial weight: the exam results directly affect premium cost, which affects what the family can actually afford to insure against. It is a reasonable moment to feel a spike of health anxiety, and that reaction does not mean anything is wrong with you beyond the circumstances.
 
 ### If the exam triggers deeper health worry
 
@@ -82,7 +82,7 @@ No. A normal insurance exam does not rule out andropause or low testosterone, si
 Premiums typically rise when the exam flags a risk factor such as elevated blood sugar, high cholesterol, high blood pressure, or tobacco use. These same markers are often connected to broader metabolic and hormonal health, so a premium increase can be a useful, if unwelcome, prompt to get a fuller checkup.
 
 **Is it normal to feel anxious before a life insurance medical exam?**
-Yes, this is a very common reaction, since the process concretely confronts mortality and, for many Indian men, carries real financial stakes for the family. If that anxiety feels disproportionate or lingers well beyond the exam itself, it is worth mentioning to your doctor.
+Yes, this is a very common reaction, since the process concretely confronts mortality and, for many men, carries real financial stakes for the family. If that anxiety feels disproportionate or lingers well beyond the exam itself, it is worth mentioning to your doctor.
 
 A life insurance medical exam will tell an insurer how to price your risk. It will not tell you whether you are managing andropause well, whether your testosterone is declining, or why you have been feeling off. For those answers, the appointment that actually matters is the one you book for yourself, with your own doctor, asking the specific questions an insurance form was never built to answer.
 

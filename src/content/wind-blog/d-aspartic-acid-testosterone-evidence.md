@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1513378628213-b8f36d8c2878?w=1200&h=67
 imageAlt: "A bottle of supplement capsules on a plain wooden surface"
 ---
 
-Scroll through the ingredient list on almost any "testosterone booster" sold online or at an Indian supplement counter, and D-aspartic acid, often shortened to DAA on the label, shows up near the top with bold claims attached. It is one of the more scientifically plausible-sounding ingredients in this category, since it genuinely does play a role in hormone regulation in the body. That makes it worth a closer, honest look, separate from the marketing copy around it.
+Scroll through the ingredient list on almost any "testosterone booster" sold online or at a supplement counter, and D-aspartic acid, often shortened to DAA on the label, shows up near the top with bold claims attached. It is one of the more scientifically plausible-sounding ingredients in this category, since it genuinely does play a role in hormone regulation in the body. That makes it worth a closer, honest look, separate from the marketing copy around it.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -33,7 +33,7 @@ Scroll through the ingredient list on almost any "testosterone booster" sold onl
 
 ### Why the men studied matter here
 
-**The original positive result came specifically from infertile men who likely already had unusually low testosterone, not from typical ageing men with mild, age-related decline.** This distinction matters because a compound that modestly helps a man with a specific underlying hormonal problem does not necessarily do anything for a man whose testosterone is simply declining gradually with age, which describes the vast majority of Indian men reading about andropause. Marketing material rarely makes this distinction clear.
+**The original positive result came specifically from infertile men who likely already had unusually low testosterone, not from typical ageing men with mild, age-related decline.** This distinction matters because a compound that modestly helps a man with a specific underlying hormonal problem does not necessarily do anything for a man whose testosterone is simply declining gradually with age, which describes the vast majority of men in India reading about andropause. Marketing material rarely makes this distinction clear.
 
 | Study population | General finding | What it suggests |
 |---|---|---|

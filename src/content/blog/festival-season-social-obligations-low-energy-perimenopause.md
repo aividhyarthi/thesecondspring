@@ -6,7 +6,7 @@ author: "Lakshmi Subramaniam"
 tags: ["life", "lifestyle", "fatigue", "community"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman feeling overwhelmed by festival season social obligations while managing perimenopause fatigue"
+imageAlt: "Woman feeling overwhelmed by festival season social obligations while managing perimenopause fatigue"
 ---
 
 The invitations start arriving weeks before the actual festival: a cousin's engagement, the society Diwali get-together, Karva Chauth at your mother-in-law's, a wedding two states away that means four days of travel and functions. In an ordinary year, you might have managed all of it, tired but functional. This year, perimenopause has quietly rewritten your energy budget, and the calendar has not adjusted to match. If you are dreading the season ahead not because you do not love your family or your festivals, but because you genuinely do not know where the energy is going to come from, this is for you.
@@ -72,7 +72,7 @@ The invitations start arriving weeks before the actual festival: a cousin's enga
 | Back-to-back evening functions | Choose two or three priority events across the week rather than attending every single one |
 | Late-night socialising | Set and communicate a realistic departure time before you arrive, rather than deciding under social pressure |
 
-## In the Indian Context
+## In everyday life
 
 Festival season in India is rarely just one event, it is often weeks of overlapping obligations: Navratri followed by Diwali cleaning and hosting, wedding season stretching across winter months, a constant rotation of family visits and reciprocal hosting duties. For women in joint families especially, the expectation to manage much of this labour personally, cooking, decorating, coordinating, can feel non-negotiable even when energy genuinely is not there to meet it. It is worth remembering that scaling back some years, or asking for real help rather than symbolic help, is not a failure of duty; it is what allows you to keep showing up for the relationships and traditions that matter to you over the years that follow, rather than burning out on any single season. If persistent exhaustion is making even ordinary days feel like this, not just festival weeks, [our free symptom check](/quiz) can help you understand whether there is more going on than a busy calendar, and [our community](/community) has other women's honest strategies for navigating exactly this kind of season.
 

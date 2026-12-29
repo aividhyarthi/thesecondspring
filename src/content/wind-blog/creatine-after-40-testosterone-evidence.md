@@ -57,7 +57,7 @@ Creatine will not meaningfully move a man's testosterone blood test result. It w
 </div>
 </div>
 
-## Who should be cautious, and what should an Indian man check before buying?
+## Who should be cautious, and what should a man check before buying?
 
 **Creatine monohydrate is considered one of the more thoroughly safety-tested supplements for healthy adults, but "healthy" is doing real work in that sentence.** Men with existing kidney disease, or those on medications that affect kidney function, should not start creatine without their doctor's clearance, since creatine supplementation increases the workload the kidneys process, even though it does not appear to damage healthy kidneys in the research to date. Adequate water intake also matters more when taking it.
 

@@ -1,6 +1,6 @@
 ---
 title: "Purple and Blue Foods You Should Eat During Perimenopause"
-description: "Brinjal, jamun, black grapes, purple cabbage — the deep purple and blue foods of an Indian kitchen carry anthocyanins, powerful antioxidants that genuinely support the brain, blood vessels, and inflammation levels in perimenopause."
+description: "Brinjal, jamun, black grapes, purple cabbage — the deep purple and blue foods of a kitchen carry anthocyanins, powerful antioxidants that genuinely support the brain, blood vessels, and inflammation levels in perimenopause."
 pubDate: 2026-07-16
 author: "Priya Nair"
 image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1200&h=675&fit=crop&q=80"
@@ -33,7 +33,7 @@ Brinjal, jamun, black grapes, purple cabbage, deeply pigmented purple and blue f
 
 ## The Foods Worth Prioritising
 
-**Brinjal (baingan)** — versatile across Indian cooking, from baingan bharta to sabzi; the skin carries much of the beneficial pigment, so leaving it on where the recipe allows preserves more of the value.
+**Brinjal (baingan)** — versatile across cooking, from baingan bharta to sabzi; the skin carries much of the beneficial pigment, so leaving it on where the recipe allows preserves more of the value.
 
 **Jamun (Indian blackberry)** — a seasonal fruit particularly worth enjoying when available, traditionally associated with health benefits and rich in anthocyanins.
 
@@ -55,7 +55,7 @@ Brinjal, jamun, black grapes, purple cabbage, deeply pigmented purple and blue f
 
 ## A Word on Colour as a Simple Guide, Not a Rulebook
 
-Across this four-part series, green, white, brown, and now red-orange and purple, the underlying principle has been the same: different plant pigments carry different beneficial compounds, and eating a genuinely varied, colourful diet, built from familiar, minimally processed Indian staples, does more for your body during perimenopause than any single "superfood." No one colour needs to dominate; the value comes from including all of them, regularly, across your week.
+Across this four-part series, green, white, brown, and now red-orange and purple, the underlying principle has been the same: different plant pigments carry different beneficial compounds, and eating a genuinely varied, colourful diet, built from familiar, minimally processed staples, does more for your body during perimenopause than any single "superfood." No one colour needs to dominate; the value comes from including all of them, regularly, across your week.
 
 ## When to See a Doctor
 
@@ -63,7 +63,7 @@ Across this four-part series, green, white, brown, and now red-orange and purple
 
 **Also worth checking** your inflammatory markers or relevant blood tests if joint pain or fatigue are persistent, since diet supports but does not replace a proper medical assessment of what is actually driving your symptoms.
 
-Brinjal, jamun, black grapes, and purple cabbage round out a genuinely well-rounded, colour-based approach to eating through perimenopause. Together with the green, white, and red-orange foods covered in our earlier guides, they offer a simple, practical, and thoroughly Indian way to eat well through this transition.
+Brinjal, jamun, black grapes, and purple cabbage round out a genuinely well-rounded, colour-based approach to eating through perimenopause. Together with the green, white, and red-orange foods covered in our earlier guides, they offer a simple, practical, and thoroughly way to eat well through this transition.
 
 ---
 

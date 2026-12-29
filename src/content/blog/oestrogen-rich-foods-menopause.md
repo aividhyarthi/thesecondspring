@@ -1,6 +1,6 @@
 ---
 title: "Oestrogen-Rich Foods for Menopause: Which Ones Actually Help"
-description: "Certain foods contain plant compounds that gently mimic oestrogen in the body, and others support the systems that struggle as oestrogen falls. Here is an honest, Indian-friendly guide to eating well through perimenopause and menopause."
+description: "Certain foods contain plant compounds that gently mimic oestrogen in the body, and others support the systems that struggle as oestrogen falls. Here is an honest, friendly guide to eating well through perimenopause and menopause."
 pubDate: 2026-06-29
 author: "Meera Pillai"
 image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1200&h=675&fit=crop&q=80"
@@ -11,7 +11,7 @@ category: "Natural Remedies"
 
 As oestrogen falls in perimenopause and menopause, many women look to food for help — and rightly so. While no food replaces the body's own oestrogen, some contain plant compounds that gently mimic its effects, and a good overall diet meaningfully reduces the load of symptoms. The key is honest expectations: food is a genuine support, not a cure.
 
-Here is what actually helps, what the evidence says, and how to put it together in a way that fits an Indian kitchen.
+Here is what actually helps, what the evidence says, and how to put it together in a way that fits a kitchen.
 
 ## What "Oestrogen-Rich Foods" Really Means
 
@@ -33,13 +33,13 @@ The most studied group are **isoflavones**, found mainly in soya and some legume
 
 **Soya foods.** The richest source of isoflavones. Tofu (paneer-like in use), soya milk, soya chunks, edamame, and tempeh. Whole, minimally processed soya eaten regularly is the form with the best evidence. A serving most days is a reasonable aim.
 
-**Flaxseed (alsi) and sesame (til).** The best lignan sources, and easy to add to an Indian diet. A tablespoon of ground flaxseed stirred into curd, dal, or atta, or til in chutneys and sweets. Grinding flaxseed makes the lignans more available. Both also provide healthy fats and fibre.
+**Flaxseed (alsi) and sesame (til).** The best lignan sources, and easy to add to a diet. A tablespoon of ground flaxseed stirred into curd, dal, or atta, or til in chutneys and sweets. Grinding flaxseed makes the lignans more available. Both also provide healthy fats and fibre.
 
 **Legumes and dals.** Chickpeas (chana), kidney beans (rajma), lentils, and other dals contain phytoestrogens plus the protein and fibre that perimenopausal bodies particularly need. A daily presence on the plate is ideal.
 
 **Calcium-rich foods for bone protection.** As oestrogen falls, bone loss speeds up, so calcium matters more than ever. Ragi (finger millet) is exceptionally high in calcium, along with milk, curd, paneer, sesame, almonds, and green leafy vegetables like methi and amaranth.
 
-**Protein at every meal.** Often under-eaten by Indian women, especially vegetarians. Protein protects muscle and bone and steadies blood sugar, which helps mood and energy. Dals, beans, paneer, curd, eggs, fish, soya, and nuts.
+**Protein at every meal.** Often under-eaten by women, especially vegetarians. Protein protects muscle and bone and steadies blood sugar, which helps mood and energy. Dals, beans, paneer, curd, eggs, fish, soya, and nuts.
 
 **Colourful vegetables and fruit.** Cruciferous vegetables (cauliflower, cabbage, broccoli) support healthy oestrogen processing, and a wide range of vegetables and fruit provides fibre and antioxidants that ease the overall load.
 
@@ -51,7 +51,7 @@ You do not need a restrictive diet, but a few things genuinely make symptoms wor
 
 - **Excess caffeine** can trigger hot flashes and worsen sleep and anxiety. Cutting back, especially in the afternoon, often helps.
 - **Alcohol** is a common hot flash and sleep trigger, and it adds to bone loss.
-- **Very high sugar and refined carbohydrates** cause blood sugar swings that worsen mood, energy crashes, and that "hangry" anxiety. Common in Indian sweets and snacks.
+- **Very high sugar and refined carbohydrates** cause blood sugar swings that worsen mood, energy crashes, and that "hangry" anxiety. Common in sweets and snacks.
 - **Very high salt** — pickles, papad, processed snacks — increases calcium loss and is worth moderating for bone and heart health.
 
 ## An Honest Word on Supplements

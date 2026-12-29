@@ -70,7 +70,7 @@ A woman drives the same route to work every day for fifteen years, and one Tuesd
 | Sudden severe drowsiness at the wheel | Seek prompt medical evaluation, consider sleep apnoea screening |
 | General "foggy but manageable" days | Use navigation aids, avoid rushing, stick to familiar routes where possible |
 
-**In the Indian context**, driving is often one of the few areas of independence many women guard closely, and admitting to brain fog affecting it can feel like admitting to losing that independence altogether, which makes women reluctant to raise it even with a spouse. Indian traffic conditions, with their unpredictability and constant quick decision-making, arguably demand more from attention and reaction time than calmer driving environments elsewhere, which is worth acknowledging rather than minimising. This is a genuinely common, temporary, and manageable symptom for most women, not a sign that your independence is permanently at risk; naming it to a doctor early tends to lead to solutions, not restrictions.
+**In everyday life**, driving is often one of the few areas of independence many women guard closely, and admitting to brain fog affecting it can feel like admitting to losing that independence altogether, which makes women reluctant to raise it even with a spouse. Traffic conditions, with their unpredictability and constant quick decision-making, arguably demand more from attention and reaction time than calmer driving environments elsewhere, which is worth acknowledging rather than minimising. This is a genuinely common, temporary, and manageable symptom for most women, not a sign that your independence is permanently at risk; naming it to a doctor early tends to lead to solutions, not restrictions.
 
 ## Frequently Asked Questions
 

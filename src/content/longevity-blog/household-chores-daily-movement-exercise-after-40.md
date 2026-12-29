@@ -7,7 +7,7 @@ tags: ["movement", "exercise", "healthy ageing", "longevity", "sedentary behavio
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1532029837206-abbe2b7620e3?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A tidy Indian home corner with everyday household objects"
+imageAlt: "A tidy home corner with everyday household objects"
 ---
 
 Between sweeping, mopping, cooking, laundry, and climbing stairs several times a day, many people, especially those managing a household without much domestic help, genuinely feel like they are on their feet most of the day. It is a fair question, then, whether all of that adds up to real exercise, or whether it is simply activity that keeps the house running without actually protecting your long-term health the way a structured workout would. The honest answer sits somewhere in between, and knowing exactly where the line falls matters more after 40 than it did at 25.

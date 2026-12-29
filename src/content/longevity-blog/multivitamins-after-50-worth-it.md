@@ -84,7 +84,7 @@ For most healthy adults, a standard-dose multivitamin taken as directed carries 
 **Should I get blood tests before starting a multivitamin?**
 This is a genuinely reasonable step, particularly for nutrients like vitamin B12, vitamin D, and iron, where deficiency is common but symptoms can be vague. Testing lets you and your doctor target an actual gap rather than guessing.
 
-**Are expensive imported multivitamin brands better than Indian ones?**
+**Are expensive imported multivitamin brands better than ones?**
 Not necessarily. Price and origin do not reliably indicate quality or effectiveness. Checking for recognised quality certifications and discussing specific product choices with your doctor or pharmacist is more useful than assuming a higher price means a better product.
 
 The honest picture on multivitamins after 50 is neither "everyone needs one" nor "they are all useless." For most well-nourished adults, the stronger evidence points toward improving diet quality and addressing specific, confirmed gaps rather than defaulting to a daily multivitamin as broad protection. A conversation with your doctor, ideally grounded in your actual diet and, where useful, blood tests, remains the most reliable way to decide what is genuinely worth taking.

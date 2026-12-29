@@ -4,7 +4,7 @@ description: "Beyond information, many women simply need people, others going th
 pubDate: 2026-07-13
 author: "Lakshmi Subramaniam"
 image: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian women finding community and support during perimenopause"
+imageAlt: "Women finding community and support during perimenopause"
 tags: ["life", "community", "when to see doctor", "mental health"]
 category: "Life with Perimenopause"
 ---

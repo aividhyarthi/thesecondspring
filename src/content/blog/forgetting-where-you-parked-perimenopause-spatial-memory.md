@@ -45,7 +45,7 @@ You parked on level three, you are almost sure, except level three now looks exa
 
 **Losing your physical bearings taps into something more primal than forgetting a word mid-sentence.** Not being able to locate your own car, in a lot you walked into only an hour earlier, can trigger a flash of genuine anxiety, a brief "is something seriously wrong with me" spiral, that is out of proportion to how common and explainable the symptom actually is. For women managing this in unfamiliar or crowded settings, a multi-level mall, a large hospital complex, a wedding venue parking area, the embarrassment of visibly wandering and pressing a key fob repeatedly adds a social layer on top of the cognitive one.
 
-**In Indian cities specifically**, parking structures are often poorly signed, levels and sections repeat similar layouts, and attendants may have moved your car for valet parking without clear documentation, all of which compound a genuine cognitive change with an environment that was never designed to make this easy in the first place.
+**In cities specifically**, parking structures are often poorly signed, levels and sections repeat similar layouts, and attendants may have moved your car for valet parking without clear documentation, all of which compound a genuine cognitive change with an environment that was never designed to make this easy in the first place.
 
 ## What actually helps, since paying closer attention clearly isn't enough?
 

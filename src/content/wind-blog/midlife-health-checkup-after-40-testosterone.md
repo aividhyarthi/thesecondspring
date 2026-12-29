@@ -26,13 +26,13 @@ A proper midlife health screening schedule is not complicated, but it does need 
 </ul>
 </div>
 
-## Why do most Indian health checkups miss hormonal health entirely?
+## Why do most health checkups miss hormonal health entirely?
 
 **Standard corporate wellness packages and hospital "executive checkup" bundles are designed around the most common and well-established risks: heart disease, diabetes, and a handful of cancers.** These are genuinely important, but the package design means testosterone, thyroid, and vitamin D are frequently left out unless a man's employer has chosen a more comprehensive tier or he requests additions himself. A checkup can come back entirely "normal" on its printed summary while never having looked at the hormone most likely to explain persistent fatigue or low libido.
 
 ### The tests that should be non-negotiable after 40
 
-Blood pressure and fasting blood sugar or HbA1c catch two of the biggest silent risks in Indian men, given how common hypertension and type 2 diabetes are even in relatively fit, non-obese men. A lipid profile flags cardiovascular risk early enough to act on through diet, exercise, or medication. Kidney and liver function tests are usually included in standard packages and are worth reviewing rather than skimming past.
+Blood pressure and fasting blood sugar or HbA1c catch two of the biggest silent risks in men in India, given how common hypertension and type 2 diabetes are even in relatively fit, non-obese men. A lipid profile flags cardiovascular risk early enough to act on through diet, exercise, or medication. Kidney and liver function tests are usually included in standard packages and are worth reviewing rather than skimming past.
 
 ## What does a genuinely useful midlife screening schedule look like?
 

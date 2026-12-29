@@ -1,6 +1,6 @@
 ---
 title: "Melasma and Skin Pigmentation Changes in Perimenopause"
-description: "New dark patches on the face, or existing pigmentation that suddenly gets worse, are a common but frustrating perimenopause skin change, especially for Indian skin tones. Here is why it happens and what genuinely helps."
+description: "New dark patches on the face, or existing pigmentation that suddenly gets worse, are a common but frustrating perimenopause skin change, especially for skin tones. Here is why it happens and what genuinely helps."
 pubDate: 2026-07-13
 author: "Lakshmi Subramaniam"
 image: "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=1200&h=675&fit=crop&q=80"
@@ -9,7 +9,7 @@ tags: ["symptoms", "melasma", "pigmentation", "skin", "hormones"]
 category: "Symptoms"
 ---
 
-Dark, patchy pigmentation on the face, often across the cheeks, forehead, upper lip, or bridge of the nose, is a common and often frustrating skin change many women notice for the first time, or find suddenly worsening, during perimenopause. Known medically as melasma, it is strongly hormone-linked, and it disproportionately affects women with deeper skin tones, making it a particularly relevant topic for Indian women.
+Dark, patchy pigmentation on the face, often across the cheeks, forehead, upper lip, or bridge of the nose, is a common and often frustrating skin change many women notice for the first time, or find suddenly worsening, during perimenopause. Known medically as melasma, it is strongly hormone-linked, and it disproportionately affects women with deeper skin tones, making it a particularly relevant topic for women.
 
 ## Why Melasma Happens and Worsens in Perimenopause
 
@@ -17,14 +17,14 @@ Dark, patchy pigmentation on the face, often across the cheeks, forehead, upper 
 
 **Sun exposure is the essential trigger.** Melasma will not develop or worsen without ultraviolet (UV) light exposure. Hormones create the underlying susceptibility, but sun exposure is what actually activates and darkens the pigment. This is why melasma is so common in India, with its high year-round sun exposure, and why sun protection is absolutely central to managing it.
 
-**Deeper skin tones are more prone to melasma.** Because Indian skin generally has more active melanocytes than lighter skin tones, melasma is particularly common and can be more stubborn to treat in Indian women, making informed, consistent management especially important.
+**Deeper skin tones are more prone to melasma.** Because skin generally has more active melanocytes than lighter skin tones, melasma is particularly common and can be more stubborn to treat in women in India, making informed, consistent management especially important.
 
 <div class="ig">
 <div class="ig-head">Why Melasma Appears or Worsens Now</div>
 <div class="ig-body">
 <div class="ig-row"><span class="ig-fill-peach">Hormones stimulate pigment cells</span><span>Fluctuating oestrogen and progesterone directly increase melanocyte activity</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Sun exposure activates it</span><span>UV light is the essential trigger — hormones create susceptibility, sun brings it out</span></div>
-<div class="ig-row"><span class="ig-fill-muted">Deeper skin tones, more prone</span><span>Indian skin's more active melanocytes make melasma especially common here</span></div>
+<div class="ig-row"><span class="ig-fill-muted">Deeper skin tones, more prone</span><span>skin's more active melanocytes make melasma especially common here</span></div>
 <div class="ig-row"><span class="ig-fill-green">Manageable, not eliminated overnight</span><span>Rigorous sun protection plus targeted treatment genuinely improves it, with patience</span></div>
 </div>
 </div>
@@ -53,7 +53,7 @@ Melasma typically appears as symmetrical, brownish or greyish-brown patches, mos
 
 **Also worth mentioning** any hormonal treatment you are taking or considering, since this is relevant context for your dermatologist in managing melasma effectively.
 
-Melasma is a frustrating, hormone-linked visitor of perimenopause, particularly common in Indian skin, but it is manageable with the right, consistent approach. Rigorous daily sun protection is the non-negotiable foundation, and a dermatologist can help you build the rest of an effective, personalised plan around it.
+Melasma is a frustrating, hormone-linked visitor of perimenopause, particularly common in skin, but it is manageable with the right, consistent approach. Rigorous daily sun protection is the non-negotiable foundation, and a dermatologist can help you build the rest of an effective, personalised plan around it.
 
 ---
 

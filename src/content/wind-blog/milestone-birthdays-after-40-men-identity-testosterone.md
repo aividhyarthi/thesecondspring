@@ -58,9 +58,9 @@ This reaction is common enough to have a name in psychology, and it isn't a sign
 </div>
 </div>
 
-## Does Indian family culture make milestone birthdays feel bigger?
+## Does family culture make milestone birthdays feel bigger?
 
-**A 50th birthday in many Indian families comes wrapped in extra social weight: a bigger gathering, relatives flying in, pointed comments about grandchildren or retirement plans, and sometimes a reunion-style event that doubles as both celebration and audit.** Where Western milestone birthdays are often private, reflective affairs, an Indian milestone birthday can be a genuinely public event, which adds a layer of performance and comparison (to siblings, cousins, old classmates) on top of the private psychological reaction already in motion. This combination can make the lead-up to the date feel more draining than the day itself.
+**A 50th birthday in many families comes wrapped in extra social weight: a bigger gathering, relatives flying in, pointed comments about grandchildren or retirement plans, and sometimes a reunion-style event that doubles as both celebration and audit.** Where Western milestone birthdays are often private, reflective affairs, a milestone birthday can be a genuinely public event, which adds a layer of performance and comparison (to siblings, cousins, old classmates) on top of the private psychological reaction already in motion. This combination can make the lead-up to the date feel more draining than the day itself.
 
 **Deciding in advance how you actually want to mark the day, rather than simply letting a large family-organised event happen to you, tends to make the whole thing feel less like an ambush and more like something you have some say in.** A smaller, deliberately chosen celebration, or even consciously opting out of a big gathering in favour of something quieter, is a reasonable choice, not an antisocial one.
 

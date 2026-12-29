@@ -18,7 +18,7 @@ You may have noticed that the mattress that felt perfectly comfortable a decade 
 <ul>
 <li>Medium-firm mattresses generally suit most adults over 40 better than very soft or very firm ones</li>
 <li>A sagging mattress or a pillow that does not match your sleep position can worsen back and neck pain</li>
-<li>Indian climate and dust mite exposure mean mattress hygiene matters more than brand or price alone</li>
+<li>climate and dust mite exposure mean mattress hygiene matters more than brand or price alone</li>
 <li>Most mattresses need replacing every 7 to 10 years, sooner if you notice visible sagging</li>
 <li>Persistent morning back pain that improves once you are up and moving is usually mechanical, but pain that does not ease with movement needs a doctor's attention</li>
 </ul>

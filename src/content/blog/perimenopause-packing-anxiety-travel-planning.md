@@ -62,7 +62,7 @@ You used to be the one who packed the night before without a second thought. Now
 | Dread building for days before departure | Heightened anticipatory anxiety | Naming the anxiety directly, building in time buffers, starting early |
 | Anxiety easing once travelling begins | Planning-stage cognitive load, not travel itself | Confirms the issue is packing and prep, not the trip |
 
-**In the Indian context**, this often collides with the logistics of a joint household, packing not just for yourself but checking in on what elderly parents-in-law or children need too, plus the layered packing that Indian weddings, festival travel, or visiting extended family across cities can require. Delegating specific categories, letting your spouse handle their own and the children's packing rather than mentally tracking everyone's list, reduces the load considerably.
+**In everyday life**, this often collides with the logistics of a joint household, packing not just for yourself but checking in on what elderly parents-in-law or children need too, plus the layered packing that weddings, festival travel, or visiting extended family across cities can require. Delegating specific categories, letting your spouse handle their own and the children's packing rather than mentally tracking everyone's list, reduces the load considerably.
 
 ## When to Mention This to a Doctor
 

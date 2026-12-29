@@ -1,6 +1,6 @@
 ---
 title: "Cinnamon (Dalchini) for Perimenopause: Blood Sugar, Hot Flashes, and What the Evidence Shows"
-description: "Cinnamon is already in most Indian kitchens, and it keeps coming up in perimenopause advice for blood sugar swings and hot flashes. Here is what the research actually supports and where the claims get ahead of the science."
+description: "Cinnamon is already in most kitchens, and it keeps coming up in perimenopause advice for blood sugar swings and hot flashes. Here is what the research actually supports and where the claims get ahead of the science."
 pubDate: 2026-10-24T04:17:07Z
 author: "Meera Pillai"
 tags: ["foods", "natural remedies", "blood sugar", "hot flashes"]
@@ -30,7 +30,7 @@ You probably already have dalchini sitting in your masala dabba, right next to t
 <span class="ig-fill-green">Ceylon ("true") cinnamon</span> Lighter in colour, more delicate flavour, very low coumarin content, generally considered the safer choice for regular or higher-dose use.
 </div>
 <div class="ig-row">
-<span class="ig-fill-peach">Cassia cinnamon</span> Darker, stronger, cheaper, and the variety most commonly sold loose in Indian markets and used in home cooking; contains meaningfully more coumarin, which matters mainly at concentrated supplement doses, not in normal cooking amounts.
+<span class="ig-fill-peach">Cassia cinnamon</span> Darker, stronger, cheaper, and the variety most commonly sold loose in markets and used in home cooking; contains meaningfully more coumarin, which matters mainly at concentrated supplement doses, not in normal cooking amounts.
 </div>
 </div>
 </div>
@@ -46,9 +46,9 @@ You probably already have dalchini sitting in your masala dabba, right next to t
 
 ## How much is safe, and does the variety matter?
 
-This is where the two varieties matter. Cassia cinnamon, the kind sold loose by weight in most Indian kirana stores and used in garam masala, contains a compound called coumarin, which in large, concentrated amounts over time can stress the liver. For ordinary cooking, a teaspoon or so sprinkled into your chai, oats, or dal now and then, this is not a practical concern for most healthy adults. The concern becomes real with concentrated cinnamon supplement capsules taken daily over months, where coumarin can accumulate to levels that matter, particularly for anyone with existing liver disease.
+This is where the two varieties matter. Cassia cinnamon, the kind sold loose by weight in most kirana stores and used in garam masala, contains a compound called coumarin, which in large, concentrated amounts over time can stress the liver. For ordinary cooking, a teaspoon or so sprinkled into your chai, oats, or dal now and then, this is not a practical concern for most healthy adults. The concern becomes real with concentrated cinnamon supplement capsules taken daily over months, where coumarin can accumulate to levels that matter, particularly for anyone with existing liver disease.
 
-**Ceylon cinnamon**, sometimes labelled "true cinnamon" and increasingly available in Indian supermarkets and online, contains far less coumarin and is the safer choice if you want to use cinnamon more concentratedly or daily, rather than just as an occasional spice.
+**Ceylon cinnamon**, sometimes labelled "true cinnamon" and increasingly available in supermarkets and online, contains far less coumarin and is the safer choice if you want to use cinnamon more concentratedly or daily, rather than just as an occasional spice.
 
 **A practical middle ground**: using cinnamon generously in cooking, in your morning chai, sprinkled over fruit, stirred into dal, is a low-risk, genuinely pleasant way to work it into your week without needing to think about supplement dosing at all.
 
@@ -56,7 +56,7 @@ This is where the two varieties matter. Cassia cinnamon, the kind sold loose by 
 
 Cinnamon in supplement form, not kitchen amounts, is where the caution really applies. If you have liver disease, talk to your doctor before taking concentrated cinnamon supplements. If you are on blood sugar medication, cinnamon's own mild blood-sugar-lowering effect means the combination could occasionally push levels lower than expected, so mention it to your doctor if you are using both. Cinnamon can also mildly thin the blood in high doses, so if you are on anticoagulants, stick to culinary amounts and ask before adding a supplement.
 
-**In the Indian context**, dalchini is sold loose, pre-ground, or as whole sticks in virtually every local market, typically costing somewhere between ₹300 and ₹600 per kilogram depending on quality and whether it is cassia or Ceylon, making it one of the cheapest and most accessible items on this entire pillar of posts. Cinnamon-based supplement capsules are also widely available online in India, but given that India's supplement market is loosely regulated, with quality and actual cinnamon content varying meaningfully by brand, it is worth telling your doctor before starting any concentrated supplement, especially if you are also on hormone therapy or diabetes medication, since the interaction risk, while small, is real.
+**In everyday life**, dalchini is sold loose, pre-ground, or as whole sticks in virtually every local market, typically costing somewhere between ₹300 and ₹600 per kilogram depending on quality and whether it is cassia or Ceylon, making it one of the cheapest and most accessible items on this entire pillar of posts. Cinnamon-based supplement capsules are also widely available online in India, but given that India's supplement market is loosely regulated, with quality and actual cinnamon content varying meaningfully by brand, it is worth telling your doctor before starting any concentrated supplement, especially if you are also on hormone therapy or diabetes medication, since the interaction risk, while small, is real.
 
 | Form | Typical amount | Evidence for blood sugar | Coumarin concern |
 |---|---|---|---|

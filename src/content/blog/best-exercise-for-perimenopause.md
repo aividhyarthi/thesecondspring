@@ -4,7 +4,7 @@ description: "The kind of exercise that helped in your 20s is not what your body
 pubDate: 2026-07-05
 author: "Kavita Menon"
 image: "https://images.unsplash.com/photo-1518310383802-640c2de311b2?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman doing strength training exercise during perimenopause"
+imageAlt: "Woman doing strength training exercise during perimenopause"
 tags: ["natural remedies", "lifestyle", "exercise", "bone health"]
 category: "Natural Remedies"
 ---
@@ -58,7 +58,7 @@ Aerobic exercise still matters — it protects your heart at a time when heart r
 
 ## Balance, Flexibility, and Calm — Yoga's Place
 
-Yoga and mobility work earn their place too. They keep joints comfortable (helpful for the aches of perimenopause), improve balance to prevent falls as bones weaken, and calm the nervous system — easing the anxiety, mood swings, and sleep problems of this stage. For many Indian women, yoga is also the most familiar and accessible way in.
+Yoga and mobility work earn their place too. They keep joints comfortable (helpful for the aches of perimenopause), improve balance to prevent falls as bones weaken, and calm the nervous system — easing the anxiety, mood swings, and sleep problems of this stage. For many women, yoga is also the most familiar and accessible way in.
 
 ## A Simple Balanced Week
 

@@ -28,7 +28,7 @@ This article looks at what L-arginine is, what the evidence says about testoster
 
 ## What exactly is L-arginine, and why do men take it?
 
-**It is a semi-essential amino acid**, meaning the body makes some on its own but can need more from food during stress, illness, or intense exercise. It occurs naturally in protein-rich foods common in Indian diets, including dal, paneer, nuts, soy, and chicken. The supplement form is simply a concentrated, isolated dose, usually many times higher than what food alone provides.
+**It is a semi-essential amino acid**, meaning the body makes some on its own but can need more from food during stress, illness, or intense exercise. It occurs naturally in protein-rich foods common in diets, including dal, paneer, nuts, soy, and chicken. The supplement form is simply a concentrated, isolated dose, usually many times higher than what food alone provides.
 
 Men started taking it heavily in bodybuilding circles for the "pump" sensation during workouts, since arginine is a building block for nitric oxide, a molecule that widens blood vessels. From there it crossed over into general men's health marketing, where the pump sensation got reframed as evidence of broader "vitality" and hormonal benefit, a leap the research does not actually support.
 
@@ -75,7 +75,7 @@ India's supplement market remains loosely regulated compared with pharmaceutical
 
 **Can L-arginine help with gym performance after 40?** It may create a short-term pump sensation during training because of increased blood flow, but controlled studies have not shown it meaningfully improves strength, endurance, or testosterone-driven muscle gain in midlife men.
 
-**Is it the same as the amino acids found in dal, paneer, or chicken?** The arginine itself is the same molecule, but supplement doses are usually far higher than what a typical Indian diet provides, which is part of why interactions with blood pressure medication only become relevant at supplement-level doses rather than from food alone.
+**Is it the same as the amino acids found in dal, paneer, or chicken?** The arginine itself is the same molecule, but supplement doses are usually far higher than what a typical diet provides, which is part of why interactions with blood pressure medication only become relevant at supplement-level doses rather than from food alone.
 
 **Should I try L-arginine instead of getting a testosterone test?** No. Fatigue, low libido, and reduced muscle tone have many possible causes, including thyroid problems, iron or vitamin B12 deficiency, and depression, not only testosterone. A blood test and a doctor's evaluation remain the only reliable way to understand what is actually going on.
 

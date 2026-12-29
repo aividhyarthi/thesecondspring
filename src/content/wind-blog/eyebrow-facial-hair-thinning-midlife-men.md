@@ -7,7 +7,7 @@ tags: ["eyebrow thinning", "facial hair", "grooming", "hair changes", "testoster
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Close-up of a middle-aged Indian man's face showing greying facial hair and eyebrows"
+imageAlt: "Close-up of a middle-aged man's face showing greying facial hair and eyebrows"
 ---
 
 Most men expect the hair on their head to thin with age, and plenty have already made peace with a receding hairline by their late 40s. What catches men off guard is the outer third of their eyebrows going sparse, or patches in the beard that used to grow thick suddenly filling in unevenly. It's a smaller, quieter change than baldness, but it shows up on your face every time you look in the mirror while shaving, and it raises a question most men don't know who to ask: is this hormonal, or is it just what happens to everyone's face eventually?
@@ -34,7 +34,7 @@ The honest answer is a mix of both, and the two causes point to different next s
 
 ### What's actually hormonal here
 
-**Declining testosterone during andropause doesn't usually cause dramatic facial hair loss on its own**, but it can contribute to overall hair thinning across the body in a subset of men, alongside the more visible symptoms of low libido, fatigue, and mood changes. **Thyroid hormone changes are the more specific hormonal cause to know about.** An underactive thyroid (hypothyroidism), which becomes more common with age and is frequently underdiagnosed in Indian men who assume their symptoms are just midlife fatigue, classically thins the outer third of the eyebrows, sometimes before other thyroid symptoms are obvious.
+**Declining testosterone during andropause doesn't usually cause dramatic facial hair loss on its own**, but it can contribute to overall hair thinning across the body in a subset of men, alongside the more visible symptoms of low libido, fatigue, and mood changes. **Thyroid hormone changes are the more specific hormonal cause to know about.** An underactive thyroid (hypothyroidism), which becomes more common with age and is frequently underdiagnosed in men who assume their symptoms are just midlife fatigue, classically thins the outer third of the eyebrows, sometimes before other thyroid symptoms are obvious.
 
 ## Is thinning eyebrows and facial hair something to worry about?
 

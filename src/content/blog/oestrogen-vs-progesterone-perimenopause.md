@@ -8,7 +8,7 @@ tags: ["oestrogen", "progesterone", "hormones", "perimenopause"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman reading about hormones and perimenopause, looking engaged and informed"
+imageAlt: "Woman reading about hormones and perimenopause, looking engaged and informed"
 ---
 
 Oestrogen and progesterone are two separate hormones with completely different roles in your body, and they do not fall at the same time. Progesterone tends to fall first, often years before oestrogen drops significantly. This timing gap is not random; it is the biological reason why perimenopause symptoms follow a recognisable pattern: anxiety and poor sleep appearing early, followed by hot flashes, brain fog, and vaginal changes later. Understanding what each hormone does (and when it leaves) makes your symptoms far less confusing. This post covers both in detail.
@@ -66,7 +66,7 @@ The key takeaway: these are not interchangeable. They do different jobs, they fa
 
 **Progesterone falls first.** This is one of the most clinically important facts about perimenopause, and it is frequently overlooked.
 
-Here is why it happens. As you enter perimenopause (which for Indian women often begins in the early-to-mid 40s, with average age at menopause around 46–47, younger than the global average) ovulation starts to become irregular. Some cycles are anovulatory (no egg is released). No ovulation means no corpus luteum. No corpus luteum means no progesterone.
+Here is why it happens. As you enter perimenopause (which for women in India often begins in the early-to-mid 40s, with average age at menopause around 46–47, younger than the global average) ovulation starts to become irregular. Some cycles are anovulatory (no egg is released). No ovulation means no corpus luteum. No corpus luteum means no progesterone.
 
 Meanwhile, oestrogen is still being produced. In fact, it may temporarily surge higher than normal as the ovaries try to stimulate follicle development. The result: oestrogen without adequate progesterone to balance it.
 
@@ -136,7 +136,7 @@ Yes, and this is very common in perimenopause. Because progesterone depends on o
 
 **Why does low progesterone cause anxiety?**
 
-Progesterone converts in the brain to a neurosteroid called **allopregnanolone**. Allopregnanolone acts on GABA-A receptors (the same receptors targeted by benzodiazepines) producing a natural calming effect. When progesterone falls, allopregnanolone levels fall with it, and the brain loses a key source of natural anxiety regulation. This is a direct biochemical mechanism, not a psychological response to "going through menopause." It is particularly relevant for Indian women, where anxiety is frequently attributed to lifestyle or emotional causes rather than hormonal ones.
+Progesterone converts in the brain to a neurosteroid called **allopregnanolone**. Allopregnanolone acts on GABA-A receptors (the same receptors targeted by benzodiazepines) producing a natural calming effect. When progesterone falls, allopregnanolone levels fall with it, and the brain loses a key source of natural anxiety regulation. This is a direct biochemical mechanism, not a psychological response to "going through menopause." It is particularly relevant for women in India, where anxiety is frequently attributed to lifestyle or emotional causes rather than hormonal ones.
 
 **Is it safe to take progesterone without oestrogen?**
 

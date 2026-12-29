@@ -70,9 +70,9 @@ Somewhere in her late 40s, a woman realises it's been a while since her last per
 | After hysterectomy (ovaries intact) | No periods to track; symptoms and sometimes hormone testing are used instead |
 | Surgical removal of both ovaries | Immediate (surgical menopause), not a gradual or retrospective process |
 
-## In the Indian Context
+## In everyday life
 
-The average age at natural menopause among Indian women is often cited as somewhat earlier than in Western populations, commonly in the 46 to 48 range compared with roughly 51 in the UK or US, though individual variation is wide. This means many Indian women reach this retrospective milestone in their mid-to-late 40s rather than early 50s, which is worth knowing so you're not caught off guard by symptoms or the eventual diagnosis arriving earlier than global averages suggest. It's also worth discussing your family's typical age at menopause with your mother or older sisters if you can, since there is a real genetic component to timing.
+The average age at natural menopause among women in India is often cited as somewhat earlier than in Western populations, commonly in the 46 to 48 range compared with roughly 51 in the UK or US, though individual variation is wide. This means many women in India reach this retrospective milestone in their mid-to-late 40s rather than early 50s, which is worth knowing so you're not caught off guard by symptoms or the eventual diagnosis arriving earlier than global averages suggest. It's also worth discussing your family's typical age at menopause with your mother or older sisters if you can, since there is a real genetic component to timing.
 
 ## Frequently Asked Questions
 

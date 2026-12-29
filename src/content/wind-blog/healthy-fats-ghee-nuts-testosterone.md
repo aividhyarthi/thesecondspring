@@ -7,10 +7,10 @@ tags: ["nutrition", "healthy fats", "diet", "testosterone", "andropause", "midli
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man preparing a home-cooked meal with ghee and nuts in his kitchen"
+imageAlt: "A midlife man preparing a home-cooked meal with ghee and nuts in his kitchen"
 ---
 
-Many Indian households have spent the last two decades cutting ghee out of daily cooking, following advice aimed mostly at cardiovascular risk, while at the same time men in midlife are being told that fat is somehow connected to healthy testosterone levels. The two pieces of advice can feel contradictory, and the honest answer sits in the middle: dietary fat genuinely matters for testosterone production, but the relationship is about adequacy and type, not about maximising intake of any one food.
+Many households have spent the last two decades cutting ghee out of daily cooking, following advice aimed mostly at cardiovascular risk, while at the same time men in midlife are being told that fat is somehow connected to healthy testosterone levels. The two pieces of advice can feel contradictory, and the honest answer sits in the middle: dietary fat genuinely matters for testosterone production, but the relationship is about adequacy and type, not about maximising intake of any one food.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -35,13 +35,13 @@ Many Indian households have spent the last two decades cutting ghee out of daily
 
 ### Where ghee actually fits
 
-**Ghee in moderate, traditional quantities is a reasonable part of an Indian diet and is not something midlife men need to eliminate for hormonal reasons.** The earlier advice to avoid it altogether was driven mainly by cardiovascular concerns around saturated fat more broadly, and that conversation has become more nuanced in recent years. A man cooking with a modest daily quantity of ghee as part of an otherwise varied, largely home-cooked diet is not doing anything that current evidence flags as a testosterone risk, though anyone with existing heart disease or cholesterol concerns should follow their doctor's specific guidance rather than general nutrition advice.
+**Ghee in moderate, traditional quantities is a reasonable part of a diet and is not something midlife men need to eliminate for hormonal reasons.** The earlier advice to avoid it altogether was driven mainly by cardiovascular concerns around saturated fat more broadly, and that conversation has become more nuanced in recent years. A man cooking with a modest daily quantity of ghee as part of an otherwise varied, largely home-cooked diet is not doing anything that current evidence flags as a testosterone risk, though anyone with existing heart disease or cholesterol concerns should follow their doctor's specific guidance rather than general nutrition advice.
 
 | Fat source | Type | Practical note for midlife men |
 |---|---|---|
 | Ghee | Saturated | Traditional, moderate use is reasonable; follow doctor's guidance if you have heart disease |
 | Nuts (almonds, walnuts) | Monounsaturated/polyunsaturated | A daily small handful is a well-supported habit |
-| Mustard and sesame oil | Mixed, moderate saturated | Common Indian cooking oils, reasonable in normal quantities |
+| Mustard and sesame oil | Mixed, moderate saturated | Common cooking oils, reasonable in normal quantities |
 | Oily fish (for non-vegetarians) | Omega-3 polyunsaturated | Linked to broader cardiovascular and metabolic benefit |
 | Packaged fried snacks | Trans fat (often) | Worth minimising regardless of testosterone question |
 

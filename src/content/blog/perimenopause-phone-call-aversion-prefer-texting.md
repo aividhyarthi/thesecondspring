@@ -60,7 +60,7 @@ There was a time you would pick up a call from a friend and happily talk for for
 
 ## Setting the Boundary Without It Landing as Rudeness
 
-**In the Indian context, phone calls carry a lot of relational weight, particularly with parents, in-laws, or older relatives who may see an unanswered call as being ignored rather than as a format preference.** Saying it plainly tends to work better than letting the pattern speak for itself: "I find calls a bit much some days, can I message you back or call you at a set time instead?" is usually received better than a call quietly going unanswered week after week, which can be read as distance or even as a slight.
+**In everyday life, phone calls carry a lot of relational weight, particularly with parents, in-laws, or older relatives who may see an unanswered call as being ignored rather than as a format preference.** Saying it plainly tends to work better than letting the pattern speak for itself: "I find calls a bit much some days, can I message you back or call you at a set time instead?" is usually received better than a call quietly going unanswered week after week, which can be read as distance or even as a slight.
 
 **Agreeing on a standing call time with the people who matter most removes the ambush element.** A Sunday evening call with parents, or a fixed weekly slot with a close friend, gives you the benefit of connection without the unpredictability of a phone ringing mid-task. If the aversion to calls is part of a wider pattern of needing more control over your social energy, [our community](/community) has other women discussing exactly this kind of boundary-setting within families that expect instant availability.
 

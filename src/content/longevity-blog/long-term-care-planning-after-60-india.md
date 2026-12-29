@@ -1,6 +1,6 @@
 ---
 title: "Planning for Long-Term Care After 60: In-Home Care, Assisted Living, and What It Actually Costs in India"
-description: "Most Indian families think about elder care only in a crisis. Here is a practical look at the actual care options available after 60, what they cost in different Indian cities, and how to start planning before you need to."
+description: "Most families think about elder care only in a crisis. Here is a practical look at the actual care options available after 60, what they cost in different cities, and how to start planning before you need to."
 pubDate: 2026-10-13T08:00:00Z
 author: "Rajesh Kumar"
 tags: ["financial health", "caregiving", "healthy ageing", "longevity"]
@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1532029837206-abbe2b7620e3?w=1200&h=67
 imageAlt: "An older adult and a caregiver sitting together at a table, talking"
 ---
 
-A fall, a stroke, a slow decline after a surgery: most Indian families end up making long-term care decisions in the middle of a crisis, with limited time, limited information, and a lot of guilt mixed in. Yet the actual options for care after 60, from a part-time home attendant to a residential care facility, have expanded considerably in Indian cities over the past decade, and understanding them ahead of time changes a stressful scramble into a manageable decision.
+A fall, a stroke, a slow decline after a surgery: most families end up making long-term care decisions in the middle of a crisis, with limited time, limited information, and a lot of guilt mixed in. Yet the actual options for care after 60, from a part-time home attendant to a residential care facility, have expanded considerably in cities over the past decade, and understanding them ahead of time changes a stressful scramble into a manageable decision.
 
 This piece lays out the realistic choices available for long-term care in India, roughly what they cost, and how to start the conversation with your family before an emergency forces it.
 
@@ -44,7 +44,7 @@ For situations involving wound care, injections, physiotherapy follow-up, or mon
 
 ### Assisted living and senior living communities
 
-A newer but rapidly growing option in Indian cities, assisted living facilities offer private or shared accommodation along with meals, housekeeping, and varying levels of medical and personal care support on site. **These range considerably in what they offer, from largely independent senior communities with on-call medical support to facilities built specifically for higher-dependency care, so visiting in person and asking detailed questions about staff ratios and emergency response matters more than going by marketing material alone.**
+A newer but rapidly growing option in cities, assisted living facilities offer private or shared accommodation along with meals, housekeeping, and varying levels of medical and personal care support on site. **These range considerably in what they offer, from largely independent senior communities with on-call medical support to facilities built specifically for higher-dependency care, so visiting in person and asking detailed questions about staff ratios and emergency response matters more than going by marketing material alone.**
 
 ### Residential nursing homes for higher-dependency care
 
@@ -54,7 +54,7 @@ For a person who needs round-the-clock medical supervision that is difficult to 
 
 Costs vary enormously by city, by the specific agency or facility, and by the level of care needed, so treat the ranges below as a rough starting point for your own research, not a firm quote.
 
-| Care option | Rough monthly cost range in a major Indian metro |
+| Care option | Rough monthly cost range in a major metro |
 |---|---|
 | Part-time home attendant (a few hours a day) | Roughly ₹8,000 to ₹20,000, depending on hours and city |
 | Full-time live-in home attendant | Roughly ₹18,000 to ₹35,000, higher for trained nursing attendants |
@@ -74,11 +74,11 @@ Costs vary enormously by city, by the specific agency or facility, and by the le
 
 ## Does health insurance cover any of this?
 
-This is a common and important misunderstanding. **Most standard health insurance policies in India, including senior citizen health plans, are designed to cover hospitalisation and acute medical treatment, not ongoing custodial or long-term care such as a home attendant's salary or assisted-living fees.** A small number of specialised long-term care insurance products exist in the Indian market, but they remain far less common and less comprehensive than in some other countries, so most families are effectively self-funding long-term care costs through savings, family contribution, or, in some cases, reverse mortgage or property-related arrangements. This makes it worth reviewing your overall financial and insurance paperwork well before a care need becomes urgent.
+This is a common and important misunderstanding. **Most standard health insurance policies in India, including senior citizen health plans, are designed to cover hospitalisation and acute medical treatment, not ongoing custodial or long-term care such as a home attendant's salary or assisted-living fees.** A small number of specialised long-term care insurance products exist in the market, but they remain far less common and less comprehensive than in some other countries, so most families are effectively self-funding long-term care costs through savings, family contribution, or, in some cases, reverse mortgage or property-related arrangements. This makes it worth reviewing your overall financial and insurance paperwork well before a care need becomes urgent.
 
 ## How do you actually start the conversation with your family?
 
-**Start the conversation while the person who may need future care can still fully participate in the decision, ideally well before 70, rather than after a health scare makes it urgent.** Framing it as "let's figure out what you'd actually want" rather than "let's decide what we'll do to you" tends to go considerably better and preserves a sense of agency that matters enormously to most older adults. It also helps to involve all adult children in the same conversation at the same time, rather than relaying decisions secondhand, since long-term care planning is one of the more common sources of sibling conflict in Indian families when it is handled piecemeal.
+**Start the conversation while the person who may need future care can still fully participate in the decision, ideally well before 70, rather than after a health scare makes it urgent.** Framing it as "let's figure out what you'd actually want" rather than "let's decide what we'll do to you" tends to go considerably better and preserves a sense of agency that matters enormously to most older adults. It also helps to involve all adult children in the same conversation at the same time, rather than relaying decisions secondhand, since long-term care planning is one of the more common sources of sibling conflict in families when it is handled piecemeal.
 
 ## Frequently Asked Questions
 

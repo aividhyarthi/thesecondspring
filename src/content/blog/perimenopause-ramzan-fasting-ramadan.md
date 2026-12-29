@@ -65,7 +65,7 @@ You have kept roza every Ramzan since you were a teenager, and it has always bee
 | Headaches by late afternoon | Dehydration, caffeine withdrawal | Spread water intake across the eating window; taper caffeine gradually before Ramzan begins |
 | Dizziness or feeling unwell | Possible low blood sugar or dehydration | Break fast promptly at iftar time; speak with a doctor if this recurs |
 
-## In the Indian Context
+## In everyday life
 
 For Muslim women in India, Ramzan is deeply woven into family and community life, and the idea of stepping back from fasting, even temporarily or partially, can feel like a difficult conversation to have, particularly within a joint family where fasting together is part of the shared rhythm of the month. It is worth knowing that Islamic teaching itself has always accommodated genuine health circumstances, illness, pregnancy, and other conditions that make fasting harmful are recognised exemptions, and perimenopausal symptoms significant enough to affect your health and safety can reasonably fall into that same category of discussion, ideally with both your doctor and, where it would be meaningful to you, guidance from a trusted religious figure. If symptoms are making this Ramzan significantly harder than previous years, that is worth mentioning at your next doctor's visit rather than assuming it is simply something to endure, and [our free symptom check](/quiz) can help you understand what might be driving it.
 

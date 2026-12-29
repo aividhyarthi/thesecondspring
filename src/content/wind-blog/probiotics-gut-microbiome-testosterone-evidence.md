@@ -7,7 +7,7 @@ tags: ["supplements", "gut health", "probiotics", "testosterone", "andropause"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Bowls of curd, fermented foods, and probiotic capsules on a kitchen counter in an Indian home"
+imageAlt: "Bowls of curd, fermented foods, and probiotic capsules on a kitchen counter in a home"
 ---
 
 A man scrolling through health articles at midnight, unable to sleep because of bloating that's become routine lately, lands on a headline claiming gut bacteria affect testosterone. It sounds like one more wellness trend stacked on top of andropause anxiety. But the gut-hormone connection is a real and active area of research, even if it's younger and less settled than people selling probiotic supplements would like you to believe. Here's an honest look at where the science actually stands.
@@ -18,7 +18,7 @@ A man scrolling through health articles at midnight, unable to sleep because of 
 <ul>
 <li>Gut bacteria help regulate inflammation, which independently affects testosterone production</li>
 <li>Most direct evidence linking probiotics to testosterone comes from animal studies, not large human trials</li>
-<li>Fermented foods common in Indian diets, like curd and idli batter, support gut health generally</li>
+<li>Fermented foods common in diets, like curd and idli batter, support gut health generally</li>
 <li>No probiotic strain is proven to raise testosterone in men with andropause or LOH</li>
 <li>India's supplement market is loosely regulated, so quality and live bacterial count vary widely between probiotic brands</li>
 </ul>
@@ -38,7 +38,7 @@ A handful of small human trials have looked at specific probiotic strains and ma
 
 ### Fermented foods versus probiotic supplements
 
-Separately, there's better-established evidence that fermented foods and a fibre-rich diet generally support a healthier gut microbiome and lower systemic inflammation, even without targeting testosterone specifically. Indian diets already include naturally fermented foods like curd, idli and dosa batter, and pickled preparations, which can support gut health as part of an overall balanced diet.
+Separately, there's better-established evidence that fermented foods and a fibre-rich diet generally support a healthier gut microbiome and lower systemic inflammation, even without targeting testosterone specifically. Diets already include naturally fermented foods like curd, idli and dosa batter, and pickled preparations, which can support gut health as part of an overall balanced diet.
 
 ## How strong is the evidence, realistically?
 

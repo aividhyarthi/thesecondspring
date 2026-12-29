@@ -37,7 +37,7 @@ Someone moves the dinner from 8pm to 6pm and you feel your stomach drop as if so
 
 ## Is This Actually a Hormonal Thing, or Am I Just Stressed?
 
-Both are usually true at once, and they feed each other. The hormonal shift lowers your general capacity to absorb stress, and modern life, especially in a busy Indian household juggling work, children, in-laws, and ageing parents, supplies plenty of stress to absorb. What changes in perimenopause isn't that surprises appear more often, it's that your system has less spare capacity to meet them without a visible reaction. The reaction itself, the flash of irritation, the tight chest, the sudden tearfulness over something objectively minor, is a genuine physiological response, not an overreaction you need to apologise for.
+Both are usually true at once, and they feed each other. The hormonal shift lowers your general capacity to absorb stress, and modern life, especially in a busy household juggling work, children, in-laws, and ageing parents, supplies plenty of stress to absorb. What changes in perimenopause isn't that surprises appear more often, it's that your system has less spare capacity to meet them without a visible reaction. The reaction itself, the flash of irritation, the tight chest, the sudden tearfulness over something objectively minor, is a genuine physiological response, not an overreaction you need to apologise for.
 
 **It often shows up as irritability before it shows up as anxiety.** Many women describe snapping at whoever delivered the news of the change, a spouse announcing guests are coming, a child changing weekend plans, before they've consciously registered feeling anxious at all. The irritability is frequently the first visible sign of the same underlying stress spike.
 
@@ -62,7 +62,7 @@ Both are usually true at once, and they feed each other. The hormonal shift lowe
 | Weekend plans cancelled last minute | Slight disappointment | Relief mixed with unexpected tearfulness | Allow the relief without guilt, it's a valid response too |
 | Child changes their own plans suddenly | Quick logistics adjustment | Feeling of losing control over the whole day | Keep one fixed anchor task that doesn't depend on anyone else |
 
-**In the Indian context**, joint-family living often means plans are genuinely not entirely yours to control. Relatives dropping by unannounced, a mother-in-law changing meal timing, or festival preparations shifting overnight are woven into daily life in a way that's harder to simply avoid. This makes the buffer-and-anchor approach especially useful here: you may not be able to reduce how often plans change around you, but you can protect a small, fixed part of your own day that stays constant regardless of what the household decides.
+**In everyday life**, joint-family living often means plans are genuinely not entirely yours to control. Relatives dropping by unannounced, a mother-in-law changing meal timing, or festival preparations shifting overnight are woven into daily life in a way that's harder to simply avoid. This makes the buffer-and-anchor approach especially useful here: you may not be able to reduce how often plans change around you, but you can protect a small, fixed part of your own day that stays constant regardless of what the household decides.
 
 ## When to Get Support Beyond Coping Strategies
 

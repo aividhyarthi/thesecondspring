@@ -1,13 +1,13 @@
 ---
 title: "Smoking and Testosterone: What Quitting Actually Does for Your Hormones After 40"
-description: "Smoking and chewing tobacco remain common among Indian men in midlife. Here is what the research actually shows about their effect on testosterone, and what changes after you quit."
+description: "Smoking and chewing tobacco remain common among men in midlife. Here is what the research actually shows about their effect on testosterone, and what changes after you quit."
 pubDate: 2026-10-15T04:17:00Z
 author: "Vikram Iyer"
 tags: ["andropause", "testosterone", "smoking", "heart health", "lifestyle"]
 readTime: "9 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man discussing test results with a doctor in a clinic"
+imageAlt: "A middle-aged man discussing test results with a doctor in a clinic"
 ---
 
 Across India, tobacco shows up in more forms than just cigarettes: bidis, gutkha, khaini, and hookah sessions at family gatherings are all still common among men in their forties and fifties, often started decades ago and normalised as a stress reliever ever since. What rarely comes up in those conversations is what tobacco use is actually doing to testosterone over that time, and what, if anything, changes if a man finally quits in midlife.

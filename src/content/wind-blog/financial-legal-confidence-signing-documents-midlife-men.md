@@ -37,7 +37,7 @@ A man who once signed a home loan without a second thought now finds himself re-
 
 ### Joint-family and dependent pressure adds weight
 
-**In many Indian households, a midlife man is often the one signing on behalf of or alongside ageing parents, a spouse, or adult children, which means a single decision can carry consequences for several people's financial security at once, not just his own.** That's a genuinely heavier psychological load than earlier-career decisions typically carried, and it's reasonable for it to register as more daunting, not as a personal failing.
+**In many households, a midlife man is often the one signing on behalf of or alongside ageing parents, a spouse, or adult children, which means a single decision can carry consequences for several people's financial security at once, not just his own.** That's a genuinely heavier psychological load than earlier-career decisions typically carried, and it's reasonable for it to register as more daunting, not as a personal failing.
 
 | Contributing factor | How it shows up | What helps |
 |---|---|---|

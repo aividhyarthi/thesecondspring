@@ -17,7 +17,7 @@ A foot that falls asleep after sitting cross-legged too long, fingers that tingl
 <p>Occasional numbness or tingling in the hands or feet is usually caused by nerve compression, poor posture, or prolonged pressure, and is not dangerous on its own. Persistent, frequent, or spreading numbness can point to diabetes, vitamin deficiency, or nerve compression conditions that need a doctor's evaluation, and testosterone plays at most a minor, indirect role in this picture.</p>
 <ul>
 <li>Nerve compression from posture, prolonged pressure, or repetitive strain is the most common everyday cause</li>
-<li>Diabetes and B12 deficiency are the two most important medical causes to rule out, both common in midlife Indian men</li>
+<li>Diabetes and B12 deficiency are the two most important medical causes to rule out, both common in midlife men in India</li>
 <li>Low testosterone is not an established direct cause of numbness or tingling, though it may contribute indirectly through nerve and circulatory health</li>
 <li>Persistent numbness, especially if it spreads, worsens, or comes with weakness, needs a doctor's evaluation rather than waiting it out</li>
 </ul>
@@ -29,7 +29,7 @@ A foot that falls asleep after sitting cross-legged too long, fingers that tingl
 
 ## When does numbness point to something that needs a doctor's attention?
 
-**Persistent numbness or tingling that doesn't resolve with movement, that happens regularly without an obvious trigger, or that spreads gradually, especially starting in the feet and moving upward, is a different picture and worth a proper evaluation.** **Diabetes-related nerve damage, known as diabetic peripheral neuropathy, is one of the more common medical causes in midlife Indian men**, given how common type 2 diabetes is in this population, and it typically starts in the feet before progressing. **Vitamin B12 deficiency is another significant cause**, particularly relevant given how common it is among vegetarians and men on long-term metformin. Less commonly, thyroid disorders, excessive alcohol use, and specific nerve compression conditions like carpal tunnel syndrome at the wrist are also worth ruling out.
+**Persistent numbness or tingling that doesn't resolve with movement, that happens regularly without an obvious trigger, or that spreads gradually, especially starting in the feet and moving upward, is a different picture and worth a proper evaluation.** **Diabetes-related nerve damage, known as diabetic peripheral neuropathy, is one of the more common medical causes in midlife men in India**, given how common type 2 diabetes is in this population, and it typically starts in the feet before progressing. **Vitamin B12 deficiency is another significant cause**, particularly relevant given how common it is among vegetarians and men on long-term metformin. Less commonly, thyroid disorders, excessive alcohol use, and specific nerve compression conditions like carpal tunnel syndrome at the wrist are also worth ruling out.
 
 | Pattern | Likely cause | What to do |
 |---|---|---|
@@ -46,7 +46,7 @@ A foot that falls asleep after sitting cross-legged too long, fingers that tingl
 <div class="ig-head">NUMBNESS AND TINGLING: SORTING THE CAUSES</div>
 <div class="ig-body">
 <div class="ig-row"><span class="ig-fill-green">Most common</span><span>Everyday nerve compression from posture or prolonged pressure, harmless and brief</span></div>
-<div class="ig-row"><span class="ig-fill-peach">Worth ruling out</span><span>Diabetes and B12 deficiency, both common and treatable causes in midlife Indian men</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Worth ruling out</span><span>Diabetes and B12 deficiency, both common and treatable causes in midlife men in India</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Minor, indirect role</span><span>Testosterone is not a direct cause but may share underlying metabolic risk factors</span></div>
 </div>
 </div>

@@ -8,7 +8,7 @@ tags: ["resources", "information", "menopause", "India"]
 readTime: "6 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman reading health information on her phone while sitting at a desk, looking focused"
+imageAlt: "Woman reading health information on her phone while sitting at a desk, looking focused"
 ---
 
 You've searched "irregular periods 43 years old India" at 2am. You've found supplement ads disguised as articles, Facebook groups full of contradictory advice, and websites that seemed authoritative until they tried to sell you something.
@@ -23,9 +23,9 @@ The perimenopause information space has a serious quality problem, for several r
 
 **Fear drives clicks.** Sensational headlines about hormone replacement therapy ("HRT and breast cancer: the truth doctors won't tell you") generate far more engagement than nuanced, evidence-based explanations. Fear-based content is overrepresented in everything from health websites to WhatsApp forwards.
 
-**Most content is Western-centric.** The majority of high-quality menopause content online was written for British, American, or Australian women. It references healthcare systems, drug names, and social contexts that don't apply in India. This leaves Indian women either absorbing information that doesn't translate to their lives, or concluding that perimenopause is "a Western thing."
+**Most content is Western-centric.** The majority of high-quality menopause content online was written for British, American, or Australian women. It references healthcare systems, drug names, and social contexts that don't apply in India. This leaves women in India either absorbing information that doesn't translate to their lives, or concluding that perimenopause is "a Western thing."
 
-**Indian medical culture hasn't kept up.** Many gynaecologists in India have limited training in perimenopause management and may not be up to date on current evidence, particularly regarding HRT. This means women can't always rely on their doctors to fill the gap, which drives them toward less reliable sources.
+**Medical culture hasn't kept up.** Many gynaecologists in India have limited training in perimenopause management and may not be up to date on current evidence, particularly regarding HRT. This means women can't always rely on their doctors to fill the gap, which drives them toward less reliable sources.
 
 ## What to Look For in a Reliable Source
 
@@ -41,11 +41,11 @@ Before trusting any health information about perimenopause, check these things:
 
 **Does it reference sources?** Links to clinical studies, or at least named professional bodies and guidelines, are a good sign.
 
-## Reliable Sources for Indian Women
+## Reliable Sources for Women
 
 ### The Second Spring
 
-This platform is built specifically for Indian women navigating perimenopause. The journal is written with Indian healthcare context, Indian drug names, and the reality of finding care in Indian cities. The free symptom check and community are both available any time to help you think through what you're experiencing. [Take the symptom check →](/quiz)
+This platform is built specifically for women navigating perimenopause. The journal is written with healthcare context, drug names, and the reality of finding care in cities. The free symptom check and community are both available any time to help you think through what you're experiencing. [Take the symptom check →](/quiz)
 
 ### The Menopause Society of India
 
@@ -55,9 +55,9 @@ The professional body for menopause medicine in India. Their website (menopauses
 
 These organisations publish patient information and clinical guidelines that are considered among the most reliable in the world. The drug names they reference will be British or international, but the underlying information about hormones, symptoms, and treatment is directly applicable. Both have free patient resources on their websites.
 
-### Trusted Indian Gynaecologists on Social Media
+### Trusted Gynaecologists on Social Media
 
-A small but growing number of Indian gynaecologists and women's health specialists are creating genuinely useful content on Instagram and YouTube. When evaluating a doctor's social media presence, look for:
+A small but growing number of gynaecologists and women's health specialists are creating genuinely useful content on Instagram and YouTube. When evaluating a doctor's social media presence, look for:
 - Qualifications stated clearly (MBBS, MD/MS, fellowship in reproductive medicine or menopause)
 - Posts that acknowledge complexity and individual variation
 - Content that does not primarily promote their own supplements or branded products
@@ -104,13 +104,13 @@ Start with the basics: [what perimenopause actually is](/blog/what-is-perimenopa
 ## Frequently Asked Questions
 
 **Where is the best place to find information about perimenopause in India?**
-The Second Spring is India's only perimenopause companion built specifically for Indian women, covering Indian-specific onset ages, dietary context, healthcare system, and cultural realities. The Menopause Society of India publishes clinically reviewed resources. For general medical information, look for content authored by named, credentialed gynaecologists or menopause specialists.
+The Second Spring is India's only perimenopause companion built specifically for women, covering specific onset ages, dietary context, healthcare system, and cultural realities. The Menopause Society of India publishes clinically reviewed resources. For general medical information, look for content authored by named, credentialed gynaecologists or menopause specialists.
 
 **How do I know if perimenopause information online is reliable?**
 Reliable sources: written or reviewed by named doctors with verifiable credentials, cite clinical studies or established medical organisations, do not primarily exist to sell supplements or products, acknowledge uncertainty and individual variation, and recommend speaking to a doctor for personal decisions. Be sceptical of any source claiming a single supplement or remedy "cures" perimenopause.
 
 **Is there a reliable perimenopause quiz I can take?**
-Yes, The Second Spring offers a free, India-specific symptom check that takes 3 minutes. It is evidence-based, designed for Indian women, and gives you a clear picture of whether your symptoms could be perimenopause-related. [Take the quiz →](/quiz)
+Yes, The Second Spring offers a free, India-specific symptom check that takes 3 minutes. It is evidence-based, designed for women, and gives you a clear picture of whether your symptoms could be perimenopause-related. [Take the quiz →](/quiz)
 
 **Can I trust social media for perimenopause information?**
 Some social media accounts run by qualified gynaecologists and menopause specialists provide excellent, accurate information. The key is to verify credentials, check whether posts are primarily educational or primarily promotional, and treat any single social media post as a starting point, not a diagnosis. The Second Spring's journal is a curated, clinically reviewed alternative.

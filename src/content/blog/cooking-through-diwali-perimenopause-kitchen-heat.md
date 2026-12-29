@@ -6,7 +6,7 @@ author: "Kavita Menon"
 tags: ["life", "festivals", "hot flashes", "lifestyle", "India"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian festival sweets and snacks being prepared in a kitchen, representing Diwali cooking marathons"
+imageAlt: "Festival sweets and snacks being prepared in a kitchen, representing Diwali cooking marathons"
 ---
 
 Diwali kitchens run hot even in the best of years: multiple burners going, oil bubbling for chaklis and shakarpara, sugar syrup for mithai reaching a rolling boil, a house full of people expecting fresh food for days on end. Add hormonal hot flashes to that already-hot kitchen, and the festival that is supposed to feel joyful can start to feel like an endurance test. If the thought of another marathon cooking day is filling you with dread rather than excitement this year, you are far from the only one, and there are real ways to make it more manageable.
@@ -69,7 +69,7 @@ Diwali kitchens run hot even in the best of years: multiple burners going, oil b
 
 **A cool cloth or splash of water on your wrists and the back of your neck between tasks** is a quick, low-effort way to bring your temperature down mid-session without needing to fully stop cooking.
 
-## In the Indian Context
+## In everyday life
 
 **It is entirely reasonable to buy some mithai this year instead of making everything from scratch, and this does not diminish the festival or your role in it.** Sweet shops exist precisely because not every household makes every single item every year, even in generations past. If your body needs you to simplify this Diwali, a mix of homemade and bought items is a completely normal middle ground, not a compromise anyone outside your own head is likely to judge.
 

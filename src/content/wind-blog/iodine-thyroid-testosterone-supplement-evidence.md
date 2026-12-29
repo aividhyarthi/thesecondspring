@@ -16,7 +16,7 @@ This piece separates what iodine genuinely does for thyroid function, where Indi
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Iodine is essential for making thyroid hormone, and thyroid hormone in turn affects energy, metabolism, and mood in ways that overlap heavily with andropause symptoms, but iodine has no established direct effect on testosterone itself. Most Indian men already get adequate iodine through government-mandated iodised salt, which means supplementing on top of that without a diagnosed deficiency can actually push thyroid function in the wrong direction.</p>
+<p>Iodine is essential for making thyroid hormone, and thyroid hormone in turn affects energy, metabolism, and mood in ways that overlap heavily with andropause symptoms, but iodine has no established direct effect on testosterone itself. Most men in India already get adequate iodine through government-mandated iodised salt, which means supplementing on top of that without a diagnosed deficiency can actually push thyroid function in the wrong direction.</p>
 <ul>
 <li>Iodine is required to make thyroid hormone, not testosterone directly</li>
 <li>India's iodised salt programme means outright deficiency is less common than it once was</li>
@@ -36,7 +36,7 @@ This piece separates what iodine genuinely does for thyroid function, where Indi
 
 **India has had a mandatory iodisation programme for table salt since the 1990s, specifically because iodine deficiency disorders, including goitre, were historically widespread in many regions, particularly in the sub-Himalayan belt.** As a result, outright dietary iodine deficiency is considerably less common today than it was a generation ago for people using iodised salt consistently. That said, pockets of deficiency still exist, particularly among people using non-iodised salt, certain packaged or rock salt varieties, or those with very restricted diets.
 
-**This changes the calculation on supplementing: for most Indian men eating a typical diet with iodised salt, additional iodine supplementation is unnecessary and not automatically harmless.** The thyroid gland is sensitive to both too little and too much iodine, and the "more must be better" logic that applies to some nutrients does not hold here.
+**This changes the calculation on supplementing: for most men eating a typical diet with iodised salt, additional iodine supplementation is unnecessary and not automatically harmless.** The thyroid gland is sensitive to both too little and too much iodine, and the "more must be better" logic that applies to some nutrients does not hold here.
 
 ### Too much iodine has its own risks
 
@@ -45,7 +45,7 @@ This piece separates what iodine genuinely does for thyroid function, where Indi
 | Iodine status | What it can look like |
 |---|---|
 | Deficient | Fatigue, goitre (visible neck swelling), weight gain, cold intolerance |
-| Adequate (most urban Indian diets with iodised salt) | No symptoms, no action needed |
+| Adequate (most urban diets with iodised salt) | No symptoms, no action needed |
 | Excess from supplementation | Can trigger thyroid dysfunction in susceptible individuals, including some who were previously fine |
 | Diagnosed thyroid condition | Needs a doctor's guidance on iodine intake specifically, not general supplement advice |
 
@@ -53,7 +53,7 @@ This piece separates what iodine genuinely does for thyroid function, where Indi
 <div class="ig-head">IODINE AND THYROID: GETTING THE DOSE RIGHT MATTERS</div>
 <div class="ig-body">
 <div class="ig-row"><span class="ig-fill-green">Too little</span><span>Can impair thyroid hormone production, leading to fatigue and metabolic slowdown</span></div>
-<div class="ig-row"><span class="ig-fill-peach">Just right</span><span>Most Indian men get adequate iodine from iodised salt in an ordinary diet</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Just right</span><span>Most men get adequate iodine from iodised salt in an ordinary diet</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Too much</span><span>Can paradoxically disrupt thyroid function in some people, particularly with high-dose supplements</span></div>
 </div>
 </div>
@@ -73,7 +73,7 @@ Iodine has an important, specific job in the body, and that job isn't testostero
 **Can low iodine cause low testosterone directly?**
 No, there's no established direct link. Iodine's role is in thyroid hormone production, and an underactive thyroid can indirectly contribute to fatigue and low energy that sometimes gets mistaken for low testosterone.
 
-**Do I need an iodine supplement if I eat a normal Indian diet?**
+**Do I need an iodine supplement if I eat a normal diet?**
 Most men using standard iodised salt in a typical diet get adequate iodine without needing a supplement. Supplementing on top of that without a diagnosed deficiency isn't automatically helpful and can carry its own risk.
 
 **What are the signs I should get my thyroid checked?**

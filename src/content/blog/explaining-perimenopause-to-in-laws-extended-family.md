@@ -6,10 +6,10 @@ author: "Sunita Reddy"
 tags: ["India", "relationships", "family", "life", "community"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman having a calm conversation with family members at home"
+imageAlt: "Woman having a calm conversation with family members at home"
 ---
 
-In a nuclear household, perimenopause is at least private. You can close a door, cancel plans quietly, or simply be tired without an audience. In a joint family, none of that is quite as simple. Your mother-in-law notices when you skip the evening prayers you never used to skip. Your husband's uncle comments when you seem "short-tempered these days." A missed family function gets discussed, sometimes not to your face. For millions of Indian women, perimenopause plays out not just in their own body but in front of an entire household's watchful, well-meaning, occasionally exhausting attention. Explaining what's happening, clearly and on your own terms, can change the whole texture of that experience.
+In a nuclear household, perimenopause is at least private. You can close a door, cancel plans quietly, or simply be tired without an audience. In a joint family, none of that is quite as simple. Your mother-in-law notices when you skip the evening prayers you never used to skip. Your husband's uncle comments when you seem "short-tempered these days." A missed family function gets discussed, sometimes not to your face. For millions of women, perimenopause plays out not just in their own body but in front of an entire household's watchful, well-meaning, occasionally exhausting attention. Explaining what's happening, clearly and on your own terms, can change the whole texture of that experience.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -37,7 +37,7 @@ In a nuclear household, perimenopause is at least private. You can close a door,
 
 ## Why This Conversation Feels So Loaded
 
-**Menopause and perimenopause carry a lot of unspoken cultural weight in Indian families.** For many older generations, this stage was never discussed openly at all, simply endured silently and referred to obliquely, if ever, as "her age" or "these days." Bringing it into the open, especially with in-laws, can feel like breaking an unwritten rule, even though the rule itself was never actually serving anyone.
+**Menopause and perimenopause carry a lot of unspoken cultural weight in families.** For many older generations, this stage was never discussed openly at all, simply endured silently and referred to obliquely, if ever, as "her age" or "these days." Bringing it into the open, especially with in-laws, can feel like breaking an unwritten rule, even though the rule itself was never actually serving anyone.
 
 **There's often a fear of being seen as difficult or dramatic.** Many women worry that naming symptoms out loud will be read as complaining, or as using perimenopause as an excuse, particularly in households where a daughter-in-law's behaviour is already more closely observed and commented on than a son's. This fear is understandable, but it also keeps women silently absorbing judgment for something entirely biological and entirely common.
 
@@ -70,7 +70,7 @@ In a nuclear household, perimenopause is at least private. You can close a door,
 | Adult children | Age-appropriate honesty; older teens and adult children often become genuinely supportive allies once they understand |
 | Extended relatives (aunts, uncles) | Minimal detail, focused on the practical ask, not a full explanation of symptoms |
 
-## In the Indian Context
+## In everyday life
 
 Joint-family living means privacy is often limited, but it can also mean more available support once family members actually understand what's happening, an extra pair of hands, a quieter household, flexibility around religious or social obligations on harder days. The goal of this conversation isn't to make everyone fully understand the biology; it's to convert unexplained behaviour, which invites judgment, into explained behaviour, which tends to invite accommodation instead. If your family remains unreceptive despite calm, repeated attempts, that says something about the family dynamic, not about the legitimacy of what you're experiencing.
 

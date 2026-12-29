@@ -7,7 +7,7 @@ tags: ["family health", "mental health", "stress management", "healthy ageing", 
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=675&fit=crop&q=80"
-imageAlt: "An older Indian man sitting at a desk with paperwork and a phone, being consulted by family"
+imageAlt: "An older man sitting at a desk with paperwork and a phone, being consulted by family"
 ---
 
 Every extended family seems to have one: the person everyone calls first when a parent's medical report needs interpreting, a sibling's property dispute needs sorting, or a nephew's college admission needs navigating. Being that person feels like a compliment for a long time. Past 40 or 50, it is worth asking what the role is actually costing you, and whether the family notices when you are the one who needs help.

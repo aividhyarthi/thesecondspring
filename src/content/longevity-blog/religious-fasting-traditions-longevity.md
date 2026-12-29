@@ -1,9 +1,9 @@
 ---
 title: "Navratri, Ekadashi, and Ramzan: What Religious Fasting Traditions Share With Longevity Science"
-description: "Long before intermittent fasting became a wellness trend, Indian religious traditions had their own fasting calendars. Here's what the overlap with modern research actually shows."
+description: "Long before intermittent fasting became a wellness trend, religious traditions had their own fasting calendars. Here's what the overlap with modern research actually shows."
 pubDate: 2026-09-16T04:16:39Z
 author: "Meera Pillai"
-tags: ["fasting", "religious fasting", "longevity", "metabolic health", "Indian diet"]
+tags: ["fasting", "religious fasting", "longevity", "metabolic health", "Diet"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1742281257707-0c7f7e5ca9c6?w=1200&h=675&fit=crop&q=80"

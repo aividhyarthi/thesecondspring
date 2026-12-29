@@ -52,9 +52,9 @@ Lifestyle measures, certain supplements, and dietary changes can genuinely help 
 
 Hormone therapy is commonly started during perimenopause itself, while periods are still occurring, not only after they have stopped completely. Waiting until periods stop entirely is not a requirement, and many women benefit from starting earlier if symptoms are significantly affecting their life.
 
-## In the Indian Context
+## In everyday life
 
-These myths circulate especially widely in India, often passed through family conversation, older relatives' outdated information, or general internet searches that surface decades-old, now-reassessed headlines before more current guidance. It is common for Indian women to be actively discouraged from even asking about hormone therapy by well-meaning family members repeating fears they themselves absorbed years ago. A useful response, gently, is that current medical guidance internationally has shifted substantially since those early fears took hold, and that a proper, individual conversation with a gynaecologist is worth having before ruling it out based on old information.
+These myths circulate especially widely in India, often passed through family conversation, older relatives' outdated information, or general internet searches that surface decades-old, now-reassessed headlines before more current guidance. It is common for women to be actively discouraged from even asking about hormone therapy by well-meaning family members repeating fears they themselves absorbed years ago. A useful response, gently, is that current medical guidance internationally has shifted substantially since those early fears took hold, and that a proper, individual conversation with a gynaecologist is worth having before ruling it out based on old information.
 
 Cost is another commonly assumed barrier that does not always hold up. Depending on the formulation, monthly hormone therapy in India can be comparably priced to many other routine prescriptions, so it is worth asking your doctor for actual figures rather than assuming it is unaffordable.
 

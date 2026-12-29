@@ -81,11 +81,11 @@ If you've spent any time reading about perimenopause online, you've almost certa
 | Bloating | Multifactorial, weakly linked to hormone ratio | Diet, gut health, ruling out other causes |
 | Weight gain | Usually metabolic and age-related, not hormone ratio alone | Diet, strength training, thyroid check |
 
-## In the Indian context
+## In everyday life
 
-The term is used heavily in Indian wellness marketing too, often attached to detox teas, supplement stacks, or "hormone balancing" powders sold online with little regulatory oversight. Many of these products are not evaluated for safety or effectiveness specifically for this purpose, and some interact with other medications, so it's worth mentioning anything you're taking to your doctor rather than assuming "natural" means automatically safe.
+The term is used heavily in wellness marketing too, often attached to detox teas, supplement stacks, or "hormone balancing" powders sold online with little regulatory oversight. Many of these products are not evaluated for safety or effectiveness specifically for this purpose, and some interact with other medications, so it's worth mentioning anything you're taking to your doctor rather than assuming "natural" means automatically safe.
 
-If your periods have become notably heavier or your breast tenderness is new and significant, that's worth a proper gynaecologist visit rather than a supplement purchase, both to confirm it's genuinely hormone-related and to rule out fibroids, which are common among Indian women and can produce very similar symptoms.
+If your periods have become notably heavier or your breast tenderness is new and significant, that's worth a proper gynaecologist visit rather than a supplement purchase, both to confirm it's genuinely hormone-related and to rule out fibroids, which are common among women in India and can produce very similar symptoms.
 
 ## Frequently Asked Questions
 
@@ -102,4 +102,4 @@ Not necessarily, and many marketed products lack strong evidence. If your sympto
 Probably not on its own. Weight changes in perimenopause are usually driven by a mix of factors including muscle loss, metabolic changes, and lifestyle shifts, rather than the oestrogen-progesterone ratio specifically.
 
 **Should I ask my doctor about this by name?**
-You can, but it may be more productive to describe your actual symptoms (heavier periods, breast tenderness, mood changes) and let your doctor identify the underlying mechanism, since "oestrogen dominance" isn't a term most Indian gynaecologists diagnose against directly.
+You can, but it may be more productive to describe your actual symptoms (heavier periods, breast tenderness, mood changes) and let your doctor identify the underlying mechanism, since "oestrogen dominance" isn't a term most gynaecologists diagnose against directly.

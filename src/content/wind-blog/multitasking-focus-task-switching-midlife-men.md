@@ -7,7 +7,7 @@ tags: ["multitasking", "focus", "brain fog", "workplace performance", "testoster
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man at his office desk surrounded by open laptop tabs, notes, and a ringing phone, looking overwhelmed"
+imageAlt: "A middle-aged man at his office desk surrounded by open laptop tabs, notes, and a ringing phone, looking overwhelmed"
 ---
 
 Rakesh used to pride himself on being the guy who could take a call, reply to three emails, and still catch every point in a meeting without missing a beat. At 44, he noticed he was the one asking "sorry, can you repeat that" more often, losing his train of thought mid-sentence when a colleague interrupted with an unrelated question, and needing to actually finish one task before starting the next, something that used to feel unnecessary. He assumed he was just getting lazier or the job had gotten harder. Neither was quite right.
@@ -70,7 +70,7 @@ Multitasking ability genuinely changes with age, and for men going through andro
 
 **If brain fog and multitasking struggles are severe, getting worse rather than staying stable, or showing up alongside fatigue, low mood, or reduced libido, it's worth a conversation with your doctor rather than assuming it's purely a habit or workload issue.** A testosterone test, alongside a check for thyroid function and sleep issues like sleep apnoea, can identify a treatable cause behind what might otherwise get dismissed as normal ageing or stress.
 
-**This matters particularly in demanding jobs where cognitive performance is closely tied to how you're evaluated.** Many Indian men in mid-career roles feel pressure to hide these struggles rather than raise them, which delays getting help for something that, in a meaningful number of cases, has a specific and addressable cause.
+**This matters particularly in demanding jobs where cognitive performance is closely tied to how you're evaluated.** Many men in India in mid-career roles feel pressure to hide these struggles rather than raise them, which delays getting help for something that, in a meaningful number of cases, has a specific and addressable cause.
 
 ## Frequently Asked Questions
 

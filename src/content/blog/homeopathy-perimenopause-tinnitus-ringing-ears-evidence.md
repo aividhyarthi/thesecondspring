@@ -71,7 +71,7 @@ A faint ringing that appears out of nowhere, usually in a quiet room, usually at
 </div>
 </div>
 
-**In the Indian context**, tinnitus is a symptom many women mention only in passing, if at all, often assuming it's simply "stress" or "age" and not worth a dedicated appointment. A homeopathic consultation in India typically costs ₹300 to ₹800, which can feel like an easier first step than booking with an ENT specialist, but it should ideally sit alongside, not instead of, a proper hearing check, especially if the ringing is new, worsening, or affecting your sleep and concentration. Reading through others' experiences in our /community space can also help if you're not sure whether what you're noticing is worth raising with a doctor yet.
+**In everyday life**, tinnitus is a symptom many women mention only in passing, if at all, often assuming it's simply "stress" or "age" and not worth a dedicated appointment. A homeopathic consultation in India typically costs ₹300 to ₹800, which can feel like an easier first step than booking with an ENT specialist, but it should ideally sit alongside, not instead of, a proper hearing check, especially if the ringing is new, worsening, or affecting your sleep and concentration. Reading through others' experiences in our /community space can also help if you're not sure whether what you're noticing is worth raising with a doctor yet.
 
 | Approach | Rules out other causes | Addresses the hormonal link | Evidence base |
 |---|---|---|---|

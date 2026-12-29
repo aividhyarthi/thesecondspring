@@ -72,7 +72,7 @@ A close friend finally said it out loud: "Have you thought about talking to some
 
 **Hospital-based psychiatry and psychology departments**, particularly at larger government and private hospitals, often have structured mental health services, sometimes at a more accessible cost than private solo practice, and with the advantage of easy coordination if you also need a psychiatric medication review alongside your gynaecological care.
 
-**Workplace employee assistance programmes (EAPs)** are increasingly offered by larger Indian employers and often include a set number of free or subsidised counselling sessions, confidentially, without your manager being informed that you used them. It is worth checking your company's HR policies quietly if this applies to you.
+**Workplace employee assistance programmes (EAPs)** are increasingly offered by larger employers and often include a set number of free or subsidised counselling sessions, confidentially, without your manager being informed that you used them. It is worth checking your company's HR policies quietly if this applies to you.
 
 **Cost realistically ranges widely**: private sessions in major cities often fall somewhere between ₹1,000 and ₹3,000 or more per session, while hospital-based services, teletherapy platforms with sliding-scale options, and some NGO-run mental health helplines offer considerably lower-cost or free access.
 

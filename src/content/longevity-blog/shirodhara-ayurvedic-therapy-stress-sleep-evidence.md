@@ -68,7 +68,7 @@ The sensation is often described as hypnotic rather than relaxing in the usual s
 
 **Shirodhara is traditionally positioned as one tool among several for calming an overactive nervous system, not a standalone cure.** It is often recommended alongside other elements of daily routine, regular sleep and wake times, warm oil self-massage known as abhyanga, and dietary choices suited to a person's constitution, rather than as an isolated weekly indulgence expected to undo weeks of accumulated stress on its own.
 
-**For Indian readers managing the particular stress load of midlife, caregiving responsibilities, work pressure, and the physical changes of ageing, it can be a genuinely enjoyable addition to a stress-management routine.** It simply should not replace medical evaluation of persistent sleep problems, anxiety that interferes with daily functioning, or any other condition that would benefit from a proper diagnosis.
+**For readers managing the particular stress load of midlife, caregiving responsibilities, work pressure, and the physical changes of ageing, it can be a genuinely enjoyable addition to a stress-management routine.** It simply should not replace medical evaluation of persistent sleep problems, anxiety that interferes with daily functioning, or any other condition that would benefit from a proper diagnosis.
 
 ## Frequently Asked Questions
 

@@ -6,7 +6,7 @@ author: "Meera Pillai"
 tags: ["mood", "mental health", "identity"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman walking calmly outdoors in soft sunlight, representing an unexpected sense of contentment during perimenopause"
+imageAlt: "Woman walking calmly outdoors in soft sunlight, representing an unexpected sense of contentment during perimenopause"
 ---
 
 Most conversations about perimenopause understandably focus on what is hard: the hot flushes, the rage, the brain fog, the grief for a fertile decade ending. Less talked about is a quieter, almost surprising shift some women describe alongside all of that: a genuine rise in contentment. Not caring quite so much what your neighbour thinks. Feeling grateful for an ordinary Tuesday in a way you never used to. A strange, settled calm about things that would have kept you up at night five years ago. If you have noticed this and felt almost guilty about it, wondering whether it means you have stopped caring about things that should still matter to you, this is a real and well-documented pattern, not a sign that something is wrong.
@@ -39,7 +39,7 @@ Most conversations about perimenopause understandably focus on what is hard: the
 
 ## Why Some Women Feel Calmer, Not Just Harder-Hit
 
-**A reduced need to please everyone is one of the most consistently reported psychological shifts in midlife women, across many cultures, not just an Indian or perimenopause-specific pattern.** Decades of managing others' expectations, at work, in marriage, as a mother, as a daughter-in-law, can create a kind of chronic low-level vigilance about how you are perceived. For many women, that vigilance genuinely eases in their forties, sometimes described as "I finally stopped performing for an audience that was mostly imaginary anyway." This is not unique to hormonal change, but perimenopause often coincides with the same life stage where children need less minute-to-minute management, careers have settled into a known shape, and there is simply more room to notice the shift.
+**A reduced need to please everyone is one of the most consistently reported psychological shifts in midlife women, across many cultures, not just an or perimenopause-specific pattern.** Decades of managing others' expectations, at work, in marriage, as a mother, as a daughter-in-law, can create a kind of chronic low-level vigilance about how you are perceived. For many women, that vigilance genuinely eases in their forties, sometimes described as "I finally stopped performing for an audience that was mostly imaginary anyway." This is not unique to hormonal change, but perimenopause often coincides with the same life stage where children need less minute-to-minute management, careers have settled into a known shape, and there is simply more room to notice the shift.
 
 **There is also a specific hormonal angle worth naming.** For some women, particularly those who experienced significant premenstrual mood disruption for decades, the eventual settling of cycles, first into irregularity and then into their absence, removes a recurring monthly disruption to mood and patience that had been part of life for thirty-plus years. The relief of no longer bracing for a predictable bad week each month can genuinely register as a new baseline of contentment, even while other perimenopause symptoms are actively difficult.
 
@@ -57,9 +57,9 @@ Most conversations about perimenopause understandably focus on what is hard: the
 | General flattening | Little joy in anything, including things you used to love, low energy, low mood most days | Worth discussing with your doctor, possibly depression |
 | Numbness after a hard stretch | Feeling nothing much either way, exhausted rather than calm | Often a sign of burnout needing rest and support, not the same as contentment |
 
-## In the Indian Context
+## In everyday life
 
-**For many Indian women, a lifetime of managing others' opinions carries specific weight: what relatives will say, whether you are seen as a "good" daughter-in-law, wife, or mother, whether your choices reflect well on the family.** Feeling that pressure genuinely ease in your forties can be one of the most quietly liberating parts of this life stage, even while other symptoms make the same years physically harder. Some women describe finally saying no to a social obligation they would have forced themselves through a decade earlier, not out of rudeness, but because the anxious calculation of "what will people think" has simply gone quiet.
+**For many women, a lifetime of managing others' opinions carries specific weight: what relatives will say, whether you are seen as a "good" daughter-in-law, wife, or mother, whether your choices reflect well on the family.** Feeling that pressure genuinely ease in your forties can be one of the most quietly liberating parts of this life stage, even while other symptoms make the same years physically harder. Some women describe finally saying no to a social obligation they would have forced themselves through a decade earlier, not out of rudeness, but because the anxious calculation of "what will people think" has simply gone quiet.
 
 **This shift can sometimes confuse family who are used to a more accommodating version of you.** Naming it plainly, "I'm just choosing my energy more carefully these days, it's not about you," tends to be received better than letting family guess at a change in behaviour without context. If this new contentment sits alongside harder symptoms you are still managing, [our community](/community) has other women describing this exact mix of relief and difficulty happening at once.
 

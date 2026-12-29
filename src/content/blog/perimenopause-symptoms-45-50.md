@@ -9,7 +9,7 @@ tags: ["symptoms", "perimenopause", "late perimenopause", "45-50", "menopause", 
 readTime: "10 min read"
 ---
 
-For most Indian women, the 45–50 period is when perimenopause becomes impossible to ignore. The earlier phase (irregular sleep, worsening PMS, heavier periods) was driven primarily by progesterone falling. Now oestrogen begins to decline consistently, and the symptom picture changes: hot flashes become frequent, periods go from heavy to erratic, and a new set of changes arrive in the body. Understanding this shift makes the experience significantly less alarming.
+For most women in India, the 45–50 period is when perimenopause becomes impossible to ignore. The earlier phase (irregular sleep, worsening PMS, heavier periods) was driven primarily by progesterone falling. Now oestrogen begins to decline consistently, and the symptom picture changes: hot flashes become frequent, periods go from heavy to erratic, and a new set of changes arrive in the body. Understanding this shift makes the experience significantly less alarming.
 
 ## How Is 45–50 Different from Early Perimenopause?
 
@@ -156,7 +156,7 @@ At this stage, the clinical picture is usually clear enough that extensive testi
 - **Oestradiol**: Often low or erratic in late perimenopause.
 - **TSH**: Thyroid function is worth checking as symptoms overlap significantly.
 - **Serum ferritin**: If periods are still heavy, iron stores may be depleted.
-- **DEXA scan** (bone density): The major Indian menopause societies recommend a baseline bone density scan at menopause or if there are risk factors for osteoporosis. This is worth asking your gynaecologist about.
+- **DEXA scan** (bone density): The major menopause societies recommend a baseline bone density scan at menopause or if there are risk factors for osteoporosis. This is worth asking your gynaecologist about.
 - **Pelvic ultrasound**: Recommended for any irregular or heavy bleeding to assess endometrial thickness and exclude structural causes.
 
 [How to test for perimenopause →](/blog/how-to-test-for-perimenopause) | [When to see a doctor →](/blog/when-to-see-doctor-perimenopause)
@@ -190,7 +190,7 @@ A menopause-informed gynaecologist can discuss your specific symptom profile, re
 ## Frequently Asked Questions
 
 **What are the main symptoms of perimenopause at 45–50?**
-At 45–50, the dominant new symptoms are hot flashes and night sweats (driven by oestrogen decline), irregular cycles (periods becoming unpredictable), vaginal dryness, urinary changes, joint aches, and skin/hair changes. These layer on top of the earlier progesterone-deficiency symptoms (heavy periods, poor sleep, anxiety) that began in the early 40s. The 45–50 period is often the most symptom-intense phase of the perimenopausal transition for Indian women.
+At 45–50, the dominant new symptoms are hot flashes and night sweats (driven by oestrogen decline), irregular cycles (periods becoming unpredictable), vaginal dryness, urinary changes, joint aches, and skin/hair changes. These layer on top of the earlier progesterone-deficiency symptoms (heavy periods, poor sleep, anxiety) that began in the early 40s. The 45–50 period is often the most symptom-intense phase of the perimenopausal transition for women in India.
 
 **Why do periods become irregular at 45–50?**
 Cycle irregularity at this stage reflects the final phases of ovarian follicle activity. As fewer and fewer functional follicles remain, the hormonal signals required to produce a regular cycle become inconsistent. Some months produce ovulatory cycles; others are anovulatory. The gaps between periods lengthen, bleeds become lighter, and eventually (over months or years) periods stop entirely.
@@ -202,4 +202,4 @@ Yes, and it is also treatable. As oestrogen declines, vaginal tissue thins and l
 Yes. The late perimenopausal transition is a period of elevated risk for depression and anxiety, particularly for women with a previous history of postnatal depression or premenstrual dysphoria. The mechanism is neurobiological, oestrogen's erratic fluctuations destabilise neurotransmitter systems that regulate mood. This is a medical vulnerability, not a personal or psychological one, and it is treatable. If mood symptoms are significant, please speak to a doctor.
 
 **When does late perimenopause end?**
-Late perimenopause ends at menopause, defined as 12 consecutive months without a period. For Indian women, this occurs on average at age 46–47, though individual variation is significant (anywhere from 43 to 52). After menopause, vasomotor symptoms (hot flashes, night sweats) typically decrease in frequency over 1–5 years for most women, though genitourinary symptoms may persist or worsen without treatment.
+Late perimenopause ends at menopause, defined as 12 consecutive months without a period. For women in India, this occurs on average at age 46–47, though individual variation is significant (anywhere from 43 to 52). After menopause, vasomotor symptoms (hot flashes, night sweats) typically decrease in frequency over 1–5 years for most women, though genitourinary symptoms may persist or worsen without treatment.

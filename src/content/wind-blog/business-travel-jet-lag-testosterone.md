@@ -1,13 +1,13 @@
 ---
 title: "Frequent Business Travel and Testosterone: Jet Lag, Time Zones, and Hormonal Health"
-description: "For Indian men who travel constantly for work, disrupted sleep and shifting time zones can quietly worsen testosterone decline. Here is what actually helps."
+description: "For men who travel constantly for work, disrupted sleep and shifting time zones can quietly worsen testosterone decline. Here is what actually helps."
 pubDate: 2026-09-11T15:00:00Z
 author: "Sanjay Verma"
 tags: ["travel", "sleep", "testosterone", "andropause", "midlife health"]
 readTime: "6 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1713947503867-3b27964f042b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian businessman resting in an airport lounge chair"
+imageAlt: "A middle-aged businessman resting in an airport lounge chair"
 ---
 
 A regional sales head who flies between Mumbai, Dubai, and Singapore every few weeks. A consultant on a Bengaluru-to-Germany rotation adjusting to a four and a half hour time difference. An engineer on a Gulf posting working night shifts to sync with a head office elsewhere. These men rarely connect their constant fatigue and low motivation to their travel schedule, they just accept it as the cost of the job.
@@ -36,7 +36,7 @@ But the disrupted sleep, irregular meals, and constant time zone shifting that c
 
 **Frequent flyers on regional or international routes bear the most direct impact,** particularly men whose roles involve crossing three or more time zones regularly, like Gulf-to-India commuters, executives on US or Europe rotations, and consultants working project-based travel schedules.
 
-**Gulf-based and other expatriate Indian men face a related but distinct challenge,** often working schedules aligned to a head office elsewhere, combined with the general stress of being away from family for extended stretches, a factor with its own effect on cortisol and, indirectly, testosterone.
+**Gulf-based and other expatriate men face a related but distinct challenge,** often working schedules aligned to a head office elsewhere, combined with the general stress of being away from family for extended stretches, a factor with its own effect on cortisol and, indirectly, testosterone.
 
 **Night-shift and rotating-shift workers, common in IT, aviation support, and customer service roles serving overseas clients, face perhaps the steepest challenge,** because their disruption is not occasional, it is a permanent feature of their work life.
 

@@ -12,11 +12,11 @@ imageAlt: "Brazil nuts and seeds in a small wooden bowl"
 
 Selenium rarely gets the attention that vitamin D, omega-3, or magnesium do, but this trace mineral has a genuinely important job: it is a building block for enzymes that protect cells from oxidative damage and that your thyroid gland needs to convert hormones into their active form. After 40, when thyroid issues and oxidative stress both become more common, it is worth understanding what selenium actually does, and where the evidence stops.
 
-This piece covers what selenium is for, how much Indian adults typically get from food, what the research shows for thyroid conditions and ageing more broadly, and why selenium is one of the few supplements where taking too much carries a real, documented downside.
+This piece covers what selenium is for, how much adults in India typically get from food, what the research shows for thyroid conditions and ageing more broadly, and why selenium is one of the few supplements where taking too much carries a real, documented downside.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Selenium is essential for thyroid hormone activation and antioxidant enzyme function, and a genuine deficiency can affect both. For most Indian adults eating a varied diet, dietary intake is usually adequate, and routine high-dose supplementation without a tested deficiency is not well supported by evidence and can tip into toxicity.</p>
+<p>Selenium is essential for thyroid hormone activation and antioxidant enzyme function, and a genuine deficiency can affect both. For most adults in India eating a varied diet, dietary intake is usually adequate, and routine high-dose supplementation without a tested deficiency is not well supported by evidence and can tip into toxicity.</p>
 <ul>
 <li>Selenium supports thyroid hormone conversion and antioxidant defence enzymes</li>
 <li>Soil selenium content varies across India, so dietary intake is not uniform</li>
@@ -34,7 +34,7 @@ This piece covers what selenium is for, how much Indian adults typically get fro
 
 Thyroid disorders, particularly hypothyroidism and autoimmune thyroid conditions like Hashimoto's thyroiditis, become more common with age and are diagnosed more often in women, though men are affected too. Oxidative stress, the cellular damage that antioxidant enzymes like glutathione peroxidase help mop up, also accumulates gradually over decades. Neither of these facts means everyone over 40 needs a selenium supplement, but they explain why the mineral keeps coming up in ageing and thyroid research specifically.
 
-## Do Indians typically get enough selenium from food?
+## Do people in India typically get enough selenium from food?
 
 **Selenium content in food depends heavily on the selenium content of the soil it was grown in, and that varies significantly across India.** Some regions have selenium-poor soil, which can translate into lower dietary intake for people eating mostly local produce, while others have adequate or even high levels. Good dietary sources include Brazil nuts (extremely concentrated, just one or two a day can meet daily needs), fish, eggs, dairy, and whole grains. A varied, non-restrictive diet that includes some of these foods most days generally covers requirements for most people, though strict vegans in low-selenium regions may be at higher risk of marginal intake.
 
@@ -56,7 +56,7 @@ This is where nuance really matters, so treat it as condition-specific rather th
 <div class="ig">
 <div class="ig-head">SELENIUM AT A GLANCE</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-green">Good food sources</span><span>Brazil nuts, fish, eggs, dairy, whole grains, usually enough on a varied Indian diet</span></div>
+<div class="ig-row"><span class="ig-fill-green">Good food sources</span><span>Brazil nuts, fish, eggs, dairy, whole grains, usually enough on a varied diet</span></div>
 <div class="ig-row"><span class="ig-fill-peach">When testing helps</span><span>Unexplained thyroid symptoms, diagnosed autoimmune thyroid disease, or a very restricted diet</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Why caution matters</span><span>Selenium has a narrower safety margin than many supplements, so more is genuinely not always better</span></div>
 </div>

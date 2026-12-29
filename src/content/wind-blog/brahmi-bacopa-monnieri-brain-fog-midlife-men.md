@@ -26,7 +26,7 @@ A man in his late 40s sits in a meeting, trying to retrieve a colleague's name h
 
 ## What is brahmi, and why does Ayurveda use it for the mind?
 
-**Brahmi is the common name used in Ayurveda for Bacopa monnieri, a small creeping herb traditionally associated with memory, learning, and mental clarity.** It has a long history in Indian traditional medicine as a rasayana, a category of substances believed to support vitality and the nervous system over the long term. Worth noting is that another plant, Centella asiatica, is also sometimes called brahmi in parts of India, which has led to genuine confusion in both folk use and, occasionally, in lower-quality commercial products, so it helps to know that most of the modern clinical research specifically concerns Bacopa monnieri.
+**Brahmi is the common name used in Ayurveda for Bacopa monnieri, a small creeping herb traditionally associated with memory, learning, and mental clarity.** It has a long history in traditional medicine as a rasayana, a category of substances believed to support vitality and the nervous system over the long term. Worth noting is that another plant, Centella asiatica, is also sometimes called brahmi in parts of India, which has led to genuine confusion in both folk use and, occasionally, in lower-quality commercial products, so it helps to know that most of the modern clinical research specifically concerns Bacopa monnieri.
 
 ## Does the research actually support brahmi for memory and brain fog?
 
@@ -57,7 +57,7 @@ A man in his late 40s sits in a meeting, trying to retrieve a colleague's name h
 </div>
 </div>
 
-## What should an Indian man actually do before trying brahmi for brain fog?
+## What should a man actually do before trying brahmi for brain fog?
 
 **Start with an honest look at what else might be driving the fog, since that shapes whether a cognition-focused herb is even the right tool.** If brain fog arrives alongside other andropause symptoms such as low libido, fatigue, or mood changes, a testosterone blood test through your doctor is a more direct next step than reaching for a supplement first. If sleep has quietly gotten worse, or work stress has been relentless for months, those are worth addressing directly too, since no herb reliably outperforms fixing a genuine sleep or stress problem.
 

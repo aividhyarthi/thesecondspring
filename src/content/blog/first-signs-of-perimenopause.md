@@ -8,7 +8,7 @@ tags: ["symptoms", "early perimenopause", "signs", "periods"]
 readTime: "7 min read"
 featured: true
 image: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman sitting by a window looking reflective, surrounded by morning light"
+imageAlt: "Woman sitting by a window looking reflective, surrounded by morning light"
 ---
 
 You're 38. Or 41. Or maybe 44. And something has shifted.
@@ -112,7 +112,7 @@ If you want to understand what's actually driving these changes, read [what oest
 
 ---
 
-**Not sure if what you're experiencing is perimenopause? Our free 3-minute symptom check was built for Indian women exactly like you.**
+**Not sure if what you're experiencing is perimenopause? Our free 3-minute symptom check was built for women in India exactly like you.**
 
 **[Check my symptoms →](/quiz)**
 
@@ -124,7 +124,7 @@ If you want to understand what's actually driving these changes, read [what oest
 For most women, the first noticeable sign is a change in the menstrual cycle, periods becoming shorter, longer, heavier, or arriving closer together or further apart than usual. Worsening PMS and new sleep disruption are also early indicators that often appear before hot flashes.
 
 **Can perimenopause start at 35?**
-Yes. While perimenopause most commonly begins between 40 and 44 for Indian women, it can start in the mid-to-late 30s. If you are under 40 and experiencing symptoms, speak to a gynaecologist to rule out premature ovarian insufficiency.
+Yes. While perimenopause most commonly begins between 40 and 44 for women in India, it can start in the mid-to-late 30s. If you are under 40 and experiencing symptoms, speak to a gynaecologist to rule out premature ovarian insufficiency.
 
 **How do I know if my symptoms are perimenopause or just stress?**
 Both cause sleep disruption, mood changes, and fatigue, which is why they are so often confused. The key difference is pattern: perimenopausal symptoms tend to correlate with your menstrual cycle and worsen over months, often alongside period changes. A symptom check and hormone panel can help clarify. [Take our free symptom check →](/quiz)

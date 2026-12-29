@@ -6,7 +6,7 @@ author: "Ananya Rao"
 tags: ["when to see doctor", "perimenopause basics", "signs", "early perimenopause", "understanding"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman speaking with a doctor after being told she is too young for perimenopause"
+imageAlt: "Woman speaking with a doctor after being told she is too young for perimenopause"
 ---
 
 You are 38, or 41, or 36, and you have taken your irregular periods, your new anxiety, your night sweats, and your exhaustion to a doctor, only to be told: "You're too young for that, it can't be menopause." It is one of the single most common lines women in early perimenopause hear, and it sends many of them away undiagnosed for years, still convinced something is wrong with them but with no name for it.
@@ -48,9 +48,9 @@ Family history is also frequently skipped over. If your mother or an older siste
 
 **Ask for a referral if you are not satisfied.** A gynaecologist with a specific interest in early perimenopause or premature ovarian insufficiency is a reasonable next step if a general practitioner or family doctor has dismissed you without deeper evaluation.
 
-## In the Indian Context
+## In everyday life
 
-Perimenopause is still widely, and wrongly, associated only with women in their late forties and fifties across much of Indian medical practice and popular understanding, which makes the "too young" dismissal especially common here. Many Indian women in their late thirties describe being told their symptoms must be stress, work pressure, or "just anxiety" precisely because of this age assumption, sometimes for years before anyone considers perimenopause. If you are met with this response, know that it reflects an outdated assumption about age, not an accurate reading of your body, and it is entirely reasonable to seek a second opinion or a gynaecologist who works specifically with midlife hormonal health.
+Perimenopause is still widely, and wrongly, associated only with women in their late forties and fifties across much of medical practice and popular understanding, which makes the "too young" dismissal especially common here. Many women in their late thirties describe being told their symptoms must be stress, work pressure, or "just anxiety" precisely because of this age assumption, sometimes for years before anyone considers perimenopause. If you are met with this response, know that it reflects an outdated assumption about age, not an accurate reading of your body, and it is entirely reasonable to seek a second opinion or a gynaecologist who works specifically with midlife hormonal health.
 
 Joint-family conversations can compound this too, with symptoms explained away as "too early to be that" by relatives drawing on their own mothers' later menopause. Your own timeline does not have to match anyone else's.
 

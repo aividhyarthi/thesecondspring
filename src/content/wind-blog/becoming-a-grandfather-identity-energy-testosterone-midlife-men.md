@@ -61,7 +61,7 @@ Declining testosterone in midlife contributes to lower energy, reduced muscle st
 
 **Regular, meaningful contact with grandchildren is consistently linked to better mood and a stronger sense of purpose in older adults**, even when the physical involvement is modest. Reading together, teaching a skill, or simply being a steady, calm presence matters as much as, often more than, high-energy physical play. A grandfather who adjusts his involvement to match his current energy, rather than either overexerting himself or withdrawing out of frustration, tends to find more sustainable satisfaction in the role.
 
-Joint family living, still common in many Indian households, can actually ease some of this pressure, since childcare responsibilities are more naturally shared across generations under one roof than in a nuclear household where a visiting grandfather feels he has to do everything himself in a short window of time.
+Joint family living, still common in many households, can actually ease some of this pressure, since childcare responsibilities are more naturally shared across generations under one roof than in a nuclear household where a visiting grandfather feels he has to do everything himself in a short window of time.
 
 ## Frequently Asked Questions
 

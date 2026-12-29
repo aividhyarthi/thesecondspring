@@ -1,6 +1,6 @@
 ---
 title: "Cataracts and Glaucoma: What to Know Before Your Vision Starts Changing"
-description: "Cataracts and glaucoma are two of the most common age-related eye conditions among Indian adults, and both are far more manageable when caught early. Here is what actually raises your risk, what screening looks like, and when to see an eye doctor."
+description: "Cataracts and glaucoma are two of the most common age-related eye conditions among adults, and both are far more manageable when caught early. Here is what actually raises your risk, what screening looks like, and when to see an eye doctor."
 pubDate: 2026-09-13T02:18:07Z
 author: "Sunita Reddy"
 tags: ["eye health", "cataracts", "glaucoma", "vision", "healthy ageing"]
@@ -54,7 +54,7 @@ Glaucoma is different, and more concerning, because of how quietly it progresses
 
 **Diabetes and high blood pressure raise the risk of both cataracts and glaucoma**, adding one more reason blood sugar and blood pressure control matter well beyond the organs they are usually associated with. A family history of glaucoma specifically roughly doubles individual risk, which is why doctors often ask about it directly during a checkup. Prolonged, unprotected sun exposure and smoking are additional risk factors for cataracts.
 
-Ayurvedic eye care, including practices like netra tarpana (a supervised eye treatment using medicated ghee) and general dietary emphasis on foods considered supportive of eye tissue, has a long tradition in Indian medicine and can be genuinely soothing for eye strain and dryness when done under a qualified practitioner. It is not, however, a treatment for cataracts or glaucoma themselves, and should be pursued alongside, never instead of, regular ophthalmological care once either condition is suspected or diagnosed.
+Ayurvedic eye care, including practices like netra tarpana (a supervised eye treatment using medicated ghee) and general dietary emphasis on foods considered supportive of eye tissue, has a long tradition in medicine and can be genuinely soothing for eye strain and dryness when done under a qualified practitioner. It is not, however, a treatment for cataracts or glaucoma themselves, and should be pursued alongside, never instead of, regular ophthalmological care once either condition is suspected or diagnosed.
 
 ## What does eye screening after 40 actually involve?
 

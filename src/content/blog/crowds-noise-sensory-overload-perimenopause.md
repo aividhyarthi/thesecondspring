@@ -55,11 +55,11 @@ You used to be the one who enjoyed a busy market, a full house at a family funct
 
 **For some women, this symptom responds meaningfully to hormone therapy, since it is tied to the same underlying oestrogen fluctuation driving other perimenopausal symptoms.** If sensory overload is significantly affecting your work, relationships, or ability to attend necessary family and social events, it is worth raising specifically with a gynaecologist rather than assuming it is simply something you now have to live with.
 
-## In the Indian Context
+## In everyday life
 
-**Indian life is, for many women, genuinely high-stimulation by design, joint family living, frequent guests, festival crowds, crowded markets and public transport, and multi-day wedding functions are simply part of the rhythm of life, not occasional events you can easily avoid.** This makes the perimenopausal drop in sensory tolerance particularly disruptive here, since the option to simply opt out of stimulation is often more limited than it might be in a lower-density, more individually structured lifestyle elsewhere.
+**Life is, for many women, genuinely high-stimulation by design, joint family living, frequent guests, festival crowds, crowded markets and public transport, and multi-day wedding functions are simply part of the rhythm of life, not occasional events you can easily avoid.** This makes the perimenopausal drop in sensory tolerance particularly disruptive here, since the option to simply opt out of stimulation is often more limited than it might be in a lower-density, more individually structured lifestyle elsewhere.
 
-**Saying "I need a quieter corner" or "I'm going to sit this part out" is not commonly modelled in many Indian families, where full participation in every function is often the unspoken expectation.** Framing it practically, mentioning you have a headache or need a short break rather than a lengthy explanation, tends to work better in most Indian family settings than a detailed account of hormonal sensory changes, though close family members may genuinely benefit from understanding what is actually happening if you feel able to share it.
+**Saying "I need a quieter corner" or "I'm going to sit this part out" is not commonly modelled in many families, where full participation in every function is often the unspoken expectation.** Framing it practically, mentioning you have a headache or need a short break rather than a lengthy explanation, tends to work better in most family settings than a detailed account of hormonal sensory changes, though close family members may genuinely benefit from understanding what is actually happening if you feel able to share it.
 
 | Situation | What might help most |
 |---|---|

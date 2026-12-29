@@ -1,6 +1,6 @@
 ---
 title: "Attending Weddings and Family Functions Alone After 50: A Guide for Single and Widowed Guests"
-description: "Practical, emotionally honest guidance for attending Indian weddings and family celebrations alone after 50, whether single, divorced, or widowed."
+description: "Practical, emotionally honest guidance for attending weddings and family celebrations alone after 50, whether single, divorced, or widowed."
 pubDate: 2026-09-27T06:16:25Z
 author: "Arjun Mehta"
 tags: ["social connection", "mental health", "grief", "healthy ageing", "longevity"]
@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1200&h=67
 imageAlt: "An older woman in a saree seated alone at a wedding function, watching the celebrations"
 ---
 
-Indian wedding season rarely asks who you are bringing. The invitation assumes a plus-one, the seating chart assumes a couple, and the well-meaning aunty at the buffet table assumes you would rather not talk about it. For someone attending alone after 50, whether never married, divorced, or widowed, a celebration meant to be joyful can also be the hardest social event of the year. It does not have to stay that way.
+Wedding season rarely asks who you are bringing. The invitation assumes a plus-one, the seating chart assumes a couple, and the well-meaning aunty at the buffet table assumes you would rather not talk about it. For someone attending alone after 50, whether never married, divorced, or widowed, a celebration meant to be joyful can also be the hardest social event of the year. It does not have to stay that way.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>

@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["mental health", "mood", "relationships", "life", "identity"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Wedding decorations and diyas at an Indian wedding function, representing the complicated emotions of attending a friend's wedding in perimenopause"
+imageAlt: "Wedding decorations and diyas at a wedding function, representing the complicated emotions of attending a friend's wedding in perimenopause"
 ---
 
 You are genuinely happy for her. You have known this friend for fifteen years, you cried a little when she called with the news, and you would not miss this wedding for anything. And yet, sitting at the sangeet watching her dance with her sisters, something unexpected rises in you, a tightness in your throat that has nothing to do with the onions from the buffet, a flash of irritation at a relative's comment, a strange distance from a friend group you have always felt completely at home in. If a wedding that should feel purely joyful has started stirring up feelings you cannot fully name or explain, perimenopause is very likely part of the story, and it has very little to do with how much you love the bride.
@@ -51,9 +51,9 @@ You are genuinely happy for her. You have known this friend for fifteen years, y
 
 **Pace yourself across a multi-day wedding rather than attending everything at full intensity.** Skipping one function, arriving late to another, or leaving before the very end are all reasonable choices that protect your energy for the parts that matter most to you, like the actual ceremony or time with the bride herself. **Have a low-key exit plan for overwhelming moments**, a quiet corner, a short walk outside, or a car waiting if you need to leave early, so you are not stuck riding out a wave of tears or irritation in the middle of a crowd. **Give yourself permission to feel whatever comes up without needing to explain it to anyone else in the moment.** Not every emotional wave needs an audience or a justification, sometimes stepping away to have a private cry and coming back composed is the whole solution.
 
-## In the Indian Context
+## In everyday life
 
-**Indian weddings are rarely a single event, they are three or four days of functions, each with its own dress, its own standing-and-socialising demands, and its own emotional register**, from the playful sangeet to the solemn pheras. Treating each function as its own commitment, rather than one continuous obligation, makes it easier to protect your energy for the ones you genuinely want to be present for. **Close friend groups from school or college carry decades of shared history**, and it's common at these reunions for old dynamics, old jokes, and old comparisons to resurface all at once, which can feel intense even in a good way. If a wedding coincides with a hard personal stretch, whether hormonal, financial, or relational, it is completely reasonable to attend selectively rather than push through the entire event out of obligation.
+**Weddings are rarely a single event, they are three or four days of functions, each with its own dress, its own standing-and-socialising demands, and its own emotional register**, from the playful sangeet to the solemn pheras. Treating each function as its own commitment, rather than one continuous obligation, makes it easier to protect your energy for the ones you genuinely want to be present for. **Close friend groups from school or college carry decades of shared history**, and it's common at these reunions for old dynamics, old jokes, and old comparisons to resurface all at once, which can feel intense even in a good way. If a wedding coincides with a hard personal stretch, whether hormonal, financial, or relational, it is completely reasonable to attend selectively rather than push through the entire event out of obligation.
 
 <div class="ig">
 <div class="ig-head">Getting Through the Functions Without Depleting Yourself</div>

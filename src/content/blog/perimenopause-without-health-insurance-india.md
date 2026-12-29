@@ -9,7 +9,7 @@ image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&h=675&f
 imageAlt: "Woman reviewing medical bills and paperwork at a table"
 ---
 
-A huge number of Indian women reach perimenopause without any health insurance at all, self-employed women, homemakers not covered under a spouse's or parent's policy, gig and informal-sector workers, or women whose employer policy has thin or no coverage for anything that is not an emergency hospitalisation. If that is you, it can feel like perimenopause care, doctor's visits, hormone testing, possible treatment, is simply out of reach. It is harder without insurance, but it is not out of reach, and knowing where the real costs are and where the free or low-cost options genuinely exist changes what is possible.
+A huge number of women reach perimenopause without any health insurance at all, self-employed women, homemakers not covered under a spouse's or parent's policy, gig and informal-sector workers, or women whose employer policy has thin or no coverage for anything that is not an emergency hospitalisation. If that is you, it can feel like perimenopause care, doctor's visits, hormone testing, possible treatment, is simply out of reach. It is harder without insurance, but it is not out of reach, and knowing where the real costs are and where the free or low-cost options genuinely exist changes what is possible.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -27,7 +27,7 @@ A huge number of Indian women reach perimenopause without any health insurance a
 <div class="ig-head">Where the Real Costs Are</div>
 <div class="ig-body">
 <div class="ig-steps">
-<div class="ig-step"><div class="ig-step-num">1</div><div class="ig-step-text"><strong>The consultation itself.</strong> A private gynaecologist consultation typically runs ₹500 to ₹2,000 per visit in most Indian cities, while government and teaching hospital OPDs are often ₹10 to ₹100.</div></div>
+<div class="ig-step"><div class="ig-step-num">1</div><div class="ig-step-text"><strong>The consultation itself.</strong> A private gynaecologist consultation typically runs ₹500 to ₹2,000 per visit in most cities, while government and teaching hospital OPDs are often ₹10 to ₹100.</div></div>
 <div class="ig-step"><div class="ig-step-num">2</div><div class="ig-step-text"><strong>Diagnostic tests.</strong> A broad hormone panel can run into several thousand rupees privately, while a focused set of tests your doctor actually needs is far cheaper, and diagnosis often does not require hormone testing at all.</div></div>
 <div class="ig-step"><div class="ig-step-num">3</div><div class="ig-step-text"><strong>Ongoing treatment.</strong> Hormone therapy or other prescribed medication is a recurring monthly cost, where branded versions can cost several times more than generic equivalents with the same active ingredient.</div></div>
 <div class="ig-step"><div class="ig-step-num">4</div><div class="ig-step-text"><strong>Follow-up visits.</strong> Perimenopause care is rarely a single visit, budgeting for occasional follow-ups matters as much as the first consultation.</div></div>
@@ -39,7 +39,7 @@ A huge number of Indian women reach perimenopause without any health insurance a
 
 **Start with one focused consultation, not a battery of tests.** Many women without insurance either avoid care entirely, assuming it will be unaffordable, or go the opposite direction and try to get every possible hormone test done upfront to "know everything at once," which is often the most expensive route and not always medically necessary. A single, honest conversation with a gynaecologist about your specific symptoms is the highest-value first step, and a good doctor will tell you which, if any, tests are actually needed for your situation rather than ordering a broad panel by default.
 
-**Government and teaching hospitals are a genuinely good option, not just a last resort.** Institutions like AIIMS, government medical college hospitals, and municipal corporation hospitals in most major Indian cities have gynaecology OPDs with consultation fees that are a small fraction of private clinic costs, and they are staffed by qualified doctors, often including specialists. The trade-off is usually longer waiting times and less flexibility in appointment scheduling, which matters if you need to plan around work.
+**Government and teaching hospitals are a genuinely good option, not just a last resort.** Institutions like AIIMS, government medical college hospitals, and municipal corporation hospitals in most major cities have gynaecology OPDs with consultation fees that are a small fraction of private clinic costs, and they are staffed by qualified doctors, often including specialists. The trade-off is usually longer waiting times and less flexibility in appointment scheduling, which matters if you need to plan around work.
 
 ## Do I Actually Need Hormone Testing to Get Treated?
 
@@ -64,9 +64,9 @@ A huge number of Indian women reach perimenopause without any health insurance a
 
 **Diagnostic chains occasionally run discounted women's health or "wellness" packages**, particularly around health awareness periods. These are not always well advertised, so it is worth directly asking a lab or calling ahead rather than assuming standard pricing is the only option.
 
-## In the Indian Context
+## In everyday life
 
-**Insurance gaps hit certain groups of Indian women hardest**: homemakers who are not independently insured and rely on a spouse's policy that may exclude them or offer thin coverage, self-employed and gig-economy women without any employer-linked policy, and women in smaller towns where even private insurance options are more limited. If you fall into one of these groups, you are far from alone, and this is a structural gap, not a personal failing to budget better.
+**Insurance gaps hit certain groups of women hardest**: homemakers who are not independently insured and rely on a spouse's policy that may exclude them or offer thin coverage, self-employed and gig-economy women without any employer-linked policy, and women in smaller towns where even private insurance options are more limited. If you fall into one of these groups, you are far from alone, and this is a structural gap, not a personal failing to budget better.
 
 **Employer health insurance, where it exists, often does not cover perimenopause-related care well**, since many corporate policies are built around hospitalisation and major illness rather than outpatient consultations, ongoing hormone therapy, or diagnostic testing for a non-emergency condition. It is worth actually reading your policy document, if you have one, rather than assuming it either covers everything or nothing, since outpatient add-ons or wellness riders sometimes exist but go unused simply because policyholders do not know to ask.
 

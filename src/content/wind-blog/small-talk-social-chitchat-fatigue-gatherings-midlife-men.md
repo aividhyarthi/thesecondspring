@@ -7,7 +7,7 @@ tags: ["mood", "social energy", "andropause", "testosterone", "midlife health", 
 readTime: "6 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758874573615-a4fa078b1980?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A midlife Indian man standing at the edge of a family gathering, nodding along to small talk with a tired expression"
+imageAlt: "A midlife man standing at the edge of a family gathering, nodding along to small talk with a tired expression"
 ---
 
 A man at his cousin's engagement function can talk for twenty minutes with his brother about something that actually matters, but finds himself quietly exhausted after ten minutes of "so how's work, how are the kids, when are you visiting again" with relatives he sees twice a year. He used to be fine with this kind of chatter. Now it feels like a genuine effort to keep nodding and smiling.

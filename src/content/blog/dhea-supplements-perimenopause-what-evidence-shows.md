@@ -57,7 +57,7 @@ Most supplement conversations in perimenopause circles are about things like mag
 
 **This is also why DHEA is treated very differently across countries.** In the United States it has historically been sold over the counter as a dietary supplement, a regulatory quirk more than a safety endorsement. In India, it is generally not available as a casual over-the-counter wellness product the way magnesium or vitamin D is, and sourcing it informally, through unregulated online sellers or trips abroad, removes any quality control or medical oversight entirely, which is a genuinely risky combination for a hormonally active substance.
 
-## In the Indian context
+## In everyday life
 
 **India's broader supplement market is already loosely regulated**, with wide variation in purity and labelling accuracy even for straightforward vitamins, so the same caution applies doubly to something as hormonally active as DHEA. If a doctor does recommend it, usually for vaginal dryness specifically or in a specialist setting for diagnosed low DHEA, getting it through a proper prescription channel rather than an informal import or online source matters more here than it would for a basic vitamin.
 

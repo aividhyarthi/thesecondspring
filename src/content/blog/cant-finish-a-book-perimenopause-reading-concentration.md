@@ -64,9 +64,9 @@ You used to read a novel in a weekend, sometimes finishing it in a single sittin
 | Simpler plots, fewer characters | Reduces the amount you need to hold in mind at once |
 | Reading at your best time of day | Working memory capacity often varies through the day |
 
-## In the Indian Context
+## In everyday life
 
-**For many Indian women, reading for pleasure is already a rare, guarded pocket of personal time carved out of a day otherwise filled with work, household responsibilities, and caregiving, which makes losing the ability to enjoy it feel like an especially unfair, additional loss on top of everything else perimenopause already asks of you.** It is worth naming this loss honestly to yourself rather than quietly giving up reading altogether and assuming you have simply "lost interest," since the underlying cause is usually cognitive capacity, not a change in what you actually enjoy. If brain fog is affecting reading alongside work tasks, conversations, or other daily cognitive demands more broadly, [our free symptom check](/quiz) can help you get a clearer picture of your overall pattern before raising it with your doctor.
+**For many women in India, reading for pleasure is already a rare, guarded pocket of personal time carved out of a day otherwise filled with work, household responsibilities, and caregiving, which makes losing the ability to enjoy it feel like an especially unfair, additional loss on top of everything else perimenopause already asks of you.** It is worth naming this loss honestly to yourself rather than quietly giving up reading altogether and assuming you have simply "lost interest," since the underlying cause is usually cognitive capacity, not a change in what you actually enjoy. If brain fog is affecting reading alongside work tasks, conversations, or other daily cognitive demands more broadly, [our free symptom check](/quiz) can help you get a clearer picture of your overall pattern before raising it with your doctor.
 
 ## Frequently Asked Questions
 

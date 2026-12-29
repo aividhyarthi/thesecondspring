@@ -16,13 +16,13 @@ This article looks at what vitamin K2 actually is, what it is genuinely differen
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>Vitamin K2 plays a genuine role in directing calcium into bone and away from soft tissue like artery walls, and some studies suggest a modest benefit for bone density and arterial health, but the evidence is not yet strong enough to call it essential for most people. Most Indians can get adequate vitamin K through a varied diet, and a supplement is worth discussing with a doctor mainly if you have specific bone health concerns or are on long-term calcium or vitamin D therapy.</p>
+<p>Vitamin K2 plays a genuine role in directing calcium into bone and away from soft tissue like artery walls, and some studies suggest a modest benefit for bone density and arterial health, but the evidence is not yet strong enough to call it essential for most people. Most people in India can get adequate vitamin K through a varied diet, and a supplement is worth discussing with a doctor mainly if you have specific bone health concerns or are on long-term calcium or vitamin D therapy.</p>
 <ul>
 <li>Vitamin K2 and K1 are chemically related but function somewhat differently in the body</li>
 <li>Some research links adequate K2 intake to better bone density and lower arterial calcium buildup</li>
 <li>Evidence quality is moderate, not definitive, and much comes from populations with very different diets from India</li>
 <li>It can interact seriously with blood-thinning medication, so disclosure to your doctor is essential</li>
-<li>Food sources exist in an Indian diet, even without the fermented soy foods most studies are based on</li>
+<li>Food sources exist in a diet, even without the fermented soy foods most studies are based on</li>
 </ul>
 </div>
 
@@ -40,7 +40,7 @@ This article looks at what vitamin K2 actually is, what it is genuinely differen
 
 **Several studies, mostly from Japan where a fermented soybean dish called natto provides very high natural K2 intake, have found associations between higher vitamin K2 levels and better bone density and fewer fractures.** Some clinical trials using high-dose K2 supplements in postmenopausal women have shown modest improvements in markers of bone health. However, the trial quality and sizes vary considerably, several studies come from manufacturers of K2 supplements, and results have not been consistently replicated outside these specific populations and dietary contexts.
 
-**For Indian readers, an important caveat is that natto is not a food most people eat**, so the strongest evidence base comes from a dietary pattern quite different from a typical Indian diet. This does not invalidate the research, but it does mean the findings may not transfer cleanly to someone whose baseline K2 intake and diet look completely different.
+**For readers, an important caveat is that natto is not a food most people eat**, so the strongest evidence base comes from a dietary pattern quite different from a typical diet. This does not invalidate the research, but it does mean the findings may not transfer cleanly to someone whose baseline K2 intake and diet look completely different.
 
 ## What about the heart and arterial calcium claims?
 
@@ -55,17 +55,17 @@ This article looks at what vitamin K2 actually is, what it is genuinely differen
 </div>
 </div>
 
-## Where do you get vitamin K2 from food in an Indian diet?
+## Where do you get vitamin K2 from food in a diet?
 
-| Source | Vitamin K form | Notes for Indian readers |
+| Source | Vitamin K form | Notes for readers |
 |---|---|---|
 | Leafy greens (spinach, methi, amaranth) | Mostly K1 | Easily included in most regional diets; supports overall vitamin K status |
 | Curd and fermented dairy | Some K2 | Produced by fermentation bacteria, though amounts are modest compared to natto |
 | Egg yolk and chicken | Small amounts of K2 | Relevant for non-vegetarian eaters |
 | Ghee and full-fat dairy | Small amounts of K2 | One more reason moderate ghee use is not automatically harmful, as covered in our piece on cooking oils |
-| Natto (fermented soybean) | Very high K2 | The food behind most strong research, but not part of typical Indian eating |
+| Natto (fermented soybean) | Very high K2 | The food behind most strong research, but not part of typical eating |
 
-**Most people following a reasonably varied Indian diet, with regular leafy vegetables, some dairy, and eggs or meat for non-vegetarians, are unlikely to be severely deficient in vitamin K overall**, even without natto. A true deficiency is uncommon outside specific medical conditions affecting fat absorption, since vitamin K is fat-soluble.
+**Most people following a reasonably varied diet, with regular leafy vegetables, some dairy, and eggs or meat for non-vegetarians, are unlikely to be severely deficient in vitamin K overall**, even without natto. A true deficiency is uncommon outside specific medical conditions affecting fat absorption, since vitamin K is fat-soluble.
 
 ## Who should actually consider a supplement, and who should be careful?
 
@@ -87,7 +87,7 @@ It can meaningfully interfere with how well blood-thinning medication like warfa
 **Does India's supplement market make quality a concern here too?**
 Yes. Like other supplements, vitamin K2 products sold in India are not tightly regulated for purity and actual content, so buying from an established pharmacy and discussing the specific product with your doctor is more reliable than choosing based on online marketing alone.
 
-Vitamin K2 has a genuinely interesting biological story behind it, and the calcium-regulation research is a real and active area of science, not pure marketing invention. What it is not yet, is a proven, necessary supplement for most healthy adults over 40. For the majority of people, a varied Indian diet covers baseline vitamin K needs reasonably well, and a supplement decision is best made with a doctor who knows your bone health status and your full medication list, not from a pharmacy counter recommendation alone.
+Vitamin K2 has a genuinely interesting biological story behind it, and the calcium-regulation research is a real and active area of science, not pure marketing invention. What it is not yet, is a proven, necessary supplement for most healthy adults over 40. For the majority of people, a varied diet covers baseline vitamin K needs reasonably well, and a supplement decision is best made with a doctor who knows your bone health status and your full medication list, not from a pharmacy counter recommendation alone.
 
 ---
 

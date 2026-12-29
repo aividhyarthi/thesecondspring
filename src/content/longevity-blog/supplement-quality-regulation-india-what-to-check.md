@@ -10,7 +10,7 @@ image: "https://images.unsplash.com/photo-1669508595978-9db290965da3?w=1200&h=67
 imageAlt: "A pharmacy shelf lined with supplement bottles and capsules"
 ---
 
-Walk into any Indian pharmacy or scroll through an online marketplace and you will find shelves of vitamin, mineral, protein, and "wellness" supplements, often with confident claims and attractive packaging. What is far less visible is how much oversight actually sits behind that packaging, and the honest answer is: less than most buyers assume.
+Walk into any pharmacy or scroll through an online marketplace and you will find shelves of vitamin, mineral, protein, and "wellness" supplements, often with confident claims and attractive packaging. What is far less visible is how much oversight actually sits behind that packaging, and the honest answer is: less than most buyers assume.
 
 This isn't an argument against supplements as a category. Several, taken for a genuine reason under medical guidance, are genuinely useful. It is a practical look at how supplements are actually regulated in India, where the real gaps are, and what you can personally check before buying one.
 
@@ -74,7 +74,7 @@ This isn't an argument against supplements as a category. Several, taken for a g
 **Does an FSSAI license number mean a supplement is effective?**
 No. An FSSAI license confirms basic regulatory registration and manufacturing compliance, not that the product's specific health claims have been proven effective through clinical research. Effectiveness and basic regulatory compliance are two separate questions.
 
-**Are imported supplements automatically safer or better regulated than Indian ones?**
+**Are imported supplements automatically safer or better regulated than ones?**
 Not necessarily. Regulatory standards vary considerably by country of origin, and an imported product sold through informal channels may have even less traceability and quality assurance than a well-established domestic brand. Origin alone is not a reliable quality signal.
 
 **How can I tell if a supplement claim is too good to be true?**

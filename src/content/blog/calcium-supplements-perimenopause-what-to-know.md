@@ -1,6 +1,6 @@
 ---
 title: "Calcium Supplements in Perimenopause: What to Know Before You Start"
-description: "Falling oestrogen speeds up bone loss, and many Indian women don't get enough calcium from food alone. Here is what the evidence actually shows about calcium supplements, dosing, and what to check before you buy one."
+description: "Falling oestrogen speeds up bone loss, and many women don't get enough calcium from food alone. Here is what the evidence actually shows about calcium supplements, dosing, and what to check before you buy one."
 pubDate: 2026-10-02T10:18:36Z
 author: "Ananya Rao"
 tags: ["supplements", "bone health", "natural remedies", "calcium", "india"]
@@ -9,7 +9,7 @@ image: "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=1200&h=67
 imageAlt: "A supplement bottle and capsules next to a glass of water, representing calcium supplementation in perimenopause"
 ---
 
-Bone density loss accelerates once oestrogen starts declining, and most of the conversation about managing it focuses on food: dairy, ragi, leafy greens. But plenty of women, particularly those with dietary restrictions, lactose intolerance, or simply a diet that doesn't reliably hit calcium targets, end up looking at a supplement bottle instead. Unlike the food-focused approach covered in our guide to calcium and vitamin D rich Indian foods, this piece is specifically about calcium supplements: when they genuinely help, how they're typically dosed, what the evidence actually supports, and what to check before you buy one.
+Bone density loss accelerates once oestrogen starts declining, and most of the conversation about managing it focuses on food: dairy, ragi, leafy greens. But plenty of women, particularly those with dietary restrictions, lactose intolerance, or simply a diet that doesn't reliably hit calcium targets, end up looking at a supplement bottle instead. Unlike the food-focused approach covered in our guide to calcium and vitamin D rich foods, this piece is specifically about calcium supplements: when they genuinely help, how they're typically dosed, what the evidence actually supports, and what to check before you buy one.
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
@@ -37,7 +37,7 @@ Bone density loss accelerates once oestrogen starts declining, and most of the c
 
 ## Do You Actually Need a Calcium Supplement?
 
-**This depends heavily on what you're already getting from food, which is worth actually calculating rather than guessing.** Many Indian diets, particularly those with regular dairy, ragi, and leafy greens, provide a meaningful amount of calcium without any supplement at all. A rough honest look at your typical day, milk or curd, ragi-based dishes, sesame seeds, dark leafy vegetables, against the general adult calcium target (your doctor can confirm the specific number for your age and situation) often reveals whether you have a genuine gap or not.
+**This depends heavily on what you're already getting from food, which is worth actually calculating rather than guessing.** Many diets, particularly those with regular dairy, ragi, and leafy greens, provide a meaningful amount of calcium without any supplement at all. A rough honest look at your typical day, milk or curd, ragi-based dishes, sesame seeds, dark leafy vegetables, against the general adult calcium target (your doctor can confirm the specific number for your age and situation) often reveals whether you have a genuine gap or not.
 
 **Certain situations make a supplement more clearly worth considering.** Lactose intolerance or dairy avoidance, a diet that is consistently low in the food sources mentioned above, a confirmed low bone density on a DEXA scan, as covered in our guide to understanding your bone density scan results, or a doctor's specific recommendation based on your individual risk profile, are all reasonable, evidence-based reasons to supplement rather than rely on food alone.
 
@@ -68,7 +68,7 @@ Bone density loss accelerates once oestrogen starts declining, and most of the c
 
 **Tell your doctor about every other supplement and medication you're taking.** Calcium can interact with certain thyroid medications, some antibiotics, and iron supplements if taken too close together, so timing and spacing of your supplements matters, not just the calcium dose itself.
 
-**In the Indian context**, calcium supplements are widely available and generally inexpensive, with a basic monthly supply typically costing a few hundred rupees depending on the brand and dose, making this one of the more accessible bone health interventions once your doctor confirms you actually need one. Our piece on preparing your bones for perimenopause has more on the broader picture, including weight-bearing exercise and screening, alongside nutrition and supplementation.
+**In everyday life**, calcium supplements are widely available and generally inexpensive, with a basic monthly supply typically costing a few hundred rupees depending on the brand and dose, making this one of the more accessible bone health interventions once your doctor confirms you actually need one. Our piece on preparing your bones for perimenopause has more on the broader picture, including weight-bearing exercise and screening, alongside nutrition and supplementation.
 
 ## When to See a Doctor
 

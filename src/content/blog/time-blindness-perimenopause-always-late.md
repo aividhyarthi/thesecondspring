@@ -45,7 +45,7 @@ This is part of why women who already live with ADHD often describe perimenopaus
 
 **Lateness reads as a character judgement in a way that forgetting a word doesn't.** Society tends to interpret chronic lateness as disrespect, poor planning, or simply not caring enough, rather than what it often actually is: a genuine, in-the-moment failure of the brain's internal clock. This makes it one of the more emotionally loaded perimenopause symptoms to deal with, particularly for women who've spent decades building a reputation for reliability, now watching that reputation feel at risk over something that doesn't feel within their control the way it used to be.
 
-**In Indian family and work culture specifically**, punctuality carries its own loaded meaning, missing the start of a puja, arriving late to collect children from school, or walking into a meeting after it's started can trigger disproportionate guilt or anxiety on top of the practical inconvenience, compounding an already frustrating symptom with a layer of shame that makes it harder to simply problem-solve.
+**In family and work culture specifically**, punctuality carries its own loaded meaning, missing the start of a puja, arriving late to collect children from school, or walking into a meeting after it's started can trigger disproportionate guilt or anxiety on top of the practical inconvenience, compounding an already frustrating symptom with a layer of shame that makes it harder to simply problem-solve.
 
 ## What actually helps, since willpower clearly isn't working?
 

@@ -7,7 +7,7 @@ tags: ["andropause", "testosterone", "stress", "sleep", "fatigue"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A middle-aged Indian man sitting quietly with his hand near his ear"
+imageAlt: "A middle-aged man sitting quietly with his hand near his ear"
 ---
 
 It usually starts in a quiet moment: lying in bed at night, sitting in a silent room, or waiting for sleep to come, and a thin, high-pitched ringing or a low buzzing sound in one or both ears that was not there before. For a lot of men in their forties and fifties, tinnitus arrives alongside a cluster of other midlife changes, disrupted sleep, more stress, a general sense that the body is not working quite as reliably as it used to, and it is natural to wonder if it is all connected, including to testosterone.
@@ -26,7 +26,7 @@ It usually starts in a quiet moment: lying in bed at night, sitting in a silent 
 
 ## What actually causes tinnitus after 40?
 
-**Tinnitus is the perception of sound, ringing, buzzing, hissing, or humming, when no external sound source is present, and it is a symptom rather than a diagnosis in itself.** After 40, the most common underlying causes are cumulative noise exposure over the years (traffic, loud workplaces, headphones at high volume, festival firecrackers and loudspeakers that are a routine part of Indian life), age-related changes in the inner ear's hair cells, and simple earwax buildup, which is often the easiest cause to rule out and treat.
+**Tinnitus is the perception of sound, ringing, buzzing, hissing, or humming, when no external sound source is present, and it is a symptom rather than a diagnosis in itself.** After 40, the most common underlying causes are cumulative noise exposure over the years (traffic, loud workplaces, headphones at high volume, festival firecrackers and loudspeakers that are a routine part of life), age-related changes in the inner ear's hair cells, and simple earwax buildup, which is often the easiest cause to rule out and treat.
 
 **High blood pressure, certain medications, and jaw or neck tension can also contribute**, and for men already managing blood pressure medication or other midlife conditions, it is worth mentioning tinnitus to your doctor as part of the full picture rather than treating it as an isolated ear problem.
 

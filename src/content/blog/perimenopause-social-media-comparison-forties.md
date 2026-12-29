@@ -53,9 +53,9 @@ You are lying awake at 1am, sweaty and irritable, scrolling through your phone b
 
 **Timing matters too.** Scrolling during the hours when your mood is already most fragile, late at night when you cannot sleep, or first thing in the morning before you have fully woken up, tends to amplify the comparison effect. Simply moving your main scrolling window to a steadier part of the day, even without reducing total time spent, can soften how much it affects you.
 
-## In the Indian Context
+## In everyday life
 
-**Comparison in Indian social circles often has an added layer: extended family WhatsApp groups and relatives' social media posts that implicitly compare you not just to strangers but to cousins, sisters-in-law, and childhood friends whose lives you have followed for decades, adding a familial weight general social media comparison does not carry.** A relative's effortless-seeming fiftieth birthday party post can trigger a very specific, personal version of this comparison that a stranger's post never would.
+**Comparison in social circles often has an added layer: extended family WhatsApp groups and relatives' social media posts that implicitly compare you not just to strangers but to cousins, sisters-in-law, and childhood friends whose lives you have followed for decades, adding a familial weight general social media comparison does not carry.** A relative's effortless-seeming fiftieth birthday party post can trigger a very specific, personal version of this comparison that a stranger's post never would.
 
 **If scrolling consistently leaves you feeling low, anxious, or inadequate, and this has been going on for weeks rather than being an occasional bad night, it is worth mentioning to your doctor as part of your broader mood picture, not dismissing as "just social media."** Persistent low mood deserves a proper conversation, and a free symptom check through the site's /quiz, or connecting with others going through the same stage through the /community space, can also help you feel less alone in it.
 

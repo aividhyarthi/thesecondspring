@@ -7,7 +7,7 @@ tags: ["ayurveda", "foods", "testosterone", "nutrition", "andropause"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1689446802635-6c61ad0cc1d0?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Fresh moringa drumstick pods and leaves on an Indian kitchen counter"
+imageAlt: "Fresh moringa drumstick pods and leaves on a kitchen counter"
 ---
 
 Walk through any vegetable market in India and you will find sahjan, the long ridged drumstick pod, sold alongside bunches of moringa leaves meant for saag, dal, or sambar. For generations this has been ordinary food, nothing more exotic than spinach or fenugreek. In the last few years, though, moringa has picked up a second identity: capsules and powders marketed as a natural testosterone booster, often priced well above what the vegetable itself costs at a local sabzi mandi.

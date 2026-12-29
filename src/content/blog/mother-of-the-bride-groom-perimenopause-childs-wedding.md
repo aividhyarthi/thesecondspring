@@ -6,7 +6,7 @@ author: "Sunita Reddy"
 tags: ["life", "family", "relationships", "india"]
 readTime: "7 min read"
 image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Mother at her child's Indian wedding function, managing both the occasion and her own energy"
+imageAlt: "Mother at her child's wedding function, managing both the occasion and her own energy"
 ---
 
 Being the mother of the bride or groom is a role with its own exhausting choreography: coordinating caterers and relatives, managing a hundred small decisions, hosting out-of-town guests, and being visibly, performatively "fine" through every single function, all while quietly grieving and celebrating your child's new chapter at the same time. Doing all of this while perimenopause is also rewriting your sleep, your temperature control, and your patience is a genuinely different experience from attending someone else's wedding as a guest, and it rarely gets talked about on its own terms.
@@ -60,9 +60,9 @@ Being the mother of the bride or groom is a role with its own exhausting choreog
 | Wanting to actually feel the emotional moments, not just manage them | Decide in advance which specific moments you will hand off logistics for entirely |
 | Guilt about scaling back personal involvement in planning | Remember that delegating planning tasks is not the same as caring less about the wedding |
 
-## In the Indian Context
+## In everyday life
 
-**Indian weddings routinely involve the mother of the bride or groom in a genuinely demanding, multi-day hosting role, often spanning several functions across different venues, with extended family expectations around her visible presence, attire, and hospitality that can be difficult to scale back even when her body is clearly struggling.** It is worth remembering that asking for help with specific tasks is not a failure of hosting; in fact, it is often what allows a wedding to run more smoothly, since no single person, however capable, can manage every detail of a multi-day celebration alone.
+**Weddings routinely involve the mother of the bride or groom in a genuinely demanding, multi-day hosting role, often spanning several functions across different venues, with extended family expectations around her visible presence, attire, and hospitality that can be difficult to scale back even when her body is clearly struggling.** It is worth remembering that asking for help with specific tasks is not a failure of hosting; in fact, it is often what allows a wedding to run more smoothly, since no single person, however capable, can manage every detail of a multi-day celebration alone.
 
 **If hot flashes, exhaustion, or mood swings during family events like this are becoming frequent rather than occasional**, [our free symptom check](/quiz) can help you understand what is actually going on hormonally, and [our community](/community) has practical, India-specific advice from other women who have hosted a child's wedding while navigating this same transition.
 

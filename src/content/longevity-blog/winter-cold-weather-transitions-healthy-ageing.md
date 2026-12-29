@@ -30,7 +30,7 @@ This is not about dramatic Himalayan cold. Even the mild winters of Delhi, Luckn
 
 **Yes, and the effect is well documented.** When skin temperature drops, blood vessels constrict to preserve core body heat, a process called vasoconstriction. This raises resistance in the circulatory system, which pushes blood pressure up. For someone with normal blood pressure, this is a minor, temporary adjustment. For someone with existing hypertension, a stiffer arterial system from ageing, or borderline numbers that go unmonitored, winter can tip things into a genuinely risky range.
 
-Indian hospital data has repeatedly shown a seasonal spike in heart attacks and strokes during the coldest months, concentrated heavily in the early morning hours. This is why doctors often specifically warn older patients about early morning walks in December and January, not to discourage exercise, but to shift its timing.
+Hospital data has repeatedly shown a seasonal spike in heart attacks and strokes during the coldest months, concentrated heavily in the early morning hours. This is why doctors often specifically warn older patients about early morning walks in December and January, not to discourage exercise, but to shift its timing.
 
 **A practical fix**: if you monitor your blood pressure at home, check it a little more often through winter, and share any consistent upward trend with your doctor rather than waiting for your next scheduled visit.
 
@@ -58,7 +58,7 @@ For someone already managing osteoarthritis or another joint condition, winter o
 
 ## What about respiratory health during winter?
 
-In many Indian cities, winter also coincides with the worst air quality of the year, thanks to a combination of lower wind speeds, temperature inversion trapping pollutants near the ground, and seasonal burning. For ageing lungs, already somewhat less elastic and less efficient at clearing particles than younger lungs, this double burden of cold air and poor air quality can worsen chronic conditions like bronchitis or asthma and increase the risk of respiratory infections.
+In many cities, winter also coincides with the worst air quality of the year, thanks to a combination of lower wind speeds, temperature inversion trapping pollutants near the ground, and seasonal burning. For ageing lungs, already somewhat less elastic and less efficient at clearing particles than younger lungs, this double burden of cold air and poor air quality can worsen chronic conditions like bronchitis or asthma and increase the risk of respiratory infections.
 
 **A practical step**: on days when local air quality is marked poor or very poor, older adults with any existing lung or heart condition should consider limiting prolonged outdoor exertion, and a well-fitted mask can genuinely help during commutes or errands.
 

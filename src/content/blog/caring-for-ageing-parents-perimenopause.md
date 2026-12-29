@@ -1,6 +1,6 @@
 ---
 title: "Caring for Ageing Parents While You're in Perimenopause"
-description: "Many Indian women are managing their own hormonal transition at the exact same time they are caring for ageing parents or in-laws. Here is how to hold both, and why protecting your own capacity is not selfish."
+description: "Many women are managing their own hormonal transition at the exact same time they are caring for ageing parents or in-laws. Here is how to hold both, and why protecting your own capacity is not selfish."
 pubDate: 2026-07-16
 author: "Lakshmi Subramaniam"
 image: "https://images.unsplash.com/photo-1509927083803-4bd519298ac4?w=1200&h=675&fit=crop&q=80"
@@ -9,13 +9,13 @@ tags: ["life", "caregiving", "community", "self-care"]
 category: "Life with Perimenopause"
 ---
 
-There is a particular, exhausting overlap many Indian women in their 40s and 50s are quietly living through: managing the hormonal turbulence of perimenopause at exactly the same time they are becoming the primary carer for ageing parents or in-laws. This is sometimes called the sandwich generation, caught between caring for the generation above and often still supporting the one below, and it deserves its own honest conversation.
+There is a particular, exhausting overlap many women in India in their 40s and 50s are quietly living through: managing the hormonal turbulence of perimenopause at exactly the same time they are becoming the primary carer for ageing parents or in-laws. This is sometimes called the sandwich generation, caught between caring for the generation above and often still supporting the one below, and it deserves its own honest conversation.
 
 ## Why This Overlap Is So Depleting
 
 **Both draw on the same limited reserves.** As covered throughout our guides, perimenopause already reduces your capacity to absorb stress, disrupts sleep, and drains energy. Caregiving for a parent, managing medical appointments, medications, mobility, and often difficult emotional territory, draws on exactly the same reserves. When both land at once, there is very little left over.
 
-**The responsibility often falls disproportionately on daughters and daughters-in-law.** In many Indian families, the expectation that a woman will take on the bulk of caregiving, for her own parents or her husband's, remains strong, regardless of what else she is carrying. This is rarely questioned or renegotiated, even when her own health needs real attention too.
+**The responsibility often falls disproportionately on daughters and daughters-in-law.** In many families, the expectation that a woman will take on the bulk of caregiving, for her own parents or her husband's, remains strong, regardless of what else she is carrying. This is rarely questioned or renegotiated, even when her own health needs real attention too.
 
 **There is little space to acknowledge your own struggle.** When you are caring for a parent who may be seriously unwell, your own symptoms, the hot flashes, the brain fog, the exhaustion, can feel almost embarrassing to mention, as though they do not deserve attention next to what your parent is facing. This comparison, while understandable, is not fair to you, and it is not necessary.
 

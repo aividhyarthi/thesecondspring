@@ -39,7 +39,7 @@ A man in his late 40s or 50s is often at the exact career stage where the stakes
 
 **Scheduling the most cognitively demanding work for the morning, when testosterone and cortisol rhythms are naturally more favourable, is one of the simplest and most effective changes available to a man with some control over his own calendar.** For men in client-facing or hierarchical roles where calendar control is limited, even shifting the hardest 20 percent of the day's tasks earlier where possible can help.
 
-**Protecting a short recovery window after intense stretches, a demanding travel week, a major deadline, or a period of heavy overtime, rather than immediately stacking the next demanding task on top, matters more in midlife than it did a decade earlier, because recovery capacity itself has changed.** This is a hard adjustment in many Indian workplace cultures, where visible busyness is often read as commitment, but framing it as sustainable performance management rather than as slowing down can help make the case internally, including to oneself.
+**Protecting a short recovery window after intense stretches, a demanding travel week, a major deadline, or a period of heavy overtime, rather than immediately stacking the next demanding task on top, matters more in midlife than it did a decade earlier, because recovery capacity itself has changed.** This is a hard adjustment in many workplace cultures, where visible busyness is often read as commitment, but framing it as sustainable performance management rather than as slowing down can help make the case internally, including to oneself.
 
 | Workplace symptom | Common trigger | Practical response |
 |---|---|---|

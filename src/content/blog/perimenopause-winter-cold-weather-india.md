@@ -48,7 +48,7 @@ If your knees start complaining the moment the temperature drops, if you find yo
 
 **Reduced daylight in winter affects circadian rhythm and melatonin timing for everyone**, but it can hit harder when perimenopause has already disrupted your sleep. Waking in the dark and coming home in the dark, common for working women through December and January, means less incidental daylight exposure, which is one of the strongest natural regulators of both sleep and mood. Combined with perimenopausal mood sensitivity, some women notice a genuine seasonal dip that is worth naming rather than dismissing as "just winter blues."
 
-**In the Indian context**, this varies enormously by region. A Delhi or Punjab winter with genuinely cold mornings and thick fog is a very different experience from a Bengaluru or Chennai winter that barely qualifies as cool by comparison. If you have moved between regions, or if your winter now feels different from your mother's descriptions of hers, climate is often part of the explanation, not just age.
+**In everyday life**, this varies enormously by region. A Delhi or Punjab winter with genuinely cold mornings and thick fog is a very different experience from a Bengaluru or Chennai winter that barely qualifies as cool by comparison. If you have moved between regions, or if your winter now feels different from your mother's descriptions of hers, climate is often part of the explanation, not just age.
 
 ## Practical Winter Management
 

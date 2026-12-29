@@ -9,7 +9,7 @@ tags: ["perimenopause", "fibroids", "uterine fibroids", "heavy periods", "bleedi
 readTime: "9 min read"
 ---
 
-Fibroids — benign uterine tumours — are among the most common conditions affecting women in their reproductive years. Studies in Indian populations suggest that fibroids affect a significant proportion of women between 35 and 50, with many not knowing they have them until symptoms develop or a scan is done for another reason. During perimenopause, the relationship between fibroids and hormones becomes particularly important: the erratic hormonal changes of perimenopause can make fibroids more symptomatic before the sustained oestrogen decline of menopause eventually causes them to shrink. Understanding this trajectory helps women and their doctors make better decisions about when to treat and when to wait.
+Fibroids — benign uterine tumours — are among the most common conditions affecting women in their reproductive years. Studies in populations in India suggest that fibroids affect a significant proportion of women between 35 and 50, with many not knowing they have them until symptoms develop or a scan is done for another reason. During perimenopause, the relationship between fibroids and hormones becomes particularly important: the erratic hormonal changes of perimenopause can make fibroids more symptomatic before the sustained oestrogen decline of menopause eventually causes them to shrink. Understanding this trajectory helps women and their doctors make better decisions about when to treat and when to wait.
 
 ---
 
@@ -123,9 +123,9 @@ Treatment options range from medical management (to control bleeding and symptom
 
 ---
 
-## The Indian context
+## Everyday life
 
-Fibroids are extremely common in Indian women, yet many go undiagnosed for years because heavy periods are so routinely normalised. Women are frequently told by family members — and sometimes by doctors — that heavy periods are simply hereditary or part of being a woman. This delay in diagnosis means many Indian women arrive at treatment with significantly enlarged fibroids, severe anaemia, and symptoms that have already substantially affected their quality of life for years.
+Fibroids are extremely common in women, yet many go undiagnosed for years because heavy periods are so routinely normalised. Women are frequently told by family members — and sometimes by doctors — that heavy periods are simply hereditary or part of being a woman. This delay in diagnosis means many women arrive at treatment with significantly enlarged fibroids, severe anaemia, and symptoms that have already substantially affected their quality of life for years.
 
 If your periods have become heavier in your 40s, or if you have always had heavy periods and never had an ultrasound — asking for a pelvic ultrasound is entirely appropriate. It takes a few minutes and provides definitive information about whether fibroids are present and their size.
 

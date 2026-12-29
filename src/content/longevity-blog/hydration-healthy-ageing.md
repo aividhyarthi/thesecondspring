@@ -35,11 +35,11 @@ Water is involved in nearly every basic bodily function, regulating body tempera
 
 ### Why thirst becomes a less reliable guide as you age
 
-The body's thirst-signalling mechanism becomes less sensitive with age, meaning many older adults do not feel thirsty until they are already meaningfully dehydrated. This is one reason dehydration-related hospital admissions, particularly during Indian summers, disproportionately affect older adults. **Waiting until you feel thirsty is a less reliable strategy after roughly 60**, which is why building a habit of drinking water at regular points through the day, rather than only in response to thirst, matters more with age.
+The body's thirst-signalling mechanism becomes less sensitive with age, meaning many older adults do not feel thirsty until they are already meaningfully dehydrated. This is one reason dehydration-related hospital admissions, particularly during summers, disproportionately affect older adults. **Waiting until you feel thirsty is a less reliable strategy after roughly 60**, which is why building a habit of drinking water at regular points through the day, rather than only in response to thirst, matters more with age.
 
 ## How does India's climate change the picture?
 
-For much of the country, several months a year involve high heat and humidity, which substantially increases fluid loss through sweat, even without noticeable physical exertion. **People working outdoors, older adults in homes without adequate cooling, and anyone exercising during warmer parts of the day need meaningfully more fluid** than the baseline range suggests, along with attention to electrolyte balance, since heavy sweating also depletes sodium and other minerals. Traditional Indian drinks and foods such as buttermilk (chaas), coconut water, and watery dals are genuinely useful tools here, providing both fluid and some electrolyte replacement in a culturally familiar form, rather than needing a specialised sports drink.
+For much of the country, several months a year involve high heat and humidity, which substantially increases fluid loss through sweat, even without noticeable physical exertion. **People working outdoors, older adults in homes without adequate cooling, and anyone exercising during warmer parts of the day need meaningfully more fluid** than the baseline range suggests, along with attention to electrolyte balance, since heavy sweating also depletes sodium and other minerals. Traditional drinks and foods such as buttermilk (chaas), coconut water, and watery dals are genuinely useful tools here, providing both fluid and some electrolyte replacement in a culturally familiar form, rather than needing a specialised sports drink.
 
 | Situation | Approximate daily fluid guidance |
 |---|---|
@@ -47,7 +47,7 @@ For much of the country, several months a year involve high heat and humidity, w
 | Active adult or hot weather | 3 litres or more, adjusted for sweat loss |
 | Older adult (60+), any weather | Regular scheduled drinking, not reliance on thirst |
 | During fever, diarrhoea, or vomiting | Increased fluids, oral rehydration solution if advised by a doctor |
-| Outdoor workers in Indian summer | Significantly higher fluid and electrolyte needs, frequent breaks |
+| Outdoor workers in summer | Significantly higher fluid and electrolyte needs, frequent breaks |
 
 <div class="ig">
 <div class="ig-head">SIMPLE WAYS TO CHECK YOUR HYDRATION</div>

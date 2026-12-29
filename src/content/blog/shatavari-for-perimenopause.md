@@ -6,7 +6,7 @@ author: "Lakshmi Subramaniam"
 tags: ["natural remedies", "ayurveda", "hot flashes", "india"]
 readTime: "8 min read"
 image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman in a calm morning setting, representing Ayurvedic wellness practices during perimenopause"
+imageAlt: "Woman in a calm morning setting, representing Ayurvedic wellness practices during perimenopause"
 ---
 
 Shatavari is probably the single most recommended Ayurvedic herb for women's reproductive health in India, and if you have mentioned perimenopause symptoms to an older relative, an Ayurvedic practitioner, or even a pharmacist stocking herbal supplements, there is a decent chance the name has come up. It has centuries of traditional use behind it and a growing, though still limited, body of modern research. Understanding both, honestly and without overselling either, helps you make a more informed decision than a product label alone will give you.
@@ -43,7 +43,7 @@ Shatavari is probably the single most recommended Ayurvedic herb for women's rep
 
 **Shatavari is the root of Asparagus racemosus, a climbing plant used in Ayurvedic medicine for thousands of years**, and it holds a particular place in the tradition as one of the primary herbs associated with the female reproductive system across life stages, from fertility support to lactation to the transition through menopause. In classical Ayurvedic texts it is described as a rasayana, broadly meaning a rejuvenative or restorative substance intended to support overall vitality rather than target one specific symptom.
 
-**This traditional reputation is why it comes up so often when Indian women ask elders, practitioners, or online communities about natural approaches to perimenopause**, it is a familiar, culturally trusted name in a way that many Western herbal options simply are not in an Indian household.
+**This traditional reputation is why it comes up so often when women in India ask elders, practitioners, or online communities about natural approaches to perimenopause**, it is a familiar, culturally trusted name in a way that many Western herbal options simply are not in a household.
 
 ## What Does the Modern Research Actually Show?
 
@@ -61,11 +61,11 @@ Shatavari is probably the single most recommended Ayurvedic herb for women's rep
 
 **Product quality varies significantly in the open market.** Over-the-counter shatavari powders, capsules, and tablets are not always standardised for active compound content, and quality control varies between manufacturers. Buying from an established, reputable source, ideally on a qualified practitioner's recommendation, matters more with herbal products than most people assume.
 
-## In the Indian Context
+## In everyday life
 
 **Shatavari is widely available, generally affordable, and often already present in the household in some form**, whether as a churna (powder), tablet, or as an ingredient in a broader Ayurvedic formulation recommended by a family vaidya. This accessibility is part of its appeal, but accessibility is not the same as evidence, and it is worth resisting the assumption that something being traditional and easy to obtain automatically makes it appropriate for your specific situation.
 
-**Many Indian women take shatavari or other Ayurvedic preparations quietly, without mentioning it to their gynaecologist, sometimes out of a sense that the two systems of medicine are separate conversations.** This is worth reconsidering: telling your doctor what you are taking, herbal or otherwise, helps them interpret your symptoms and test results accurately and check for any interaction with other medication or conditions you may have.
+**Many women take shatavari or other Ayurvedic preparations quietly, without mentioning it to their gynaecologist, sometimes out of a sense that the two systems of medicine are separate conversations.** This is worth reconsidering: telling your doctor what you are taking, herbal or otherwise, helps them interpret your symptoms and test results accurately and check for any interaction with other medication or conditions you may have.
 
 | Aspect | What is well established | What is not yet established |
 |---|---|---|

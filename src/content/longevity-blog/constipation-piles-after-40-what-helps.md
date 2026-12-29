@@ -1,13 +1,13 @@
 ---
 title: "Constipation and Piles After 40: Why They Become More Common, and What Actually Helps"
-description: "Irregular bowel movements and piles become noticeably more common after 40, yet remain something many Indians quietly tolerate rather than discuss. Here is why they happen more, and what genuinely helps."
+description: "Irregular bowel movements and piles become noticeably more common after 40, yet remain something many people in India quietly tolerate rather than discuss. Here is why they happen more, and what genuinely helps."
 pubDate: 2026-10-11T08:19:00Z
 author: "Priya Nair"
 tags: ["digestive health", "gut health", "healthy ageing", "nutrition"]
 readTime: "9 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1532029837206-abbe2b7620e3?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A plate of fibre-rich Indian vegetables and whole grains"
+imageAlt: "A plate of fibre-rich vegetables and whole grains"
 ---
 
 It is one of those topics that rarely comes up at the dinner table, even within families that discuss most other health matters openly. Yet constipation and piles, medically called haemorrhoids, become noticeably more common from the 40s onward, and the discomfort, straining, and sheer inconvenience of both affect daily life far more than most people admit, even to their own doctor.
@@ -30,7 +30,7 @@ Part of the reluctance to discuss it is simple embarrassment, but part of it is 
 
 **The muscles lining the intestines, which contract in coordinated waves to move waste through the digestive tract, genuinely become somewhat less efficient with age**, a process that contributes to slower overall gut transit time. This is a real physiological change, not simply a matter of willpower or habit, though several controllable factors compound it considerably.
 
-**Several everyday factors stack on top of this natural slowing, and most of them are genuinely fixable.** Many Indian diets, despite a cultural reputation for being vegetable-heavy, still fall short of recommended fibre intake once refined grains, processed snacks, and smaller vegetable portions creep into daily meals. Reduced physical activity, which often happens gradually with desk-bound work and less walking than in younger years, slows gut transit further, since movement itself helps stimulate intestinal activity. Inadequate water intake, particularly common in people who deliberately limit fluids to avoid frequent bathroom trips, makes stool harder and more difficult to pass.
+**Several everyday factors stack on top of this natural slowing, and most of them are genuinely fixable.** Many diets, despite a cultural reputation for being vegetable-heavy, still fall short of recommended fibre intake once refined grains, processed snacks, and smaller vegetable portions creep into daily meals. Reduced physical activity, which often happens gradually with desk-bound work and less walking than in younger years, slows gut transit further, since movement itself helps stimulate intestinal activity. Inadequate water intake, particularly common in people who deliberately limit fluids to avoid frequent bathroom trips, makes stool harder and more difficult to pass.
 
 ### Which medications commonly contribute to constipation?
 
@@ -61,7 +61,7 @@ Part of the reluctance to discuss it is simple embarrassment, but part of it is 
 
 ## What actually helps, beyond the obvious advice?
 
-**Increasing fibre intake works best when done gradually rather than all at once, since a sudden large increase can cause bloating and discomfort that discourages people from continuing.** Whole fruits with skin where appropriate, vegetables, legumes like dal and rajma, and whole grains over heavily refined ones are all genuinely effective, well-studied approaches, and already familiar to most Indian kitchens, often simply needing larger, more consistent portions rather than an entirely new diet.
+**Increasing fibre intake works best when done gradually rather than all at once, since a sudden large increase can cause bloating and discomfort that discourages people from continuing.** Whole fruits with skin where appropriate, vegetables, legumes like dal and rajma, and whole grains over heavily refined ones are all genuinely effective, well-studied approaches, and already familiar to most kitchens, often simply needing larger, more consistent portions rather than an entirely new diet.
 
 **For piles specifically, warm sitz baths, sitting in a few inches of warm water for ten to fifteen minutes, genuinely reduce discomfort and swelling for many people**, and are an easy, low-cost habit to add during a flare-up. Over-the-counter creams can ease symptoms temporarily, but a pharmacist or doctor should guide which one suits your specific situation rather than picking randomly off a shelf. Not delaying the urge to defecate, which many people do out of habit or convenience, and limiting toilet time to what is actually needed both reduce ongoing strain considerably.
 
@@ -74,7 +74,7 @@ Part of the reluctance to discuss it is simple embarrassment, but part of it is 
 ## Frequently Asked Questions
 
 **How much fibre should I actually be eating after 40?**
-Most adults benefit from around 25 to 30 grams of fibre daily, though exact needs vary by individual. Most Indian diets fall short of this once refined grains and processed snacks displace vegetables, fruit, and whole grains, so gradually increasing portions of these familiar foods, rather than adding an unfamiliar supplement, is usually the most sustainable first step.
+Most adults benefit from around 25 to 30 grams of fibre daily, though exact needs vary by individual. Most diets fall short of this once refined grains and processed snacks displace vegetables, fruit, and whole grains, so gradually increasing portions of these familiar foods, rather than adding an unfamiliar supplement, is usually the most sustainable first step.
 
 **Are piles dangerous, or just uncomfortable?**
 Most piles are uncomfortable rather than dangerous, and many resolve or improve substantially with fibre, fluid, and reduced straining alone. However, persistent bleeding, significant pain, or a lump that does not reduce should be checked by a doctor, since these occasionally need further treatment and bleeding should never be assumed to be from piles without at least one proper evaluation.

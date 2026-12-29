@@ -8,7 +8,7 @@ tags: ["progesterone", "hormones", "perimenopause", "HRT"]
 readTime: "8 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman speaking with a healthcare professional about hormones and perimenopause"
+imageAlt: "Woman speaking with a healthcare professional about hormones and perimenopause"
 ---
 
 Progesterone is the first reproductive hormone to decline in perimenopause, often years before oestrogen falls significantly. Its drop explains why women in their early-to-mid 40s start experiencing heavy periods, broken sleep, and anxiety without a clear cause. Understanding what progesterone does makes those symptoms far less confusing.
@@ -42,7 +42,7 @@ Here is the sequence:
 
 The result: **oestrogen without progesterone to balance it**. This is often called **oestrogen dominance**, and it is the defining hormonal state of early perimenopause.
 
-Indian women reach menopause at an average age of **46–47 years**, roughly two to three years earlier than the global average of 51. This means perimenopause and its progesterone-related symptoms often begin in the late 30s or early 40s. For more on the full hormonal picture of this transition, see our guide to [perimenopause explained](/perimenopause-explained).
+Women in India reach menopause at an average age of **46–47 years**, roughly two to three years earlier than the global average of 51. This means perimenopause and its progesterone-related symptoms often begin in the late 30s or early 40s. For more on the full hormonal picture of this transition, see our guide to [perimenopause explained](/perimenopause-explained).
 
 ---
 

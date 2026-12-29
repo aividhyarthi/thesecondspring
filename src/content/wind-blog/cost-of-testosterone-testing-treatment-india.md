@@ -7,7 +7,7 @@ tags: ["cost of treatment", "testosterone test", "TRT", "andropause", "midlife h
 readTime: "7 min read"
 featured: false
 image: "https://images.unsplash.com/photo-1758691462954-e6fa5005474b?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Middle-aged Indian man in conversation with his doctor in a consultation room"
+imageAlt: "Middle-aged man in conversation with his doctor in a consultation room"
 ---
 
 Cost is rarely the first thing a man asks about when he suspects low testosterone, but it is often the thing quietly holding him back from actually getting tested. Between an unfamiliar diagnostic process, the possibility of ongoing treatment, and a household budget that already has enough claims on it, it helps to know roughly what to expect before you walk into a lab or a doctor's clinic, rather than being surprised at each step.

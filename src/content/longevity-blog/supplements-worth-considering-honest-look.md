@@ -14,7 +14,7 @@ Walk into any pharmacy or scroll through any wellness app in India today and you
 
 <div class="tldr">
 <p class="tldr-label">Quick Answer</p>
-<p>A small handful of supplements, mainly vitamin D, vitamin B12, and omega-3 fatty acids for specific groups, have strong evidence behind them for many Indian adults over 40. Most others, including high-dose multivitamins, antioxidant blends, and trendy "anti-ageing" capsules, have weak or mixed evidence and are not a substitute for food, sleep, and movement.</p>
+<p>A small handful of supplements, mainly vitamin D, vitamin B12, and omega-3 fatty acids for specific groups, have strong evidence behind them for many adults in India over 40. Most others, including high-dose multivitamins, antioxidant blends, and trendy "anti-ageing" capsules, have weak or mixed evidence and are not a substitute for food, sleep, and movement.</p>
 <ul>
 <li>Vitamin D deficiency is extremely common in India despite abundant sunlight, and testing is worth it</li>
 <li>Vitamin B12 deficiency is common in people eating little or no animal food, and in older adults generally</li>
@@ -30,9 +30,9 @@ Walk into any pharmacy or scroll through any wellness app in India today and you
 
 There is also a real gap between what a supplement can do for someone with a genuine deficiency versus what it does for someone who already gets enough of a nutrient from food. Correcting a deficiency can meaningfully improve energy, bone health, or mood. Adding more of something you already have enough of rarely helps, and in some cases (high-dose fat-soluble vitamins, for instance) can cause harm.
 
-## Which supplements have the strongest evidence for Indian adults over 40?
+## Which supplements have the strongest evidence for adults in India over 40?
 
-**Vitamin D deserves attention first**, because Indian studies consistently find deficiency rates well above 50 percent in urban populations, despite the country's abundant sunlight. Indoor working hours, pollution, skin covering, and sunscreen use all play a role. A simple blood test (25-hydroxy vitamin D) can confirm whether you actually need supplementation, and if you do, your doctor can guide the right dose and duration rather than a fixed over-the-counter amount.
+**Vitamin D deserves attention first**, because studies from India consistently find deficiency rates well above 50 percent in urban populations, despite the country's abundant sunlight. Indoor working hours, pollution, skin covering, and sunscreen use all play a role. A simple blood test (25-hydroxy vitamin D) can confirm whether you actually need supplementation, and if you do, your doctor can guide the right dose and duration rather than a fixed over-the-counter amount.
 
 **Vitamin B12 is the second clear case.** It comes almost entirely from animal foods, which makes deficiency common in people following vegetarian or vegan diets, a large share of India's population. B12 deficiency can cause fatigue, nerve tingling, memory issues, and in older adults can be mistaken for normal ageing. A blood test again settles the question, and correction is straightforward once identified.
 
@@ -74,7 +74,7 @@ There is also a real gap between what a supplement can do for someone with a gen
 
 ## How should you actually decide?
 
-**Start with food, not a bottle.** A varied Indian diet with dals, vegetables, whole grains, dairy or fortified alternatives, and some nuts and seeds covers most nutrient needs for most people. Supplements are best thought of as filling a specific, tested gap, not as insurance against an unclear risk. If you are considering a supplement because of a symptom, tiredness, low mood, hair thinning, get that symptom properly evaluated first rather than treating the supplement as the diagnosis and the cure in one step.
+**Start with food, not a bottle.** A varied diet with dals, vegetables, whole grains, dairy or fortified alternatives, and some nuts and seeds covers most nutrient needs for most people. Supplements are best thought of as filling a specific, tested gap, not as insurance against an unclear risk. If you are considering a supplement because of a symptom, tiredness, low mood, hair thinning, get that symptom properly evaluated first rather than treating the supplement as the diagnosis and the cure in one step.
 
 ## Frequently Asked Questions
 

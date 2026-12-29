@@ -51,9 +51,9 @@ A two-hour domestic flight used to mean nothing more than finding your seat and 
 
 **Cabin pressure changes, combined with prolonged sitting and the salt content of most airline food, commonly cause some degree of swelling in the legs and feet, and bloating in the abdomen, for most travellers.** Perimenopausal water retention, already a common and frustrating symptom on the ground, can make this more noticeable in the air. Rings feeling tighter, shoes feeling snug by landing, or a waistband feeling uncomfortable are common and usually resolve within a day or two after a flight, not a sign that anything has gone wrong specifically.
 
-## In the Indian Context
+## In everyday life
 
-**Long domestic routes within India, and especially international flights to the Gulf, Southeast Asia, Europe, or North America, where many Indian families have relatives, routinely involve six or more hours in the air, well into the range where movement and hydration genuinely matter for clot risk, not just comfort.** If you are flying for a family wedding, a child's graduation abroad, or a religious pilgrimage, building in a little extra preparation, comfortable layered clothing, a refillable water bottle through security, and a seat selection that allows movement, is a small effort against a meaningfully more comfortable journey.
+**Long domestic routes within India, and especially international flights to the Gulf, Southeast Asia, Europe, or North America, where many families have relatives, routinely involve six or more hours in the air, well into the range where movement and hydration genuinely matter for clot risk, not just comfort.** If you are flying for a family wedding, a child's graduation abroad, or a religious pilgrimage, building in a little extra preparation, comfortable layered clothing, a refillable water bottle through security, and a seat selection that allows movement, is a small effort against a meaningfully more comfortable journey.
 
 **If you are on hormone therapy and have a long flight coming up, raise it with your gynaecologist at your next visit rather than waiting until the week before.** This gives enough time to discuss your individual risk profile and any specific precautions, rather than trying to make that assessment at the airport.
 
