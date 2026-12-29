@@ -77,3 +77,5 @@ header.top a.home { display: flex; align-items: center; gap: 6px; min-height: 40
 :root:root body[data-theme] main .ig-hero { background: var(--tint) !important; }
 :root:root body[data-theme] main .ig-hero, :root:root body[data-theme] main .ig-hero * { color: #14212E !important; }
 :root:root body[data-theme] main :is(.ig-share a, .ig-share button, .share-btn) { background: var(--accent) !important; color: #fff !important; }
+:root:root body[data-theme] main .ig-hero .ig-share-btn { color: #fff !important; }
+:root:root body[data-theme] main .ig-hero { padding-top: 2.5rem !important; padding-bottom: 2rem !important; min-height: 0 !important; }
