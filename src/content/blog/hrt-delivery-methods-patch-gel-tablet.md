@@ -1,5 +1,5 @@
 ---
-title: "HRT Delivery Methods: Patch, Gel, Tablet, or Spray — Which Is Right for You?"
+title: "HRT Delivery Methods: Patch, Gel, Tablet, or Spray, Which Is Right for You?"
 description: "If you and your doctor have decided HRT is worth trying, the next question is how to take it. Patches, gels, tablets, and sprays all deliver hormones differently, with different pros, cons, and risk profiles. Here is a clear guide."
 pubDate: 2026-07-11
 author: "Priya Nair"
@@ -18,10 +18,10 @@ This is not just a matter of convenience, although that matters too. How a hormo
 <div class="ig">
 <div class="ig-head">The Main HRT Delivery Options</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-green">Patches</span><span>Applied to skin, changed once or twice weekly — steady levels, bypasses the liver</span></div>
-<div class="ig-row"><span class="ig-fill-green">Gels</span><span>Applied daily to skin — flexible dosing, also bypasses the liver</span></div>
-<div class="ig-row"><span class="ig-fill-muted">Tablets</span><span>Taken orally once daily — simple and familiar, but processed through the liver first</span></div>
-<div class="ig-row"><span class="ig-fill-muted">Sprays</span><span>Applied daily to skin — quick-drying alternative to gel, also skin-absorbed</span></div>
+<div class="ig-row"><span class="ig-fill-green">Patches</span><span>Applied to skin, changed once or twice weekly, steady levels, bypasses the liver</span></div>
+<div class="ig-row"><span class="ig-fill-green">Gels</span><span>Applied daily to skin, flexible dosing, also bypasses the liver</span></div>
+<div class="ig-row"><span class="ig-fill-muted">Tablets</span><span>Taken orally once daily, simple and familiar, but processed through the liver first</span></div>
+<div class="ig-row"><span class="ig-fill-muted">Sprays</span><span>Applied daily to skin, quick-drying alternative to gel, also skin-absorbed</span></div>
 </div>
 </div>
 

@@ -15,7 +15,7 @@ const next = sorted[(idx + 1) % sorted.length];
 
 const structuredData = [
   webPageSchema({
-    name: `${story.data.title} — The Second Spring Stories`,
+    name: `${story.data.title}: The Second Spring Stories`,
     description: story.data.description,
     url: `/stories/${story.id}`,
   }),
@@ -28,7 +28,7 @@ const structuredData = [
 ---
 
 <Layout
-  title={`${story.data.title} — The Second Spring Stories`}
+  title={`${story.data.title}: The Second Spring Stories`}
   description={story.data.description}
   structuredData={structuredData}
   bareLayout

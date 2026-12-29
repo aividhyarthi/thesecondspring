@@ -1,6 +1,6 @@
 ---
 title: "Green Leafy Foods You Should Eat During Perimenopause"
-description: "Palak, methi, sarson, moringa — the green leafy vegetables in a kitchen carry folate, calcium, and plant compounds that genuinely support a perimenopausal body. Here is why green matters, and how to eat more of it without effort."
+description: "Palak, methi, sarson, moringa, the green leafy vegetables in a kitchen carry folate, calcium, and plant compounds that genuinely support a perimenopausal body. Here is why green matters, and how to eat more of it without effort."
 pubDate: 2026-07-15
 author: "Meera Pillai"
 image: "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=1200&h=675&fit=crop&q=80"
@@ -35,17 +35,17 @@ Every kitchen already knows its greens, palak, methi, sarson, coriander, moringa
 
 ## The Greens Worth Prioritising
 
-**Palak (spinach)** — versatile, iron- and folate-rich, easy to fold into dal, sabzi, or a simple palak paneer.
+**Palak (spinach)**: versatile, iron- and folate-rich, easy to fold into dal, sabzi, or a simple palak paneer.
 
-**Methi (fenugreek leaves)** — slightly bitter, calcium-rich, traditionally used in kitchens through hormonal transitions; methi thepla or methi dal are easy, regular ways in.
+**Methi (fenugreek leaves)**: slightly bitter, calcium-rich, traditionally used in kitchens through hormonal transitions; methi thepla or methi dal are easy, regular ways in.
 
-**Sarson (mustard greens)** — rich in calcium and vitamin K, classically paired with makki di roti, though it works well simply sautéed too.
+**Sarson (mustard greens)**: rich in calcium and vitamin K, classically paired with makki di roti, though it works well simply sautéed too.
 
-**Moringa (drumstick leaves, saijan patta)** — exceptionally nutrient-dense, with notable calcium, iron, and vitamin content; a small daily portion, even as a powder stirred into dal or soup, goes a long way.
+**Moringa (drumstick leaves, saijan patta)**: exceptionally nutrient-dense, with notable calcium, iron, and vitamin content; a small daily portion, even as a powder stirred into dal or soup, goes a long way.
 
-**Coriander and mint** — used generously as garnish rather than a main vegetable, but their frequent, daily use adds up, and both bring genuine nutritional value beyond flavour.
+**Coriander and mint**: used generously as garnish rather than a main vegetable, but their frequent, daily use adds up, and both bring genuine nutritional value beyond flavour.
 
-**Cabbage and broccoli** — not leafy in the traditional sense, but part of the same cruciferous family as methi and sarson, worth including for the same reasons.
+**Cabbage and broccoli**: not leafy in the traditional sense, but part of the same cruciferous family as methi and sarson, worth including for the same reasons.
 
 ## How to Eat More Without It Feeling Like a Project
 

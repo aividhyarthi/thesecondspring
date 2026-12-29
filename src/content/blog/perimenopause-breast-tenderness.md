@@ -1,6 +1,6 @@
 ---
 title: "Can Perimenopause Cause Breast Pain?"
-description: "Breast pain that is more intense than before, coming at odd times in your cycle, or present almost constantly — perimenopause is a very common cause, and most women are not told this."
+description: "Breast pain that is more intense than before, coming at odd times in your cycle, or present almost constantly, perimenopause is a very common cause, and most women are not told this."
 pubDate: 2026-06-19
 author: "Kavita Menon"
 image: "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=1200&h=675&fit=crop&q=80"
@@ -9,7 +9,7 @@ tags: ["symptoms", "breast pain", "mastalgia", "hormones", "cycles"]
 category: "Symptoms"
 ---
 
-Yes, perimenopause can and does cause breast pain — and for many women it causes more breast pain than they ever had before, in patterns that feel different and more unpredictable than the cyclical tenderness they knew in their 30s.
+Yes, perimenopause can and does cause breast pain, and for many women it causes more breast pain than they ever had before, in patterns that feel different and more unpredictable than the cyclical tenderness they knew in their 30s.
 
 This surprises women because the general expectation is that hormones declining means symptoms declining. But that is not how perimenopause works. Oestrogen does not gradually and smoothly fall. It spikes unpredictably high before crashing. These spikes, combined with progesterone that is no longer reliably produced, create a hormonal environment that is particularly hard on breast tissue.
 
@@ -35,7 +35,7 @@ Breast tissue has oestrogen and progesterone receptors throughout. In a stable h
 
 ## How It Feels Different in Perimenopause
 
-In your 20s and 30s, breast pain was likely cyclic — arriving in the week before your period, easing off once it started. Predictable, manageable.
+In your 20s and 30s, breast pain was likely cyclic, arriving in the week before your period, easing off once it started. Predictable, manageable.
 
 In perimenopause, the pattern changes:
 
@@ -61,10 +61,10 @@ In perimenopause, the pattern changes:
 
 ## When It Is Not Perimenopause
 
-Breast pain by itself is very rarely a sign of breast cancer — most breast cancers do not cause pain. However, the following require prompt medical assessment:
+Breast pain by itself is very rarely a sign of breast cancer, most breast cancers do not cause pain. However, the following require prompt medical assessment:
 
 - A new lump or thickening, especially one that does not change with your cycle
-- Skin changes on the breast — dimpling, puckering, redness, thickening, or an orange-peel texture
+- Skin changes on the breast, dimpling, puckering, redness, thickening, or an orange-peel texture
 - Nipple discharge, particularly if bloody or from one breast only
 - Pain only on one side that is persistent and localised
 - Any lump felt in the armpit

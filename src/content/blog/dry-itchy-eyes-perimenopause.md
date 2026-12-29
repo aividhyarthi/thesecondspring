@@ -1,6 +1,6 @@
 ---
 title: "Dry, Itchy, Gritty Eyes in Perimenopause: The Hormonal Link"
-description: "Eyes that feel dry, gritty, tired, or irritated — as though there is sand in them — are a surprisingly common perimenopause symptom that almost no one connects to hormones. Here is why it happens and what helps."
+description: "Eyes that feel dry, gritty, tired, or irritated, as though there is sand in them, are a surprisingly common perimenopause symptom that almost no one connects to hormones. Here is why it happens and what helps."
 pubDate: 2026-07-07
 author: "Meera Pillai"
 image: "https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?w=1200&h=675&fit=crop&q=80"
@@ -23,7 +23,7 @@ Hormones affect this directly. Oestrogen and, importantly, androgens (hormones p
 <div class="ig-row"><span class="ig-fill-peach">Hormones support tear glands</span><span>Oestrogen and androgens help the glands that make the tear film's oil and watery layers</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Levels shift in perimenopause</span><span>Tear production and quality decline, so the eyes dry out and feel gritty</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Screens make it worse</span><span>We blink less at screens, so the tear film evaporates and irritation increases</span></div>
-<div class="ig-row"><span class="ig-fill-green">Manageable</span><span>Drops, screen habits, and simple measures relieve it — and an eye check rules out other causes</span></div>
+<div class="ig-row"><span class="ig-fill-green">Manageable</span><span>Drops, screen habits, and simple measures relieve it, and an eye check rules out other causes</span></div>
 </div>
 </div>
 
@@ -36,7 +36,7 @@ Dry eye can show up in ways that seem contradictory:
 - **Tired, heavy eyes**, especially by the end of the day or after screen time.
 - **Blurred vision that clears when you blink.**
 - **Sensitivity to light.**
-- **Watery eyes** — this surprises people, but eyes can water excessively as a reflex response to being dry.
+- **Watery eyes**: this surprises people, but eyes can water excessively as a reflex response to being dry.
 - **Discomfort with contact lenses** that were previously fine.
 
 ## What Helps

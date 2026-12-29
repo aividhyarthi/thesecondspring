@@ -1,6 +1,6 @@
 ---
 title: "Is Vaginal Dryness a Sign of Perimenopause?"
-description: "Dryness, discomfort, pain during sex, burning when urinating — these are not inevitable or untreatable. Vaginal dryness is one of the most common symptoms of perimenopause, and one of the most effectively managed."
+description: "Dryness, discomfort, pain during sex, burning when urinating, these are not inevitable or untreatable. Vaginal dryness is one of the most common symptoms of perimenopause, and one of the most effectively managed."
 pubDate: 2026-06-20
 author: "Divya Krishnan"
 image: "https://images.unsplash.com/photo-1526045612212-70caf35c14df?w=1200&h=675&fit=crop&q=80"
@@ -11,11 +11,11 @@ category: "Symptoms"
 
 Yes. Vaginal dryness is one of the most common symptoms of perimenopause, affecting a significant proportion of women going through the transition and the majority of women after menopause. Unlike hot flashes, which often improve over time, vaginal dryness tends to worsen progressively without treatment.
 
-It is also one of the least discussed symptoms — particularly in India, where conversations about vulvovaginal health remain largely private — and one of the most effectively managed. There is no reason to manage this symptom alone and in silence.
+It is also one of the least discussed symptoms, particularly in India, where conversations about vulvovaginal health remain largely private, and one of the most effectively managed. There is no reason to manage this symptom alone and in silence.
 
 ## What Is Actually Happening
 
-The medical term is Genitourinary Syndrome of Menopause (GSM) — formerly called vulvovaginal atrophy. The name changed because the condition affects more than just the vagina; it affects the vulva, urethra, and bladder as well.
+The medical term is Genitourinary Syndrome of Menopause (GSM), formerly called vulvovaginal atrophy. The name changed because the condition affects more than just the vagina; it affects the vulva, urethra, and bladder as well.
 
 Oestrogen is responsible for maintaining the health of vaginal tissue. It keeps the vaginal walls thick, elastic, and well-lubricated by supporting the production of natural vaginal secretions. Oestrogen also maintains an acidic vaginal pH that protects against infection.
 
@@ -32,11 +32,11 @@ When oestrogen declines in perimenopause:
 <div class="ig">
 <div class="ig-head">What Oestrogen Loss Does to Vaginal and Urinary Tissue</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-peach">Vaginal walls thin</span><span>Tissue loses thickness and elasticity — more easily irritated, friction during sex causes pain</span></div>
-<div class="ig-row"><span class="ig-fill-peach">Lubrication decreases</span><span>Less natural moisture — dryness, discomfort, burning throughout the day</span></div>
-<div class="ig-row"><span class="ig-fill-muted">Vaginal pH rises</span><span>Protective acidic environment is lost — more frequent infections</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Vaginal walls thin</span><span>Tissue loses thickness and elasticity, more easily irritated, friction during sex causes pain</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Lubrication decreases</span><span>Less natural moisture, dryness, discomfort, burning throughout the day</span></div>
+<div class="ig-row"><span class="ig-fill-muted">Vaginal pH rises</span><span>Protective acidic environment is lost, more frequent infections</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Urethral tissue thins</span><span>Burning on urination, urgency, frequency, and recurrent UTIs</span></div>
-<div class="ig-row"><span class="ig-fill-green">Treatable at any stage</span><span>Unlike hot flashes, GSM does not improve on its own — but responds well to treatment</span></div>
+<div class="ig-row"><span class="ig-fill-green">Treatable at any stage</span><span>Unlike hot flashes, GSM does not improve on its own, but responds well to treatment</span></div>
 </div>
 </div>
 
@@ -58,11 +58,11 @@ Vaginal dryness does not just affect sex. It is a daily symptom that affects com
 
 It is important to be clear about this because many women carry shame or confusion about vaginal dryness: this is a structural change in tissue, driven entirely by the absence of oestrogen. It has nothing to do with how attracted you are to your partner, how interested you are in sex, or your emotional state.
 
-The distinction matters for two reasons. First, the treatment is hormonal — restoring oestrogen to the tissue — not psychological. Second, partners need to understand this too. Pain during sex or reduced natural lubrication in perimenopause is not a comment on the relationship.
+The distinction matters for two reasons. First, the treatment is hormonal, restoring oestrogen to the tissue, not psychological. Second, partners need to understand this too. Pain during sex or reduced natural lubrication in perimenopause is not a comment on the relationship.
 
 ## What Helps
 
-**Vaginal moisturisers.** Non-hormonal vaginal moisturisers used regularly (every 2-3 days) help restore and maintain vaginal tissue moisture over time. These are different from lubricants — they are used between sexual activity to maintain the tissue itself, not just in the moment. Look for products that are fragrance-free and pH-balanced.
+**Vaginal moisturisers.** Non-hormonal vaginal moisturisers used regularly (every 2-3 days) help restore and maintain vaginal tissue moisture over time. These are different from lubricants, they are used between sexual activity to maintain the tissue itself, not just in the moment. Look for products that are fragrance-free and pH-balanced.
 
 **Lubricants during sex.** Water-based or silicone-based lubricants used during sex significantly reduce friction and discomfort. Use generously. Avoid products containing glycerin, fragrances, or warming ingredients, which can irritate sensitive tissue.
 

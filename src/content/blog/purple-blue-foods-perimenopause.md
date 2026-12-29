@@ -1,6 +1,6 @@
 ---
 title: "Purple and Blue Foods You Should Eat During Perimenopause"
-description: "Brinjal, jamun, black grapes, purple cabbage — the deep purple and blue foods of a kitchen carry anthocyanins, powerful antioxidants that genuinely support the brain, blood vessels, and inflammation levels in perimenopause."
+description: "Brinjal, jamun, black grapes, purple cabbage, the deep purple and blue foods of a kitchen carry anthocyanins, powerful antioxidants that genuinely support the brain, blood vessels, and inflammation levels in perimenopause."
 pubDate: 2026-07-16
 author: "Priya Nair"
 image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1200&h=675&fit=crop&q=80"
@@ -33,17 +33,17 @@ Brinjal, jamun, black grapes, purple cabbage, deeply pigmented purple and blue f
 
 ## The Foods Worth Prioritising
 
-**Brinjal (baingan)** — versatile across cooking, from baingan bharta to sabzi; the skin carries much of the beneficial pigment, so leaving it on where the recipe allows preserves more of the value.
+**Brinjal (baingan)**: versatile across cooking, from baingan bharta to sabzi; the skin carries much of the beneficial pigment, so leaving it on where the recipe allows preserves more of the value.
 
-**Jamun (Indian blackberry)** — a seasonal fruit particularly worth enjoying when available, traditionally associated with health benefits and rich in anthocyanins.
+**Jamun (Indian blackberry)**: a seasonal fruit particularly worth enjoying when available, traditionally associated with health benefits and rich in anthocyanins.
 
-**Black grapes** — an easy, ready-to-eat snack, offering anthocyanins alongside hydration.
+**Black grapes**: an easy, ready-to-eat snack, offering anthocyanins alongside hydration.
 
-**Purple cabbage** — can substitute for regular cabbage in salads or light stir-fries, offering more antioxidant content for a similar dish.
+**Purple cabbage**: can substitute for regular cabbage in salads or light stir-fries, offering more antioxidant content for a similar dish.
 
-**Beetroot** (also mentioned in our red and orange guide, genuinely spanning both categories) — its deep colour comes from a related but distinct pigment group, and it supports circulation and energy in its own right.
+**Beetroot** (also mentioned in our red and orange guide, genuinely spanning both categories), its deep colour comes from a related but distinct pigment group, and it supports circulation and energy in its own right.
 
-**Black or purple rice, where available** — increasingly accessible in India, offering more antioxidant content than polished white rice, alongside the whole-grain benefits covered in our brown and whole foods guide.
+**Black or purple rice, where available**: increasingly accessible in India, offering more antioxidant content than polished white rice, alongside the whole-grain benefits covered in our brown and whole foods guide.
 
 ## How to Eat More Without It Feeling Like a Project
 

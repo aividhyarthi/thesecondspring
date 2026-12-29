@@ -1,6 +1,6 @@
 ---
 title: "Heavy Bleeding and Extreme Hunger in Perimenopause: What's Going On"
-description: "Soaking through a pad in an hour and eating like you never ate — both are happening because of the same hormonal shift. Here is what is driving each one and what actually helps."
+description: "Soaking through a pad in an hour and eating like you never ate, both are happening because of the same hormonal shift. Here is what is driving each one and what actually helps."
 pubDate: 2026-06-18
 author: "Divya Krishnan"
 image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1200&h=675&fit=crop&q=80"
@@ -17,9 +17,9 @@ You are not eating more because you have less willpower. You are not bleeding mo
 
 In a normal cycle, ovulation triggers the production of progesterone in the second half. Progesterone stabilises the uterine lining and ensures it sheds in an organised, contained way.
 
-In perimenopause, cycles often become *anovulatory* — the follicle develops, oestrogen rises, but ovulation does not always happen. No ovulation means no progesterone. Oestrogen continues to build up the uterine lining with nothing to check it. When the lining finally sheds, it has thickened beyond the usual amount — and the result is a heavier, longer, often more painful period.
+In perimenopause, cycles often become *anovulatory*, the follicle develops, oestrogen rises, but ovulation does not always happen. No ovulation means no progesterone. Oestrogen continues to build up the uterine lining with nothing to check it. When the lining finally sheds, it has thickened beyond the usual amount, and the result is a heavier, longer, often more painful period.
 
-This is called *oestrogen dominance* — not because oestrogen is necessarily abnormally high, but because it is operating without its usual progesterone balance.
+This is called *oestrogen dominance*, not because oestrogen is necessarily abnormally high, but because it is operating without its usual progesterone balance.
 
 **What heavy in perimenopause looks like:**
 - Soaking a full pad or tampon in under an hour for two or more hours in a row
@@ -31,20 +31,20 @@ This is called *oestrogen dominance* — not because oestrogen is necessarily ab
 <div class="ig">
 <div class="ig-head">Why Cycles Get Heavier</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-peach">Anovulatory cycle</span><span>No egg released — no progesterone produced in second half</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Anovulatory cycle</span><span>No egg released, no progesterone produced in second half</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Lining builds unchecked</span><span>Oestrogen thickens endometrium beyond normal limits</span></div>
-<div class="ig-row"><span class="ig-fill-peach">Delayed, heavy shed</span><span>More lining to release — heavier bleeding, more clots</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Delayed, heavy shed</span><span>More lining to release, heavier bleeding, more clots</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Iron drops</span><span>Repeated heavy periods deplete iron stores → fatigue, hunger</span></div>
 </div>
 </div>
 
 ## The Extreme Hunger Link
 
-Hunger this intense — where you eat a full meal and feel hungry again an hour later, where you wake up at 2am wanting food, where you eat something sweet and then immediately want more — is not a craving problem. It is metabolic dysregulation driven by hormones.
+Hunger this intense, where you eat a full meal and feel hungry again an hour later, where you wake up at 2am wanting food, where you eat something sweet and then immediately want more, is not a craving problem. It is metabolic dysregulation driven by hormones.
 
 **Blood sugar instability.** Oestrogen helps regulate insulin sensitivity. When it fluctuates wildly, blood sugar management becomes erratic. You can eat normally and still have glucose spikes followed by crashes that produce intense hunger signals. This is the mechanism behind that sudden desperate need for something sweet or starchy.
 
-**Iron deficiency hunger.** Repeated heavy periods deplete iron stores, sometimes significantly. Low iron causes fatigue, and the body interprets fatigue as a need for more fuel — generating persistent hunger even when caloric intake is adequate. Many women eating in a way that should be more than sufficient still feel ravenous because the issue is not calories, it is iron.
+**Iron deficiency hunger.** Repeated heavy periods deplete iron stores, sometimes significantly. Low iron causes fatigue, and the body interprets fatigue as a need for more fuel, generating persistent hunger even when caloric intake is adequate. Many women eating in a way that should be more than sufficient still feel ravenous because the issue is not calories, it is iron.
 
 **Cortisol and the stress-hunger loop.** Poor sleep from night sweats raises cortisol. Cortisol raises blood sugar. The body then overcorrects with insulin. Blood sugar crashes. Hunger spikes. You eat. The cycle repeats.
 
@@ -66,13 +66,13 @@ Hunger this intense — where you eat a full meal and feel hungry again an hour 
 
 ## What to Do About the Hunger
 
-**Protein at every meal.** Protein stabilises blood sugar more effectively than anything else. Aim for a meaningful protein source — eggs, dal, paneer, chicken, fish — at every meal, not just dinner.
+**Protein at every meal.** Protein stabilises blood sugar more effectively than anything else. Aim for a meaningful protein source, eggs, dal, paneer, chicken, fish, at every meal, not just dinner.
 
 **Do not skip breakfast.** Skipping it causes a blood sugar crash by mid-morning that then drives overeating for the rest of the day. Even something small with protein is better than nothing.
 
-**Iron-rich foods daily.** Spinach with vitamin C, ragi, black sesame seeds, rajma, liver (if you eat it). If you are significantly deficient, food alone will not correct it fast enough — ask your doctor about supplementation.
+**Iron-rich foods daily.** Spinach with vitamin C, ragi, black sesame seeds, rajma, liver (if you eat it). If you are significantly deficient, food alone will not correct it fast enough, ask your doctor about supplementation.
 
-**Reduce refined carbohydrates.** White rice, white bread, maida products — these produce rapid glucose spikes followed by crashes. Replacing even one refined carb serving per meal with a whole grain or legume significantly smooths blood sugar.
+**Reduce refined carbohydrates.** White rice, white bread, maida products, these produce rapid glucose spikes followed by crashes. Replacing even one refined carb serving per meal with a whole grain or legume significantly smooths blood sugar.
 
 **Eat before you become desperate.** Waiting until you are very hungry in perimenopause produces more extreme hunger and worse food choices. Regular, timed eating (every 3–4 hours) is more effective than trying to suppress hunger through willpower.
 
@@ -82,8 +82,8 @@ See your doctor or gynaecologist if:
 - You are soaking a pad or tampon in under an hour for two or more consecutive hours
 - You are passing large clots regularly
 - Bleeding is lasting more than 8–9 days
-- You are too tired to function — get a full blood count to check for anaemia
-- Hunger is constant regardless of how much you eat — ask for a fasting blood glucose and insulin test
+- You are too tired to function, get a full blood count to check for anaemia
+- Hunger is constant regardless of how much you eat, ask for a fasting blood glucose and insulin test
 
 Do not normalise flooding periods as "just perimenopause." That level of blood loss has consequences and there are effective treatments.
 

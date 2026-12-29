@@ -45,12 +45,12 @@ export const GET: APIRoute = async ({ params }) => {
   if (pageNum > 1) lines.push(`Previous page: ${SITE_URL}/llms-full-${pageNum - 1}.txt`);
   if (pageNum < totalPages) lines.push(`Next page: ${SITE_URL}/llms-full-${pageNum + 1}.txt`);
   lines.push('');
-  lines.push('Each entry: [Programme] Title — canonical URL — Markdown twin — publish date');
+  lines.push('Each entry: [Programme] Title, canonical URL, Markdown twin, publish date');
   lines.push('');
 
   for (const post of slice) {
     lines.push(
-      `- [${post.vertical.name}] ${post.title} — ${post.url} — ${post.mdUrl} — ${formatDate(post.pubDate)}`,
+      `- [${post.vertical.name}] ${post.title}, ${post.url}, ${post.mdUrl}, ${formatDate(post.pubDate)}`,
     );
   }
 

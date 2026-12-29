@@ -1,6 +1,6 @@
 ---
 title: "Metallic Taste, Burning Mouth and Bleeding Gums in Perimenopause"
-description: "A metallic taste, a burning tongue, dry mouth, or gums that suddenly bleed are not always about oral hygiene. Oestrogen affects your mouth too — here is the hormonal link and what helps."
+description: "A metallic taste, a burning tongue, dry mouth, or gums that suddenly bleed are not always about oral hygiene. Oestrogen affects your mouth too, here is the hormonal link and what helps."
 pubDate: 2026-07-01
 author: "Ananya Rao"
 image: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=1200&h=675&fit=crop&q=80"
@@ -11,7 +11,7 @@ category: "Symptoms"
 
 **The myth:** A sudden metallic taste, burning tongue, or bleeding gums means your oral hygiene has slipped and it is your fault.
 
-**The reality:** Your mouth is a hormonally sensitive place. Oestrogen receptors sit in the salivary glands, gums, and the lining of the mouth. When oestrogen falls in perimenopause, the mouth can dry out, the tissue thins, the oral environment shifts, and the result can be **burning mouth sensations, a metallic or altered taste, and gums that bleed more easily** — even when your brushing has not changed at all.
+**The reality:** Your mouth is a hormonally sensitive place. Oestrogen receptors sit in the salivary glands, gums, and the lining of the mouth. When oestrogen falls in perimenopause, the mouth can dry out, the tissue thins, the oral environment shifts, and the result can be **burning mouth sensations, a metallic or altered taste, and gums that bleed more easily**: even when your brushing has not changed at all.
 
 This is a genuinely surprising symptom cluster, and one many women never connect to their hormones.
 
@@ -21,19 +21,19 @@ Oestrogen supports the mouth in several ways: it helps maintain saliva productio
 
 **The mouth dries out.** Reduced saliva (a dry mouth, medically called xerostomia) is one of the most common oral changes. Saliva protects teeth and gums and helps you taste normally, so less of it causes several knock-on problems.
 
-**The tissue thins and becomes sensitive.** The lining of the mouth and the gums become thinner and more fragile, more easily irritated, and more prone to a burning or scalded feeling — this is **burning mouth syndrome**, often felt on the tongue, lips, or roof of the mouth.
+**The tissue thins and becomes sensitive.** The lining of the mouth and the gums become thinner and more fragile, more easily irritated, and more prone to a burning or scalded feeling, this is **burning mouth syndrome**, often felt on the tongue, lips, or roof of the mouth.
 
-**Taste changes.** With less saliva and altered nerve signalling, taste can change — a persistent **metallic, bitter, or salty taste**, or food simply tasting different.
+**Taste changes.** With less saliva and altered nerve signalling, taste can change, a persistent **metallic, bitter, or salty taste**, or food simply tasting different.
 
-**Gums bleed more easily.** Thinner gum tissue with altered blood flow, plus a drier mouth that allows bacteria to build up more easily, means gums can become inflamed and bleed — sometimes despite unchanged brushing habits.
+**Gums bleed more easily.** Thinner gum tissue with altered blood flow, plus a drier mouth that allows bacteria to build up more easily, means gums can become inflamed and bleed, sometimes despite unchanged brushing habits.
 
 <div class="ig">
 <div class="ig-head">Why Your Mouth Changes in Perimenopause</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-peach">Less saliva</span><span>Oestrogen supports saliva — as it falls, the mouth dries out, affecting taste and gum protection</span></div>
-<div class="ig-row"><span class="ig-fill-peach">Thinner tissue</span><span>Gums and mouth lining become fragile — burning sensations and easier bleeding</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Less saliva</span><span>Oestrogen supports saliva, as it falls, the mouth dries out, affecting taste and gum protection</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Thinner tissue</span><span>Gums and mouth lining become fragile, burning sensations and easier bleeding</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Altered taste</span><span>A metallic, bitter, or salty taste from reduced saliva and changed nerve signalling</span></div>
-<div class="ig-row"><span class="ig-fill-green">Not a hygiene failure</span><span>These are hormone-driven changes — manageable, and not your fault</span></div>
+<div class="ig-row"><span class="ig-fill-green">Not a hygiene failure</span><span>These are hormone-driven changes, manageable, and not your fault</span></div>
 </div>
 </div>
 
@@ -47,7 +47,7 @@ Oestrogen supports the mouth in several ways: it helps maintain saliva productio
 
 **Stay hydrated and watch triggers.** Caffeine and alcohol are drying. Stress can worsen burning mouth sensations too.
 
-**See your dentist.** Regular dental visits matter more during perimenopause, not less — partly because the same hormonal changes can quietly affect the bone that supports the teeth. Tell your dentist about the dryness, burning, or bleeding so they can help and monitor your gum health.
+**See your dentist.** Regular dental visits matter more during perimenopause, not less, partly because the same hormonal changes can quietly affect the bone that supports the teeth. Tell your dentist about the dryness, burning, or bleeding so they can help and monitor your gum health.
 
 **Consider the hormonal angle.** For some women, oral symptoms ease alongside other symptoms when treated with HRT. Worth mentioning to your gynaecologist if these are troubling you.
 
@@ -58,13 +58,13 @@ Oestrogen supports the mouth in several ways: it helps maintain saliva productio
 **See a doctor promptly** if you have:
 
 - A **metallic taste with other symptoms** such as unusual fatigue, or if you are pregnant or it could be a medication side effect.
-- **Any mouth ulcer, sore, red or white patch, or lump that does not heal within two to three weeks** — this always needs checking to rule out other causes.
+- **Any mouth ulcer, sore, red or white patch, or lump that does not heal within two to three weeks**: this always needs checking to rule out other causes.
 - **Numbness in the mouth or face**, difficulty swallowing, or unexplained weight loss.
 - Bleeding gums with **easy bruising or bleeding elsewhere**, which should be assessed.
 
 A metallic taste and burning mouth can also be linked to nutritional deficiencies (such as iron, vitamin B12, or zinc), certain medications, and other conditions, so persistent symptoms deserve a proper look rather than being brushed off as "just hormones."
 
-Your mouth is part of your hormonal body. If it has changed in these strange ways, it is not a failure of hygiene — it is oestrogen, and there is plenty that helps.
+Your mouth is part of your hormonal body. If it has changed in these strange ways, it is not a failure of hygiene, it is oestrogen, and there is plenty that helps.
 
 ---
 

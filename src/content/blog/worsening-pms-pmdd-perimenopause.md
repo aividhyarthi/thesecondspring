@@ -1,6 +1,6 @@
 ---
 title: "Why Your PMS Is Getting Worse in Perimenopause (and What PMDD Is)"
-description: "If your premenstrual symptoms have become far more intense in your 40s — worse mood, deeper lows, more physical symptoms — perimenopause is very likely why. Here is what is happening, what PMDD is, and what helps."
+description: "If your premenstrual symptoms have become far more intense in your 40s, worse mood, deeper lows, more physical symptoms, perimenopause is very likely why. Here is what is happening, what PMDD is, and what helps."
 pubDate: 2026-07-08
 author: "Priya Nair"
 image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1200&h=675&fit=crop&q=80"

@@ -9,11 +9,11 @@ tags: ["perimenopause", "spotting", "irregular periods", "bleeding", "symptoms",
 readTime: "8 min read"
 ---
 
-Yes — spotting between periods is one of the most common manifestations of perimenopause, affecting the majority of women during this transition. It is caused by a fundamental shift in how the menstrual cycle works when ovulation becomes unreliable, and it can range from barely noticeable brown discharge to light mid-cycle bleeding. For most women, it is benign. But understanding the difference between normal perimenopausal spotting and patterns that need investigation is important — and this distinction is frequently not explained clearly.
+Yes, spotting between periods is one of the most common manifestations of perimenopause, affecting the majority of women during this transition. It is caused by a fundamental shift in how the menstrual cycle works when ovulation becomes unreliable, and it can range from barely noticeable brown discharge to light mid-cycle bleeding. For most women, it is benign. But understanding the difference between normal perimenopausal spotting and patterns that need investigation is important, and this distinction is frequently not explained clearly.
 
 ---
 
-## How the normal menstrual cycle works — and why perimenopause disrupts it
+## How the normal menstrual cycle works, and why perimenopause disrupts it
 
 To understand spotting, it helps to understand what perimenopause does to the cycle at a biological level.
 
@@ -45,9 +45,9 @@ To understand spotting, it helps to understand what perimenopause does to the cy
   </div>
 </div>
 
-A normal menstrual cycle depends on ovulation. When you ovulate, the follicle that released the egg collapses into a structure called the **corpus luteum**, which produces progesterone for roughly 12–14 days. Progesterone stabilises and matures the uterine lining, holding it together until the end of the cycle when a drop in both oestrogen and progesterone triggers a clean, organised shed — your period.
+A normal menstrual cycle depends on ovulation. When you ovulate, the follicle that released the egg collapses into a structure called the **corpus luteum**, which produces progesterone for roughly 12–14 days. Progesterone stabilises and matures the uterine lining, holding it together until the end of the cycle when a drop in both oestrogen and progesterone triggers a clean, organised shed, your period.
 
-In perimenopause, **anovulatory cycles** — cycles where ovulation does not occur — become increasingly frequent. Without ovulation, there is no corpus luteum and therefore **no progesterone production**. Oestrogen continues to stimulate the growth of the uterine lining, but without progesterone to stabilise it, the lining becomes thick, fragile, and unstable. It cannot hold together and begins to shed in pieces at unpredictable times. This irregular, partial shedding of the uterine lining is spotting.
+In perimenopause, **anovulatory cycles**: cycles where ovulation does not occur, become increasingly frequent. Without ovulation, there is no corpus luteum and therefore **no progesterone production**. Oestrogen continues to stimulate the growth of the uterine lining, but without progesterone to stabilise it, the lining becomes thick, fragile, and unstable. It cannot hold together and begins to shed in pieces at unpredictable times. This irregular, partial shedding of the uterine lining is spotting.
 
 ---
 
@@ -55,12 +55,12 @@ In perimenopause, **anovulatory cycles** — cycles where ovulation does not occ
 
 The pattern of spotting in perimenopause varies considerably between women, but common presentations include:
 
-- **Brown or dark discharge between periods** — old blood that has oxidised before being expelled
-- **Pink or light red spotting mid-cycle** — fresh but light bleeding outside of a period
+- **Brown or dark discharge between periods**: old blood that has oxidised before being expelled
+- **Pink or light red spotting mid-cycle**: fresh but light bleeding outside of a period
 - **Very short periods** of 1–2 days that start and stop quickly
-- **Breakthrough bleeding** — bleeding that occurs at an unexpected point in the cycle
-- **Periods followed closely by spotting** — a period ending and then light bleeding resuming within days
-- **Spotting after exercise or exertion** — usually benign in the context of perimenopause but worth mentioning to a doctor
+- **Breakthrough bleeding**: bleeding that occurs at an unexpected point in the cycle
+- **Periods followed closely by spotting**: a period ending and then light bleeding resuming within days
+- **Spotting after exercise or exertion**: usually benign in the context of perimenopause but worth mentioning to a doctor
 
 There is no single pattern. In perimenopause, irregular *is* the pattern.
 
@@ -80,15 +80,15 @@ Not all anovulatory cycles cause the same bleeding pattern. What happens depends
       </div>
       <div class="ig-step">
         <div class="ig-step-num">2</div>
-        <div class="ig-step-text"><strong>The lining becomes unstable.</strong> Thin blood vessels in the lining rupture spontaneously — causing spotting or breakthrough bleeding at random points.</div>
+        <div class="ig-step-text"><strong>The lining becomes unstable.</strong> Thin blood vessels in the lining rupture spontaneously, causing spotting or breakthrough bleeding at random points.</div>
       </div>
       <div class="ig-step">
         <div class="ig-step-num">3</div>
-        <div class="ig-step-text"><strong>Eventually the lining sheds.</strong> Either oestrogen drops (triggering a withdrawal bleed) or the lining becomes too thick to sustain — resulting in heavy, prolonged, or unpredictable bleeding.</div>
+        <div class="ig-step-text"><strong>Eventually the lining sheds.</strong> Either oestrogen drops (triggering a withdrawal bleed) or the lining becomes too thick to sustain, resulting in heavy, prolonged, or unpredictable bleeding.</div>
       </div>
       <div class="ig-step">
         <div class="ig-step-num">4</div>
-        <div class="ig-step-text"><strong>The cycle repeats unpredictably.</strong> Multiple anovulatory cycles in a row can lead to a very thickened lining, heavy shedding, and then spotting again — an irregular pattern that continues throughout perimenopause.</div>
+        <div class="ig-step-text"><strong>The cycle repeats unpredictably.</strong> Multiple anovulatory cycles in a row can lead to a very thickened lining, heavy shedding, and then spotting again, an irregular pattern that continues throughout perimenopause.</div>
       </div>
     </div>
   </div>
@@ -106,9 +106,9 @@ Not all spotting during perimenopause is simply anovulatory. A gynaecologist wil
 
 **Endometrial hyperplasia:** When the uterine lining becomes excessively thick due to prolonged exposure to unopposed oestrogen (without progesterone), it is called endometrial hyperplasia. This is worth investigating because, while usually benign, certain subtypes carry a small risk of developing into uterine cancer. It is identified by ultrasound and confirmed by biopsy.
 
-**Thyroid dysfunction:** The thyroid is directly affected by perimenopause and disruptions to thyroid function — both under- and over-active — cause menstrual irregularity and spotting. Very common in women in their 40s and frequently missed.
+**Thyroid dysfunction:** The thyroid is directly affected by perimenopause and disruptions to thyroid function, both under- and over-active, cause menstrual irregularity and spotting. Very common in women in their 40s and frequently missed.
 
-**Cervical changes:** Though less common, cervical causes of bleeding — including infection, erosion, or in rare cases, cervical pathology — should be ruled out. A cervical smear and pelvic examination are part of this assessment.
+**Cervical changes:** Though less common, cervical causes of bleeding, including infection, erosion, or in rare cases, cervical pathology, should be ruled out. A cervical smear and pelvic examination are part of this assessment.
 
 ---
 
@@ -119,7 +119,7 @@ Not all spotting during perimenopause is simply anovulatory. A gynaecologist wil
   <div class="ig-body">
     <div class="ig-cols">
       <div class="ig-col">
-        <p class="ig-col-title green">Likely Normal — Monitor</p>
+        <p class="ig-col-title green">Likely Normal, Monitor</p>
         <ul>
           <li>Light spotting between otherwise irregular periods</li>
           <li>Brown discharge before or after a period</li>
@@ -138,7 +138,7 @@ Not all spotting during perimenopause is simply anovulatory. A gynaecologist wil
         </ul>
       </div>
     </div>
-    <p class="ig-caption">Post-menopausal bleeding — any bleeding after 12 months without a period — always requires investigation regardless of cause.</p>
+    <p class="ig-caption">Post-menopausal bleeding, any bleeding after 12 months without a period, always requires investigation regardless of cause.</p>
   </div>
 </div>
 
@@ -146,7 +146,7 @@ Not all spotting during perimenopause is simply anovulatory. A gynaecologist wil
 
 ## Everyday life
 
-In many households, heavy or irregular periods are normalised across generations — assumed to be hereditary, or "just how things are." Women frequently delay seeking help for significant bleeding changes for years. This is a problem because some causes of abnormal perimenopausal bleeding — while usually benign — are much more easily managed when identified early.
+In many households, heavy or irregular periods are normalised across generations, assumed to be hereditary, or "just how things are." Women frequently delay seeking help for significant bleeding changes for years. This is a problem because some causes of abnormal perimenopausal bleeding, while usually benign, are much more easily managed when identified early.
 
 If your periods have changed significantly in your 40s, a pelvic ultrasound and a conversation with a gynaecologist is a straightforward and entirely appropriate response. It is not an overreaction. It is exactly what the symptoms warrant.
 
@@ -158,7 +158,7 @@ If you want to understand your symptoms further first, [take our free symptom ch
 
 ### Is spotting between periods a sign of perimenopause?
 
-Yes — it is one of the most common early signs. Spotting between periods is caused by anovulatory cycles, in which no progesterone is produced to stabilise the uterine lining, causing it to shed irregularly.
+Yes, it is one of the most common early signs. Spotting between periods is caused by anovulatory cycles, in which no progesterone is produced to stabilise the uterine lining, causing it to shed irregularly.
 
 ### How long does irregular bleeding last in perimenopause?
 

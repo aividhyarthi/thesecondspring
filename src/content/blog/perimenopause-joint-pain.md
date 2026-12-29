@@ -1,6 +1,6 @@
 ---
 title: "Can Perimenopause Cause Joint Pain?"
-description: "Knees that ache getting up from the floor, stiff fingers in the morning, hips that hurt after a walk — perimenopause has a direct and documented connection to joint pain that most women are never told about."
+description: "Knees that ache getting up from the floor, stiff fingers in the morning, hips that hurt after a walk, perimenopause has a direct and documented connection to joint pain that most women are never told about."
 pubDate: 2026-06-19
 author: "Sunita Reddy"
 image: "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=1200&h=675&fit=crop&q=80"
@@ -13,7 +13,7 @@ You are getting up from sitting on the floor and your knees announce it loudly. 
 
 It might not be arthritis. It is very possibly perimenopause.
 
-Joint pain — medically called arthralgia — is one of the most under-recognised symptoms of perimenopause. It affects roughly half of women going through the transition and is almost never mentioned in the standard list of perimenopause symptoms that women are handed.
+Joint pain, medically called arthralgia, is one of the most under-recognised symptoms of perimenopause. It affects roughly half of women going through the transition and is almost never mentioned in the standard list of perimenopause symptoms that women are handed.
 
 ## The Oestrogen-Joint Connection
 
@@ -33,7 +33,7 @@ When oestrogen begins to fluctuate and decline in perimenopause, several things 
 <div class="ig-head">How Oestrogen Decline Affects Joints</div>
 <div class="ig-body">
 <div class="ig-row"><span class="ig-fill-peach">Oestrogen falls</span><span>Anti-inflammatory effect on joints is reduced</span></div>
-<div class="ig-row"><span class="ig-fill-peach">Synovial fluid reduces</span><span>Less lubrication inside the joint — stiffness and friction increase</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Synovial fluid reduces</span><span>Less lubrication inside the joint, stiffness and friction increase</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Cartilage support decreases</span><span>Cushioning between bones thins more quickly</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Muscle mass declines</span><span>Less surrounding muscle means more direct load on joint structures</span></div>
 <div class="ig-row"><span class="ig-fill-green">HRT evidence</span><span>Oestrogen therapy is associated with reduced joint pain and lower risk of osteoarthritis progression</span></div>
@@ -44,15 +44,15 @@ When oestrogen begins to fluctuate and decline in perimenopause, several things 
 
 Perimenopause joint pain tends to affect:
 
-**Knees** — particularly on the inner side, and often worse going down stairs, sitting for long periods, or getting up from the floor.
+**Knees**: particularly on the inner side, and often worse going down stairs, sitting for long periods, or getting up from the floor.
 
-**Hands and fingers** — morning stiffness and aching, sometimes with mild swelling around the knuckles. This can be mistaken for early rheumatoid arthritis.
+**Hands and fingers**: morning stiffness and aching, sometimes with mild swelling around the knuckles. This can be mistaken for early rheumatoid arthritis.
 
-**Hips** — a deep, dull ache that can disturb sleep, especially when lying on one side.
+**Hips**: a deep, dull ache that can disturb sleep, especially when lying on one side.
 
-**Lower back** — the sacroiliac joints are particularly sensitive to oestrogen changes, and many women experience worsening back stiffness in perimenopause.
+**Lower back**: the sacroiliac joints are particularly sensitive to oestrogen changes, and many women experience worsening back stiffness in perimenopause.
 
-**Jaw** — less commonly discussed but the temporomandibular joint (TMJ) has oestrogen receptors. Jaw clicking, jaw pain, and teeth-clenching can all intensify in perimenopause.
+**Jaw**: less commonly discussed but the temporomandibular joint (TMJ) has oestrogen receptors. Jaw clicking, jaw pain, and teeth-clenching can all intensify in perimenopause.
 
 ## Is It Perimenopause or Arthritis?
 
@@ -63,24 +63,24 @@ Clues that point toward perimenopause arthralgia rather than osteoarthritis or r
 - Pain in multiple joints rather than a single joint with progressive damage
 - Pain that fluctuates with your cycle or hormonal state rather than steadily worsening
 - No significant joint deformity or swelling visible on imaging
-- Onset coinciding with other perimenopause symptoms — irregular periods, hot flashes, sleep changes
+- Onset coinciding with other perimenopause symptoms, irregular periods, hot flashes, sleep changes
 - Improvement in months with HRT or after hormonal stabilisation
 
 However, perimenopause and osteoarthritis can and do coexist. Perimenopause accelerates osteoarthritis in women who are already developing it. The hormonal change does not cause the arthritis but removes a layer of protection.
 
-If you have joint pain, see your doctor. Ask for an inflammatory marker blood test (ESR, CRP), a rheumatoid factor test, and imaging of the most affected joints. This establishes a baseline and rules out other causes. Do not skip this step just because you are in perimenopause — both can be true simultaneously.
+If you have joint pain, see your doctor. Ask for an inflammatory marker blood test (ESR, CRP), a rheumatoid factor test, and imaging of the most affected joints. This establishes a baseline and rules out other causes. Do not skip this step just because you are in perimenopause, both can be true simultaneously.
 
 ## What Actually Helps
 
 **Strength training.** The most important intervention. Building muscle around the joint reduces the load on the joint itself. Start with bodyweight exercises or resistance bands if the joint is already painful. Work with a physiotherapist if you are unsure where to begin.
 
-**Anti-inflammatory diet.** Reduce refined carbohydrates, processed foods, and vegetable oils. Increase omega-3 sources: flaxseed, walnuts, fatty fish. Turmeric with black pepper has reasonable evidence for joint inflammation — add it to food rather than taking high-dose supplements without guidance.
+**Anti-inflammatory diet.** Reduce refined carbohydrates, processed foods, and vegetable oils. Increase omega-3 sources: flaxseed, walnuts, fatty fish. Turmeric with black pepper has reasonable evidence for joint inflammation, add it to food rather than taking high-dose supplements without guidance.
 
 **Fix your sleep.** Poor sleep dramatically increases inflammation throughout the body, including joints. Treating the sleep aspect of perimenopause often reduces joint pain as a secondary benefit.
 
 **Maintain a healthy weight.** Each kilogram of body weight adds approximately four kilograms of force on the knee joint. In perimenopause when weight gain tends toward the abdomen, the joint load impact is significant.
 
-**Stay moving.** Rest feels logical when joints hurt, but rest accelerates deconditioning and worsens stiffness. Gentle movement — walking, swimming, cycling — maintains joint lubrication and reduces inflammation without impact loading.
+**Stay moving.** Rest feels logical when joints hurt, but rest accelerates deconditioning and worsens stiffness. Gentle movement, walking, swimming, cycling, maintains joint lubrication and reduces inflammation without impact loading.
 
 **HRT.** The evidence for oestrogen's protective effect on joints is substantial. Many women report significant reduction in joint pain within weeks of starting HRT. This is one of the least-discussed but most compelling non-reproductive reasons to consider hormonal management. Discuss with your gynaecologist.
 

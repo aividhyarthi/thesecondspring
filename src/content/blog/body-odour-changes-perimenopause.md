@@ -29,7 +29,7 @@ Several hormone-driven changes combine to alter body odour in perimenopause:
 <div class="ig-row"><span class="ig-fill-peach">More flush and stress sweat</span><span>Hot flashes and anxiety trigger the richer sweat glands, whose sweat smells stronger once bacteria act on it</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Hormone balance shifts</span><span>Falling oestrogen and relatively stronger androgens change skin and sweat chemistry</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Skin bacteria change</span><span>The bacteria that create odour from sweat shift, altering the resulting smell</span></div>
-<div class="ig-row"><span class="ig-fill-green">Manageable</span><span>Managing flashes, stress, and simple skin habits all help — this is not a hygiene failure</span></div>
+<div class="ig-row"><span class="ig-fill-green">Manageable</span><span>Managing flashes, stress, and simple skin habits all help, this is not a hygiene failure</span></div>
 </div>
 </div>
 

@@ -1,6 +1,6 @@
 ---
 title: "Perimenopause Brain Fog or Early Dementia? How to Tell the Difference"
-description: "Forgetting words, losing your train of thought, walking into a room and forgetting why — perimenopause brain fog can feel frighteningly like the early signs of dementia. Here is how to tell them apart, and why the distinction matters."
+description: "Forgetting words, losing your train of thought, walking into a room and forgetting why, perimenopause brain fog can feel frighteningly like the early signs of dementia. Here is how to tell them apart, and why the distinction matters."
 pubDate: 2026-07-09
 author: "Sunita Reddy"
 image: "https://images.unsplash.com/photo-1587614382346-4ec70e388b28?w=1200&h=675&fit=crop&q=80"
@@ -20,8 +20,8 @@ This is real, and disruptive, but it is a temporary, hormone-driven change, not 
 <div class="ig">
 <div class="ig-head">Perimenopause Brain Fog vs Dementia</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-green">Fluctuates</span><span>Perimenopause fog is worse some days or weeks, better on others — it comes and goes</span></div>
-<div class="ig-row"><span class="ig-fill-green">You notice it yourself</span><span>You are aware of the lapses and often frustrated by them — insight is preserved</span></div>
+<div class="ig-row"><span class="ig-fill-green">Fluctuates</span><span>Perimenopause fog is worse some days or weeks, better on others, it comes and goes</span></div>
+<div class="ig-row"><span class="ig-fill-green">You notice it yourself</span><span>You are aware of the lapses and often frustrated by them, insight is preserved</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Dementia is progressive</span><span>It steadily worsens over months and years rather than fluctuating</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Affects daily function</span><span>Dementia increasingly interferes with familiar tasks, judgement, and orientation, not just word-finding</span></div>
 </div>

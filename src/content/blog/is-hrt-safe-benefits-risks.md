@@ -1,6 +1,6 @@
 ---
 title: "Is HRT Safe? Benefits, Risks, and How to Decide"
-description: "Hormone replacement therapy is one of the most effective treatments for perimenopause symptoms — and one of the most misunderstood. Here is an honest, balanced look at the benefits, the risks, and how to make the decision that is right for you."
+description: "Hormone replacement therapy is one of the most effective treatments for perimenopause symptoms, and one of the most misunderstood. Here is an honest, balanced look at the benefits, the risks, and how to make the decision that is right for you."
 pubDate: 2026-07-07
 author: "Meera Pillai"
 image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200&h=675&fit=crop&q=80"
@@ -9,7 +9,7 @@ tags: ["understanding", "HRT", "hormones", "treatment"]
 category: "Understanding"
 ---
 
-Few topics in women's health are as clouded by fear and confusion as hormone replacement therapy. Many women who could benefit avoid it because of frightening headlines they half-remember; others are unsure whether it is safe for them at all. The honest answer is that HRT is, for most women who start it around the time of menopause, both effective and reasonably safe — but it is an individual decision, and the details matter.
+Few topics in women's health are as clouded by fear and confusion as hormone replacement therapy. Many women who could benefit avoid it because of frightening headlines they half-remember; others are unsure whether it is safe for them at all. The honest answer is that HRT is, for most women who start it around the time of menopause, both effective and reasonably safe, but it is an individual decision, and the details matter.
 
 This is not medical advice or a recommendation for or against. It is a balanced explanation to help you have a better conversation with your doctor.
 
@@ -32,12 +32,12 @@ For the right woman, the benefits are significant and well established:
 **Timing matters for heart health.** Started around the time of menopause (generally under 60 or within 10 years of the last period), HRT is not thought to harm the heart and may offer some benefit; started much later, the picture is different.
 
 <div class="ig">
-<div class="ig-head">Weighing HRT — The Balanced Picture</div>
+<div class="ig-head">Weighing HRT, The Balanced Picture</div>
 <div class="ig-body">
 <div class="ig-row"><span class="ig-fill-green">Strong benefits</span><span>Best treatment for hot flashes, sleep, and vaginal symptoms; protects bone</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Small risks</span><span>Slightly raised risk of certain conditions, varying by type, dose, and your health history</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Timing matters</span><span>Generally safest started around menopause, under 60 or within 10 years of your last period</span></div>
-<div class="ig-row"><span class="ig-fill-green">Individual decision</span><span>The right answer depends on your symptoms, health, and preferences — decided with your doctor</span></div>
+<div class="ig-row"><span class="ig-fill-green">Individual decision</span><span>The right answer depends on your symptoms, health, and preferences, decided with your doctor</span></div>
 </div>
 </div>
 

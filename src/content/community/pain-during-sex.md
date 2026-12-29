@@ -9,7 +9,7 @@ replies:
   - name: Deepa S.
     text: "I was too embarrassed to bring this up for almost two years, and I suffered unnecessarily for all of that time. When I finally told my gynaecologist, she prescribed a vaginal oestrogen pessary and explained that this was one of the most common things she treated. Within six weeks the difference was significant. I only wish I had asked sooner."
   - name: Kavya
-    text: "My gynaecologist was completely matter-of-fact — said she hears this every week and wished more women asked earlier. The cream she prescribed worked within a few weeks. What helped most was her saying it is a common, treatable condition. I had been treating it like a personal failure."
+    text: "My gynaecologist was completely matter-of-fact, said she hears this every week and wished more women asked earlier. The cream she prescribed worked within a few weeks. What helped most was her saying it is a common, treatable condition. I had been treating it like a personal failure."
 relatedJournals:
   - title: "Sexual Wellness Guide"
     href: /guide/sexual-wellness
@@ -20,9 +20,9 @@ date: 2026-05-01
 image: "https://images.unsplash.com/photo-1584017911766-d451b3d0e843?w=1200&h=675&fit=crop&q=80"
 ---
 
-Painful sex during perimenopause and menopause has a medical name — genitourinary syndrome of menopause (GSM) — and it is extremely common. It is also very treatable. You do not have to live with it, and you do not have to keep avoiding intimacy.
+Painful sex during perimenopause and menopause has a medical name, genitourinary syndrome of menopause (GSM), and it is extremely common. It is also very treatable. You do not have to live with it, and you do not have to keep avoiding intimacy.
 
-What is happening: falling oestrogen causes the vaginal and vulvar tissues to thin, lose elasticity, and produce less natural lubrication. The vaginal pH also shifts, making tissues more easily irritated. Sex that was comfortable before becomes painful — sometimes sharply so — and avoidance is a completely natural response to pain.
+What is happening: falling oestrogen causes the vaginal and vulvar tissues to thin, lose elasticity, and produce less natural lubrication. The vaginal pH also shifts, making tissues more easily irritated. Sex that was comfortable before becomes painful, sometimes sharply so, and avoidance is a completely natural response to pain.
 
 This is a physical, medical condition. It does not mean your relationship has a problem. It does not mean you are no longer attracted to your husband. It means your body's hormonal environment has changed in a way that affects tissue health.
 

@@ -9,7 +9,7 @@ tags: ["symptoms", "vulvar irritation", "itching", "GSM", "vaginal dryness"]
 category: "Symptoms"
 ---
 
-Persistent itching or irritation of the vulva — the external genital area — is one of the most uncomfortable and least talked-about symptoms of perimenopause and menopause. Many women assume it must be an infection, treat it repeatedly as one, and are puzzled when it keeps coming back. Often, the real cause is falling oestrogen thinning and drying the delicate vulvar skin.
+Persistent itching or irritation of the vulva, the external genital area, is one of the most uncomfortable and least talked-about symptoms of perimenopause and menopause. Many women assume it must be an infection, treat it repeatedly as one, and are puzzled when it keeps coming back. Often, the real cause is falling oestrogen thinning and drying the delicate vulvar skin.
 
 It is a genuinely distressing symptom, and it is very treatable once the cause is correctly identified. Here is how to understand it.
 
@@ -20,19 +20,19 @@ The vulva and the tissue around the vaginal opening are rich in oestrogen recept
 As oestrogen declines:
 
 - The vulvar skin **thins** and becomes more fragile and more easily irritated.
-- It becomes **drier**, and dry skin itches — the same way dry skin anywhere on the body does.
+- It becomes **drier**, and dry skin itches, the same way dry skin anywhere on the body does.
 - The protective environment shifts, making the area **more reactive** to soaps, fabrics, sweat, and friction that never used to bother you.
 - Tiny cracks or splits in the thinned skin can appear, causing soreness and stinging.
 
-This is part of the same broad change as vaginal dryness — the umbrella term is Genitourinary Syndrome of Menopause (GSM) — but the itching and irritation of the external skin is a distinct, and distinctly annoying, part of it.
+This is part of the same broad change as vaginal dryness, the umbrella term is Genitourinary Syndrome of Menopause (GSM), but the itching and irritation of the external skin is a distinct, and distinctly annoying, part of it.
 
 <div class="ig">
 <div class="ig-head">Why Vulvar Itching Happens in Menopause</div>
 <div class="ig-body">
 <div class="ig-row"><span class="ig-fill-peach">Skin thins</span><span>Falling oestrogen makes the vulvar skin fragile and easily irritated</span></div>
-<div class="ig-row"><span class="ig-fill-peach">Skin dries</span><span>Dry, thinned skin itches — the same way dry skin does anywhere on the body</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Skin dries</span><span>Dry, thinned skin itches, the same way dry skin does anywhere on the body</span></div>
 <div class="ig-row"><span class="ig-fill-muted">More reactive</span><span>Soaps, fragranced products, tight fabrics, and sweat now cause irritation they did not before</span></div>
-<div class="ig-row"><span class="ig-fill-green">Treatable</span><span>Simple changes plus local oestrogen soothe it — once it is correctly identified</span></div>
+<div class="ig-row"><span class="ig-fill-green">Treatable</span><span>Simple changes plus local oestrogen soothe it, once it is correctly identified</span></div>
 </div>
 </div>
 
@@ -58,7 +58,7 @@ Persistent vulvar itching that does not settle should always be examined by a do
 
 ## What Soothes It
 
-**Stop all soap and fragranced products** in the area — this alone resolves a surprising amount of irritation. Wash with water only, or a plain, fragrance-free emollient. No wipes, no scented washes, no antiseptics.
+**Stop all soap and fragranced products** in the area, this alone resolves a surprising amount of irritation. Wash with water only, or a plain, fragrance-free emollient. No wipes, no scented washes, no antiseptics.
 
 **Use a plain emollient or fragrance-free moisturiser** on the vulval skin to relieve dryness, much as you would soothe dry skin elsewhere.
 
@@ -66,13 +66,13 @@ Persistent vulvar itching that does not settle should always be examined by a do
 
 **Vaginal moisturisers** designed for the area help with the underlying dryness.
 
-**Local vaginal oestrogen** is the most effective treatment when the cause is hormonal. By restoring the skin and tissue, it addresses the root of the itching rather than just calming the surface. It needs a prescription — ask your gynaecologist.
+**Local vaginal oestrogen** is the most effective treatment when the cause is hormonal. By restoring the skin and tissue, it addresses the root of the itching rather than just calming the surface. It needs a prescription, ask your gynaecologist.
 
 **Avoid scratching** where you can, as it further damages the fragile skin and worsens the cycle.
 
 ## When to See a Doctor
 
-**Routine appointment** if the itching is persistent, keeps returning, or is not helped by stopping soaps and using a plain emollient — particularly if you have been treated repeatedly for "infections" that come back. Ask specifically about GSM and local oestrogen.
+**Routine appointment** if the itching is persistent, keeps returning, or is not helped by stopping soaps and using a plain emollient, particularly if you have been treated repeatedly for "infections" that come back. Ask specifically about GSM and local oestrogen.
 
 **Promptly** if you notice pale, white, or thickened patches of skin, any sore, lump, ulcer, or bleeding, or skin changes that are getting worse. These need examination to rule out conditions such as lichen sclerosus or, rarely, other changes that are treatable but should not be ignored.
 

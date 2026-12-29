@@ -23,7 +23,7 @@ Dark, patchy pigmentation on the face, often across the cheeks, forehead, upper 
 <div class="ig-head">Why Melasma Appears or Worsens Now</div>
 <div class="ig-body">
 <div class="ig-row"><span class="ig-fill-peach">Hormones stimulate pigment cells</span><span>Fluctuating oestrogen and progesterone directly increase melanocyte activity</span></div>
-<div class="ig-row"><span class="ig-fill-peach">Sun exposure activates it</span><span>UV light is the essential trigger — hormones create susceptibility, sun brings it out</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Sun exposure activates it</span><span>UV light is the essential trigger, hormones create susceptibility, sun brings it out</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Deeper skin tones, more prone</span><span>skin's more active melanocytes make melasma especially common here</span></div>
 <div class="ig-row"><span class="ig-fill-green">Manageable, not eliminated overnight</span><span>Rigorous sun protection plus targeted treatment genuinely improves it, with patience</span></div>
 </div>

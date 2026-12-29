@@ -1,6 +1,6 @@
 ---
 title: "What Are the Common Hormone Fluctuations During Perimenopause?"
-description: "A detailed look at how oestrogen, progesterone, FSH, and LH change during perimenopause — the patterns, the timeline, and why these fluctuations cause the symptoms you are experiencing."
+description: "A detailed look at how oestrogen, progesterone, FSH, and LH change during perimenopause, the patterns, the timeline, and why these fluctuations cause the symptoms you are experiencing."
 pubDate: 2026-05-31
 author: "Lakshmi Subramaniam"
 tags: ["understanding", "perimenopause", "hormones", "oestrogen", "progesterone"]
@@ -8,7 +8,7 @@ image: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=1200&h=67
 imageAlt: "Illustration of hormone level curves over time representing perimenopause fluctuations"
 ---
 
-Perimenopause is not a single hormonal event — it is a years-long recalibration of your body's entire hormonal architecture. Understanding what actually happens to your hormones during this transition helps explain nearly every symptom you may be experiencing: the irregular periods, the hot flashes, the mood changes, the disrupted sleep, and the fatigue that no amount of rest seems to fix.
+Perimenopause is not a single hormonal event, it is a years-long recalibration of your body's entire hormonal architecture. Understanding what actually happens to your hormones during this transition helps explain nearly every symptom you may be experiencing: the irregular periods, the hot flashes, the mood changes, the disrupted sleep, and the fatigue that no amount of rest seems to fix.
 
 This article walks through each of the major hormones involved, how they change, why they change, and what those changes mean for your body and mind.
 
@@ -16,7 +16,7 @@ This article walks through each of the major hormones involved, how they change,
 
 ## The Four Key Hormones of Perimenopause
 
-The perimenopausal transition is primarily driven by changes in four hormones: **oestrogen (oestradiol)**, **progesterone**, **follicle-stimulating hormone (FSH)**, and **luteinising hormone (LH)**. They do not all change in the same direction, at the same time, or at the same pace — which is exactly why perimenopause is so variable from woman to woman.
+The perimenopausal transition is primarily driven by changes in four hormones: **oestrogen (oestradiol)**, **progesterone**, **follicle-stimulating hormone (FSH)**, and **luteinising hormone (LH)**. They do not all change in the same direction, at the same time, or at the same pace, which is exactly why perimenopause is so variable from woman to woman.
 
 ---
 
@@ -28,15 +28,15 @@ In a regular menstrual cycle, oestradiol (the most potent form of oestrogen) ris
 
 ### What changes in perimenopause
 
-In perimenopause, oestradiol does not simply decline in a straight line. Instead, it fluctuates wildly — often rising *higher* than it ever did in your reproductive years before eventually trending downward.
+In perimenopause, oestradiol does not simply decline in a straight line. Instead, it fluctuates wildly, often rising *higher* than it ever did in your reproductive years before eventually trending downward.
 
 This counterintuitive pattern happens because the ovaries are responding erratically to hormonal signals from the brain. Some months a large cohort of follicles responds to FSH stimulation, producing a surge of oestradiol. Other months the ovaries barely respond. The result is profound unpredictability.
 
-**Early perimenopause:** Oestrogen is highly variable. It may spike well above normal levels (causing breast tenderness, bloating, and heavy periods) and then crash (causing hot flashes, mood dips, and insomnia) — sometimes within the same cycle.
+**Early perimenopause:** Oestrogen is highly variable. It may spike well above normal levels (causing breast tenderness, bloating, and heavy periods) and then crash (causing hot flashes, mood dips, and insomnia), sometimes within the same cycle.
 
 **Late perimenopause:** As the ovarian reserve depletes further, the overall trend shifts downward. Oestrogen spikes become less frequent and the crashes become deeper and more prolonged.
 
-**After the final period (menopause):** Oestradiol stabilises at a permanently lower level — not zero, but substantially below reproductive-age levels.
+**After the final period (menopause):** Oestradiol stabilises at a permanently lower level, not zero, but substantially below reproductive-age levels.
 
 <div class="ig">
   <div class="ig-head">Oestradiol Pattern: Reproductive Years vs. Perimenopause</div>
@@ -50,7 +50,7 @@ This counterintuitive pattern happens because the ovaries are responding erratic
 
 ### Why this matters
 
-Oestrogen fluctuation explains the majority of perimenopausal symptoms. Hot flashes occur when oestrogen drops suddenly — the hypothalamus, no longer buffered by stable oestrogen, misreads body temperature. Mood instability tracks oestrogen dips because oestrogen directly modulates serotonin. Brain fog worsens after an oestrogen crash because oestrogen supports neurological function and verbal memory. Even joint pain has an oestrogen connection — oestrogen has anti-inflammatory properties.
+Oestrogen fluctuation explains the majority of perimenopausal symptoms. Hot flashes occur when oestrogen drops suddenly, the hypothalamus, no longer buffered by stable oestrogen, misreads body temperature. Mood instability tracks oestrogen dips because oestrogen directly modulates serotonin. Brain fog worsens after an oestrogen crash because oestrogen supports neurological function and verbal memory. Even joint pain has an oestrogen connection, oestrogen has anti-inflammatory properties.
 
 ---
 
@@ -58,7 +58,7 @@ Oestrogen fluctuation explains the majority of perimenopausal symptoms. Hot flas
 
 ### What normally happens
 
-Progesterone is produced primarily after ovulation by the corpus luteum — the shell of the follicle that released the egg. In the second half of a regular cycle, progesterone rises to support potential implantation, then falls to trigger menstruation if pregnancy does not occur.
+Progesterone is produced primarily after ovulation by the corpus luteum, the shell of the follicle that released the egg. In the second half of a regular cycle, progesterone rises to support potential implantation, then falls to trigger menstruation if pregnancy does not occur.
 
 ### What changes in perimenopause
 
@@ -79,11 +79,11 @@ This is why progesterone-deficiency symptoms (anxiety, insomnia, heavy irregular
   <div class="ig-head">Progesterone in Perimenopause: What Anovulation Means</div>
   <div class="ig-body">
     <div class="ig-steps">
-      <div class="ig-step"><span class="ig-step-num">1</span><div><strong>Follicle begins to develop</strong><br/>Oestrogen rises — cycle appears to be proceeding normally</div></div>
+      <div class="ig-step"><span class="ig-step-num">1</span><div><strong>Follicle begins to develop</strong><br/>Oestrogen rises, cycle appears to be proceeding normally</div></div>
       <div class="ig-step"><span class="ig-step-num">2</span><div><strong>No ovulation occurs</strong><br/>LH surge is insufficient or follicle fails to rupture</div></div>
       <div class="ig-step"><span class="ig-step-num">3</span><div><strong>No corpus luteum forms</strong><br/>The structure that produces progesterone does not exist</div></div>
       <div class="ig-step"><span class="ig-step-num">4</span><div><strong>Progesterone stays near zero</strong><br/>Calming, sleep, and lining-stabilising effects are absent</div></div>
-      <div class="ig-step"><span class="ig-step-num">5</span><div><strong>Uterine lining continues to build</strong><br/>Eventually sheds heavily — sometimes after long delays</div></div>
+      <div class="ig-step"><span class="ig-step-num">5</span><div><strong>Uterine lining continues to build</strong><br/>Eventually sheds heavily, sometimes after long delays</div></div>
     </div>
   </div>
 </div>
@@ -100,7 +100,7 @@ FSH is produced by the pituitary gland in the brain. Its job is to stimulate fol
 
 FSH operates on a negative feedback loop with oestrogen. When oestrogen is low or the ovaries are slow to respond, the pituitary senses this and produces more FSH to try to stimulate the ovaries harder.
 
-As the ovarian reserve depletes and the remaining follicles become less responsive to normal levels of FSH, the pituitary compensates by producing more and more — a louder and louder signal to a system that is gradually becoming less able to respond.
+As the ovarian reserve depletes and the remaining follicles become less responsive to normal levels of FSH, the pituitary compensates by producing more and more, a louder and louder signal to a system that is gradually becoming less able to respond.
 
 **Key points about FSH:**
 - FSH begins rising in perimenopause, sometimes years before noticeable cycle changes
@@ -110,14 +110,14 @@ As the ovarian reserve depletes and the remaining follicles become less responsi
 
 ### What rising FSH means for your experience
 
-FSH itself does not cause symptoms directly, but its rise indicates the state of ovarian responsiveness. High FSH means the brain is working harder and harder to get the ovaries to respond — and that the ovaries are becoming less reliable in their hormone production, which is the root cause of all perimenopausal symptoms.
+FSH itself does not cause symptoms directly, but its rise indicates the state of ovarian responsiveness. High FSH means the brain is working harder and harder to get the ovaries to respond, and that the ovaries are becoming less reliable in their hormone production, which is the root cause of all perimenopausal symptoms.
 
 <div class="ig">
   <div class="ig-head">FSH Levels: What the Numbers Generally Mean</div>
   <div class="ig-body">
     <div class="ig-row"><span>3–10 IU/L</span><span class="ig-fill-green" style="width:30%">Typical reproductive range</span></div>
-    <div class="ig-row"><span>10–20 IU/L</span><span class="ig-fill-green" style="width:45%">Beginning to rise — early perimenopause possible</span></div>
-    <div class="ig-row"><span>20–40 IU/L</span><span class="ig-fill-peach" style="width:65%">Elevated — perimenopause likely</span></div>
+    <div class="ig-row"><span>10–20 IU/L</span><span class="ig-fill-green" style="width:45%">Beginning to rise, early perimenopause possible</span></div>
+    <div class="ig-row"><span>20–40 IU/L</span><span class="ig-fill-peach" style="width:65%">Elevated, perimenopause likely</span></div>
     <div class="ig-row"><span>>40 IU/L (two tests)</span><span class="ig-fill-peach" style="width:80%">Consistent with menopause</span></div>
   </div>
   <p style="font-size:.8rem;color:#888;margin-top:.5rem;">FSH fluctuates significantly. Reference ranges vary by laboratory. Single readings should not be used for diagnosis. Always discuss results with your doctor.</p>
@@ -129,7 +129,7 @@ FSH itself does not cause symptoms directly, but its rise indicates the state of
 
 ### What LH does
 
-LH is also produced by the pituitary gland. The LH surge — a sharp spike that occurs mid-cycle — triggers ovulation. LH then supports the corpus luteum (and therefore progesterone production) in the second half of the cycle.
+LH is also produced by the pituitary gland. The LH surge, a sharp spike that occurs mid-cycle, triggers ovulation. LH then supports the corpus luteum (and therefore progesterone production) in the second half of the cycle.
 
 ### How LH changes in perimenopause
 
@@ -141,7 +141,7 @@ The LH:FSH ratio is sometimes used clinically, but in perimenopause, both tend t
 
 ## The Perimenopause Hormone Timeline
 
-Perimenopause is not a single moment — it is a transition that typically spans 4–10 years and has recognisable phases.
+Perimenopause is not a single moment, it is a transition that typically spans 4–10 years and has recognisable phases.
 
 <div class="ig">
   <div class="ig-head">Perimenopausal Hormone Transition: A Timeline</div>
@@ -175,25 +175,25 @@ Perimenopause is not a single moment — it is a transition that typically spans
 
 ## How Hormones Interact: The Interconnected System
 
-These four hormones do not operate in isolation — they are part of a feedback system known as the hypothalamic-pituitary-ovarian (HPO) axis.
+These four hormones do not operate in isolation, they are part of a feedback system known as the hypothalamic-pituitary-ovarian (HPO) axis.
 
 The **hypothalamus** produces gonadotrophin-releasing hormone (GnRH), which tells the **pituitary** to release FSH and LH. FSH and LH tell the **ovaries** to produce oestrogen and progesterone. Oestrogen then signals back to the hypothalamus and pituitary to moderate their output (negative feedback).
 
-In perimenopause, the ovaries' declining responsiveness disrupts this feedback loop. The pituitary keeps sending stronger and stronger signals (FSH, LH) but the ovarian response becomes increasingly variable and eventually insufficient. The hypothalamus — deprived of stable oestrogen feedback — becomes dysregulated, producing the classic symptoms of hot flashes and temperature instability.
+In perimenopause, the ovaries' declining responsiveness disrupts this feedback loop. The pituitary keeps sending stronger and stronger signals (FSH, LH) but the ovarian response becomes increasingly variable and eventually insufficient. The hypothalamus, deprived of stable oestrogen feedback, becomes dysregulated, producing the classic symptoms of hot flashes and temperature instability.
 
-This is why perimenopausal symptoms are not simply "low oestrogen" — they are the result of a destabilised regulatory system, not just a hormone deficiency.
+This is why perimenopausal symptoms are not simply "low oestrogen", they are the result of a destabilised regulatory system, not just a hormone deficiency.
 
 ---
 
 ## Why Every Woman's Experience Is Different
 
-The enormous variability in perimenopausal experience — some women sail through with minimal symptoms, others are significantly impacted for years — partly reflects individual differences in:
+The enormous variability in perimenopausal experience, some women sail through with minimal symptoms, others are significantly impacted for years, partly reflects individual differences in:
 
-- **Pace of ovarian decline** — genetics plays a major role
-- **Baseline hormone levels** — women with higher starting oestrogen may experience more pronounced symptoms when it fluctuates
-- **Stress hormones** — cortisol competes with and disrupts sex hormone production
-- **Body composition** — fat tissue produces oestrone (a weaker oestrogen) through conversion of androgens, which can slightly cushion the transition in women with higher body fat
-- **Sensitivity of hormone receptors** — individual receptor sensitivity affects how much the body notices each hormonal shift
+- **Pace of ovarian decline**: genetics plays a major role
+- **Baseline hormone levels**: women with higher starting oestrogen may experience more pronounced symptoms when it fluctuates
+- **Stress hormones**: cortisol competes with and disrupts sex hormone production
+- **Body composition**: fat tissue produces oestrone (a weaker oestrogen) through conversion of androgens, which can slightly cushion the transition in women with higher body fat
+- **Sensitivity of hormone receptors**: individual receptor sensitivity affects how much the body notices each hormonal shift
 
 Understanding that your experience is shaped by a unique combination of these factors helps explain why your perimenopause may look very different from your mother's, your colleague's, or your friend's.
 
@@ -202,7 +202,7 @@ Understanding that your experience is shaped by a unique combination of these fa
 ## Frequently Asked Questions
 
 **Do hormones decline gradually or in sudden drops?**  
-Both. Oestrogen in particular does not decline smoothly — it fluctuates dramatically, with both peaks and troughs, before its overall trajectory shifts downward. This volatility, not a simple decline, explains why perimenopausal symptoms can be so unpredictable day to day and month to month.
+Both. Oestrogen in particular does not decline smoothly, it fluctuates dramatically, with both peaks and troughs, before its overall trajectory shifts downward. This volatility, not a simple decline, explains why perimenopausal symptoms can be so unpredictable day to day and month to month.
 
 **Can hormone levels be tested to confirm perimenopause?**  
 Blood tests (FSH, LH, oestradiol) can provide supporting evidence, but a single test can be misleading because levels fluctuate so much. A pattern of elevated FSH on two or more tests, alongside irregular cycles and symptoms, is more meaningful than a single reading. Age and clinical presentation matter significantly.

@@ -1,6 +1,6 @@
 ---
 title: "Supplements for Perimenopause: Which Ones Actually Help"
-description: "The shelves are full of pills promising to fix perimenopause. Most are a waste of money, but a few have genuine evidence behind them. Here is an honest guide to which supplements are worth it — and which to skip."
+description: "The shelves are full of pills promising to fix perimenopause. Most are a waste of money, but a few have genuine evidence behind them. Here is an honest guide to which supplements are worth it, and which to skip."
 pubDate: 2026-07-07
 author: "Meera Pillai"
 image: "https://images.unsplash.com/photo-1550572017-edd951b55104?w=1200&h=675&fit=crop&q=80"
@@ -30,10 +30,10 @@ Omega-3 fatty acids support heart health, mood, and joints, all under pressure a
 <div class="ig">
 <div class="ig-head">Worth It vs Skip It</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-green">Vitamin D</span><span>Genuinely needed by most women — test first, supplement if low. Protects bone</span></div>
+<div class="ig-row"><span class="ig-fill-green">Vitamin D</span><span>Genuinely needed by most women, test first, supplement if low. Protects bone</span></div>
 <div class="ig-row"><span class="ig-fill-green">Magnesium</span><span>Reasonable evidence for sleep, cramps, restless legs, and mood</span></div>
-<div class="ig-row"><span class="ig-fill-muted">Calcium & omega-3</span><span>Useful if your diet falls short — food first, supplement to fill the gap</span></div>
-<div class="ig-row"><span class="ig-fill-peach">"Hormone balancing" blends</span><span>Vague claims, little evidence, often expensive — usually skip</span></div>
+<div class="ig-row"><span class="ig-fill-muted">Calcium & omega-3</span><span>Useful if your diet falls short, food first, supplement to fill the gap</span></div>
+<div class="ig-row"><span class="ig-fill-peach">"Hormone balancing" blends</span><span>Vague claims, little evidence, often expensive, usually skip</span></div>
 </div>
 </div>
 

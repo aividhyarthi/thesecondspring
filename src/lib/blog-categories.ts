@@ -1,4 +1,4 @@
-// Shared blog category definitions — used by the Journal index (/blog) and the
+// Shared blog category definitions, used by the Journal index (/blog) and the
 // category landing pages (/blog/category/[category]). Keeping this in one place
 // ensures the "See all" links and the category pages always agree.
 
@@ -22,7 +22,7 @@ export const CATEGORIES: BlogCategory[] = [
     slug: 'symptoms',
     label: 'Symptoms Explained',
     icon: '🔬',
-    desc: 'Deep dives into individual perimenopause symptoms — what causes them and what to do.',
+    desc: 'Deep dives into individual perimenopause symptoms, what causes them and what to do.',
     tags: [
       'symptoms', 'breast pain', 'hair loss', 'fibroids', 'spotting',
       'water retention', 'libido', 'hot flashes', 'fatigue', 'brain fog',
@@ -34,7 +34,7 @@ export const CATEGORIES: BlogCategory[] = [
     slug: 'body-pain',
     label: 'Body & Pain',
     icon: '🦴',
-    desc: 'Joint pain, hip pain, abdominal cramps, ear pain — how oestrogen affects every part of the body.',
+    desc: 'Joint pain, hip pain, abdominal cramps, ear pain, how oestrogen affects every part of the body.',
     tags: [
       'joint pain', 'hip pain', 'ear pain', 'abdominal pain', 'pelvic pain',
       'back pain', 'inflammation', 'musculoskeletal', 'TMJ', 'tinnitus',
@@ -46,7 +46,7 @@ export const CATEGORIES: BlogCategory[] = [
     slug: 'cycles-bleeding',
     label: 'Cycles & Bleeding',
     icon: '🩸',
-    desc: 'Heavy periods, irregular cycles, spotting, ovulation changes — navigating the shift.',
+    desc: 'Heavy periods, irregular cycles, spotting, ovulation changes, navigating the shift.',
     tags: [
       'cycles', 'bleeding', 'ovulation', 'spotting', 'anovulation',
       'blood clots', 'heavy periods', 'blood sugar', 'hunger', 'perimenopause basics',
@@ -57,7 +57,7 @@ export const CATEGORIES: BlogCategory[] = [
     slug: 'sexual-intimate-health',
     label: 'Sexual & Intimate Health',
     icon: '💛',
-    desc: 'Vaginal dryness, painful sex, libido, and intimacy — practical, honest answers.',
+    desc: 'Vaginal dryness, painful sex, libido, and intimacy, practical, honest answers.',
     tags: [
       'vaginal dryness', 'gsm', 'sexual health', 'intimacy', 'libido',
       'urinary symptoms', 'nipple pain', 'breast',
@@ -67,7 +67,7 @@ export const CATEGORIES: BlogCategory[] = [
     slug: 'mental-health',
     label: 'Mental Health & Mood',
     icon: '🧠',
-    desc: 'Mood swings, anxiety, depression, and brain fog — understanding the hormonal brain.',
+    desc: 'Mood swings, anxiety, depression, and brain fog, understanding the hormonal brain.',
     tags: ['mental health', 'depression', 'anxiety', 'mood swings', 'brain fog', 'mood'],
   },
   {

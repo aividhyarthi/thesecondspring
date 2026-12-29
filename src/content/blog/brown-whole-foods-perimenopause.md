@@ -1,6 +1,6 @@
 ---
 title: "Brown and Whole Foods You Should Eat During Perimenopause"
-description: "Ragi, bajra, dals, til, nuts — the whole grains, legumes, and seeds of a traditional kitchen offer fibre, protein, and phytoestrogens that genuinely support a perimenopausal body. Here is why brown belongs on your plate."
+description: "Ragi, bajra, dals, til, nuts, the whole grains, legumes, and seeds of a traditional kitchen offer fibre, protein, and phytoestrogens that genuinely support a perimenopausal body. Here is why brown belongs on your plate."
 pubDate: 2026-07-15
 author: "Priya Nair"
 image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&h=675&fit=crop&q=80"
@@ -35,19 +35,19 @@ Ragi, bajra, dals, chana, til, almonds, walnuts, the earthy, brown-toned staples
 
 ## The Staples Worth Prioritising
 
-**Ragi (finger millet)** — as ragi dosa, roti, or porridge (ragi malt), one of the most calcium-rich grains available and a genuinely valuable daily habit.
+**Ragi (finger millet)**: as ragi dosa, roti, or porridge (ragi malt), one of the most calcium-rich grains available and a genuinely valuable daily habit.
 
-**Bajra and jowar (millets)** — nutrient-dense alternatives to refined grains, rich in fibre and minerals, traditionally eaten as roti across much of India.
+**Bajra and jowar (millets)**: nutrient-dense alternatives to refined grains, rich in fibre and minerals, traditionally eaten as roti across much of India.
 
-**Dals of all kinds** — moong, masoor, toor, chana, each bringing protein and fibre; varying your dals through the week offers a broader nutrient range than relying on just one.
+**Dals of all kinds**: moong, masoor, toor, chana, each bringing protein and fibre; varying your dals through the week offers a broader nutrient range than relying on just one.
 
-**Rajma and other legumes** — protein-rich and versatile, a simple, filling way to build a meal around plant protein.
+**Rajma and other legumes**: protein-rich and versatile, a simple, filling way to build a meal around plant protein.
 
-**Til (sesame seeds)** — a small daily addition, in laddoos, as a garnish, or ground into chutney, offers calcium and phytoestrogens in a genuinely traditional, easy form.
+**Til (sesame seeds)**: a small daily addition, in laddoos, as a garnish, or ground into chutney, offers calcium and phytoestrogens in a genuinely traditional, easy form.
 
-**Soya** — as chunks, tofu, or milk, one of the most studied phytoestrogen sources, worth including regularly rather than occasionally for a meaningful effect.
+**Soya**: as chunks, tofu, or milk, one of the most studied phytoestrogen sources, worth including regularly rather than occasionally for a meaningful effect.
 
-**Almonds, walnuts, and flaxseed (alsi)** — a small daily handful of nuts, and a spoon of ground flaxseed stirred into curd or a smoothie, are easy, low-effort habits with real nutritional value.
+**Almonds, walnuts, and flaxseed (alsi)**: a small daily handful of nuts, and a spoon of ground flaxseed stirred into curd or a smoothie, are easy, low-effort habits with real nutritional value.
 
 ## How to Eat More Without It Feeling Like a Project
 

@@ -1,4 +1,4 @@
-// Shared "Most Searched Topics" interlinking data — one keyword cluster group
+// Shared "Most Searched Topics" interlinking data, one keyword cluster group
 // per topic, each keyword's anchor text pointing at exactly one pillar URL so
 // internal link equity concentrates on a single page per keyword instead of
 // splitting across many loosely-related posts.

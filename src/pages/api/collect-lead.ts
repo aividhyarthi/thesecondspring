@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 
-// Confirmed working Apps Script URL — update APPS_SCRIPT_URL env var to override
+// Confirmed working Apps Script URL, update APPS_SCRIPT_URL env var to override
 const FALLBACK_URL = 'https://script.google.com/macros/s/AKfycbxQyTXS8mPCNfTbv1FRzq2gzHFE0FDetR4H0eZtx3jUWbRBxuWyvTj-9TEfCbzDXhjU8Q/exec';
 
 const SECTIONS: Record<string, string> = { her: 'Women', his: 'Men', long: '40+' };

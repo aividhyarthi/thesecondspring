@@ -1,6 +1,6 @@
 ---
 title: "New Facial Hair and Chin Hairs in Perimenopause: Why It Happens"
-description: "Finding coarse new hairs on your chin, upper lip, or jaw in your 40s is common, normal, and hormonal — even as the hair on your head thins. Here is the reason behind it and what genuinely helps."
+description: "Finding coarse new hairs on your chin, upper lip, or jaw in your 40s is common, normal, and hormonal, even as the hair on your head thins. Here is the reason behind it and what genuinely helps."
 pubDate: 2026-07-07
 author: "Meera Pillai"
 image: "https://images.unsplash.com/photo-1517971129774-8a2b38fa128e?w=1200&h=675&fit=crop&q=80"
@@ -27,7 +27,7 @@ The same hormonal shift explains the cruel irony many women notice: the coarse h
 <div class="ig-row"><span class="ig-fill-peach">Oestrogen falls</span><span>The hormone that kept androgens balanced declines</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Androgens become relatively stronger</span><span>They have not necessarily risen, but their influence grows as oestrogen drops</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Coarse hair in new places</span><span>Androgens drive dark hair on the chin, upper lip, and jaw</span></div>
-<div class="ig-row"><span class="ig-fill-green">Common and manageable</span><span>Normal for perimenopause — with several effective ways to manage it</span></div>
+<div class="ig-row"><span class="ig-fill-green">Common and manageable</span><span>Normal for perimenopause, with several effective ways to manage it</span></div>
 </div>
 </div>
 

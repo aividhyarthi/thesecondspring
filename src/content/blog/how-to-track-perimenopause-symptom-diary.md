@@ -1,6 +1,6 @@
 ---
 title: "How to Track Your Perimenopause: A Symptom Diary That Works"
-description: "Keeping a simple record of your symptoms and cycles is one of the most useful things you can do in perimenopause — for understanding your own body and for being taken seriously by a doctor. Here is exactly what to track and how."
+description: "Keeping a simple record of your symptoms and cycles is one of the most useful things you can do in perimenopause, for understanding your own body and for being taken seriously by a doctor. Here is exactly what to track and how."
 pubDate: 2026-07-08
 author: "Meera Pillai"
 image: "https://images.unsplash.com/photo-1517971129774-8a2b38fa128e?w=1200&h=675&fit=crop&q=80"
@@ -26,10 +26,10 @@ Here is exactly what to track, how to do it simply, and how to use it.
 <div class="ig">
 <div class="ig-head">What to Track</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-green">Your periods</span><span>Dates, length, and flow — the single most important thing, since diagnosis rests on cycle changes</span></div>
-<div class="ig-row"><span class="ig-fill-green">Your symptoms</span><span>What, when, and how severe — including things that seem unrelated, as the cluster is the clue</span></div>
+<div class="ig-row"><span class="ig-fill-green">Your periods</span><span>Dates, length, and flow, the single most important thing, since diagnosis rests on cycle changes</span></div>
+<div class="ig-row"><span class="ig-fill-green">Your symptoms</span><span>What, when, and how severe, including things that seem unrelated, as the cluster is the clue</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Impact and triggers</span><span>How symptoms affect your life, and anything that seems to set them off</span></div>
-<div class="ig-row"><span class="ig-fill-muted">Keep it simple</span><span>A quick daily note is enough — consistency matters more than detail</span></div>
+<div class="ig-row"><span class="ig-fill-muted">Keep it simple</span><span>A quick daily note is enough, consistency matters more than detail</span></div>
 </div>
 </div>
 

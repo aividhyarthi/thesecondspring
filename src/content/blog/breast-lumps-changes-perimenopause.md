@@ -27,7 +27,7 @@ Breast tissue contains oestrogen and progesterone receptors, and it responds dir
 <div class="ig-head">Understanding Breast Changes in Perimenopause</div>
 <div class="ig-body">
 <div class="ig-row"><span class="ig-fill-peach">Overall lumpiness increases</span><span>Fibrocystic changes from hormone fluctuation make breasts feel bumpier at baseline</span></div>
-<div class="ig-row"><span class="ig-fill-muted">Cysts are common</span><span>Fluid-filled, often tender lumps that can fluctuate — usually benign, confirmed by a simple scan</span></div>
+<div class="ig-row"><span class="ig-fill-muted">Cysts are common</span><span>Fluid-filled, often tender lumps that can fluctuate, usually benign, confirmed by a simple scan</span></div>
 <div class="ig-row"><span class="ig-fill-green">Know your normal</span><span>Regular self-checks help you notice what is truly new, rather than the usual hormonal texture</span></div>
 <div class="ig-row"><span class="ig-fill-peach">New, distinct, persistent lumps</span><span>Anything that feels different from your surrounding tissue and does not resolve needs assessment</span></div>
 </div>

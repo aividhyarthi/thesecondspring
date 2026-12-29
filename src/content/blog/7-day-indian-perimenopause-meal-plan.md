@@ -1,6 +1,6 @@
 ---
 title: "A 7-Day Perimenopause Meal Plan"
-description: "A simple, realistic week of meals built to support you through perimenopause — steady blood sugar, protect your bones, ease symptoms, and keep it all familiar and vegetarian-friendly. Use it as a flexible template, not a rulebook."
+description: "A simple, realistic week of meals built to support you through perimenopause, steady blood sugar, protect your bones, ease symptoms, and keep it all familiar and vegetarian-friendly. Use it as a flexible template, not a rulebook."
 pubDate: 2026-07-08
 author: "Meera Pillai"
 image: "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=1200&h=675&fit=crop&q=80"
@@ -26,9 +26,9 @@ Before the days, here is what the plan is quietly doing at every meal:
 <div class="ig">
 <div class="ig-head">What Every Day Aims to Include</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-green">Protein at every meal</span><span>Dal, curd, paneer, egg, soya, or nuts — protects muscle and bone, steadies blood sugar</span></div>
-<div class="ig-row"><span class="ig-fill-green">Daily calcium</span><span>Ragi, milk, curd, paneer, sesame, leafy greens — for bones under threat from falling oestrogen</span></div>
-<div class="ig-row"><span class="ig-fill-muted">Gentle phytoestrogens</span><span>Soya, flaxseed (alsi), and legumes — mild, natural oestrogen-like support</span></div>
+<div class="ig-row"><span class="ig-fill-green">Protein at every meal</span><span>Dal, curd, paneer, egg, soya, or nuts, protects muscle and bone, steadies blood sugar</span></div>
+<div class="ig-row"><span class="ig-fill-green">Daily calcium</span><span>Ragi, milk, curd, paneer, sesame, leafy greens, for bones under threat from falling oestrogen</span></div>
+<div class="ig-row"><span class="ig-fill-muted">Gentle phytoestrogens</span><span>Soya, flaxseed (alsi), and legumes, mild, natural oestrogen-like support</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Go easy on</span><span>Refined sugar, lots of white rice alone, excess caffeine, salty processed snacks</span></div>
 </div>
 </div>

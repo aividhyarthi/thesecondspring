@@ -1,6 +1,6 @@
 ---
 title: "Losing Confidence in Perimenopause: Why It Happens and How to Rebuild It"
-description: "A quiet loss of confidence — second-guessing yourself, feeling less capable, shrinking back — is one of the least discussed and most painful parts of perimenopause. Here is why it happens and how to find your footing again."
+description: "A quiet loss of confidence, second-guessing yourself, feeling less capable, shrinking back, is one of the least discussed and most painful parts of perimenopause. Here is why it happens and how to find your footing again."
 pubDate: 2026-07-08
 author: "Lakshmi Subramaniam"
 image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
@@ -33,7 +33,7 @@ This is not vague or imagined. Several concrete perimenopausal changes chip away
 <div class="ig-row"><span class="ig-fill-peach">Brain fog</span><span>Losing words and memory shakes trust in your own mind, especially at work</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Anxiety and low mood</span><span>Falling hormones amplify self-doubt and make you view yourself more harshly</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Exhaustion</span><span>Broken sleep strips the reserves you need to recover from setbacks</span></div>
-<div class="ig-row"><span class="ig-fill-green">Rebuildable</span><span>Understanding the cause, plus practical steps, restores footing — this is not permanent</span></div>
+<div class="ig-row"><span class="ig-fill-green">Rebuildable</span><span>Understanding the cause, plus practical steps, restores footing, this is not permanent</span></div>
 </div>
 </div>
 

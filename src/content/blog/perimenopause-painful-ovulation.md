@@ -1,6 +1,6 @@
 ---
 title: "Is Painful Ovulation a Sign of Perimenopause?"
-description: "Ovulation pain that is more intense than before, happening at unpredictable times, or occurring when you are not sure you even ovulated — this is a recognised feature of perimenopause that most women are never warned about."
+description: "Ovulation pain that is more intense than before, happening at unpredictable times, or occurring when you are not sure you even ovulated, this is a recognised feature of perimenopause that most women are never warned about."
 pubDate: 2026-06-19
 author: "Priya Nair"
 image: "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1200&h=675&fit=crop&q=80"
@@ -9,7 +9,7 @@ tags: ["symptoms", "ovulation pain", "mittelschmerz", "pelvic pain", "cycles"]
 category: "Symptoms"
 ---
 
-Mittelschmerz — the German word for ovulation pain, literally meaning "middle pain" — has been a manageable inconvenience for some women their entire reproductive lives. In perimenopause, it can become something quite different: more intense, less predictable, lasting longer, and sometimes occurring at times when ovulation may not even be happening.
+Mittelschmerz, the German word for ovulation pain, literally meaning "middle pain", has been a manageable inconvenience for some women their entire reproductive lives. In perimenopause, it can become something quite different: more intense, less predictable, lasting longer, and sometimes occurring at times when ovulation may not even be happening.
 
 If your mid-cycle pain has changed in perimenopause, there are specific physiological reasons for it.
 
@@ -19,7 +19,7 @@ Normal ovulation pain occurs when a follicle ruptures to release an egg. The mec
 
 In perimenopause, several changes alter this process:
 
-**Follicles behave erratically.** In a normal cycle, one dominant follicle develops and releases cleanly. In perimenopause, follicles can start developing and then stop, multiple follicles can begin maturing at once, or the follicle can grow larger than usual before releasing — or fail to release at all. Each of these variations can cause more pronounced pelvic sensation.
+**Follicles behave erratically.** In a normal cycle, one dominant follicle develops and releases cleanly. In perimenopause, follicles can start developing and then stop, multiple follicles can begin maturing at once, or the follicle can grow larger than usual before releasing, or fail to release at all. Each of these variations can cause more pronounced pelvic sensation.
 
 **Oestrogen surges are stronger.** In early perimenopause, the body works harder to trigger ovulation, producing oestrogen surges that are sometimes higher than those of a normal cycle. This can cause more significant changes in the ovarian tissue around the follicle.
 
@@ -30,7 +30,7 @@ In perimenopause, several changes alter this process:
 <div class="ig">
 <div class="ig-head">Why Ovulation Pain Changes in Perimenopause</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-peach">Erratic follicle development</span><span>Follicles start and stop, grow larger, or fail to release — each change increases discomfort</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Erratic follicle development</span><span>Follicles start and stop, grow larger, or fail to release, each change increases discomfort</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Stronger oestrogen surges</span><span>The body works harder to trigger ovulation, producing more intense hormonal signals</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Higher baseline inflammation</span><span>Less oestrogen means less natural anti-inflammatory effect at the time of follicle rupture</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Anovulatory pain</span><span>Pain can occur from follicle activity even when no egg is successfully released</span></div>
@@ -46,7 +46,7 @@ The timing and character of the pain matter a great deal.
 - It is similar in location to previous ovulation pain but more intense
 - It lasts a few hours to a day and then resolves completely
 - You have other perimenopause symptoms alongside it
-- It varies cycle to cycle — sometimes present, sometimes not
+- It varies cycle to cycle, sometimes present, sometimes not
 
 **Worth investigating further if:**
 - Pain is severe, sudden, and the worst you have ever felt in the pelvis
@@ -60,7 +60,7 @@ Endometriosis in particular can worsen significantly in the hormonal fluctuation
 
 ## The PCOS and Perimenopause Overlap
 
-Women who have had PCOS (polycystic ovary syndrome) may notice that ovulation pain becomes more prominent in perimenopause as the hormonal balance shifts. PCOS does not go away in perimenopause — it transforms. The androgen picture changes, insulin sensitivity worsens, and cycles may become further disrupted. If you have PCOS and are in your 40s, it is worth discussing perimenopause with a gynaecologist who understands both conditions in parallel.
+Women who have had PCOS (polycystic ovary syndrome) may notice that ovulation pain becomes more prominent in perimenopause as the hormonal balance shifts. PCOS does not go away in perimenopause, it transforms. The androgen picture changes, insulin sensitivity worsens, and cycles may become further disrupted. If you have PCOS and are in your 40s, it is worth discussing perimenopause with a gynaecologist who understands both conditions in parallel.
 
 ## What Helps
 

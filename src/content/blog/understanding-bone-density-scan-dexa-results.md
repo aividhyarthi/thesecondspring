@@ -29,9 +29,9 @@ Your results will typically include a **T-score**, which compares your bone dens
 <div class="ig-head">Reading Your T-Score</div>
 <div class="ig-body">
 <div class="ig-row"><span class="ig-fill-green">-1.0 or above</span><span>Normal bone density for your age group</span></div>
-<div class="ig-row"><span class="ig-fill-peach">-1.0 to -2.5</span><span>Osteopenia — lower than normal, a clear signal to act now</span></div>
-<div class="ig-row"><span class="ig-fill-peach">-2.5 or below</span><span>Osteoporosis — significantly reduced density, higher fracture risk, but very treatable</span></div>
-<div class="ig-row"><span class="ig-fill-muted">Z-score</span><span>Compares you to your own age group — useful context alongside the T-score</span></div>
+<div class="ig-row"><span class="ig-fill-peach">-1.0 to -2.5</span><span>Osteopenia, lower than normal, a clear signal to act now</span></div>
+<div class="ig-row"><span class="ig-fill-peach">-2.5 or below</span><span>Osteoporosis, significantly reduced density, higher fracture risk, but very treatable</span></div>
+<div class="ig-row"><span class="ig-fill-muted">Z-score</span><span>Compares you to your own age group, useful context alongside the T-score</span></div>
 </div>
 </div>
 

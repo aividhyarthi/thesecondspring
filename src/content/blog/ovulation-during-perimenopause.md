@@ -9,9 +9,9 @@ tags: ["ovulation", "fertility", "cycles", "perimenopause basics", "contraceptio
 category: "Understanding Perimenopause"
 ---
 
-Yes — you can ovulate during perimenopause. Not always, not reliably, not in the pattern you were used to, but ovulation does continue to happen in most women throughout perimenopause, particularly in the earlier stages.
+Yes, you can ovulate during perimenopause. Not always, not reliably, not in the pattern you were used to, but ovulation does continue to happen in most women throughout perimenopause, particularly in the earlier stages.
 
-This has real implications: for understanding your symptoms, for managing your cycle, and — critically — for contraception.
+This has real implications: for understanding your symptoms, for managing your cycle, and, critically, for contraception.
 
 ## What Actually Happens to Ovulation in Perimenopause
 
@@ -19,7 +19,7 @@ In a regular cycle in your 30s, ovulation happened reliably around day 14. The f
 
 In perimenopause, this process becomes unreliable in specific ways:
 
-**Some cycles are still ovulatory.** Particularly in early perimenopause, many cycles proceed normally — the egg is released, progesterone is produced, and everything functions as before. Women in early perimenopause may be ovulating more months than not.
+**Some cycles are still ovulatory.** Particularly in early perimenopause, many cycles proceed normally, the egg is released, progesterone is produced, and everything functions as before. Women in early perimenopause may be ovulating more months than not.
 
 **Some cycles are anovulatory.** The follicle begins developing and oestrogen rises, but ovulation does not occur. The follicle regresses rather than releasing an egg. Without ovulation, no progesterone is produced in the second half of the cycle. This is called an anovulatory cycle.
 
@@ -45,19 +45,19 @@ Whether or not you ovulate in a given cycle directly determines what your second
 
 **Anovulatory cycle:** No progesterone is produced. Oestrogen continues to build the uterine lining without the stabilising counterpart. Periods that follow anovulatory cycles can be heavier and more unpredictable. Mood and sleep in the second half of the cycle may be worse than usual. Breast tenderness and bloating may be more pronounced.
 
-Many of the symptom patterns women notice in perimenopause — cycles where they feel terrible in the second half and cycles where they feel relatively fine — reflect this alternating ovulatory and anovulatory pattern.
+Many of the symptom patterns women notice in perimenopause, cycles where they feel terrible in the second half and cycles where they feel relatively fine, reflect this alternating ovulatory and anovulatory pattern.
 
 ## The Pregnancy Question
 
-This is the question most women in perimenopause either worry about or are relieved not to consider anymore — and many get it wrong in both directions.
+This is the question most women in perimenopause either worry about or are relieved not to consider anymore, and many get it wrong in both directions.
 
-**You can still get pregnant in perimenopause.** As long as ovulation is occurring — even occasionally and unpredictably — pregnancy is possible. The fertility rate is lower than in your 30s, but it is not zero. Unintended pregnancies in the 40s are not rare, and many occur in women who assumed they were past fertility.
+**You can still get pregnant in perimenopause.** As long as ovulation is occurring, even occasionally and unpredictably, pregnancy is possible. The fertility rate is lower than in your 30s, but it is not zero. Unintended pregnancies in the 40s are not rare, and many occur in women who assumed they were past fertility.
 
-Perimenopause does not mean infertility. It means declining fertility — which is a meaningful difference.
+Perimenopause does not mean infertility. It means declining fertility, which is a meaningful difference.
 
 **Contraception is still needed** until you have had 12 consecutive months without a period (this is the definition of menopause) and ideally confirmed with hormone tests. If you do not want to become pregnant, continue using contraception through perimenopause.
 
-Hormonal contraception — the pill, implant, hormonal coil — also suppresses the unpredictable oestrogen fluctuations of perimenopause in many women, which is why some women find their symptoms are better managed on contraception during this phase. Discuss the options with your gynaecologist.
+Hormonal contraception, the pill, implant, hormonal coil, also suppresses the unpredictable oestrogen fluctuations of perimenopause in many women, which is why some women find their symptoms are better managed on contraception during this phase. Discuss the options with your gynaecologist.
 
 ## Can You Tell If You Are Ovulating?
 
@@ -65,7 +65,7 @@ The short answer is: it becomes harder to know, but there are some ways to track
 
 **Ovulation predictor kits (OPKs)** detect the LH surge that precedes ovulation. In perimenopause, LH levels are generally elevated (the body is working harder to trigger ovulation), which means OPKs may produce more false positives. They can still be useful for tracking but need to be interpreted in context.
 
-**Basal body temperature (BBT)** tracking — taking your temperature each morning before getting up — shows a small rise after ovulation when progesterone increases. This is one of the more reliable ways to confirm ovulation has occurred.
+**Basal body temperature (BBT)** tracking, taking your temperature each morning before getting up, shows a small rise after ovulation when progesterone increases. This is one of the more reliable ways to confirm ovulation has occurred.
 
 **Cycle tracking apps** help identify pattern shifts over time, though they are less accurate at predicting ovulation when cycles become irregular.
 
@@ -73,7 +73,7 @@ The short answer is: it becomes harder to know, but there are some ways to track
 
 ## What Anovulatory Cycles Feel Like
 
-Many women in perimenopause experience cycles that feel different from their normal — and some of that difference is anovulation. Signs that a cycle may have been anovulatory:
+Many women in perimenopause experience cycles that feel different from their normal, and some of that difference is anovulation. Signs that a cycle may have been anovulatory:
 
 - No clear mid-cycle ovulation pain or discharge changes
 - The second half of the cycle (usually 12-14 days) feels shorter or absent
@@ -81,7 +81,7 @@ Many women in perimenopause experience cycles that feel different from their nor
 - Heavier or more unpredictable period that follows
 - Period arriving very early (short cycle) after oestrogen rises and then falls without an ovulatory luteal phase
 
-None of these are definitive — only a progesterone test can confirm — but the pattern across cycles is informative.
+None of these are definitive, only a progesterone test can confirm, but the pattern across cycles is informative.
 
 ---
 

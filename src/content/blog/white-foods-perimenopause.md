@@ -1,6 +1,6 @@
 ---
 title: "White and Aromatic Foods You Should Eat During Perimenopause"
-description: "Garlic, onion, ginger, cauliflower, mushroom — the humble white and aromatic staples of a kitchen carry real, specific benefits for perimenopause, from immunity to inflammation. Here is why they belong on your plate."
+description: "Garlic, onion, ginger, cauliflower, mushroom, the humble white and aromatic staples of a kitchen carry real, specific benefits for perimenopause, from immunity to inflammation. Here is why they belong on your plate."
 pubDate: 2026-07-15
 author: "Meera Pillai"
 image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1200&h=675&fit=crop&q=80"
@@ -37,17 +37,17 @@ Garlic, onion, ginger, cauliflower, mushroom, these are the aromatics and everyd
 
 ## The Staples Worth Prioritising
 
-**Garlic (lehsun)** — used daily in most cooking already; the habit worth building is simply not skipping it, and adding a little extra where the dish allows.
+**Garlic (lehsun)**: used daily in most cooking already; the habit worth building is simply not skipping it, and adding a little extra where the dish allows.
 
-**Onion (pyaz)** — similarly already central to most meals; red onions in particular carry higher levels of beneficial plant compounds than white onions, worth choosing when convenient.
+**Onion (pyaz)**: similarly already central to most meals; red onions in particular carry higher levels of beneficial plant compounds than white onions, worth choosing when convenient.
 
-**Ginger (adrak)** — beyond chai, fresh ginger grated into dal, sabzi, or steeped in hot water is an easy daily habit, particularly useful on days with nausea, bloating, or joint discomfort.
+**Ginger (adrak)**: beyond chai, fresh ginger grated into dal, sabzi, or steeped in hot water is an easy daily habit, particularly useful on days with nausea, bloating, or joint discomfort.
 
-**Cauliflower (phool gobi)** — works well roasted, in a sabzi, or added to parathas, an easy way to bring cruciferous benefits to the table without the slightly stronger flavour of greens like methi or sarson.
+**Cauliflower (phool gobi)**: works well roasted, in a sabzi, or added to parathas, an easy way to bring cruciferous benefits to the table without the slightly stronger flavour of greens like methi or sarson.
 
-**Mushroom** — increasingly available and versatile, mushroom sabzi or added to a mixed vegetable dish is a simple way to include a genuinely useful, less common nutrient source.
+**Mushroom**: increasingly available and versatile, mushroom sabzi or added to a mixed vegetable dish is a simple way to include a genuinely useful, less common nutrient source.
 
-**Radish and white pumpkin** — other pale, commonly used vegetables in cooking that round out this group with fibre and hydration.
+**Radish and white pumpkin**: other pale, commonly used vegetables in cooking that round out this group with fibre and hydration.
 
 ## How to Eat More Without It Feeling Like a Project
 

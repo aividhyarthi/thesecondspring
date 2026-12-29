@@ -1,6 +1,6 @@
 ---
 title: "Periods Every Two Weeks? Short Cycles and Frequent Periods in Perimenopause"
-description: "Periods arriving closer together — every two or three weeks instead of monthly — is one of the most common and confusing changes of perimenopause. Here is why cycles shorten, and when frequent periods need checking."
+description: "Periods arriving closer together, every two or three weeks instead of monthly, is one of the most common and confusing changes of perimenopause. Here is why cycles shorten, and when frequent periods need checking."
 pubDate: 2026-07-07
 author: "Lakshmi Subramaniam"
 image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1200&h=675&fit=crop&q=80"

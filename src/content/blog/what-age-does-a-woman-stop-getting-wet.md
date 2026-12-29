@@ -1,6 +1,6 @@
 ---
 title: "What Age Does a Woman Stop Getting Wet?"
-description: "There is no single age when natural lubrication stops — it is a gradual change driven by oestrogen, not a switch that flips. Here is what actually happens, when it tends to begin, and why age is only part of the story."
+description: "There is no single age when natural lubrication stops, it is a gradual change driven by oestrogen, not a switch that flips. Here is what actually happens, when it tends to begin, and why age is only part of the story."
 pubDate: 2026-06-30
 author: "Sunita Reddy"
 image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
@@ -9,7 +9,7 @@ tags: ["symptoms", "vaginal dryness", "GSM", "perimenopause basics"]
 category: "Symptoms"
 ---
 
-There is no single age at which a woman "stops getting wet." Natural lubrication does not switch off on a birthday — it changes gradually as oestrogen declines, and the timing varies enormously from woman to woman. Some notice a difference in their late 30s; for others it is well into their 50s. Age is part of the picture, but it is not the whole story.
+There is no single age at which a woman "stops getting wet." Natural lubrication does not switch off on a birthday, it changes gradually as oestrogen declines, and the timing varies enormously from woman to woman. Some notice a difference in their late 30s; for others it is well into their 50s. Age is part of the picture, but it is not the whole story.
 
 What is true is that the change is driven mainly by oestrogen, and that it becomes more common as women move through perimenopause and into menopause. Understanding when and why it tends to happen takes a lot of the worry out of it.
 
@@ -19,7 +19,7 @@ Natural lubrication has two parts: the everyday moisture that keeps the vaginal 
 
 Here is roughly how it tends to unfold, while remembering that individual timing varies widely:
 
-- **Late 30s to mid-40s (perimenopause):** As oestrogen begins to fluctuate, some women notice that natural lubrication becomes less reliable — drier some weeks, normal others. This is often one of the earlier physical signs.
+- **Late 30s to mid-40s (perimenopause):** As oestrogen begins to fluctuate, some women notice that natural lubrication becomes less reliable, drier some weeks, normal others. This is often one of the earlier physical signs.
 - **Around menopause (average 46 to 47 in India):** As oestrogen settles at a lower level, dryness becomes more consistent for many women.
 - **After menopause:** Without treatment, dryness tends to become more noticeable over time, because oestrogen stays low. This is the one symptom that often does not fade on its own.
 
@@ -28,10 +28,10 @@ So there is no fixed age. There is a gradual shift that most commonly becomes no
 <div class="ig">
 <div class="ig-head">Why It Is Gradual, Not a Fixed Age</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-peach">Perimenopause (late 30s–40s)</span><span>Oestrogen fluctuates — lubrication becomes less reliable, drier some weeks than others</span></div>
-<div class="ig-row"><span class="ig-fill-peach">Around menopause (46–47 avg)</span><span>Oestrogen settles lower — dryness becomes more consistent for many women</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Perimenopause (late 30s–40s)</span><span>Oestrogen fluctuates, lubrication becomes less reliable, drier some weeks than others</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Around menopause (46–47 avg)</span><span>Oestrogen settles lower, dryness becomes more consistent for many women</span></div>
 <div class="ig-row"><span class="ig-fill-muted">After menopause</span><span>Without treatment, dryness tends to increase, as oestrogen stays low</span></div>
-<div class="ig-row"><span class="ig-fill-green">Highly individual</span><span>Genetics, health, medication, and treatment all shift the timing — there is no set age</span></div>
+<div class="ig-row"><span class="ig-fill-green">Highly individual</span><span>Genetics, health, medication, and treatment all shift the timing, there is no set age</span></div>
 </div>
 </div>
 
@@ -53,7 +53,7 @@ Two women of the same age can be in very different places, because several thing
 
 ## What This Means for You
 
-The most useful shift in thinking is this: dryness is not a signal that something is "over." It is a common, expected change that has clear, effective treatments — and it can begin, and be managed, at almost any adult age.
+The most useful shift in thinking is this: dryness is not a signal that something is "over." It is a common, expected change that has clear, effective treatments, and it can begin, and be managed, at almost any adult age.
 
 If you are noticing it, you do not have to wait for a particular age or milestone to do something about it.
 
@@ -61,7 +61,7 @@ If you are noticing it, you do not have to wait for a particular age or mileston
 
 **Vaginal moisturisers** used regularly (every two to three days) restore daily comfort. Choose fragrance-free, pH-balanced products.
 
-**Lubricants** during sex reduce friction — water-based or silicone-based, used generously.
+**Lubricants** during sex reduce friction, water-based or silicone-based, used generously.
 
 **Stop using soap** inside or around the vagina; rinse with water only.
 
@@ -73,9 +73,9 @@ If you are noticing it, you do not have to wait for a particular age or mileston
 
 **Routine appointment** if dryness is affecting your comfort or your relationship, at any age. It is common and very treatable, and you do not need to simply live with it.
 
-**Promptly** if you also have itching with a rash, unusual discharge, a strong odour, pain, or any bleeding after sex or between periods — these point to causes that need their own assessment.
+**Promptly** if you also have itching with a rash, unusual discharge, a strong odour, pain, or any bleeding after sex or between periods, these point to causes that need their own assessment.
 
-There is no age at which lubrication is simply "supposed" to stop and be endured. There is a gradual, understandable change — and at every stage of it, there is something that helps.
+There is no age at which lubrication is simply "supposed" to stop and be endured. There is a gradual, understandable change, and at every stage of it, there is something that helps.
 
 ---
 

@@ -43,7 +43,7 @@ const spots = [
   <section class="ck-hero">
     <p class="ck-eyebrow">Interactive Check</p>
     <h1 class="ck-title">Where does your body feel different?</h1>
-    <p class="ck-sub">Tap each area where something has changed. As you go, we will show you whether your pattern points to perimenopause — and exactly what is happening in your body.</p>
+    <p class="ck-sub">Tap each area where something has changed. As you go, we will show you whether your pattern points to perimenopause, and exactly what is happening in your body.</p>
   </section>
 
   <section class="ck-stage">
@@ -108,7 +108,7 @@ const spots = [
       <!-- Newsletter subscribe -->
       <div class="ck-subscribe" id="ck-subscribe">
         <h3 class="ck-sub-title">Keep learning with us</h3>
-        <p class="ck-sub-text">Get honest, India-aware guides on perimenopause in your inbox. No spam — just what actually helps, from women figuring this out together.</p>
+        <p class="ck-sub-text">Get honest, India-aware guides on perimenopause in your inbox. No spam, just what actually helps, from women figuring this out together.</p>
         <form class="ck-sub-form" id="ck-sub-form" novalidate>
           <input type="email" id="ck-sub-email" class="ck-sub-input" placeholder="you@example.com" autocomplete="email" aria-label="Your email address" required />
           <button type="submit" class="ck-sub-btn" id="ck-sub-btn">Subscribe</button>
@@ -164,7 +164,7 @@ const spots = [
     current = null;
     updateMeter();
 
-    // Send the user back up to the figure to pick the next area —
+    // Send the user back up to the figure to pick the next area,
     // or down to the result button once every area is checked.
     const answered = Object.keys(state).length;
     const target = answered < order.length ? figure : seeBtn;
@@ -178,7 +178,7 @@ const spots = [
     const pct = Math.round((answered / order.length) * 100);
     fill.style.width = pct + '%';
     if (answered === 0) {
-      meterTxt.textContent = `Tap each of the ${order.length} areas — answer all to see your result`;
+      meterTxt.textContent = `Tap each of the ${order.length} areas, answer all to see your result`;
     } else if (remaining > 0) {
       meterTxt.textContent = `${remaining} area${remaining === 1 ? '' : 's'} left to check · ${yesCount} marked so far`;
     } else {
@@ -210,16 +210,16 @@ const spots = [
     let head, msg;
     if (n >= 5) {
       head = 'Your pattern strongly points to perimenopause';
-      msg  = `You marked ${n} areas of change. Together, these are a classic perimenopause pattern — the kind of cluster that points clearly to fluctuating hormones rather than several unrelated problems. This is worth a conversation with a gynaecologist.`;
+      msg  = `You marked ${n} areas of change. Together, these are a classic perimenopause pattern, the kind of cluster that points clearly to fluctuating hormones rather than several unrelated problems. This is worth a conversation with a gynaecologist.`;
     } else if (n >= 3) {
       head = 'Several signs point toward perimenopause';
       msg  = `You marked ${n} areas of change. A cluster like this often reflects shifting oestrogen and progesterone. It is worth tracking your symptoms and raising them with a gynaecologist.`;
     } else if (n >= 1) {
       head = 'A few early signs to keep an eye on';
-      msg  = `You marked ${n} area${n === 1 ? '' : 's'}. On its own this could be many things, but if more changes appear — especially shifts in your periods — it may be early perimenopause. Worth watching, and worth mentioning at your next check-up.`;
+      msg  = `You marked ${n} area${n === 1 ? '' : 's'}. On its own this could be many things, but if more changes appear, especially shifts in your periods, it may be early perimenopause. Worth watching, and worth mentioning at your next check-up.`;
     } else {
       head = 'No clear pattern yet';
-      msg  = `You did not mark any changes. If something does shift later, come back to this check — and remember the areas below are the common places perimenopause shows up.`;
+      msg  = `You did not mark any changes. If something does shift later, come back to this check, and remember the areas below are the common places perimenopause shows up.`;
     }
 
     eyebrow.textContent = n >= 3 ? 'Your result' : 'Your result';
@@ -241,7 +241,7 @@ const spots = [
     document.getElementById('ck-result').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
-  // Newsletter subscribe — reuses the site's existing lead endpoint
+  // Newsletter subscribe, reuses the site's existing lead endpoint
   const subForm = document.getElementById('ck-sub-form');
   subForm.addEventListener('submit', (e) => {
     e.preventDefault();
@@ -258,9 +258,9 @@ const spots = [
     fetch('/api/collect-lead', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email, phone: '', age: '', score: String(yesCount), level: 'Newsletter — body check' }),
+      body: JSON.stringify({ email, phone: '', age: '', score: String(yesCount), level: 'Newsletter, body check' }),
     }).catch(() => {});
-    msg.textContent = 'Thank you — you are on the list.';
+    msg.textContent = 'Thank you, you are on the list.';
     msg.className = 'ck-sub-msg ck-sub-msg-ok';
     emailEl.value = '';
     emailEl.disabled = true;

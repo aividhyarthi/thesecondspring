@@ -9,22 +9,22 @@ tags: ["natural remedies", "lifestyle", "diet", "oestrogen", "nutrition"]
 category: "Natural Remedies"
 ---
 
-As oestrogen falls in perimenopause and menopause, many women look to food for help — and rightly so. While no food replaces the body's own oestrogen, some contain plant compounds that gently mimic its effects, and a good overall diet meaningfully reduces the load of symptoms. The key is honest expectations: food is a genuine support, not a cure.
+As oestrogen falls in perimenopause and menopause, many women look to food for help, and rightly so. While no food replaces the body's own oestrogen, some contain plant compounds that gently mimic its effects, and a good overall diet meaningfully reduces the load of symptoms. The key is honest expectations: food is a genuine support, not a cure.
 
 Here is what actually helps, what the evidence says, and how to put it together in a way that fits a kitchen.
 
 ## What "Oestrogen-Rich Foods" Really Means
 
-No food contains human oestrogen. What some plants contain are **phytoestrogens** — natural compounds that are similar enough in shape to gently attach to oestrogen receptors in the body and produce a mild, oestrogen-like effect. They are far weaker than the body's own oestrogen, which is exactly why they are gentle and considered safe as part of a normal diet.
+No food contains human oestrogen. What some plants contain are **phytoestrogens**: natural compounds that are similar enough in shape to gently attach to oestrogen receptors in the body and produce a mild, oestrogen-like effect. They are far weaker than the body's own oestrogen, which is exactly why they are gentle and considered safe as part of a normal diet.
 
 The most studied group are **isoflavones**, found mainly in soya and some legumes, and **lignans**, found in seeds, whole grains, and many vegetables. The evidence is strongest for a modest reduction in hot flashes for some women, particularly with regular soya intake over time. Results vary from person to person, partly because of differences in gut bacteria that process these compounds.
 
 <div class="ig">
 <div class="ig-head">The Main Plant Compounds That Help</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-peach">Isoflavones</span><span>Soya, tofu, soya milk, edamame, chickpeas — the most studied phytoestrogens, may ease hot flashes</span></div>
-<div class="ig-row"><span class="ig-fill-peach">Lignans</span><span>Flaxseed (alsi), sesame (til), whole grains, many vegetables — gentle oestrogen-like effect</span></div>
-<div class="ig-row"><span class="ig-fill-muted">Realistic expectation</span><span>A genuine support that helps some women — not a replacement for the body's oestrogen</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Isoflavones</span><span>Soya, tofu, soya milk, edamame, chickpeas, the most studied phytoestrogens, may ease hot flashes</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Lignans</span><span>Flaxseed (alsi), sesame (til), whole grains, many vegetables, gentle oestrogen-like effect</span></div>
+<div class="ig-row"><span class="ig-fill-muted">Realistic expectation</span><span>A genuine support that helps some women, not a replacement for the body's oestrogen</span></div>
 <div class="ig-row"><span class="ig-fill-green">Whole diet matters most</span><span>Protein, calcium, fibre, and healthy fats do as much as any single "oestrogen food"</span></div>
 </div>
 </div>
@@ -43,7 +43,7 @@ The most studied group are **isoflavones**, found mainly in soya and some legume
 
 **Colourful vegetables and fruit.** Cruciferous vegetables (cauliflower, cabbage, broccoli) support healthy oestrogen processing, and a wide range of vegetables and fruit provides fibre and antioxidants that ease the overall load.
 
-**Healthy fats.** Nuts, seeds, and oily fish provide omega-3s, which support mood, joints, and heart health — all under pressure as oestrogen falls.
+**Healthy fats.** Nuts, seeds, and oily fish provide omega-3s, which support mood, joints, and heart health, all under pressure as oestrogen falls.
 
 ## Foods Worth Cutting Back
 
@@ -52,7 +52,7 @@ You do not need a restrictive diet, but a few things genuinely make symptoms wor
 - **Excess caffeine** can trigger hot flashes and worsen sleep and anxiety. Cutting back, especially in the afternoon, often helps.
 - **Alcohol** is a common hot flash and sleep trigger, and it adds to bone loss.
 - **Very high sugar and refined carbohydrates** cause blood sugar swings that worsen mood, energy crashes, and that "hangry" anxiety. Common in sweets and snacks.
-- **Very high salt** — pickles, papad, processed snacks — increases calcium loss and is worth moderating for bone and heart health.
+- **Very high salt**: pickles, papad, processed snacks, increases calcium loss and is worth moderating for bone and heart health.
 
 ## An Honest Word on Supplements
 
@@ -60,7 +60,7 @@ Many supplements are marketed for menopause, including concentrated phytoestroge
 
 ## Realistic Expectations
 
-A good diet can meaningfully reduce the intensity of hot flashes, support your mood and energy, protect your bones and heart, and help with weight — all of which matter. What it cannot do is replace the oestrogen your body has lost. For significant symptoms, diet works best alongside the other tools available, including HRT where appropriate. Think of food as the steady foundation, not the whole house.
+A good diet can meaningfully reduce the intensity of hot flashes, support your mood and energy, protect your bones and heart, and help with weight, all of which matter. What it cannot do is replace the oestrogen your body has lost. For significant symptoms, diet works best alongside the other tools available, including HRT where appropriate. Think of food as the steady foundation, not the whole house.
 
 ## When to See a Doctor
 

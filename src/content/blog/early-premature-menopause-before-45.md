@@ -25,7 +25,7 @@ In both, the ovaries reduce or stop their production of hormones earlier than us
 <div class="ig-head">Early and Premature Menopause at a Glance</div>
 <div class="ig-body">
 <div class="ig-row"><span class="ig-fill-peach">Early menopause</span><span>Menopause between 40 and 45</span></div>
-<div class="ig-row"><span class="ig-fill-peach">Premature menopause (POI)</span><span>Menopause before 40 — sometimes in the 20s or 30s</span></div>
+<div class="ig-row"><span class="ig-fill-peach">Premature menopause (POI)</span><span>Menopause before 40, sometimes in the 20s or 30s</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Often missed</span><span>Symptoms are wrongly blamed on stress because doctors do not expect it at a young age</span></div>
 <div class="ig-row"><span class="ig-fill-green">Treatment matters</span><span>HRT is usually recommended to at least the natural age of menopause, to protect health</span></div>
 </div>
@@ -35,7 +35,7 @@ In both, the ovaries reduce or stop their production of hormones earlier than us
 
 Often no cause is found, which can be frustrating but is common. Known causes and contributors include:
 
-- **Genetic and family history** — early menopause can run in families.
+- **Genetic and family history**: early menopause can run in families.
 - **Autoimmune conditions**, where the body's immune system affects the ovaries.
 - **Medical treatments** such as chemotherapy or radiotherapy.
 - **Surgery** to remove the ovaries (surgical menopause).

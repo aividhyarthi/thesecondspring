@@ -10,7 +10,7 @@ export const onRequest = defineMiddleware(({ request }, next) => {
     return next();
   }
 
-  // Railway terminates TLS at the edge — use x-forwarded headers.
+  // Railway terminates TLS at the edge, use x-forwarded headers.
   // If x-forwarded-proto is absent, the request is internal (e.g. Railway
   // healthcheck hitting the container directly). Skip redirect so the
   // healthcheck always returns 200.

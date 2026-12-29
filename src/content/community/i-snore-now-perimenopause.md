@@ -7,9 +7,9 @@ category: Sleep
 answeredBy: The Second Spring Team
 replies:
   - name: Deepa M.
-    text: "I dismissed the snoring for a year before my husband finally persuaded me to get a sleep study done. It came back as mild-to-moderate sleep apnoea. Starting CPAP therapy changed my energy levels and daytime function completely — I hadn't realised how exhausted I had been."
+    text: "I dismissed the snoring for a year before my husband finally persuaded me to get a sleep study done. It came back as mild-to-moderate sleep apnoea. Starting CPAP therapy changed my energy levels and daytime function completely, I hadn't realised how exhausted I had been."
   - name: Ananya S.
-    text: "My ENT pointed out that weight gain around the neck and throat — which I had not connected to anything — was also contributing alongside the hormonal changes. Working on both together made a difference."
+    text: "My ENT pointed out that weight gain around the neck and throat, which I had not connected to anything, was also contributing alongside the hormonal changes. Working on both together made a difference."
 relatedJournals:
   - title: "Sleep Guide"
     href: /guide/sleep
@@ -20,9 +20,9 @@ date: 2026-05-01
 image: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=1200&h=675&fit=crop&q=80"
 ---
 
-Yes — new-onset snoring during perimenopause is well-recognised and worth taking seriously. It is not simply a nuisance.
+Yes, new-onset snoring during perimenopause is well-recognised and worth taking seriously. It is not simply a nuisance.
 
-Oestrogen and progesterone help maintain the muscle tone of the upper airway — the throat and the soft tissues that keep the airway open during sleep. As these hormones decline, the muscles relax more during sleep, making the airway more likely to vibrate (causing snoring) or partially collapse (causing obstructive sleep apnoea).
+Oestrogen and progesterone help maintain the muscle tone of the upper airway, the throat and the soft tissues that keep the airway open during sleep. As these hormones decline, the muscles relax more during sleep, making the airway more likely to vibrate (causing snoring) or partially collapse (causing obstructive sleep apnoea).
 
 The risk of sleep apnoea rises significantly after menopause. Before menopause, women have much lower rates of sleep apnoea than men; after menopause, the rates equalise. Perimenopause is when this risk begins to climb.
 

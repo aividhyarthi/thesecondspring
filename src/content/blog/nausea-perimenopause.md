@@ -63,7 +63,7 @@ Many women notice perimenopausal nausea clusters at particular times: around the
 - **Weight loss, severe abdominal pain, or a change in bowel habits.**
 - **A severe or unusual headache**, or nausea with vision changes.
 - **Chest pain, breathlessness, or a very fast heart.**
-- Any chance you could be **pregnant** — remember, pregnancy is still possible in perimenopause, and it is a common cause of nausea.
+- Any chance you could be **pregnant**: remember, pregnancy is still possible in perimenopause, and it is a common cause of nausea.
 
 Nausea is a genuine, if under-recognised, part of perimenopause for many women. Once you see how it links to your periods, flashes, and stress, it becomes far less alarming, and with steady eating, ginger, and managing the triggers, most women keep it well in hand.
 

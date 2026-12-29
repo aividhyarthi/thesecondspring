@@ -24,7 +24,7 @@ Many women notice their eyesight shifting during perimenopause, blurrier vision,
 <div class="ig">
 <div class="ig-head">Why Vision Shifts in Perimenopause</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-muted">Presbyopia arrives regardless</span><span>Age-related, not specifically hormonal — most people need reading glasses around this age</span></div>
+<div class="ig-row"><span class="ig-fill-muted">Presbyopia arrives regardless</span><span>Age-related, not specifically hormonal, most people need reading glasses around this age</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Hormones add fluctuation</span><span>Oestrogen receptors in the eye mean some women notice vision shifting week to week</span></div>
 <div class="ig-row"><span class="ig-fill-peach">Dry eyes blur vision</span><span>An unstable tear film causes intermittent blur that clears with blinking</span></div>
 <div class="ig-row"><span class="ig-fill-green">Usually manageable</span><span>An eye check distinguishes the cause, and each has effective solutions</span></div>

@@ -28,8 +28,8 @@ Perimenopause adds new considerations beyond simply preventing pregnancy:
 <div class="ig">
 <div class="ig-head">Contraception Options to Discuss</div>
 <div class="ig-body">
-<div class="ig-row"><span class="ig-fill-green">Hormonal IUD</span><span>Highly effective, long-lasting, and often significantly reduces heavy bleeding — a strong option for many</span></div>
-<div class="ig-row"><span class="ig-fill-green">Progestin-only methods</span><span>Pills, implants, or injections — suitable for many women who cannot use oestrogen-containing options</span></div>
+<div class="ig-row"><span class="ig-fill-green">Hormonal IUD</span><span>Highly effective, long-lasting, and often significantly reduces heavy bleeding, a strong option for many</span></div>
+<div class="ig-row"><span class="ig-fill-green">Progestin-only methods</span><span>Pills, implants, or injections, suitable for many women who cannot use oestrogen-containing options</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Combined hormonal methods</span><span>Can help manage symptoms too, but require careful review of individual risk factors first</span></div>
 <div class="ig-row"><span class="ig-fill-muted">Barrier and copper IUD</span><span>Non-hormonal options remain effective and avoid hormonal considerations entirely</span></div>
 </div>

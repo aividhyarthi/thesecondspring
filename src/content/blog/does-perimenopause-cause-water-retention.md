@@ -51,12 +51,12 @@ Oestrogen and progesterone can both influence how the body handles salt and flui
 
 Common signs of water retention, whatever the cause, include:
 
-- **Morning facial puffiness** — particularly around the eyes and cheeks, improving as the day goes on
-- **Ring tightness** — fingers swell noticeably, particularly in warm weather or after salty food
+- **Morning facial puffiness**: particularly around the eyes and cheeks, improving as the day goes on
+- **Ring tightness**: fingers swell noticeably, particularly in warm weather or after salty food
 - **Ankle and foot swelling** by evening, especially after standing or sitting for extended periods
-- **Abdominal bloating** — clothes that fit in the morning are tight by afternoon
-- **A general heaviness** — the body feels denser and more sluggish than usual
-- **Weight fluctuations of 1–3 kg in 24–48 hours** — impossible to explain with food alone
+- **Abdominal bloating**: clothes that fit in the morning are tight by afternoon
+- **A general heaviness**: the body feels denser and more sluggish than usual
+- **Weight fluctuations of 1–3 kg in 24–48 hours**: impossible to explain with food alone
 
 Some women find it is worse in the days before a period and eases once bleeding starts.
 
@@ -64,10 +64,10 @@ Some women find it is worse in the days before a period and eases once bleeding 
 
 ## Is it water retention or fat gain?
 
-This is a question many women have — and the distinction matters for understanding what is actually happening and how to respond.
+This is a question many women have, and the distinction matters for understanding what is actually happening and how to respond.
 
 <div class="ig">
-  <div class="ig-head">⚖️ Water Retention vs Fat Gain — How to Tell</div>
+  <div class="ig-head">⚖️ Water Retention vs Fat Gain, How to Tell</div>
   <div class="ig-body">
     <div class="ig-cols">
       <div class="ig-col">
@@ -91,7 +91,7 @@ This is a question many women have — and the distinction matters for understan
         </ul>
       </div>
     </div>
-    <p class="ig-caption">Both can happen simultaneously in perimenopause — the abdominal weight gain from fat redistribution combined with cyclical fluid retention around it.</p>
+    <p class="ig-caption">Both can happen simultaneously in perimenopause, the abdominal weight gain from fat redistribution combined with cyclical fluid retention around it.</p>
   </div>
 </div>
 
@@ -113,7 +113,7 @@ These everyday steps may help.
 
 **Elevate your legs when resting.** If you notice significant ankle or lower leg swelling, elevating your legs above heart level for 20–30 minutes accelerates fluid drainage.
 
-**Consider the timing.** If retention follows a predictable cyclical pattern, you can prepare for it — reducing salt and alcohol in the second half of your cycle and scheduling gentle movement during those days.
+**Consider the timing.** If retention follows a predictable cyclical pattern, you can prepare for it, reducing salt and alcohol in the second half of your cycle and scheduling gentle movement during those days.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Restless Legs at Night in Perimenopause: Why It Happens and What Helps"
-description: "That maddening urge to move your legs just as you settle to sleep — creeping, crawling, tugging sensations that ease only when you move — is more common in perimenopause. Here is the hormonal link and what genuinely helps."
+description: "That maddening urge to move your legs just as you settle to sleep, creeping, crawling, tugging sensations that ease only when you move, is more common in perimenopause. Here is the hormonal link and what genuinely helps."
 pubDate: 2026-07-07
 author: "Priya Nair"
 image: "https://images.unsplash.com/photo-1520206183501-b80df61043c2?w=1200&h=675&fit=crop&q=80"
@@ -18,7 +18,7 @@ It is genuinely disruptive, because it strikes exactly when you are trying to re
 Restless legs syndrome (RLS) is an overwhelming urge to move the legs, usually with uncomfortable sensations described as crawling, creeping, tingling, pulling, aching, or "like something moving inside." The defining features are:
 
 - It is **worse in the evening and at night.**
-- It comes on **at rest** — sitting or lying down.
+- It comes on **at rest**: sitting or lying down.
 - It is **relieved by movement**, walking, stretching, or rubbing the legs.
 - It **disrupts sleep**, both falling asleep and staying asleep.
 

@@ -1,6 +1,6 @@
 ---
 title: "Red and Orange Foods You Should Eat During Perimenopause"
-description: "Tomato, carrot, papaya, watermelon, red bell pepper — the red and orange produce in a kitchen carries vitamin C, beta-carotene, and lycopene that genuinely support skin, heart, and immunity in perimenopause. Here is why colour matters."
+description: "Tomato, carrot, papaya, watermelon, red bell pepper, the red and orange produce in a kitchen carries vitamin C, beta-carotene, and lycopene that genuinely support skin, heart, and immunity in perimenopause. Here is why colour matters."
 pubDate: 2026-07-16
 author: "Meera Pillai"
 image: "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=1200&h=675&fit=crop&q=80"
@@ -33,17 +33,17 @@ Tomato, carrot, papaya, watermelon, red bell pepper, the red and orange end of t
 
 ## The Foods Worth Prioritising
 
-**Tomato (tamatar)** — already a base of most cooking; the habit worth building is simply not skimping on it, and knowing that cooked tomato offers more usable lycopene than raw.
+**Tomato (tamatar)**: already a base of most cooking; the habit worth building is simply not skimping on it, and knowing that cooked tomato offers more usable lycopene than raw.
 
-**Carrot (gajar)** — easy raw as a snack, grated into salad, or cooked into sabzi or the classic gajar halwa in moderation.
+**Carrot (gajar)**: easy raw as a snack, grated into salad, or cooked into sabzi or the classic gajar halwa in moderation.
 
-**Papaya** — a gentle, digestion-friendly fruit, useful as a breakfast or snack option, and particularly kind to a sensitive gut.
+**Papaya**: a gentle, digestion-friendly fruit, useful as a breakfast or snack option, and particularly kind to a sensitive gut.
 
-**Watermelon** — hydrating and refreshing, an easy seasonal addition, particularly useful in hot weather when hot flashes already increase fluid loss.
+**Watermelon**: hydrating and refreshing, an easy seasonal addition, particularly useful in hot weather when hot flashes already increase fluid loss.
 
-**Red bell pepper (shimla mirch)** — one of the richest vitamin C sources among common vegetables, easy to add to a stir-fry or sabzi.
+**Red bell pepper (shimla mirch)**: one of the richest vitamin C sources among common vegetables, easy to add to a stir-fry or sabzi.
 
-**Beetroot** — while more purple-red than orange, worth a mention here for its own nitrate and antioxidant content, supporting circulation and energy.
+**Beetroot**: while more purple-red than orange, worth a mention here for its own nitrate and antioxidant content, supporting circulation and energy.
 
 ## How to Eat More Without It Feeling Like a Project
 

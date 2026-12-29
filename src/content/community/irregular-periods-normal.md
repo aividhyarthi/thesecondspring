@@ -7,9 +7,9 @@ category: Periods
 answeredBy: The Second Spring Team
 replies:
   - name: Ananya
-    text: "I started tracking in an app — just the start date, length, and flow — and when I brought six months of data to my gynaecologist she said it was exactly the perimenopause pattern she'd expect. Having the data made the conversation so much more useful than trying to remember from memory."
+    text: "I started tracking in an app, just the start date, length, and flow, and when I brought six months of data to my gynaecologist she said it was exactly the perimenopause pattern she'd expect. Having the data made the conversation so much more useful than trying to remember from memory."
   - name: Ritu M.
-    text: "The same thing happened to me for nearly two years — skipping, doubling, unpredictable — and then my periods stopped altogether. My gynaecologist had warned me this would happen, so when it did, I was prepared rather than alarmed. The transition can be long but it does end."
+    text: "The same thing happened to me for nearly two years, skipping, doubling, unpredictable, and then my periods stopped altogether. My gynaecologist had warned me this would happen, so when it did, I was prepared rather than alarmed. The transition can be long but it does end."
 relatedJournals:
   - title: "Irregular Periods"
     href: /guide/symptoms/irregular-periods
@@ -22,9 +22,9 @@ date: 2026-05-01
 image: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=1200&h=675&fit=crop&q=80"
 ---
 
-Your doctor is right — this pattern is entirely expected in perimenopause. Irregular periods are, in fact, the hallmark of the perimenopausal transition.
+Your doctor is right, this pattern is entirely expected in perimenopause. Irregular periods are, in fact, the hallmark of the perimenopausal transition.
 
-As ovarian function becomes less consistent, the hormonal signals that regulate the menstrual cycle — FSH from the brain, and oestrogen and progesterone from the ovaries — become erratic. Some months ovulation occurs normally; some months it doesn't happen at all; some months the timing is shifted. The result is exactly what you describe: long gaps followed by periods coming close together, cycles that are shorter or longer than usual, flow that varies from barely there to unexpectedly heavy.
+As ovarian function becomes less consistent, the hormonal signals that regulate the menstrual cycle, FSH from the brain, and oestrogen and progesterone from the ovaries, become erratic. Some months ovulation occurs normally; some months it doesn't happen at all; some months the timing is shifted. The result is exactly what you describe: long gaps followed by periods coming close together, cycles that are shorter or longer than usual, flow that varies from barely there to unexpectedly heavy.
 
 This can continue for several years. The average duration of perimenopause is four to eight years, and menstrual irregularity is present throughout much of that time.
 

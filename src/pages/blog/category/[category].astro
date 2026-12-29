@@ -41,13 +41,13 @@ function tagColor(tag: string) { return TAG_COLORS[tag.toLowerCase()] || '#55555
 const seo = WOMEN_SEO[cat.slug];
 const pageTitle = page > 1
   ? `${seo?.title ?? cat.label} (Page ${page})`
-  : (seo?.title ?? `${cat.label} — The Second Spring Journal`);
+  : (seo?.title ?? `${cat.label}, The Second Spring Journal`);
 const metaDesc = seo?.description ?? cat.desc;
 
 // ─── Structured data ───
 const structuredData = [
   collectionPageSchema({
-    name: `${cat.label} — The Second Spring Journal`,
+    name: `${cat.label}: The Second Spring Journal`,
     description: metaDesc,
     url: pageHref(page),
   }),
@@ -126,7 +126,7 @@ const structuredData = [
           ))}
         </div>
       ) : (
-        <p class="empty">No articles in this category yet — check back soon.</p>
+        <p class="empty">No articles in this category yet, check back soon.</p>
       )}
 
       <!-- Pagination -->
