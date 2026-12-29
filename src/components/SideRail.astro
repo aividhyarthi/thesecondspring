@@ -6,9 +6,9 @@ interface Props { section: SectionKey }
 const { section } = Astro.props;
 const CFG = {
   site: { col: 'blog', base: '/blog', check: null, survey: null, links: [['Women', '/spring'], ['Men', '/wind'], ['40+', '/longevity'], ['All articles', '/articles']] },
-  her:  { col: 'blog', base: '/blog', check: '/quiz', survey: '/survey/women', links: [['Symptom library', '/guide/symptoms'], ['Talk to your doctor', '/guide/talk-to-doctor'], ['Myths & facts', '/myths'], ['Questions & answers', '/guide/faqs']] },
-  his:  { col: 'wind-blog', base: '/wind/blog', check: '/wind/quiz', survey: '/survey/men', links: [['Energy', '/wind/guide/energy'], ['Muscle', '/wind/guide/muscle'], ['Sleep', '/wind/guide/sleep'], ['Myths & facts', '/wind/myths']] },
-  long: { col: 'longevity-blog', base: '/longevity/blog', check: null, survey: '/survey/40-plus', links: [['Food', '/longevity/guide/food'], ['Movement', '/longevity/guide/movement'], ['Sleep', '/longevity/guide/sleep-rhythm'], ['Myths & facts', '/longevity/myths']] },
+  her:  { col: 'blog', base: '/blog', check: '/quiz', survey: '/survey/women', links: [['Symptom library', '/guide/symptoms'], ['Sexual health', '/blog/category/sexual-intimate-health'], ['Talk to your doctor', '/guide/talk-to-doctor'], ['Myths & facts', '/myths'], ['Questions & answers', '/guide/faqs']] },
+  his:  { col: 'wind-blog', base: '/wind/blog', check: '/wind/quiz', survey: '/survey/men', links: [['Sexual health', '/wind/blog/category/sexual-health-libido'], ['Energy', '/wind/guide/energy'], ['Muscle', '/wind/guide/muscle'], ['Sleep', '/wind/guide/sleep'], ['Myths & facts', '/wind/myths']] },
+  long: { col: 'longevity-blog', base: '/longevity/blog', check: null, survey: '/survey/40-plus', links: [['Sex and intimacy', '/longevity/blog/sexual-health-intimacy-after-40'], ['Food', '/longevity/guide/food'], ['Movement', '/longevity/guide/movement'], ['Sleep', '/longevity/guide/sleep-rhythm'], ['Myths & facts', '/longevity/myths']] },
 } as const;
 const c = CFG[section];
 const path = Astro.url.pathname;

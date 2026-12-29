@@ -87,7 +87,7 @@ const index = JSON.stringify(posts.map((p) => [p.data.title, p.slug])).replace(/
   .jl input { width: 100%; height: 48px; margin-top: 16px; border-radius: 10px; border: 1px solid #C5CFD9; padding: 0 14px; font-size: 1rem; background: #fff; }
   .jl ul { list-style: none; margin: 6px 0 0; padding: 0; border: 1px solid #E1E7ED; border-radius: 10px; }
   .jl li a { display: block; padding: .75rem 1rem; border-bottom: 1px solid #E1E7ED; text-decoration: none; color: #14212E; }
-  .jl .chips { display: flex; gap: 8px; overflow-x: auto; margin: 18px 0 22px; padding-bottom: 8px; scrollbar-width: thin; }
+  .jl .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 22px; }
   .jl .chips a { flex: none; padding: .55rem .95rem; border-radius: 99px; border: 1px solid #E1E7ED; background: #fff; color: #14212E; font-weight: 600; font-size: .88rem; text-decoration: none; }
   .jl .chips a:hover { border-color: var(--accent); color: var(--accent); }
   .jl .lead { display: grid; border: 1px solid #E1E7ED; border-radius: 16px; overflow: hidden; text-decoration: none; color: #14212E; }
