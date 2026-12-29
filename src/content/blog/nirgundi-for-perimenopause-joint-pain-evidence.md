@@ -5,8 +5,8 @@ pubDate: 2026-10-26T14:43:13Z
 author: "Kavita Menon"
 tags: ["natural remedies", "ayurveda", "joint pain", "india"]
 readTime: "8 min read"
-image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Fresh green herbal leaves arranged on a wooden surface"
+image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
 If your knees have started aching in a way they never did in your thirties, or your shoulder stiffens up for no obvious reason some mornings, you may have been pointed toward "nirgundi" by an Ayurvedic practitioner, a neighbour, or a well-meaning relative who swears by the oil. It's one of the most commonly recommended Ayurvedic herbs for joint and muscle complaints in India, sold everywhere from classical pharmacies to the shelf of your local kirana store as an oil, a paste, or a tablet. But it's also one of the most confused herbs in this space, because its name sounds similar to, and is sometimes mixed up with, a completely different plant used in the West for hormonal symptoms.

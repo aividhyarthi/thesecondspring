@@ -5,8 +5,8 @@ pubDate: 2026-10-05T06:20:00Z
 author: "Kavita Menon"
 tags: ["natural remedies", "supplements", "brain fog", "ayurveda"]
 readTime: "9 min read"
-image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Fresh green herbs and leaves on a wooden surface, representing Ayurvedic brahmi for perimenopause brain fog"
+image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
 If you've mentioned brain fog to anyone familiar with Ayurveda, there's a good chance brahmi (Bacopa monnieri) came up within the first minute. It's one of the most widely recommended herbs in Ayurvedic medicine for memory, mental clarity, and calm, and it's increasingly discussed in the context of perimenopausal brain fog specifically. Here's what it's traditionally used for, what the actual research on it shows, and the honest caveats worth knowing before you consider it.

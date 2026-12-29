@@ -5,8 +5,8 @@ pubDate: 2026-09-23T08:17:38Z
 author: "Priya Nair"
 tags: ["mental health", "working women", "mood swings", "brain fog"]
 readTime: "8 min read"
-image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian professional woman in a reflective moment at work, representing perimenopause and emotional reactions to feedback"
+image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
 A manager points out a minor error in your report, phrased mildly, the kind of comment you would once have noted and moved past within minutes. Now it sits with you for the rest of the day, replaying in your head, your chest tight, your face hot, maybe even tears you have to blink back at your desk. If constructive feedback has started feeling disproportionately painful in your 40s, and you are wondering whether you have simply become "too sensitive," the more likely explanation is hormonal, not a character change.

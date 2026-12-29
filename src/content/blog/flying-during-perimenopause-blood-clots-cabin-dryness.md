@@ -5,8 +5,8 @@ pubDate: 2026-10-08T06:17:14Z
 author: "Ananya Rao"
 tags: ["life", "travel", "hot flashes", "fatigue"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A woman looking out of an airplane window, representing air travel during perimenopause"
+image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
+imageAlt: "Two people talking over cups of tea"
 ---
 
 A two-hour domestic flight used to mean nothing more than finding your seat and opening a book. In perimenopause, the same flight can involve a hot flash that starts right as the seatbelt sign comes on, ankles that look visibly swollen by the time you land, and a headache from air so dry it feels like it is pulling moisture straight out of your skin. None of this means you should stop flying. It does mean a flight has its own specific physiology worth understanding, separate from the general travel fatigue most articles on perimenopause and travel focus on.

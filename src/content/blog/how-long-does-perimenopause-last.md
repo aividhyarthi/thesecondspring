@@ -7,8 +7,8 @@ author: "Ananya Rao"
 tags: ["perimenopause", "timeline", "menopause", "stages", "duration"]
 readTime: "7 min read"
 featured: false
-image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman looking thoughtfully at a window, representing the passage of time during perimenopause"
+image: "https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=1200&h=675&fit=crop&q=80"
+imageAlt: "Women doing yoga on a beach"
 ---
 
 One of the first questions women ask when they begin to understand that they are in perimenopause is: *how long is this going to last?*

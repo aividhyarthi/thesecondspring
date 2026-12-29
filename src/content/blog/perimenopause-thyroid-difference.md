@@ -4,8 +4,8 @@ description: "Fatigue, weight changes, hair thinning, mood shifts, irregular per
 pubDate: 2026-06-03
 author: "Kavita Menon"
 tags: ["understanding", "perimenopause", "thyroid", "hormones", "diagnosis", "India"]
-image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Blood test tubes representing the hormone and thyroid testing needed to distinguish perimenopause from thyroid disease"
+image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman doctor in a white coat"
 ---
 
 You are forty-three. You are exhausted in a way that sleep does not fix. Your hair is coming out in alarming amounts. You have gained weight without changing how you eat. Your periods have become irregular. Your mood is unpredictable. You went to the doctor and she said, "This could be your thyroid, or it could be perimenopause", or, worse, she only checked one and dismissed the other.

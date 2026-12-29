@@ -5,8 +5,8 @@ pubDate: 2026-09-10T19:00:00Z
 author: "Priya Nair"
 tags: ["understanding", "cycles", "menopause", "perimenopause basics"]
 readTime: "6 min read"
-image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Woman marking dates on a calendar, tracking her menstrual cycle"
+image: "https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=1200&h=675&fit=crop&q=80"
+imageAlt: "Women doing yoga on a beach"
 ---
 
 Somewhere in her late 40s, a woman realises it's been a while since her last period. Three months, then five, then eight. She starts to wonder: was that actually it? Is it over? But there's no test, no scan, no single moment where a doctor can point and say "that was your last period." The honest, slightly maddening truth is that menopause is one of the only major biological milestones in a woman's life that can only be confirmed by looking backward, sometimes nearly a year after it has already happened.

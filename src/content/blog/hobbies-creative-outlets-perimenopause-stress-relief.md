@@ -5,8 +5,8 @@ pubDate: 2026-09-15T06:18:02Z
 author: "Priya Nair"
 tags: ["lifestyle", "stress", "mental health", "self-care", "mood"]
 readTime: "8 min read"
-image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman absorbed in a creative hobby, using it as stress relief during perimenopause"
+image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
 Somewhere between managing the house, a job, ageing parents, and a body that feels unfamiliar half the time, the things you used to do just for yourself quietly disappeared. The sketchbook, the harmonium you meant to keep practising, the garden you used to potter in on Sunday mornings, all of it got pushed out by the sheer volume of what perimenopause and midlife demand. This is worth reversing, not as an indulgence but as something close to a treatment: a regular hobby or creative outlet is one of the few tools that genuinely lowers stress hormones and steadies mood, and it deserves the same seriousness you give sleep, food, or exercise.

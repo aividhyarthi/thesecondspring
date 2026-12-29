@@ -5,8 +5,8 @@ pubDate: 2026-09-23T06:17:38Z
 author: "Divya Krishnan"
 tags: ["life", "hot flashes", "fatigue", "bladder"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Highway road trip scene, representing perimenopause and long-distance driving planning"
+image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
+imageAlt: "Two people talking over cups of tea"
 ---
 
 A weekend drive to your parents' town or a family road trip used to mean packing the car and going. Now, somewhere past the first hour, a hot flash rolls through while you are stuck in traffic with the AC already at full blast, or you find yourself scanning every dhaba sign for a clean toilet with real urgency, or your eyes start to feel heavy well before you would normally tire. Long-distance driving in perimenopause can throw up a specific combination of challenges that a short city commute rarely does, and planning around them makes a real difference.

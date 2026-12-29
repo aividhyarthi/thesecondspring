@@ -5,8 +5,8 @@ pubDate: 2026-10-15T10:30:00Z
 author: "Kavita Menon"
 tags: ["brain fog", "symptoms", "mental health", "india"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Rows of parked cars in a crowded parking lot"
+image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
+imageAlt: "Two people talking over cups of tea"
 ---
 
 You parked on level three, you are almost sure, except level three now looks exactly like level two did a moment ago, and the key fob's honk has disappeared somewhere into the general hum of a Saturday mall crowd. Ten minutes ago you were confident. Now you are doing slow, slightly embarrassed laps between identical pillars, phone out, trying to remember if you took a photo of the parking slot number this time or just told yourself you would remember. If you used to be the person in the family who never lost the car, and that has quietly changed over the last year or two, there is a real, hormonal reason behind it, not just a personal failing you need to be more careful about.

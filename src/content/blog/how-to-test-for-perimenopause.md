@@ -7,8 +7,8 @@ author: "Lakshmi Subramaniam"
 tags: ["testing", "diagnosis", "blood tests", "perimenopause"]
 readTime: "8 min read"
 featured: false
-image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman reviewing lab results on a tablet in a clinic waiting area, looking focused"
+image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman doctor in a white coat"
 ---
 
 You've been reading about perimenopause. Several symptoms sound familiar. You want to know for certain: is this what's happening?

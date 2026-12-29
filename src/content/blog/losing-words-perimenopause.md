@@ -5,8 +5,8 @@ pubDate: 2026-09-03
 author: "Meera Pillai"
 tags: ["brain fog", "symptoms", "cognitive", "perimenopause"]
 readTime: "6 min read"
-image: "https://images.unsplash.com/photo-1456406644174-8ddd4cd52a06?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman pausing mid-conversation, hand near her temple, looking for a word"
+image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman running her hands through her hair"
 ---
 
 You're mid-sentence, telling a completely ordinary story, and the word just isn't there. Not a complicated word. Something simple, a name, an object you use every day. You know exactly what you mean. You can practically see it. It will not come.

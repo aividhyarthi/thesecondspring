@@ -5,8 +5,8 @@ pubDate: 2026-09-30T02:17:33Z
 author: "Kavita Menon"
 tags: ["identity", "mental health", "body image", "symptoms"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A woman pausing in front of a bathroom mirror, one hand near her face, representing mirror checking and mirror avoidance in perimenopause"
+image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
 You walk past the hallway mirror the way you used to walk past a wall, no glance, no pause. Or the opposite happens: you find yourself stopping in front of every reflective surface, the lift doors, a shop window, the back of a spoon, checking your face for a flush, a new line, a chin hair that wasn't there yesterday. Neither of these is vanity and neither is something wrong with you specifically. It's a genuine behavioural shift that shows up for a lot of women in perimenopause, and it rarely gets named as its own thing, usually it gets folded into "body image" and left there.

@@ -5,8 +5,8 @@ pubDate: 2026-10-11T08:19:00Z
 author: "Divya Krishnan"
 tags: ["brain fog", "symptoms", "mental health", "cognitive"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1456406644174-8ddd4cd52a06?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Woman holding an open book with a distracted, searching expression, representing lost reading concentration"
+image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman running her hands through her hair"
 ---
 
 You used to read a novel in a weekend, sometimes finishing it in a single sitting if the story grabbed you. Now the book sits on your nightstand for weeks, bookmark barely moving, because every time you pick it up you realise three pages in that you have no idea what just happened and have to go back and start the chapter again. It is a strangely specific kind of loss, not the dramatic brain fog of forgetting a word mid-sentence, but a quieter one: the simple pleasure of getting lost in a story no longer arrives the way it used to, and you cannot always tell if the book has become boring or if something in you has changed.

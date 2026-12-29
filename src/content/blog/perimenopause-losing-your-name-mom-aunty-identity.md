@@ -5,8 +5,8 @@ pubDate: 2026-09-25T10:17:00Z
 author: "Sunita Reddy"
 tags: ["identity", "mental health", "emotional wellbeing", "relationships", "India"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A woman looking thoughtfully out of a window, representing identity and losing your own name to roles like mom or aunty in perimenopause"
+image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
 Try to remember the last time someone outside your own head used your actual first name, not "Mumma", not "Aunty", not your husband's surname stitched onto an invitation, not "Sharma ji's wife" at a society event. For many women, the honest answer is: it's been a while. This has probably been true for years without bothering you much. In perimenopause, when so much else about your identity already feels unsteady, that quiet erasure can suddenly feel unbearable, like proof that you've disappeared into everyone else's version of who you are. If a stranger calling you "Aunty" on the street has started landing harder than it used to, this is why, and it's not vanity, it's something worth taking seriously.

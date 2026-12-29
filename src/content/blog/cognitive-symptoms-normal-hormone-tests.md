@@ -5,8 +5,8 @@ pubDate: 2026-09-08T13:00:00Z
 author: "Ananya Rao"
 tags: ["brain fog", "hormones", "when to see doctor", "understanding"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman looking confused at a normal blood test report despite ongoing brain fog"
+image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman doctor in a white coat"
 ---
 
 You finally got the blood test. You waited for the results, half hoping for a clear number that would explain the fog, the word-finding trouble, the sense of reading the same line five times without it landing. And then the report comes back "normal," and your doctor moves on, satisfied. But your brain does not feel normal, and now you are left wondering if something else is wrong, or worse, if it is all in your head. It is neither. This is one of the most common and most confusing experiences in perimenopause, and there is a real physiological reason for it.

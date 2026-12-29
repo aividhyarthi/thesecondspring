@@ -5,8 +5,8 @@ pubDate: 2026-09-09T19:00:00Z
 author: "Divya Krishnan"
 tags: ["identity", "mental health", "mood", "emotional wellbeing"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Woman looking thoughtfully at her reflection"
+image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
 She turned forty-one and, in her own words, "just felt old, suddenly, like a switch flipped." It was not any one symptom. It was the accumulation: the joints that ached getting out of bed, the skin that looked different in the mirror, the energy that used to carry her through a full day now running out by four in the afternoon. She had expected perimenopause to bring hot flashes eventually. She had not expected it to bring a full, sudden confrontation with aging itself, years before she thought she would have to think about it.

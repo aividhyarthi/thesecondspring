@@ -5,8 +5,8 @@ pubDate: 2026-09-14T04:18:09Z
 author: "Lakshmi Subramaniam"
 tags: ["identity", "fertility", "mental health", "grief", "perimenopause"]
 readTime: "8 min read"
-image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman looking out of a window in quiet reflection, processing the end of her fertile years"
+image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
 Somewhere in the middle of hot flashes, irregular periods, and brain fog, an unexpected feeling can show up: grief, specifically for your fertility, even in women who are certain they do not want another child, even in women who already have all the children they wanted, even in women who never wanted any at all. It can feel confusing to mourn a door you were never planning to walk through again. Nobody prepares you for the fact that the closing of a possibility, any possibility, can still hurt.

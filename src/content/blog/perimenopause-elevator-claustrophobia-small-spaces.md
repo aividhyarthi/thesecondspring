@@ -5,8 +5,8 @@ pubDate: 2026-09-24T06:17:00Z
 author: "Priya Nair"
 tags: ["mental health", "anxiety", "symptoms", "mood"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Woman standing anxiously inside a crowded elevator, looking uncomfortable in a small enclosed space"
+image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
+imageAlt: "Two people talking over cups of tea"
 ---
 
 You step into a lift you have used a hundred times, the doors close, and out of nowhere your chest tightens, your palms go damp, and you find yourself watching the floor numbers with a focus that feels almost desperate. Maybe it is a crowded lift at rush hour, or maybe it is empty and it happens anyway. Either way, this is new, or at least newly intense, and it makes no sense to you because you have never thought of yourself as a claustrophobic person. If small, closed spaces, lifts especially, have started triggering a genuine wave of panic where they never used to, perimenopause is a plausible and under-discussed part of the explanation.

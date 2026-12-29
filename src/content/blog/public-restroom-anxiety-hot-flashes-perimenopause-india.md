@@ -5,8 +5,8 @@ pubDate: 2026-10-10T10:17:00Z
 author: "Meera Pillai"
 tags: ["life", "hot flashes", "india", "urinary symptoms"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A busy Indian street with shops and pedestrians, midday light"
+image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
+imageAlt: "Two people talking over cups of tea"
 ---
 
 You know the exact mental map of clean bathrooms on your usual route now: which mall, which petrol pump, which particular branch of which coffee chain, and which ones to avoid no matter how desperate you are. This is not vanity or fussiness. Between heavier or unpredictable periods, sudden urges to urinate, and hot flashes that can leave you needing to splash water on your face and change out of a sweat-soaked top, perimenopause makes a genuinely clean, private, accessible toilet matter far more than it used to, right at the point in India where public toilet infrastructure is still patchy at best. If a two-hour errand run now involves more bathroom logistics planning than the errand itself, you are not alone, and there are ways to make it less exhausting.

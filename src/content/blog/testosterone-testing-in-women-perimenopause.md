@@ -5,8 +5,8 @@ pubDate: 2026-09-14T02:18:09Z
 author: "Lakshmi Subramaniam"
 tags: ["testosterone", "hormones", "testing", "understanding", "libido"]
 readTime: "8 min read"
-image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman reviewing a hormone blood test report, trying to work out what the testosterone number actually means"
+image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman doctor in a white coat"
 ---
 
 Most women never see a testosterone number on a lab report in their life, and then perimenopause arrives, low libido or low energy becomes a real problem, and suddenly the word "testosterone" comes up in a doctor's appointment or a forum post, attached to a blood test you did not know existed. The confusion that follows is understandable. Unlike FSH or oestradiol, testosterone testing in women is not standardised, not always useful, and not something every doctor orders the same way.

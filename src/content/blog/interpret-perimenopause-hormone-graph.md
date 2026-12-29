@@ -4,8 +4,8 @@ description: "Blood test graphs for FSH, LH, and oestradiol can look confusing. 
 pubDate: 2026-05-31
 author: "Lakshmi Subramaniam"
 tags: ["understanding", "perimenopause", "hormones", "blood tests", "FSH"]
-image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A hormone test report with FSH, LH, and oestradiol values being reviewed"
+image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman doctor in a white coat"
 ---
 
 You have had a blood test done. The report comes back with numbers for FSH, LH, oestradiol, and maybe a few others. Your doctor mentions "elevated FSH" or "low oestradiol" and you nod — but what does it actually mean for your body, your symptoms, and what comes next?

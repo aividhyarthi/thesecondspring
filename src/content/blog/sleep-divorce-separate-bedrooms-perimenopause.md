@@ -5,8 +5,8 @@ pubDate: 2026-10-06T08:18:00Z
 author: "Sunita Reddy"
 tags: ["relationships", "sleep", "lifestyle"]
 readTime: "8 min read"
-image: "https://images.unsplash.com/photo-1516585427167-9f4af9627e6c?w=1200&h=675&fit=crop&q=80"
-imageAlt: "An empty, neatly made bed in a quiet room, representing separate sleeping arrangements in perimenopause"
+image: "https://images.unsplash.com/photo-1520206183501-b80df61043c2?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman sleeping on her side"
 ---
 
 The term "sleep divorce" sounds dramatic, and for a lot of couples it carries an uncomfortable whiff of failure, as if sleeping apart means the marriage is unravelling too. In perimenopause, it's often the opposite. When one partner is waking up drenched in sweat three times a night, kicking off the blanket every ten minutes, or startled awake by restless legs, both people in that bed end up exhausted, and exhaustion has a way of making everything else in a marriage harder. A growing number of couples are moving to separate rooms, at least some nights, not because the relationship is in trouble, but because two well-rested people argue less and show up for each other better than two sleep-deprived ones sharing a bed neither of them is actually sleeping in.

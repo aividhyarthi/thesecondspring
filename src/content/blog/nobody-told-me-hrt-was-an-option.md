@@ -5,8 +5,8 @@ pubDate: 2026-09-05T17:30:00Z
 author: "Divya Krishnan"
 tags: ["HRT", "hormones", "when to see doctor", "treatment", "perimenopause"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1550831107-1553da8c8464?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Woman learning for the first time that hormone therapy was an option for her symptoms"
+image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman doctor in a white coat"
 ---
 
 It is one of the quietest, most common regrets women describe once they finally learn about hormone therapy: "I wish someone had told me this existed years ago." Not because they were refused it outright, but because it was simply never mentioned. They were handed a painkiller for headaches, a sleeping tablet for insomnia, an antidepressant for low mood, each symptom treated separately, while the actual hormonal cause behind all of them went unnamed and untreated for years.

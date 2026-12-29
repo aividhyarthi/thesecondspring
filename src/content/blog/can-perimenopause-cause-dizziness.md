@@ -4,8 +4,8 @@ description: "Yes, dizziness is a recognised but frequently overlooked perimenop
 pubDate: 2025-05-26
 updatedDate: 2026-11-01
 author: "Priya Nair"
-image: "https://images.unsplash.com/photo-1595956553066-fe24a8c33395?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman experiencing dizziness or lightheadedness"
+image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A smiling woman in midlife"
 tags: ["perimenopause", "dizziness", "vertigo", "symptoms", "vasomotor", "India"]
 readTime: "7 min read"
 ---

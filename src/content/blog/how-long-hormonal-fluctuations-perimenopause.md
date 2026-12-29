@@ -4,8 +4,8 @@ description: "The erratic hormonal swings of perimenopause don't last forever, b
 pubDate: 2026-06-04
 author: "Divya Krishnan"
 tags: ["understanding", "perimenopause", "hormones", "timeline", "oestrogen"]
-image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Woman looking out of a window in thought, representing the passage of time through perimenopause"
+image: "https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=1200&h=675&fit=crop&q=80"
+imageAlt: "Women doing yoga on a beach"
 ---
 
 One of the first questions women ask after understanding what perimenopause is: how long does this go on? Not just the symptoms (those are manageable, or at least more manageable with the right support) but specifically the hormonal unpredictability. The swings. The weeks where you feel almost normal followed by weeks that feel impossible.

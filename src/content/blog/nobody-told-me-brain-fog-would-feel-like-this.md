@@ -5,8 +5,8 @@ pubDate: 2026-09-09T17:00:00Z
 author: "Kavita Menon"
 tags: ["brain fog", "symptoms", "cognitive", "mental health"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1456406644174-8ddd4cd52a06?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Woman pausing mid-sentence, trying to remember a word"
+image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman running her hands through her hair"
 ---
 
 She was mid-sentence in a work meeting and reached for the word "spreadsheet." It did not come. Nothing came. She stood there for a beat too long, laughed it off, and moved on, but she went home that night and cried, quietly, in a way that surprised her, because it was not really about the word. It was about not recognising her own mind anymore. Nobody had told her this was even a thing perimenopause could do.

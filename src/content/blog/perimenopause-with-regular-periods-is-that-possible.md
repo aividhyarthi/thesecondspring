@@ -5,8 +5,8 @@ pubDate: 2026-09-11T13:00:00Z
 author: "Priya Nair"
 tags: ["perimenopause basics", "cycles", "signs", "understanding"]
 readTime: "6 min read"
-image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A woman checking a calendar and marking dates"
+image: "https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=1200&h=675&fit=crop&q=80"
+imageAlt: "Women doing yoga on a beach"
 ---
 
 "But my periods are completely regular, so it can't be perimenopause." It is one of the most common things women hear, sometimes from a doctor, sometimes from themselves, right before dismissing weeks of brain fog, mood swings, or sleep trouble as stress. The assumption feels logical: perimenopause means irregular periods, so regular periods must mean you are fine. It is also, for a meaningful number of women, simply not true.

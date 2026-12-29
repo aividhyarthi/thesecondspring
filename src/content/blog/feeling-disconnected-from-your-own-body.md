@@ -5,8 +5,8 @@ pubDate: 2026-09-10T15:00:00Z
 author: "Kavita Menon"
 tags: ["identity", "mental health", "emotional wellbeing", "symptoms"]
 readTime: "6 min read"
-image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Woman looking at her reflection, feeling unfamiliar in her own body"
+image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
 She stood in front of the mirror one ordinary morning and had a strange, quiet thought: this doesn't feel like mine. Not in a dramatic way, more a low, persistent sense that her own body had become slightly unfamiliar territory, a house she used to know every corner of and now had to feel her way through. Her shape had shifted without her permission. Sensations felt muted in some places and overwhelming in others. Even the way she moved through a room felt like it belonged to someone she was still getting to know. This is a specific and under-named kind of distress in perimenopause, distinct from disliking how you look or simply feeling tired, and it deserves to be named clearly.

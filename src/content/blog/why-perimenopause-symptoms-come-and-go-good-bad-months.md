@@ -5,8 +5,8 @@ pubDate: 2026-09-11T15:00:00Z
 author: "Lakshmi Subramaniam"
 tags: ["symptoms", "hormones", "perimenopause", "understanding"]
 readTime: "6 min read"
-image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A woman looking out thoughtfully, reflecting on how she feels"
+image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
 Three weeks of feeling almost normal, sleeping through the night, thinking clearly, and then it all crashes back at once: the fog, the rage, the exhaustion, the 3am wake-ups. If you have started to wonder whether you imagined how bad it was, or whether you are somehow bringing this on yourself in the bad weeks, you are describing one of the most common and least explained features of perimenopause: it does not progress in a straight line.

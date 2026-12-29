@@ -5,8 +5,8 @@ pubDate: 2026-09-14T10:18:09Z
 author: "Priya Nair"
 tags: ["brain fog", "symptoms", "cycles", "progesterone", "hormones"]
 readTime: "8 min read"
-image: "https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Woman experiencing a wave of brain fog and premenstrual symptoms in the days before her period"
+image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman running her hands through her hair"
 ---
 
 Some weeks your mind feels reasonably clear. Then, like clockwork, a handful of days arrive where you cannot hold a thought, lose words mid-sentence more than usual, and forget things you knew perfectly well the week before. If you have noticed this pattern lines up with the days right before your period, you are not imagining it, and you are not alone. Brain fog in perimenopause does not stay at one constant level; for many women it spikes predictably in the final stretch before bleeding starts, then eases once the period begins.

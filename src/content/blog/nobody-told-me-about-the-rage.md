@@ -5,8 +5,8 @@ pubDate: 2026-09-10T11:00:00Z
 author: "Ananya Rao"
 tags: ["mental health", "anger", "mood", "perimenopause"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1541199249251-f713e6145474?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Woman sitting alone, processing a sudden wave of anger"
+image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
 She was standing in the kitchen, holding a cup someone had left in the sink for the third time that week, and something in her simply snapped. Not annoyance, not a sigh, but a wave of fury so total that her hands shook and her vision seemed to narrow. She put the cup down carefully, because some distant part of her knew that if she didn't, she might throw it. Then she walked out of the room, sat on the edge of her bed, and cried, not because of the cup, but because she did not recognise the person who had just wanted to throw it. Nobody had told her this could happen. Every list of perimenopause symptoms she had ever seen mentioned hot flashes and irregular periods. Nobody had mentioned the rage.

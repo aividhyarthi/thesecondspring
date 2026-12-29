@@ -5,8 +5,8 @@ pubDate: 2026-10-09T10:18:00Z
 author: "Priya Nair"
 tags: ["brain fog", "symptoms", "cognitive", "india"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1456406644174-8ddd4cd52a06?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Woman pausing mid-sentence with a thoughtful, searching expression, representing word-finding difficulty"
+image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman running her hands through her hair"
 ---
 
 You're mid-sentence with your colleague in English when the word simply isn't there, so you reach for it in Hindi instead, out loud, without meaning to. Or you're talking to your mother in your native language and find yourself grasping for an English word because it arrived first. Or, more disorientingly, the word doesn't show up in either language, and you're left gesturing at the air while two separate vocabularies both fail you at once. If you grew up moving between two or three languages daily, the word-finding trouble of perimenopause brain fog doesn't show up as simple forgetting. It shows up as your languages suddenly colliding into each other.

@@ -5,8 +5,8 @@ pubDate: 2026-09-29T02:17:08Z
 author: "Priya Nair"
 tags: ["lifestyle", "hot flashes", "bleeding", "perimenopause basics"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1200&h=675&fit=crop&q=80"
-imageAlt: "An open handbag with essentials laid out beside it, representing the perimenopause bag many women start carrying"
+image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
+imageAlt: "Two people talking over cups of tea"
 ---
 
 You didn't decide to do this consciously. One day you just noticed that your handbag had gotten heavier, that it now held a spare sanitary pad even though your period isn't due for another two weeks, a folding fan tucked into the side pocket, a strip of your blood pressure or thyroid medication, maybe a small towel for when a hot flash leaves you damp at the collar. If your handbag has quietly turned into a small emergency kit somewhere in your 40s, you're not being paranoid. You're adapting, in real time, to a body that has become genuinely less predictable, and that adaptation has a name, even if nobody ever tells you about it in advance.

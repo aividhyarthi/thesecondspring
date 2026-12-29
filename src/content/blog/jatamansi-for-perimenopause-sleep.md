@@ -5,8 +5,8 @@ pubDate: 2026-10-08T02:17:14Z
 author: "Lakshmi Subramaniam"
 tags: ["natural remedies", "ayurveda", "sleep", "india"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Dried herbal roots and powder on a wooden surface, representing the Ayurvedic herb jatamansi"
+image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
 Somewhere around the third week of waking at 2am and lying there doing mental arithmetic about how many hours of sleep remain, most women start asking around. In many Indian households, that question eventually reaches someone who mentions jatamansi, a root used in Ayurveda for centuries specifically for sleep and the nervous system, long before "perimenopause" was a word anyone used for it. The herb has a loyal following and a genuinely calming reputation. What it does not have, yet, is the kind of large clinical trial evidence that would let a doctor prescribe it the way they might a sleep medication. Here is what jatamansi actually is, what it is traditionally used for, and where the evidence currently stands.

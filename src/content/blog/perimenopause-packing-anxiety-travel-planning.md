@@ -5,8 +5,8 @@ pubDate: 2026-09-21T10:17:37Z
 author: "Sunita Reddy"
 tags: ["life", "travel", "brain fog", "anxiety"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Woman surrounded by an open suitcase, feeling overwhelmed while packing for a trip during perimenopause"
+image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
+imageAlt: "Two people talking over cups of tea"
 ---
 
 You used to be the one who packed the night before without a second thought. Now a weekend trip has you rewriting the same list four times, still convinced you have forgotten something essential, and feeling a low hum of dread for days before you have even left the house. If planning a trip has started to feel disproportionately hard compared to how capable you feel about most other things, this is a specific, recognisable perimenopause pattern, and it is not about the trip itself.

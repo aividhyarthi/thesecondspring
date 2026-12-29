@@ -5,8 +5,8 @@ pubDate: 2026-09-03
 author: "Lakshmi Subramaniam"
 tags: ["identity", "mental health", "emotional wellbeing", "perimenopause"]
 readTime: "6 min read"
-image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Indian woman looking thoughtfully out of a window, natural light on her face"
+image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
 Ask most women what perimenopause feels like, and the physical symptoms come up first: hot flashes, irregular periods, sleepless nights. Ask a little further and a different answer often surfaces, one that's harder to name and rarely discussed: *I don't feel like myself anymore.*

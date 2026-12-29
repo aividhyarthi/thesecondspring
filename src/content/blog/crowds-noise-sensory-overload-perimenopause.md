@@ -5,8 +5,8 @@ pubDate: 2026-09-22T04:17:29Z
 author: "Meera Pillai"
 tags: ["symptoms", "sensory overload", "anxiety", "hormones"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1200&h=675&fit=crop&q=80"
-imageAlt: "A crowded Indian commuter train platform, representing perimenopause and sensory overload in crowded spaces"
+image: "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1200&h=675&fit=crop&q=80"
+imageAlt: "Two people talking over cups of tea"
 ---
 
 You used to be the one who enjoyed a busy market, a full house at a family function, a packed train compartment you could tune out with headphones. Now the same situations leave you with a racing heart, a tight jaw, and an overwhelming urge to leave within ten minutes of arriving. If crowds, noise, and general sensory chaos have started to feel unbearable in a way they never used to, this is a real and fairly common perimenopause experience, not a personality change or a sign you are "just getting antisocial."

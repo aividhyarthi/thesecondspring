@@ -5,8 +5,8 @@ pubDate: 2026-09-19T08:17:24Z
 author: "Meera Pillai"
 tags: ["identity", "mental health", "body image", "symptoms"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Woman looking thoughtfully at her own reflection"
+image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
 There is a specific, unsettling moment many women describe: catching sight of yourself in a mirror, a shop window, or a video call thumbnail, and having a half-second where the face looking back does not quite match the one you carry in your head. It is not about vanity, and it is not simply "getting older," it is a genuine disconnect between your internal sense of yourself and a reflection that has changed faster, in more places at once, than you expected. If this has been happening to you, it has a name, it is common, and it is worth taking seriously rather than brushing off.

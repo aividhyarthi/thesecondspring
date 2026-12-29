@@ -3,8 +3,8 @@ title: "Surgical Menopause: Menopause After a Hysterectomy or Ovary Removal"
 description: "When the ovaries are removed, menopause does not arrive gradually — it happens overnight. Here is what surgical menopause is, why the symptoms can be more intense, and how it is managed."
 pubDate: 2026-07-08
 author: "Lakshmi Subramaniam"
-image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Woman learning about surgical menopause after a hysterectomy"
+image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman doctor in a white coat"
 tags: ["understanding", "surgical menopause", "hysterectomy", "hormones", "HRT"]
 category: "Understanding"
 ---

@@ -5,8 +5,8 @@ pubDate: 2026-09-13T10:17:08Z
 author: "Sunita Reddy"
 tags: ["identity", "relationships", "life", "community", "mental health"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Woman looking out thoughtfully, representing new beginnings and identity in midlife"
+image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
 Divorce, widowhood, or simply being newly single in your forties is hard enough on its own. Doing it while your body is also going through perimenopause, with its mood swings, hot flashes, low libido, and general sense of not quite recognising yourself, adds a layer almost nobody prepares you for. Add in Indian family and social expectations around remarriage at this age, often intense and often contradictory, and dating in your forties while perimenopausal becomes a genuinely unique experience that deserves its own honest conversation, not a footnote in either the divorce advice or the perimenopause advice.

@@ -5,8 +5,8 @@ pubDate: 2026-09-19T09:08:00Z
 author: "Lakshmi Subramaniam"
 tags: ["natural remedies", "ayurveda", "stress", "mental health", "sleep"]
 readTime: "7 min read"
-image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&h=675&fit=crop&q=80"
-imageAlt: "Woman breathing calmly with eyes closed, representing stress management during perimenopause"
+image: "https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=1200&h=675&fit=crop&q=80"
+imageAlt: "A woman sitting on a rock, looking over the hills"
 ---
 
 Perimenopause and chronic stress feed each other in a way that can feel impossible to untangle: fluctuating hormones make you more reactive to stress, and the stress itself seems to worsen hot flashes, sleep, and mood in return. Ashwagandha keeps coming up as an answer to this loop, and unlike many herbal remedies, it actually has a meaningful body of modern clinical research behind it, specifically for stress. That makes it worth a genuinely honest look rather than dismissing it as unproven or accepting every claim made about it.
